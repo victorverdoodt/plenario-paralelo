@@ -33,6 +33,13 @@ Cada indicador tem valor inicial, limites, uma tendência e uma taxa de reversã
 agenda efeitos: quanto muda, em quanto tempo começa (`defasagem_dias`), por quanto tempo se distribui
 (`duracao_dias`) e se a mudança é estrutural (`persistente`, que desloca a tendência) ou passageira.
 
+Além dos indicadores de renda, emprego, preços, dívida, serviços, segurança, ambiente e liberdades, três medem o custo
+de fazer as coisas no país: a carga tributária bruta (Tesouro Nacional, 32,32% do PIB em 2024), a produtividade do
+trabalho por hora (FGV IBRE, índice 4º tri 2019 = 100) e o tempo para abrir uma empresa (Mapa de Empresas, em horas).
+Eles pesam 3%, 4% e 2% no bem-estar. Sobre o sentido: carga tributária mais alta conta como piora por convenção; o que
+ela paga aparece nos outros indicadores (serviços, dívida), que a mesma lei também mexe. As proposições catalogadas antes
+desses indicadores existirem não têm efeito sobre eles até serem catalogadas de novo.
+
 ## Bem-estar
 
 O bem-estar de um agente é a soma, em cada indicador, de peso × sentido × variação relativa ao valor inicial.

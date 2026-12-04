@@ -160,18 +160,43 @@ indicadores:
     max: 100
     reversao: 0.001
     sentido: 1
+  - id: carga_tributaria
+    nome: Carga tributária bruta
+    unidade: "% do PIB"
+    inicial: 32.32     # Tesouro Nacional, carga tributária bruta do governo geral em 2024 (2025: 32,4%)
+    min: 0
+    max: 60
+    reversao: 0.0
+    sentido: -1
+  - id: produtividade
+    nome: Produtividade do trabalho por hora
+    unidade: índice (4º tri 2019 = 100)
+    inicial: 101.5     # FGV IBRE, Observatório da Produtividade: 102,1 no 4º tri 2025, alta de 0,6% sobre o 4º tri 2024
+    min: 0
+    reversao: 0.0005
+    sentido: 1
+  - id: burocracia
+    nome: Tempo para abrir uma empresa
+    unidade: horas
+    inicial: 28        # Mapa de Empresas (gov.br): ~1 dia e 1 hora em nov/2025, cerca de 3 horas a mais em jun/2024
+    min: 1
+    reversao: 0.001
+    sentido: -1
 
 bem_estar:
   pesos:
-    renda_media: 0.25
-    desemprego: 0.15
-    inflacao: 0.15
+    renda_media: 0.21
+    desemprego: 0.14
+    inflacao: 0.13
     desigualdade: 0.05
-    divida_publica: 0.05
-    servicos_publicos: 0.12
+    divida_publica: 0.04
+    servicos_publicos: 0.11
     seguranca: 0.10
     meio_ambiente: 0.06
     liberdades: 0.07
+    carga_tributaria: 0.03
+    produtividade: 0.04
+    burocracia: 0.02
   por_grupo:
     renda_quintil:
       q1: { inflacao: 0.10, servicos_publicos: 0.08, desemprego: 0.05 }
