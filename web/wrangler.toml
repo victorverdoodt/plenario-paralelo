@@ -1,0 +1,15 @@
+# Cloudflare Pages: site estático (dist/) + API de participação em functions/ (código em servidor/).
+# Segredos (no painel do Pages ou `wrangler pages secret put`): SEGREDO_HASH, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET,
+# TURNSTILE_SECRET, EMAIL_API_TOKEN, EMAIL_FROM, CF_ACCOUNT_ID. Veja docs/participacao.md.
+name = "plenario-paralelo"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[vars]
+TURNSTILE_SITE_KEY = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "plenario-paralelo-votos"
+database_id = "da2a5e95-23a8-4d1a-b98e-9fc74fea4979"
+migrations_dir = "migrations"

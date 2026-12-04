@@ -1,3 +1,5 @@
+import { Participacao, type Voto } from "./participacao";
+
 // Gaveta com o que está em votação (prazo igual ao da Câmara) e com o voto de cada parlamentar nas votações reais.
 
 const fmtData = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" });
@@ -51,6 +53,8 @@ function link(f: Fonte): HTMLElement {
 
 type Aba = "abertas" | "votos" | "real";
 
+const pct = (n: number, t: number) => `${Math.round((100 * n) / Math.max(1, t))}%`;
+
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 export class Gaveta {
@@ -62,6 +66,8 @@ export class Gaveta {
   private aba: Aba = "abertas";
   private series: SerieReal[] = [];
   private iniciais: Record<string, { nome: string; inicial: number }> = {};
+
+  readonly participacao = new Participacao();
 
   constructor(private base: string) {
     this.raiz.querySelector(".fechar")!.addEventListener("click", () => this.fechar());
@@ -76,6 +82,7 @@ export class Gaveta {
       fetch(this.base + "series.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
     ]);
     this.abertas = a; this.indice = i; this.series = s;
+    this.participacao.iniciar(() => { if (this.aba === "abertas" && this.raiz.classList.contains("aberta")) this.desenharAbertas(); });
     return this.abertas.filter((x) => x.estado === "aberta").length;
   }
 
@@ -104,6 +111,21 @@ export class Gaveta {
     const encerradas = this.abertas.filter((a) => a.estado === "encerrada").slice(-10).reverse();
     this.corpo.append(el("p", "explica",
       "Proposições na pauta do Plenário da Câmara. O voto aqui abre quando a proposição entra na pauta e fecha no dia em que os deputados votam."));
+    const p = this.participacao;
+    if (p.disponivel) {
+      const conta = el("div", "conta");
+      if (p.logado) {
+        conta.append(el("span", "", "Você está participando."));
+        const sair = el("button", "link", "Sair");
+        sair.onclick = () => p.sair();
+        conta.append(sair);
+      } else {
+        const entrar = el("button", "entrar", "Entrar para votar");
+        entrar.onclick = () => p.entrar();
+        conta.append(entrar);
+      }
+      this.corpo.append(conta);
+    }
     if (abertas.length === 0) this.corpo.append(el("p", "vazio", "Nada em votação agora."));
     for (const a of abertas) this.corpo.append(this.cartao(a));
     if (encerradas.length) {
@@ -137,13 +159,30 @@ export class Gaveta {
     if (!a.catalogada) c.append(el("p", "aviso", "Efeitos ainda em catalogação."));
     if (a.estado === "aberta") {
       const votar = el("div", "votar");
-      for (const v of ["Sim", "Não", "Abstenção"]) {
-        const b = el("button", "", v);
-        b.disabled = true;
-        b.title = "O voto abre com o login da plataforma (próxima etapa).";
+      const p = this.participacao;
+      const meu = p.votos[a.id];
+      const msg = el("p", "msg-voto");
+      for (const [v, rotulo] of [["sim", "Sim"], ["nao", "Não"], ["abstencao", "Abstenção"]] as [Voto, string][]) {
+        const b = el("button", meu === v ? "escolhido" : "", rotulo);
+        if (!p.disponivel) {
+          b.disabled = true;
+          b.title = "O voto abre quando o login da plataforma estiver no ar.";
+        } else {
+          b.onclick = async () => {
+            if (!p.logado) return p.entrar();
+            const erro = await p.votar(a.id, v);
+            if (erro) msg.textContent = erro;
+          };
+        }
         votar.append(b);
       }
-      c.append(votar);
+      if (meu) msg.textContent = "Seu voto pode ser trocado até a Câmara votar.";
+      const pl = p.placar[a.id];
+      const placar = el("p", "placar-popular", pl
+        ? `Na plataforma: ${pct(pl.sim, pl.total)} sim · ${pct(pl.nao, pl.total)} não · ${pct(pl.abstencao, pl.total)} abstenção (${pl.total} votos)`
+        : p.disponivel ? `O placar da plataforma aparece com ${p.config!.minimoPlacar} votos ou mais.` : "");
+      votar.append(msg);
+      c.append(votar, placar);
     } else if (a.votacaoCamara) {
       const b = el("button", "ver-votos", "Ver como cada deputado votou");
       b.onclick = () => this.abrir("votos", a.votacaoCamara!);

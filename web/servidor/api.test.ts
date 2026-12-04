@@ -1,0 +1,117 @@
+// Testes da API com um D1 de mentira sobre node:sqlite e a rede simulada.
+// Rodar: npm run test:api
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { DatabaseSync } from "node:sqlite";
+import { tratar, identidadeEmail, type Ambiente, type Banco, type Stmt } from "./api.ts";
+
+function banco(): Banco {
+  const db = new DatabaseSync(":memory:");
+  db.exec(readFileSync(new URL("../migrations/0001_inicial.sql", import.meta.url), "utf8"));
+  return {
+    prepare(sql: string): Stmt {
+      let args: unknown[] = [];
+      const st: Stmt = {
+        bind(...v: unknown[]) { args = v; return st; },
+        async first<T>() { return (db.prepare(sql).get(...(args as never[])) ?? null) as T | null; },
+        async all<T>() { return { results: db.prepare(sql).all(...(args as never[])) as T[] }; },
+        async run() { return db.prepare(sql).run(...(args as never[])); },
+      };
+      return st;
+    },
+  };
+}
+
+const ORIGEM = "https://plenario.test";
+const abertasJson = [{ id: "PL-1-2026", estado: "aberta" }, { id: "PL-2-2025", estado: "encerrada" }];
+
+function ambiente(): Ambiente {
+  return {
+    DB: banco(), SEGREDO_HASH: "segredo-teste",
+    GOOGLE_CLIENT_ID: "cliente", GOOGLE_CLIENT_SECRET: "x",
+    TURNSTILE_SITE_KEY: "chave", TURNSTILE_SECRET: "ts", EMAIL_API_TOKEN: "tok", EMAIL_FROM: "voto@plenario.test", CF_ACCOUNT_ID: "conta",
+    ASSETS: { fetch: async () => new Response(JSON.stringify(abertasJson)) },
+  };
+}
+
+const emails: { to: string; text: string }[] = [];
+const rede = (async (u: string | URL | Request, init?: RequestInit) => {
+  const url = String(u);
+  if (url.includes("turnstile")) return Response.json({ success: !String(init?.body).includes("response=ruim") });
+  if (url.includes("email/sending")) { emails.push(JSON.parse(String(init!.body))); return Response.json({ success: true }); }
+  if (url.includes("oauth2.googleapis.com/token")) {
+    const carga = btoa(JSON.stringify({ iss: "https://accounts.google.com", aud: "cliente", exp: 4e9, email: "Pessoa@Exemplo.com", email_verified: true }))
+      .replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_");
+    return Response.json({ id_token: `x.${carga}.y` });
+  }
+  throw new Error("rede inesperada: " + url);
+}) as typeof fetch;
+
+const post = (rota: string, corpo: unknown, cookie = "") => new Request(ORIGEM + rota, {
+  method: "POST", body: JSON.stringify(corpo),
+  headers: { "Content-Type": "application/json", Origin: ORIGEM, ...(cookie ? { Cookie: cookie } : {}) },
+});
+const get = (rota: string, cookie = "") => new Request(ORIGEM + rota, { headers: cookie ? { Cookie: cookie } : {} });
+const sessao = (r: Response) => r.headers.getSetCookie().find((c) => c.startsWith("__Host-sessao="))!.split(";")[0];
+
+test("link por e-mail entra, vota, troca o voto e o banco não guarda o e-mail", async () => {
+  const env = ambiente();
+  emails.length = 0;
+  assert.equal((await tratar(post("/api/entrar/email", { email: "a@b.com", turnstile: "ruim" }), env, rede)).status, 400);
+  assert.equal((await tratar(post("/api/entrar/email", { email: "a@b.com", turnstile: "ok" }), env, rede)).status, 200);
+  const link = emails[0].text.match(/https:\S+/)![0];
+  const r = await tratar(get(link.replace(ORIGEM, "")), env, rede);
+  assert.equal(r.status, 302);
+  const c = sessao(r);
+  assert.equal((await tratar(get(link.replace(ORIGEM, "")), env, rede)).headers.get("Location"), "/?entrou=expirado"); // uso único
+
+  assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "sim" }, c), env, rede)).status, 200);
+  assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "nao" }, c), env, rede)).status, 200);
+  assert.equal((await tratar(post("/api/votar", { proposicao: "PL-2-2025", voto: "sim" }, c), env, rede)).status, 409);
+  assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "talvez" }, c), env, rede)).status, 400);
+  const eu = await (await tratar(get("/api/eu", c), env, rede)).json();
+  assert.deepEqual(eu, { logado: true, votos: { "PL-1-2026": "nao" } });
+
+  const linhas = await env.DB.prepare("SELECT * FROM usuarios").all();
+  assert.ok(!JSON.stringify(linhas).includes("a@b.com"));
+  assert.equal((linhas.results[0] as { identidade: string }).identidade, await identidadeEmail(env, "A@B.com "));
+});
+
+test("Google e e-mail da mesma pessoa caem na mesma conta", async () => {
+  const env = ambiente();
+  const ir = await tratar(get("/api/entrar/google"), env, rede);
+  const estado = new URL(ir.headers.get("Location")!).searchParams.get("state")!;
+  const volta = await tratar(get(`/api/entrar/google/volta?state=${estado}&code=abc`, `__Host-oauth=${estado}`), env, rede);
+  assert.equal(volta.status, 302);
+  assert.equal((await tratar(get(`/api/entrar/google/volta?state=outro&code=abc`, `__Host-oauth=${estado}`), env, rede)).status, 400);
+  const id = await identidadeEmail(env, "pessoa@exemplo.com");
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM usuarios WHERE identidade = ?").bind(id).first<{ n: number }>();
+  assert.equal(n!.n, 1);
+});
+
+test("voto exige sessão e POST de outra origem é recusado", async () => {
+  const env = ambiente();
+  assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "sim" }), env, rede)).status, 401);
+  const r = new Request(ORIGEM + "/api/votar", { method: "POST", body: "{}", headers: { "Content-Type": "application/json", Origin: "https://mal.example" } });
+  assert.equal((await tratar(r, env, rede)).status, 403);
+});
+
+test("placar só aparece com 10 votos ou mais", async () => {
+  const env = ambiente();
+  const agora = new Date().toISOString();
+  for (let i = 0; i < 9; i++) {
+    await env.DB.prepare("INSERT INTO usuarios VALUES (?, ?, 'email', ?)").bind("u" + i, "h" + i, agora).run();
+    await env.DB.prepare("INSERT INTO votos VALUES (?, 'PL-1-2026', ?, ?)").bind("u" + i, i % 3 ? "sim" : "nao", agora).run();
+  }
+  assert.deepEqual(await (await tratar(get("/api/placar"), env, rede)).json(), {});
+  await env.DB.prepare("INSERT INTO usuarios VALUES ('u9', 'h9', 'email', ?)").bind(agora).run();
+  await env.DB.prepare("INSERT INTO votos VALUES ('u9', 'PL-1-2026', 'abstencao', ?)").bind(agora).run();
+  assert.deepEqual(await (await tratar(get("/api/placar"), env, rede)).json(), { "PL-1-2026": { sim: 6, nao: 3, abstencao: 1, total: 10 } });
+});
+
+test("sem segredos configurados, o login avisa e o config mostra o que está ligado", async () => {
+  const env: Ambiente = { DB: banco() };
+  assert.deepEqual(await (await tratar(get("/api/config"), env, rede)).json(), { google: false, email: false, turnstile: null, minimoPlacar: 10 });
+  assert.equal((await tratar(get("/api/entrar/google"), env, rede)).status, 503);
+});

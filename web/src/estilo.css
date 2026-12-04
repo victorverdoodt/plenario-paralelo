@@ -151,7 +151,28 @@ body { background: linear-gradient(180deg, var(--ceu-topo, #bfe9ff) 0%, var(--ce
 .argumentos li { margin-bottom: 3px; line-height: 1.35; }
 .aviso { color: #a06a00; font-size: 12px; margin: 6px 0 0; }
 .votar { display: flex; gap: 6px; margin-top: 8px; }
-.votar button { flex: 1; padding: 6px; border-radius: 8px; border: 1px solid var(--borda); background: #f6f7fa; font: inherit; color: var(--apagado); cursor: not-allowed; }
+.votar button { flex: 1; padding: 6px; border-radius: 8px; border: 1px solid var(--borda); background: #f6f7fa; font: inherit; color: var(--texto); cursor: pointer; }
+.votar button:disabled { color: var(--apagado); cursor: not-allowed; }
+.votar button.escolhido { background: var(--lei); border-color: var(--lei); color: #fff; font-weight: 600; }
+.votar { flex-wrap: wrap; }
+.msg-voto { flex-basis: 100%; margin: 4px 0 0; font-size: 12px; color: var(--apagado); }
+.msg-voto:empty, .placar-popular:empty { display: none; }
+.placar-popular { margin: 6px 0 0; font-size: 12px; color: var(--apagado); }
+.conta { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 10px; font-size: 13px; }
+.conta .entrar { padding: 6px 12px; border-radius: 8px; border: 0; background: var(--lei); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.conta .link { background: none; border: 0; color: var(--apagado); text-decoration: underline; cursor: pointer; font: inherit; }
+.login-fundo { position: fixed; inset: 0; background: rgba(20, 24, 40, 0.35); display: grid; place-items: center; z-index: 50; }
+.login { position: relative; width: min(380px, 92vw); background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2); }
+.login h3 { margin: 0 0 8px; }
+.login .fechar { position: absolute; top: 10px; right: 12px; border: 0; background: none; font-size: 20px; cursor: pointer; color: var(--apagado); }
+.login .botao.google { display: block; text-align: center; padding: 10px; border-radius: 10px; border: 1px solid var(--borda); color: var(--texto); text-decoration: none; font-weight: 600; margin: 12px 0; }
+.login form.email label { display: grid; gap: 6px; font-size: 13px; color: var(--apagado); }
+.login form.email input { padding: 8px; border-radius: 8px; border: 1px solid var(--borda); font: inherit; }
+.login form.email .turnstile { margin: 10px 0; min-height: 65px; }
+.login form.email button { width: 100%; padding: 8px; border-radius: 8px; border: 0; background: var(--lei); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.login form.email button:disabled { opacity: 0.5; cursor: not-allowed; }
+.login .msg { font-size: 13px; color: var(--apagado); }
+.aviso-topo { position: fixed; top: 12px; left: 50%; transform: translateX(-50%); background: var(--texto); color: #fff; padding: 8px 14px; border-radius: 10px; font-size: 13px; z-index: 60; }
 .ver-votos, .voltar { margin-top: 8px; background: #fff; border: 1px solid var(--borda); border-radius: 8px; padding: 5px 10px; font: inherit; font-size: 12px; cursor: pointer; color: var(--texto); }
 .ver-votos:hover, .voltar:hover { background: #fff7d6; }
 .voltar { align-self: flex-start; margin-top: 0; }
