@@ -118,6 +118,15 @@ public sealed class IngestorPautaCamara
         };
     }
 
+    /// <summary>Id interno da Câmara a partir do id do projeto ("PL-1087-2025"), ou null se não achar.</summary>
+    public async Task<string?> IdPorSigla(string idProposicao, CancellationToken ct = default)
+    {
+        var partes = idProposicao.Split('-');
+        if (partes.Length != 3) return null;
+        using var doc = await _http.GetJson($"{IngestorCamara.Base}/proposicoes?siglaTipo={partes[0]}&numero={partes[1]}&ano={partes[2]}&itens=5", ct);
+        return doc.RootElement.Arr("dados").FirstOrDefault().Str("id");
+    }
+
     /// <summary>Conteúdo da proposição para catalogar. Não busca autores nem partidos, de propósito.</summary>
     public async Task<TextoProposicao> Texto(string idCamara, CancellationToken ct = default)
     {

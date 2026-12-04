@@ -80,6 +80,11 @@ camada gratuita, até 5 pedidos por minuto e 20 por dia, e o que passar fica par
 Anthropic). Sem chave nenhuma, o modo `manual` grava os pedidos em `data/ia/pedidos/`. Cada resposta guarda o modelo, o
 hash do prompt e o hash da entrada, e o custo vai para `data/ia/custos.csv`.
 
+
+Além das proposições em pauta, a rodada cataloga até 10 por dia das que já tiveram votação de mérito no plenário da
+Câmara e ainda não têm modelo (`catalogar proposicoes --decididas`), das mais votadas para as menos. Sem isso, a
+linha do tempo antes de hoje não teria nenhuma lei decidida, e as sociedades só divergiriam no futuro.
+
 ## Mapa vivo
 
 A faixa "ao vivo", os balões e as camadas do mapa traduzem os indicadores nacionais da sociedade escolhida, no dia simulado, em números por estado. A base de cada UF é oficial. A simulação só aplica a variação desde o início do cenário (`web/src/sim/impacto.ts`, com testes que conferem os totais nacionais).
