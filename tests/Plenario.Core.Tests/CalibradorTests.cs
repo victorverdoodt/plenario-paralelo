@@ -139,4 +139,24 @@ public class SinespTests
         var c = Assert.Single(r);                       // só o último mês mudou a soma de 12 meses
         Assert.Equal(0.01, c.Efeitos[0].Valor, 6);      // 1212 / 1200 - 1
     }
+
+    [Fact]
+    public void AlvoDerivadoMedeOIndicePeloNivelDaSomaDe12Meses()
+    {
+        // 100 homicídios por mês em 2024; 90 por mês a partir de jan/2025 (−10%).
+        var pts = new List<PontoReal>();
+        for (var m = new DateOnly(2024, 1, 1); m <= new DateOnly(2025, 12, 1); m = m.AddMonths(1))
+            pts.Add(new PontoReal(m, m.Year == 2024 ? 100 : 90));
+        var e = new ExogenaConfig { Serie = "h", Indicador = "seguranca", Variacao = "relativa", JanelaMeses = 12, Elasticidade = -30 };
+        var alvo = Calibrador.AlvoDerivado(e, pts, inicial: 50, inicio: new DateOnly(2025, 1, 1));
+
+        // jan/2025: a janela conhecida é a de 2024 inteira (referência) → índice no inicial
+        Assert.Equal(new DateOnly(2025, 1, 1), alvo[0].Data);
+        Assert.Equal(50, alvo[0].Valor, 4);
+        // jan/2026: a janela de 2025 inteira tem 10% menos homicídios → +3 pontos de segurança
+        var fim = alvo.Single(p => p.Data == new DateOnly(2026, 1, 1));
+        Assert.Equal(53, fim.Valor, 4);
+        // e sem dado antes do início não há referência
+        Assert.Empty(Calibrador.AlvoDerivado(e, pts, 50, new DateOnly(2023, 1, 1)));
+    }
 }
