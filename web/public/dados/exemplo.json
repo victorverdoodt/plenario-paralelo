@@ -1,7 +1,7 @@
 {
   "cenario": "exemplo",
-  "nomeCenario": "Demonstra\u00E7\u00E3o com dados fict\u00EDcios",
-  "hashEntrada": "8803f577b69512e275cb65fb2992f673a067f765420897efb54f5b4b4a1c082f",
+  "nomeCenario": "Demonstração com dados fictícios",
+  "hashEntrada": "8d1c4da1f8fdc25f45ff59710bea18f0a7ad661d14f1bb921225b3a680201bb2",
   "versaoMotor": "0.1.0",
   "inicio": "2025-02-01",
   "fim": "2025-12-31",
@@ -9,14 +9,14 @@
   "indicadores": [
     {
       "id": "renda_media",
-      "nome": "Rendimento m\u00E9dio habitual do trabalho",
+      "nome": "Rendimento médio habitual do trabalho",
       "unidade": "R$",
       "inicial": 3343,
       "sentido": 1
     },
     {
       "id": "desemprego",
-      "nome": "Taxa de desocupa\u00E7\u00E3o",
+      "nome": "Taxa de desocupação",
       "unidade": "%",
       "inicial": 6.5,
       "sentido": -1
@@ -30,43 +30,43 @@
     },
     {
       "id": "desigualdade",
-      "nome": "\u00CDndice de Gini da renda domiciliar per capita",
+      "nome": "Índice de Gini da renda domiciliar per capita",
       "unidade": null,
       "inicial": 0.506,
       "sentido": -1
     },
     {
       "id": "divida_publica",
-      "nome": "D\u00EDvida bruta do governo geral",
+      "nome": "Dívida bruta do governo geral",
       "unidade": "% do PIB",
       "inicial": 76.1,
       "sentido": -1
     },
     {
       "id": "servicos_publicos",
-      "nome": "Qualidade percebida dos servi\u00E7os p\u00FAblicos",
-      "unidade": "\u00EDndice 0-100",
+      "nome": "Qualidade percebida dos serviços públicos",
+      "unidade": "índice 0-100",
       "inicial": 50,
       "sentido": 1
     },
     {
       "id": "seguranca",
-      "nome": "Seguran\u00E7a p\u00FAblica",
-      "unidade": "\u00EDndice 0-100",
+      "nome": "Segurança pública",
+      "unidade": "índice 0-100",
       "inicial": 50,
       "sentido": 1
     },
     {
       "id": "meio_ambiente",
       "nome": "Qualidade ambiental",
-      "unidade": "\u00EDndice 0-100",
+      "unidade": "índice 0-100",
       "inicial": 50,
       "sentido": 1
     },
     {
       "id": "liberdades",
       "nome": "Liberdades civis",
-      "unidade": "\u00EDndice 0-100",
+      "unidade": "índice 0-100",
       "inicial": 70,
       "sentido": 1
     }
@@ -4505,7 +4505,7 @@
     },
     {
       "id": "direta_reponderada",
-      "nome": "Democracia direta com amostra corrigida pela popula\u00E7\u00E3o",
+      "nome": "Democracia direta com amostra corrigida pela população",
       "metodo": "direta",
       "serie": [
         {
@@ -5985,7 +5985,7 @@
     {
       "data": "2025-05-02",
       "proposicao": "EXEMPLO-DEC-99999-2025",
-      "titulo": "(Fict\u00EDcio) Decreto que reajusta um programa de transfer\u00EAncia de renda",
+      "titulo": "(Fictício) Decreto que reajusta um programa de transferência de renda",
       "porSociedade": {
         "indireta": {
           "aprovada": true,
@@ -6024,7 +6024,7 @@
     {
       "data": "2025-07-15",
       "proposicao": "EXEMPLO-2-2025",
-      "titulo": "(Fict\u00EDcia) Flexibiliza\u00E7\u00E3o do licenciamento ambiental",
+      "titulo": "(Fictícia) Flexibilização do licenciamento ambiental",
       "porSociedade": {
         "indireta": {
           "aprovada": true,
@@ -6063,7 +6063,7 @@
     {
       "data": "2025-08-05",
       "proposicao": "EXEMPLO-1-2025",
-      "titulo": "(Fict\u00EDcia) Isen\u00E7\u00E3o de IR para quem ganha at\u00E9 R$ 5 mil, compensada por imposto m\u00EDnimo sobre altas rendas",
+      "titulo": "(Fictícia) Isenção de IR para quem ganha até R$ 5 mil, compensada por imposto mínimo sobre altas rendas",
       "porSociedade": {
         "indireta": {
           "aprovada": true,
@@ -6102,7 +6102,7 @@
     {
       "data": "2025-09-23",
       "proposicao": "EXEMPLO-3-2025",
-      "titulo": "(Fict\u00EDcia) Aumento de penas e de efetivo policial",
+      "titulo": "(Fictícia) Aumento de penas e de efetivo policial",
       "porSociedade": {
         "indireta": {
           "aprovada": false,
@@ -6144,12 +6144,12 @@
       "data": "2025-04-01",
       "tipo": "choque",
       "id": "exemplo-petroleo",
-      "titulo": "(Fict\u00EDcio) Alta do petr\u00F3leo no mercado internacional",
-      "descricao": "Choque externo que encarece combust\u00EDveis e fretes.",
+      "titulo": "(Fictício) Alta do petróleo no mercado internacional",
+      "descricao": "Choque externo que encarece combustíveis e fretes.",
       "locais": [],
       "fontes": [
         {
-          "titulo": "Exemplo fict\u00EDcio, sem not\u00EDcia real",
+          "titulo": "Exemplo fictício, sem notícia real",
           "url": null
         }
       ],
@@ -6184,12 +6184,12 @@
       "data": "2025-05-02",
       "tipo": "ato",
       "id": "EXEMPLO-DEC-99999-2025",
-      "titulo": "(Fict\u00EDcio) Decreto que reajusta um programa de transfer\u00EAncia de renda",
+      "titulo": "(Fictício) Decreto que reajusta um programa de transferência de renda",
       "descricao": null,
       "locais": [],
       "fontes": [
         {
-          "titulo": "decreto 99999: (Fict\u00EDcio) Reajusta o valor de um programa de transfer\u00EAncia de renda.",
+          "titulo": "decreto 99999: (Fictício) Reajusta o valor de um programa de transferência de renda.",
           "url": null
         }
       ],
@@ -6219,15 +6219,15 @@
       "data": "2025-05-10",
       "tipo": "choque",
       "id": "exemplo-enchente",
-      "titulo": "(Fict\u00EDcio) Enchentes no Sul",
-      "descricao": "Chuvas extremas destroem infraestrutura e afetam a produ\u00E7\u00E3o.",
+      "titulo": "(Fictício) Enchentes no Sul",
+      "descricao": "Chuvas extremas destroem infraestrutura e afetam a produção.",
       "locais": [
         "RS",
         "SC"
       ],
       "fontes": [
         {
-          "titulo": "Exemplo fict\u00EDcio, sem not\u00EDcia real",
+          "titulo": "Exemplo fictício, sem notícia real",
           "url": null
         }
       ],
@@ -6266,7 +6266,7 @@
       "data": "2025-07-15",
       "tipo": "lei",
       "id": "EXEMPLO-2-2025",
-      "titulo": "(Fict\u00EDcia) Flexibiliza\u00E7\u00E3o do licenciamento ambiental",
+      "titulo": "(Fictícia) Flexibilização do licenciamento ambiental",
       "descricao": null,
       "locais": [
         "PA",
@@ -6275,7 +6275,7 @@
       ],
       "fontes": [
         {
-          "titulo": "Vota\u00E7\u00E3o na C\u00E2mara em 15/07/2025: 290 sim, 150 n\u00E3o",
+          "titulo": "Votação na Câmara em 15/07/2025: 290 sim, 150 não",
           "url": null
         }
       ],
@@ -6305,16 +6305,16 @@
       "data": "2025-08-05",
       "tipo": "lei",
       "id": "EXEMPLO-1-2025",
-      "titulo": "(Fict\u00EDcia) Isen\u00E7\u00E3o de IR para quem ganha at\u00E9 R$ 5 mil, compensada por imposto m\u00EDnimo sobre altas rendas",
+      "titulo": "(Fictícia) Isenção de IR para quem ganha até R$ 5 mil, compensada por imposto mínimo sobre altas rendas",
       "descricao": null,
       "locais": [],
       "fontes": [
         {
-          "titulo": "Vota\u00E7\u00E3o na C\u00E2mara em 10/06/2025: 430 sim, 40 n\u00E3o",
+          "titulo": "Votação na Câmara em 10/06/2025: 430 sim, 40 não",
           "url": null
         },
         {
-          "titulo": "Vota\u00E7\u00E3o no Senado em 05/08/2025: 68 sim, 5 n\u00E3o",
+          "titulo": "Votação no Senado em 05/08/2025: 68 sim, 5 não",
           "url": null
         }
       ],
@@ -6357,12 +6357,12 @@
       "data": "2025-09-23",
       "tipo": "lei",
       "id": "EXEMPLO-3-2025",
-      "titulo": "(Fict\u00EDcia) Aumento de penas e de efetivo policial",
+      "titulo": "(Fictícia) Aumento de penas e de efetivo policial",
       "descricao": null,
       "locais": [],
       "fontes": [
         {
-          "titulo": "Vota\u00E7\u00E3o na C\u00E2mara em 23/09/2025: 210 sim, 240 n\u00E3o",
+          "titulo": "Votação na Câmara em 23/09/2025: 210 sim, 240 não",
           "url": null
         }
       ],
@@ -6390,5 +6390,10 @@
       }
     }
   ],
-  "pendencias": []
+  "pendencias": [
+    {
+      "proposicao": "EXEMPLO-5-2025",
+      "motivo": "nenhuma votação ou ato associado"
+    }
+  ]
 }

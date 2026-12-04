@@ -13,3 +13,4 @@ dados:
   choques: exemplos/dados/choques
   votos_cidadaos: exemplos/dados/votos-cidadaos
   atos: exemplos/dados/atos
+  pauta: exemplos/dados/pauta

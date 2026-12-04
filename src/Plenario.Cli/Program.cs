@@ -21,6 +21,7 @@ try
         "catalogar" when opcoes.Sub == "choques" => await ComandosDiarios.CatalogarChoques(opcoes),
         "catalogar" when opcoes.Sub == "proposicoes" => await ComandosDiarios.CatalogarProposicoes(opcoes),
         "abertas" => ComandosDiarios.Abertas(opcoes),
+        "exportar-votacoes" => ComandosDiarios.ExportarVotacoes(opcoes),
         "candidatas" => Comandos.Candidatas(opcoes),
         "alinhamento" => Comandos.Alinhamento(opcoes),
         _ => Comandos.Ajuda(),
@@ -81,8 +82,10 @@ static class Comandos
                       IA transforma as notícias do dia em choques (precisa de ANTHROPIC_API_KEY).
             catalogar proposicoes [--max 15] [--seco]
                       IA cataloga às cegas as proposições em pauta que ainda não têm modelo.
-            abertas   [--saida out/abertas.json]
+            abertas   [--saida out/abertas.json] [--cenario <arquivo> para usar as pastas de dados dele]
                       O que o cidadão pode votar agora: em pauta e ainda não votado na Câmara.
+            exportar-votacoes [--saida out/votacoes] [--cenario <arquivo>]
+                      Índice das votações e o voto de cada parlamentar, um arquivo por mês, para o site.
             candidatas [--raiz .] [--todas]
                       Proposições com votação de mérito no Plenário que ainda não têm arquivo de efeitos.
             alinhamento [--raiz .] [--bancada Governo]

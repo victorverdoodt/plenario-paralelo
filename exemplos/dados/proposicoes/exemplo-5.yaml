@@ -1,0 +1,19 @@
+# Exemplo fictício no formato que a catalogação automática grava (ver docs/adr/adr-6-catalogacao-automatica.md).
+id: EXEMPLO-5-2025
+titulo: "PL 5/2025 (fictício): Cria bolsas para cursos técnicos com recursos do FAT"
+ementa: (Fictícia) Cria um programa de bolsas para cursos técnicos, pago pelo Fundo de Amparo ao Trabalhador.
+resumo: Cria uma bolsa mensal para quem está desempregado fazer curso técnico. O dinheiro sai do Fundo de Amparo ao Trabalhador. A bolsa dura até 12 meses.
+argumentos_favor:
+  - Qualifica quem perdeu o emprego e encurta o tempo até a recolocação.
+  - Usa um fundo que já existe para o trabalhador, sem criar imposto.
+argumentos_contra:
+  - Tira recursos do FAT, que também paga o seguro-desemprego e o abono.
+  - Cursos sem ligação com as vagas da região podem não gerar emprego.
+posicao: { economica: -0.3, social: 0.0 }
+efeitos:
+  - { indicador: desemprego, tipo: absoluto, valor: -0.1, defasagem_dias: 180, duracao_dias: 365 }
+  - { indicador: divida_publica, tipo: absoluto, valor: 0.05, defasagem_dias: 30, duracao_dias: 365, persistente: true }
+fonte: exemplo fictício para demonstração
+fontes:
+  - { titulo: "Exemplo fictício, sem fonte real" }
+status: exemplo

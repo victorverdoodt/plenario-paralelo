@@ -14,6 +14,8 @@
         <span id="cenario"></span>
       </div>
       <nav id="sociedades" aria-label="Sociedade"></nav>
+      <button id="abrir-abertas" class="botao-gaveta">Em votação <b id="n-abertas">0</b></button>
+      <button id="abrir-votos" class="botao-gaveta">Como votaram</button>
       <a id="hash" href="https://github.com/victorverdoodt/plenario-paralelo" target="_blank" rel="noopener"></a>
     </header>
     <aside id="indicadores" aria-label="Indicadores"></aside>
@@ -43,6 +45,16 @@
         <li><b>Feixes</b> marcam os eventos dos últimos 45 dias: azul lei, roxo ato do Executivo, laranja notícia.</li>
       </ul>
     </details>
+    <aside id="gaveta" aria-label="Votações">
+      <header>
+        <nav>
+          <button data-aba="abertas">Em votação</button>
+          <button data-aba="votos">Como votaram</button>
+        </nav>
+        <button class="fechar" aria-label="Fechar">✕</button>
+      </header>
+      <div class="corpo"></div>
+    </aside>
     <div id="carregando">Carregando o Brasil…</div>
     <script type="module" src="/src/main.ts"></script>
   </body>

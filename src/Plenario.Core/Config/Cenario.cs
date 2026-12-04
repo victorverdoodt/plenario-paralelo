@@ -125,6 +125,8 @@ public sealed class DadosConfig
     public string Choques { get; set; } = "data/choques";
     public string VotosCidadaos { get; set; } = "data/votos-cidadaos";
     public string Atos { get; set; } = "data/atos";
+    /// <summary>Pauta do Plenário, para saber o que está aberto ao voto do cidadão.</summary>
+    public string Pauta { get; set; } = "data/pauta";
 }
 
 public sealed class SaidaConfig

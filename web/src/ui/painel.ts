@@ -64,7 +64,8 @@ export function desenharIndicadores(alvo: HTMLElement, r: Resultado, socId: stri
 }
 
 /** Feed no estilo dos mapas de acompanhamento: o mais recente em cima, com as fontes e o efeito em cada sociedade. */
-export function desenharFeed(alvo: HTMLElement, r: Resultado, eventos: Evento[], socId: string, aoFocar: (uf: string | null) => void) {
+export function desenharFeed(alvo: HTMLElement, r: Resultado, eventos: Evento[], socId: string,
+  aoFocar: (uf: string | null) => void, aoVerVotos?: (proposicao: string) => void) {
   alvo.replaceChildren();
   if (eventos.length === 0) {
     alvo.append(el("p", "vazio", "Nenhum evento até esta data."));
@@ -112,8 +113,13 @@ export function desenharFeed(alvo: HTMLElement, r: Resultado, eventos: Evento[],
       }
       item.append(fontes);
     }
+    if (e.tipo === "lei" && aoVerVotos) {
+      const b = el("button", "ver-votos", "Como votaram");
+      b.onclick = (ev) => { ev.stopPropagation(); aoVerVotos(e.id); };
+      item.append(b);
+    }
     item.addEventListener("click", (ev) => {
-      if ((ev.target as HTMLElement).tagName === "A") return;
+      if (["A", "BUTTON"].includes((ev.target as HTMLElement).tagName)) return;
       aoFocar(e.locais[0] ?? null);
     });
     alvo.append(item);

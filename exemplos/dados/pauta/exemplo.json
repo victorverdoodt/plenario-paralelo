@@ -1,0 +1,4 @@
+[
+  { "proposicao": "EXEMPLO-3-2025", "sigla": "PL 3/2025 (fictício)", "ementa": "(Fictícia) Proposição de exemplo votada em setembro.", "data": "2025-09-16", "motivo": "pauta" },
+  { "proposicao": "EXEMPLO-5-2025", "sigla": "PL 5/2025 (fictício)", "ementa": "(Fictícia) Cria um programa de bolsas para cursos técnicos, pago pelo Fundo de Amparo ao Trabalhador.", "data": "2025-11-25", "motivo": "pauta", "url": "https://github.com/victorverdoodt/plenario-paralelo/tree/main/exemplos" }
+]

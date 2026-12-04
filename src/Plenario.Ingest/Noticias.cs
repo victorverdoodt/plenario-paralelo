@@ -214,7 +214,7 @@ public sealed class ColetorNoticias
         return saida;
     }
 
-    public static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web) { WriteIndented = true };
+    public static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web) { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping };
 
     /// <summary>Junta com o que já existe no arquivo do dia (a coleta pode rodar mais de uma vez).</summary>
     public static List<Noticia> GravarDia(string arquivo, List<Noticia> novas)

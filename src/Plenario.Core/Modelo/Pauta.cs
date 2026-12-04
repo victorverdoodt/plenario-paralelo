@@ -34,6 +34,12 @@ public sealed class ProposicaoAberta
     public bool? AprovadaNaCamara { get; set; }
     /// <summary>Se já existe um modelo de efeitos (catalogado) para a proposição.</summary>
     public bool Catalogada { get; set; }
+    public string? Titulo { get; set; }
+    public string? Resumo { get; set; }
+    public List<string> ArgumentosFavor { get; set; } = new();
+    public List<string> ArgumentosContra { get; set; } = new();
+    /// <summary>Onde conferir: ficha e texto integral na Câmara, mais as fontes do modelo.</summary>
+    public List<Fonte> Fontes { get; set; } = new();
 }
 
 public static class Pauta
@@ -43,7 +49,11 @@ public static class Pauta
     /// do primeiro dia em pauta até o dia em que o Plenário da Câmara vota o mérito.
     /// </summary>
     public static List<ProposicaoAberta> Abertas(IEnumerable<ItemPauta> pauta, IEnumerable<Votacao> votacoes,
-        IReadOnlySet<string> catalogadas)
+        IReadOnlySet<string> catalogadas) =>
+        Abertas(pauta, votacoes, catalogadas.ToDictionary(x => x, x => new Proposicao { Id = x }));
+
+    public static List<ProposicaoAberta> Abertas(IEnumerable<ItemPauta> pauta, IEnumerable<Votacao> votacoes,
+        IReadOnlyDictionary<string, Proposicao> modelos)
     {
         var merito = votacoes
             .Where(v => v.Casa == "camara" && !v.Procedimental && v.Aprovada is not null)
@@ -65,8 +75,18 @@ public static class Pauta
                 AbertaDesde = desde,
                 UltimaPauta = itens[^1].Data,
                 Motivo = itens.Any(i => i.Motivo == "pauta") ? "pauta" : "urgencia",
-                Catalogada = catalogadas.Contains(g.Key),
+                Catalogada = modelos.ContainsKey(g.Key),
             };
+            if (modelos.TryGetValue(g.Key, out var m))
+            {
+                a.Titulo = string.IsNullOrEmpty(m.Titulo) ? null : m.Titulo;
+                a.Resumo = m.Resumo;
+                a.ArgumentosFavor = m.ArgumentosFavor;
+                a.ArgumentosContra = m.ArgumentosContra;
+                a.Fontes.AddRange(m.Fontes);
+            }
+            if (a.Url != null && !a.Fontes.Any(f => f.Url == a.Url))
+                a.Fontes.Insert(0, new Fonte { Titulo = $"{a.Sigla} na Câmara dos Deputados", Url = a.Url });
             // só conta votação de mérito a partir da abertura: uma votação antiga (ex. de outro turno) não fecha a de agora
             if (merito.TryGetValue(g.Key, out var vs) && vs.FirstOrDefault(v => v.Data >= desde) is { } v)
             {

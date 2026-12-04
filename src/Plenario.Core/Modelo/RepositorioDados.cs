@@ -6,7 +6,7 @@ namespace Plenario.Core.Modelo;
 /// <summary>Lê do disco tudo o que a simulação consome. Arquivos são lidos em ordem de nome, para a ordem ser estável.</summary>
 public sealed class RepositorioDados
 {
-    public static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web) { WriteIndented = true };
+    public static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web) { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping };
 
     public IReadOnlyDictionary<string, long> PopulacaoUf { get; private init; } = new Dictionary<string, long>();
     public IReadOnlyDictionary<string, Proposicao> Proposicoes { get; private init; } = new Dictionary<string, Proposicao>();

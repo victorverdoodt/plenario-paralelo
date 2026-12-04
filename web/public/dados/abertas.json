@@ -1,0 +1,55 @@
+[
+  {
+    "id": "EXEMPLO-3-2025",
+    "sigla": "PL 3/2025 (fictício)",
+    "ementa": "(Fictícia) Proposição de exemplo votada em setembro.",
+    "url": null,
+    "abertaDesde": "2025-09-16",
+    "ultimaPauta": "2025-09-16",
+    "motivo": "pauta",
+    "estado": "encerrada",
+    "encerradaEm": "2025-09-23",
+    "votacaoCamara": "camara:EX-3",
+    "aprovadaNaCamara": false,
+    "catalogada": true,
+    "titulo": "(Fictícia) Aumento de penas e de efetivo policial",
+    "resumo": null,
+    "argumentosFavor": [],
+    "argumentosContra": [],
+    "fontes": []
+  },
+  {
+    "id": "EXEMPLO-5-2025",
+    "sigla": "PL 5/2025 (fictício)",
+    "ementa": "(Fictícia) Cria um programa de bolsas para cursos técnicos, pago pelo Fundo de Amparo ao Trabalhador.",
+    "url": "https://github.com/victorverdoodt/plenario-paralelo/tree/main/exemplos",
+    "abertaDesde": "2025-11-25",
+    "ultimaPauta": "2025-11-25",
+    "motivo": "pauta",
+    "estado": "aberta",
+    "encerradaEm": null,
+    "votacaoCamara": null,
+    "aprovadaNaCamara": null,
+    "catalogada": true,
+    "titulo": "PL 5/2025 (fictício): Cria bolsas para cursos técnicos com recursos do FAT",
+    "resumo": "Cria uma bolsa mensal para quem está desempregado fazer curso técnico. O dinheiro sai do Fundo de Amparo ao Trabalhador. A bolsa dura até 12 meses.",
+    "argumentosFavor": [
+      "Qualifica quem perdeu o emprego e encurta o tempo até a recolocação.",
+      "Usa um fundo que já existe para o trabalhador, sem criar imposto."
+    ],
+    "argumentosContra": [
+      "Tira recursos do FAT, que também paga o seguro-desemprego e o abono.",
+      "Cursos sem ligação com as vagas da região podem não gerar emprego."
+    ],
+    "fontes": [
+      {
+        "titulo": "PL 5/2025 (fictício) na Câmara dos Deputados",
+        "url": "https://github.com/victorverdoodt/plenario-paralelo/tree/main/exemplos"
+      },
+      {
+        "titulo": "Exemplo fictício, sem fonte real",
+        "url": null
+      }
+    ]
+  }
+]

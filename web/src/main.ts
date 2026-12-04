@@ -2,6 +2,7 @@ import "./estilo.css";
 import { Mundo } from "./cena/mundo";
 import { DIA, data, estadoEm, eventosAte, eventosRecentes } from "./estado";
 import { desenharFeed, desenharIndicadores, rotulo } from "./ui/painel";
+import { Gaveta } from "./ui/votacoes";
 import type { EstadoDia, Resultado } from "./tipos";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
@@ -18,7 +19,20 @@ function urlDados(): string {
   return base ? `${base.replace(/\/$/, "")}/resultados/${cenario}.json` : "dados/exemplo.json";
 }
 
+/** Pasta com abertas.json e votacoes/: ao lado do resultado na nuvem, ou public/dados/ no exemplo. */
+function baseDados(): string {
+  const p = new URLSearchParams(location.search);
+  if (p.get("base")) return p.get("base")!.replace(/\/?$/, "/");
+  const base = import.meta.env.VITE_DADOS_URL as string | undefined;
+  return base ? `${base.replace(/\/$/, "")}/resultados/` : "dados/";
+}
+
 async function iniciar() {
+  const gaveta = new Gaveta(baseDados());
+  gaveta.carregar().then((n) => { $("#n-abertas").textContent = String(n); });
+  $("#abrir-abertas").onclick = () => gaveta.abrir("abertas");
+  $("#abrir-votos").onclick = () => gaveta.abrir("votos");
+
   const resp = await fetch(urlDados());
   if (!resp.ok) throw new Error(`não foi possível carregar os dados (${resp.status})`);
   const r = (await resp.json()) as Resultado;
@@ -68,7 +82,7 @@ async function iniciar() {
     const estados: Record<string, EstadoDia> = Object.fromEntries(r.sociedades.map((s) => [s.id, estadoEm(s, quando)]));
     mundo.definirEstado(estados[socId], inicial);
     desenharIndicadores($("#indicadores"), r, socId, estados);
-    desenharFeed($("#feed"), r, eventosAte(r, quando), socId, (uf) => mundo.focar(uf));
+    desenharFeed($("#feed"), r, eventosAte(r, quando), socId, (uf) => mundo.focar(uf), (id) => gaveta.verProposicao(id));
   }
 
   function quadro(agora: number) {

@@ -70,9 +70,12 @@ static class ComandosDiarios
         return 0;
     }
 
-    private static List<ItemPauta> LerPauta(string raiz)
+    private static Cenario CenarioDados(Argumentos a, string raiz) =>
+        a.Valores.TryGetValue("cenario", out var c) ? CarregadorCenario.Carregar(Path.Combine(raiz, c)) : new Cenario { Id = "dados" };
+
+    private static List<ItemPauta> LerPauta(string raiz, Cenario? cenario = null)
     {
-        var dir = Path.Combine(raiz, "data/pauta");
+        var dir = Path.Combine(raiz, (cenario ?? new Cenario()).Dados.Pauta);
         if (!Directory.Exists(dir)) return new();
         return Directory.EnumerateFiles(dir, "*.json", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.Ordinal)
             .SelectMany(f => JsonSerializer.Deserialize<List<ItemPauta>>(File.ReadAllText(f), RepositorioDados.Json) ?? new())
@@ -82,8 +85,9 @@ static class ComandosDiarios
     public static int Abertas(Argumentos a)
     {
         var raiz = Path.GetFullPath(a.Get("raiz", "."));
-        var dados = RepositorioDados.Carregar(new Cenario { Id = "abertas" }, raiz);
-        var abertas = Plenario.Core.Modelo.Pauta.Abertas(LerPauta(raiz), dados.Votacoes.Values, dados.Proposicoes.Keys.ToHashSet());
+        var cenario = CenarioDados(a, raiz);
+        var dados = RepositorioDados.Carregar(cenario, raiz);
+        var abertas = Plenario.Core.Modelo.Pauta.Abertas(LerPauta(raiz, cenario), dados.Votacoes.Values, dados.Proposicoes);
         var saida = a.Get("saida", "out/abertas.json");
         Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(saida))!);
         File.WriteAllText(saida, JsonSerializer.Serialize(abertas, RepositorioDados.Json));
@@ -170,6 +174,37 @@ static class ComandosDiarios
             }
         }
         Console.WriteLine($"{fila.Count} na fila, {abertas.Count(x => x.Estado == "aberta" && !x.Catalogada) - fila.Count} ficam para amanhã");
+        return 0;
+    }
+
+    /// <summary>
+    /// Votações reais para o site: um índice leve e um arquivo por mês com o voto de cada parlamentar
+    /// (dado público de agente público), para o cidadão conferir e pesquisar.
+    /// </summary>
+    public static int ExportarVotacoes(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var dados = RepositorioDados.Carregar(CenarioDados(a, raiz), raiz);
+        var saida = a.Get("saida", "out/votacoes");
+        Directory.CreateDirectory(saida);
+        var titulos = dados.Proposicoes.Values.ToDictionary(p => p.Id, p => p.Titulo);
+        var ordenadas = dados.Votacoes.Values.OrderByDescending(v => v.Data).ThenBy(v => v.Id, StringComparer.Ordinal).ToList();
+        var indice = ordenadas.Select(v => new
+        {
+            v.Id, v.Casa, Data = v.Data.ToString("yyyy-MM-dd"), Mes = v.Data.ToString("yyyy-MM"), v.Descricao, v.Url,
+            v.Proposicoes, Titulos = v.Proposicoes.Select(p => titulos.GetValueOrDefault(p)).ToList(),
+            v.Aprovada, v.Procedimental, v.Placar, v.Orientacoes, TemNominais = v.Nominais.Count > 0,
+        }).ToList();
+        File.WriteAllText(Path.Combine(saida, "indice.json"), JsonSerializer.Serialize(indice, RepositorioDados.Json));
+        foreach (var mes in ordenadas.Where(v => v.Nominais.Count > 0).GroupBy(v => v.Data.ToString("yyyy-MM")))
+        {
+            // formato compacto: [nome, partido, uf, voto] por parlamentar
+            var conteudo = mes.ToDictionary(v => v.Id, v => v.Nominais
+                .OrderBy(n => n.Nome, StringComparer.Ordinal)
+                .Select(n => new[] { n.Nome, n.Partido ?? "", n.Uf ?? "", n.Voto }).ToList());
+            File.WriteAllText(Path.Combine(saida, $"{mes.Key}.json"), JsonSerializer.Serialize(conteudo, RepositorioDados.Json));
+        }
+        Console.WriteLine($"{indice.Count} votações, {ordenadas.Count(v => v.Nominais.Count > 0)} com voto nominal → {saida}");
         return 0;
     }
 }
