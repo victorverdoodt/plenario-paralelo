@@ -12,6 +12,7 @@ if (!existsSync(out("exemplo.json"))) {
 }
 mkdirSync(pub(""), { recursive: true });
 copyFileSync(out("exemplo.json"), pub("exemplo.json"));
+if (existsSync(out("exemplo-sociedades.json"))) copyFileSync(out("exemplo-sociedades.json"), pub("exemplo-sociedades.json"));
 if (existsSync(out("abertas-exemplo.json"))) copyFileSync(out("abertas-exemplo.json"), pub("abertas.json"));
 if (existsSync(out("votacoes-exemplo"))) cpSync(out("votacoes-exemplo"), pub("votacoes"), { recursive: true });
 console.log("public/dados atualizado");

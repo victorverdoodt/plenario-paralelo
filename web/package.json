@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "mapa": "node scripts/gerar-mapa.mjs",
     "exemplo": "node scripts/copiar-exemplo.mjs",
-    "test:api": "node --experimental-strip-types --no-warnings --test servidor/api.test.ts"
+    "test:api": "node --experimental-strip-types --no-warnings --test servidor/api.test.ts",
+    "test:sim": "node --experimental-strip-types --no-warnings --test src/sim/sociedade.test.ts"
   },
   "dependencies": {
     "three": "^0.187.0"

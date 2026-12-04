@@ -70,3 +70,28 @@ public class ExecutivoTests
     public void Classifica_procedimento(string descricao, bool esperado) =>
         Assert.Equal(esperado, Classificacao.EhProcedimental(descricao));
 }
+
+public class DecretosSenadoTests
+{
+    [Fact]
+    public void LeAListaDeLegislacaoDoSenado()
+    {
+        var xml = """
+        <ListaDocumento><Metadados><Versao>04/12/2026</Versao></Metadados><documentos>
+          <documento id="40123"><tipo>DEC-n</tipo><descricao>Decreto</descricao><numero>13.196</numero><norma>DEC-13196-2026-12-02</norma>
+            <normaNome>Decreto nº 13.196 de 02/12/2026</normaNome><ementa>Regulamenta o programa PRESIQ.</ementa>
+            <dataassinatura>2026-12-02</dataassinatura><anoassinatura>2026</anoassinatura></documento>
+          <documento id="40124"><numero>13.194</numero><ementa>Altera o Decreto nº 12.955.</ementa><dataassinatura>02/12/2026</dataassinatura></documento>
+          <documento id="2"><numero>13.162</numero><ementa>Data errada na base.</ementa><dataassinatura>13/12/2026</dataassinatura></documento>
+          <documento id="1"><numero>9.999</numero><ementa>De outro ano.</ementa><dataassinatura>2019-01-01</dataassinatura></documento>
+        </documentos></ListaDocumento>
+        """;
+        var atos = Plenario.Ingest.IngestorExecutivo.ParseListaSenado(xml, 2026, new DateOnly(2026, 12, 4));
+        Assert.Equal(2, atos.Count);
+        var d = atos.Single(a => a.Numero == "13196");
+        Assert.Equal("decreto:13196-2026", d.Id);
+        Assert.Equal(new DateOnly(2026, 12, 2), d.Data);
+        Assert.Equal("https://legis.senado.leg.br/norma/40123", d.Url);
+        Assert.Equal("Regulamenta o programa PRESIQ.", d.Ementa);
+    }
+}

@@ -11,7 +11,7 @@ public enum OrigemCedula { Agente, Grupo }
 /// para um agente sintético, o peso populacional relativo; para um grupo da plataforma, o tamanho do grupo.
 /// </summary>
 public sealed record Cedula(string Voto, double Representacao, IReadOnlyDictionary<string, string> Atributos,
-    IReadOnlyDictionary<string, double> Scores, OrigemCedula Origem = OrigemCedula.Agente);
+    IReadOnlyDictionary<string, double> Scores, OrigemCedula Origem = OrigemCedula.Agente, int Agente = -1);
 
 public sealed record ResultadoDecisao(
     bool Aprovada,

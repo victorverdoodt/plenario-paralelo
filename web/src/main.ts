@@ -3,6 +3,7 @@ import { Mundo } from "./cena/mundo";
 import { DIA, data, estadoEm, eventosAte, eventosRecentes } from "./estado";
 import { desenharFeed, desenharIndicadores, rotulo } from "./ui/painel";
 import { Gaveta } from "./ui/votacoes";
+import { Montador } from "./ui/montar";
 import type { EstadoDia, Resultado } from "./tipos";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
@@ -44,6 +45,12 @@ async function iniciar() {
   const resp = await fetch(urlDados());
   if (!resp.ok) throw new Error(`não foi possível carregar os dados (${resp.status})`);
   const r = (await resp.json()) as Resultado;
+  // Abas fixas: só o Congresso real (referência) e a democracia direta. As outras sociedades do cenário
+  // (ponderada, corrigida...) continuam no motor e aparecem como atalhos no "Monte a sua".
+  const fixas = new Set(r.sociedades.filter((s) => s.metodo === "indireta" || s.id === "direta").map((s) => s.id));
+  r.sociedades = r.sociedades.filter((s) => fixas.has(s.id));
+  for (const d of r.decisoes) for (const k of Object.keys(d.porSociedade)) if (!fixas.has(k)) delete d.porSociedade[k];
+  for (const e of r.eventos) for (const k of Object.keys(e.porSociedade)) if (!fixas.has(k)) delete e.porSociedade[k];
 
   gaveta.definirIndicadores(r.indicadores);
   const mundo = new Mundo($("#cena"));
@@ -63,16 +70,31 @@ async function iniciar() {
   hash.title = `Hash da entrada ${r.hashEntrada}, motor ${r.versaoMotor}. Com os mesmos arquivos, qualquer pessoa chega ao mesmo resultado.`;
 
   const abas = $("#sociedades");
-  for (const s of r.sociedades) {
-    const b = document.createElement("button");
-    b.textContent = rotulo(s.id, s.nome);
-    b.title = s.nome;
-    b.dataset.id = s.id;
-    b.onclick = () => { socId = s.id; ultimoDiaDesenhado = -1; marcarAba(); };
-    abas.append(b);
+  const montador = new Montador(r, urlDados().replace(/\.json(\?.*)?$/, "-sociedades.json"), (id) => {
+    socId = id; ultimoDiaDesenhado = -1; desenharAbas();
+  });
+  function desenharAbas() {
+    abas.replaceChildren();
+    for (const s of r.sociedades) {
+      const b = document.createElement("button");
+      b.textContent = s.metodo === "configurada" ? s.nome : rotulo(s.id, s.nome);
+      if (s.metodo === "configurada") b.classList.add("sua");
+      b.title = s.nome;
+      b.dataset.id = s.id;
+      b.onclick = () => { socId = s.id; ultimoDiaDesenhado = -1; marcarAba(); };
+      abas.append(b);
+    }
+    const m = document.createElement("button");
+    m.className = "montar-botao";
+    const temSua = r.sociedades.some((x) => x.metodo === "configurada");
+    m.textContent = temSua ? "✎" : "+ Monte a sua";
+    m.title = "Escolha quem decide e como os votos contam";
+    m.onclick = () => montador.abrir();
+    abas.append(m);
+    marcarAba();
   }
-  const marcarAba = () => abas.querySelectorAll("button").forEach((b) => b.classList.toggle("ativa", b.dataset.id === socId));
-  marcarAba();
+  const marcarAba = () => abas.querySelectorAll<HTMLButtonElement>("button[data-id]").forEach((b) => b.classList.toggle("ativa", b.dataset.id === socId));
+  desenharAbas();
 
   const slider = $("#linha-do-tempo") as HTMLInputElement;
   slider.max = String(totalDias);

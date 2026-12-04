@@ -36,19 +36,27 @@ jobs:
         run: |
           de="${DE:-$(date -u -d '7 days ago' +%F)}"
           ate="$(date -u +%F)"
-          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir camara --de "$de" --ate "$ate"
-          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir senado --de "$de" --ate "$ate"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir camara --de "$de" --ate "$ate" \
+            || echo "::warning::falhou a coleta de camara; seguindo com o resto"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir senado --de "$de" --ate "$ate" \
+            || echo "::warning::falhou a coleta de senado; seguindo com o resto"
           ano="$(date -u +%Y)"
-          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir mpv --ano "$ano"
-          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir decretos --ano "$ano"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir mpv --ano "$ano" \
+            || echo "::warning::falhou a coleta de mpv; seguindo com o resto"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir decretos --ano "$ano" \
+            || echo "::warning::falhou a coleta de decretos; seguindo com o resto"
 
       - name: Coleta notícias, pauta e proposições novas
         run: |
           cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
-          $cli ingerir noticias --dias 2
-          $cli ingerir series
-          $cli ingerir pauta
-          $cli ingerir proposicoes
+          $cli ingerir noticias --dias 2 \
+            || echo "::warning::falhou a coleta de noticias; seguindo com o resto"
+          $cli ingerir series \
+            || echo "::warning::falhou a coleta de series; seguindo com o resto"
+          $cli ingerir pauta \
+            || echo "::warning::falhou a coleta de pauta; seguindo com o resto"
+          $cli ingerir proposicoes \
+            || echo "::warning::falhou a coleta de proposicoes; seguindo com o resto"
 
       # A IA só roda se o segredo existir. Sem ele, tudo o mais continua funcionando.
       - name: Cataloga com IA (notícias de ontem e proposições em pauta)
@@ -70,7 +78,9 @@ jobs:
 
       # Reajusta tendências e escalas contra as séries reais; o arquivo vai no commit, com o erro de cada indicador.
       - name: Calibra contra o Brasil real
-        run: dotnet run --project src/Plenario.Cli -c Release --no-build -- calibrar --cenario cenarios/base.yaml | tee calibracao.txt
+        run: |
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- calibrar --cenario cenarios/base.yaml | tee calibracao.txt \
+            || echo "::warning::a calibração falhou; o cenário segue com a calibração anterior"
 
       # Publicação automática: o commit é a trilha de auditoria (o que entrou, quando e com qual prompt).
       - name: Grava os dados no repositório
