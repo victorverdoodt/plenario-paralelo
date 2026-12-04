@@ -60,6 +60,9 @@ jobs:
             || echo "::warning::falhou a coleta de pauta; seguindo com o resto"
           $cli ingerir proposicoes \
             || echo "::warning::falhou a coleta de proposicoes; seguindo com o resto"
+          # população por município (Censo 2022 e estimativas anuais); só baixa de novo a cada 30 dias
+          $cli ingerir municipios \
+            || echo "::warning::falhou a coleta de municipios; seguindo com o resto"
 
       # A IA só roda se o segredo existir. Sem ele, tudo o mais continua funcionando.
       - name: Cataloga com IA (notícias de ontem e proposições em pauta)
@@ -114,7 +117,7 @@ jobs:
         run: |
           git config user.name "plenario-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/votos-cidadaos data/calibracao data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
+          git add data/ibge data/votos-cidadaos data/calibracao data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
           if ! git diff --cached --quiet; then
             { echo "dados: coleta diária até $(date -u +%F)"; echo; cat catalogacao.txt 2>/dev/null || true; echo; cat calibracao.txt 2>/dev/null || true; } > msg.txt
             git commit -F msg.txt
