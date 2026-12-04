@@ -172,7 +172,7 @@ def main():
     print(f"{len(hexes)} hexágonos", file=sys.stderr)
 
     print("relevo (Copernicus DEM 90 m)", file=sys.stderr)
-    alt = amostrar(hexes, tile_dem, 1, RAIO_HEX * 0.6, 2, "relevo")
+    alt = amostrar(hexes, tile_dem, 1, RAIO_HEX * 0.6, None, "relevo")  # o DEM de 90 m não tem visões reduzidas fundas
     print("cobertura do solo (ESA WorldCover)", file=sys.stderr)
     cob = amostrar(hexes, tile_wc, 3, RAIO_HEX * 0.85, 3, "cobertura")
 
@@ -194,7 +194,8 @@ def main():
     rios = linhas(baixar_ne(cache, "10m_physical/ne_10m_rivers_lake_centerlines"),
                   lambda r: r["featurecla"].startswith("River") and r["scalerank"] <= 7, bbox, 0.05)
     estradas = linhas(baixar_ne(cache, "10m_cultural/ne_10m_roads"),
-                      lambda r: r["sov_a3"] == "BRA" and r["type"] in ("Major Highway", "Secondary Highway"), bbox, 0.08)
+                      # na América do Sul o Natural Earth deixa sov_a3 vazio: o recorte pelo contorno do Brasil faz o filtro
+                      lambda r: r["continent"] == "South America" and r["type"] in ("Major Highway", "Road"), bbox, 0.08)
 
     doc = {
         "fontes": {
