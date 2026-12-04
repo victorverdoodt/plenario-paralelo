@@ -5,14 +5,14 @@
 series:
   # --- mercado ---
   - { id: selic_meta, nome: "Selic (meta)", unidade: "% a.a.", fonte: bcb-sgs, codigo: "432", grupo: mercado, verificada: true, pagina: "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom" }
-  - { id: dolar, nome: "Dólar comercial (venda)", unidade: "R$", fonte: bcb-sgs, codigo: "1", grupo: mercado, verificada: true }
+  - { id: dolar, nome: "Dólar comercial (venda)", unidade: "R$", fonte: bcb-sgs, codigo: "1", grupo: mercado, verificada: true, pagina: "https://dadosabertos.bcb.gov.br/dataset/1-taxa-de-cambio---livre---dolar-americano-venda---diario" }
   - { id: ibovespa, nome: Ibovespa, unidade: pontos, fonte: yahoo, codigo: "^BVSP", grupo: mercado, verificada: false,
       nota: "Cotação de fechamento via Yahoo Finance; a B3 não oferece API pública gratuita." }
   # --- economia ---
   - { id: ipca_12m, nome: IPCA acumulado em 12 meses, unidade: "%", fonte: bcb-sgs, codigo: "13522", grupo: economia, indicador: inflacao, verificada: true }
   - { id: desocupacao, nome: "Taxa de desocupação (PNAD Contínua)", unidade: "%", fonte: bcb-sgs, codigo: "24369", grupo: economia, indicador: desemprego, verificada: true }
-  - { id: divida_bruta, nome: Dívida bruta do governo geral, unidade: "% do PIB", fonte: bcb-sgs, codigo: "13762", grupo: economia, indicador: divida_publica, verificada: true }
-  - { id: ibc_br, nome: "IBC-Br (prévia do PIB, dessazonalizado)", unidade: índice, fonte: bcb-sgs, codigo: "24364", grupo: economia, verificada: false }
+  - { id: divida_bruta, nome: Dívida bruta do governo geral, unidade: "% do PIB", fonte: bcb-sgs, codigo: "13762", grupo: economia, indicador: divida_publica, verificada: true, pagina: "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008" }
+  - { id: ibc_br, nome: "IBC-Br (prévia do PIB, dessazonalizado)", unidade: índice, fonte: bcb-sgs, codigo: "24364", grupo: economia, verificada: false, pagina: "https://dadosabertos.bcb.gov.br/dataset/24364-indice-de-atividade-economica-do-banco-central-ibc-br---com-ajuste-sazonal" }
   # --- commodities ---
   - { id: icbr, nome: "Índice de Commodities Brasil (IC-Br, em reais)", unidade: índice, fonte: bcb-sgs, codigo: "27574", grupo: commodities, verificada: true,
       nota: "Preço em reais das commodities que o Brasil exporta, calculado pelo Banco Central." }
@@ -33,8 +33,8 @@ series:
   - { id: safra_soja, nome: "Safra de soja estimada (LSPA)", unidade: toneladas, fonte: sidra, codigo: "/t/6588/n1/all/v/35/p/all/c48/39443",
       grupo: producao, verificada: true }
   # --- famílias ---
-  - { id: endividamento_familias, nome: Endividamento das famílias com o sistema financeiro, unidade: "% da renda", fonte: bcb-sgs, codigo: "29037", grupo: familias, verificada: true }
-  - { id: comprometimento_renda, nome: Comprometimento da renda das famílias com dívidas, unidade: "% da renda", fonte: bcb-sgs, codigo: "29265", grupo: familias, verificada: true }
+  - { id: endividamento_familias, nome: Endividamento das famílias com o sistema financeiro, unidade: "% da renda", fonte: bcb-sgs, codigo: "29037", grupo: familias, verificada: true, pagina: "https://dadosabertos.bcb.gov.br/dataset/29037-endividamento-das-familias-com-o-sistema-financeiro-nacional-em-relacao-a-renda-acumulada-dos" }
+  - { id: comprometimento_renda, nome: Comprometimento da renda das famílias com dívidas, unidade: "% da renda", fonte: bcb-sgs, codigo: "29265", grupo: familias, verificada: true, pagina: "https://dadosabertos.bcb.gov.br/dataset/29265-sgs" }
   - { id: inadimplencia_pf, nome: Inadimplência das pessoas físicas, unidade: "%", fonte: bcb-sgs, codigo: "21084", grupo: familias, verificada: false }
   # --- violência ---
   - { id: homicidios_taxa, nome: Taxa de homicídios por 100 mil habitantes, unidade: por 100 mil, fonte: ipea-atlas, codigo: "20", grupo: violencia,

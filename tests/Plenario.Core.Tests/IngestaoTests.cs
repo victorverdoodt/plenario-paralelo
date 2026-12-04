@@ -24,6 +24,17 @@ public class IngestaoTests
         Assert.Equal(new[] { "PDL-366-2025" }, v.Proposicoes);
         Assert.True(v.Aprovada);
         Assert.Equal((1, 1, 1), (v.Placar.Sim, v.Placar.Nao, v.Placar.Outros));
+        // sem evento, o link vai para a ficha da proposição, não para a API
+        Assert.Equal("https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532113", v.Url);
+    }
+
+    [Fact]
+    public void Camara_link_da_votacao_abre_a_sessao_do_plenario()
+    {
+        using var d = JsonDocument.Parse("""{ "id": "1-2", "idEvento": 81726, "uriProposicaoObjeto": "https://x/proposicoes/9" }""");
+        Assert.Equal("https://www.camara.leg.br/evento-legislativo/81726", IngestorCamara.UrlVotacao(d.RootElement));
+        using var s = JsonDocument.Parse("""{ "id": "1-2" }""");
+        Assert.EndsWith("/votacoes/1-2", IngestorCamara.UrlVotacao(s.RootElement));
     }
 
     [Fact]

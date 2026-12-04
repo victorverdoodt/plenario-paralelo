@@ -41,7 +41,7 @@ public sealed class IngestorCamaraAnual
             {
                 Id = "camara:" + id,
                 Casa = "camara",
-                Url = v.Str("uri") ?? $"{IngestorCamara.Base}/votacoes/{id}",
+                Url = IngestorCamara.UrlVotacao(v),
                 Data = DateOnly.Parse((v.Str("data") ?? v.Str("dataHoraRegistro")!)[..10], CultureInfo.InvariantCulture),
                 Descricao = descricao,
                 Aprovada = v.Int("aprovacao") switch { 1 => true, 0 => false, _ => null },

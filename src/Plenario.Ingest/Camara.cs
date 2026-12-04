@@ -53,13 +53,29 @@ public sealed class IngestorCamara
         return v;
     }
 
+    /// <summary>Página pública da votação: a sessão do Plenário (evento) na Câmara; sem evento, a ficha da proposição;
+    /// só em último caso o registro na API, que no navegador aparece como JSON cru.</summary>
+    public static string UrlVotacao(JsonElement v)
+    {
+        var evento = v.Str("idEvento") ?? UltimoSegmento(v.Str("uriEvento"));
+        if (!string.IsNullOrEmpty(evento)) return $"https://www.camara.leg.br/evento-legislativo/{evento}";
+        var prop = UltimoSegmento(v.Str("uriProposicaoObjeto"));
+        if (prop is null)
+            foreach (var p in v.Arr("proposicoesAfetadas")) { prop = p.Str("id"); if (prop != null) break; }
+        if (!string.IsNullOrEmpty(prop)) return IngestorPautaCamara.UrlPagina(prop);
+        return $"{Base}/votacoes/{v.Str("id")}";
+    }
+
+    private static string? UltimoSegmento(string? uri) =>
+        string.IsNullOrEmpty(uri) ? null : uri.TrimEnd('/').Split('/')[^1];
+
     public static Votacao Mapear(JsonElement dados, JsonElement votosRaiz)
     {
         var v = new Votacao
         {
             Id = "camara:" + dados.Str("id"),
             Casa = "camara",
-            Url = $"{Base}/votacoes/{dados.Str("id")}",
+            Url = UrlVotacao(dados),
             Data = DateOnly.Parse((dados.Str("data") ?? dados.Str("dataHoraRegistro")!)[..10], CultureInfo.InvariantCulture),
             Descricao = dados.Str("descricao") ?? dados.Str("descUltimaAberturaVotacao"),
             Aprovada = dados.Int("aprovacao") switch { 1 => true, 0 => false, _ => null },
