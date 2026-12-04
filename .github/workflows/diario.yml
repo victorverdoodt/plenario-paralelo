@@ -8,6 +8,9 @@ on:
       de:
         description: "Ingerir a partir de (AAAA-MM-DD). Vazio = últimos 7 dias."
         required: false
+      decididas:
+        description: "Quantas proposições já votadas catalogar nesta rodada (padrão 10)."
+        required: false
 
 permissions:
   contents: write
@@ -64,11 +67,14 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DECIDIDAS: ${{ inputs.decididas }}
         run: |
           cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
           ontem="$(TZ=America/Sao_Paulo date -d 'yesterday' +%F)"
           $cli catalogar choques --dia "$ontem" | tee -a catalogacao.txt
           $cli catalogar proposicoes | tee -a catalogacao.txt
+          # as já votadas no plenário, das mais votadas para as menos: é o que dá decisões ao passado da linha do tempo
+          $cli catalogar proposicoes --decididas --max "${DECIDIDAS:-10}" | tee -a catalogacao.txt
 
       - name: Lista o que o cidadão pode votar
         run: |

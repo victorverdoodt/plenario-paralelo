@@ -195,6 +195,9 @@ static class ComandosDiarios
         return 0;
     }
 
+    /// <summary>"PL-1087-2025" → "PL 1087/2025".</summary>
+    private static string SiglaDeId(string id) { var x = id.Split('-'); return x.Length == 3 ? $"{x[0]} {x[1]}/{x[2]}" : id; }
+
     public static async Task<int> CatalogarProposicoes(Argumentos a)
     {
         var raiz = Path.GetFullPath(a.Get("raiz", "."));
@@ -202,12 +205,33 @@ static class ComandosDiarios
         var abertas = Plenario.Core.Modelo.Pauta.Abertas(LerPauta(raiz), dados.Votacoes.Values, dados.Proposicoes.Keys.ToHashSet());
         var (cat, cfg) = MontarCatalogador(a, raiz);
         int max = int.Parse(a.Get("max", cfg.Proposicoes.MaxPorDia.ToString()));
-        var fila = abertas.Where(p => !p.Catalogada && p.Estado == "aberta")
-            .OrderBy(p => p.Motivo == "pauta" ? 0 : 1).ThenBy(p => p.AbertaDesde).ThenBy(p => p.Id, StringComparer.Ordinal)
-            .Take(max).ToList();
         var pauta = LerPauta(raiz).Where(i => i.IdCamara != null).GroupBy(i => i.Proposicao).ToDictionary(g => g.Key, g => g.Last().IdCamara!);
-        var prompt = PromptVersionado.Ler(Path.Combine(raiz, "prompts/catalogar-proposicao.md"));
         var camara = new IngestorPautaCamara(new ClienteHttp());
+        // --decididas: em vez da pauta, as proposições que já tiveram votação de mérito no plenário e ainda não têm
+        // modelo, das mais votadas para as menos (é o que faz as sociedades divergirem no passado da linha do tempo).
+        List<(string Id, string Sigla, string? Url)> fila;
+        if (a.Valores.ContainsKey("decididas"))
+        {
+            var modeladas = dados.Proposicoes.Keys.ToHashSet();
+            fila = dados.Votacoes.Values
+                .Where(v => !v.Procedimental && v.Aprovada is not null && v.Casa == "camara")
+                .SelectMany(v => v.Proposicoes.Select(p => (p, v)))
+                .Where(x => !modeladas.Contains(x.p))
+                .GroupBy(x => x.p)
+                .OrderByDescending(g => g.Count()).ThenByDescending(g => g.Max(x => x.v.Data)).ThenBy(g => g.Key, StringComparer.Ordinal)
+                .Take(max)
+                .Select(g => (g.Key, SiglaDeId(g.Key), (string?)null))
+                .ToList();
+            foreach (var (id, _, _) in fila)
+                if (!pauta.ContainsKey(id))
+                    try { if (await camara.IdPorSigla(id) is { } idc) pauta[id] = idc; }
+                    catch (Exception ex) when (ex is HttpRequestException or JsonException) { Console.WriteLine($"falhou      {id}: {ex.Message}"); }
+        }
+        else
+            fila = abertas.Where(p => !p.Catalogada && p.Estado == "aberta")
+                .OrderBy(p => p.Motivo == "pauta" ? 0 : 1).ThenBy(p => p.AbertaDesde).ThenBy(p => p.Id, StringComparer.Ordinal)
+                .Take(max).Select(p => (p.Id, p.Sigla, (string?)p.Url)).ToList();
+        var prompt = PromptVersionado.Ler(Path.Combine(raiz, "prompts/catalogar-proposicao.md"));
         bool seco = a.Valores.ContainsKey("seco");
         var dir = Path.Combine(raiz, "data/proposicoes/auto");
         // busca o texto de todas e manda num pedido só (num lote, se o batch estiver ligado)
@@ -216,7 +240,8 @@ static class ComandosDiarios
         foreach (var p in fila)
         {
             if (!pauta.TryGetValue(p.Id, out var idCamara)) continue;
-            try { itens.Add((await camara.Texto(idCamara), p.Url)); siglas[p.Id] = p.Sigla; }
+            var url = p.Url ?? IngestorPautaCamara.UrlPagina(idCamara);
+            try { itens.Add((await camara.Texto(idCamara), url)); siglas[p.Id] = p.Sigla; }
             catch (Exception ex) when (ex is HttpRequestException or JsonException or KeyNotFoundException)
             { Console.WriteLine($"falhou      {p.Sigla}: {ex.Message}"); }
         }
