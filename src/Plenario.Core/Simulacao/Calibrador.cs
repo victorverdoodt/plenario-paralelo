@@ -52,6 +52,36 @@ public static class Calibrador
     public const int MesesValidacao = 6;
     /// <summary>O erro de validação mede a distância depois de MesesValidacao meses sem olhar o dado: é a base da faixa de incerteza.</summary>
 
+    /// <summary>
+    /// Alvo para um índice sem estatística oficial própria (ex.: segurança 0-100), medido por uma série real que o
+    /// cenário já liga a ele como exógena relativa (ex.: homicídios do Sinesp). O índice "real" do mês é
+    /// inicial + elasticidade × (soma da janela / soma da janela no início − 1): a mesma regra do cenário
+    /// (+10% de homicídios = −3 pontos), só que pelo nível da série e não pela soma das variações mês a mês.
+    /// Cada ponto fica no primeiro dia do mês seguinte, quando o dado do mês passa a existir (como nas exógenas).
+    /// </summary>
+    public static List<PontoReal> AlvoDerivado(ExogenaConfig e, IEnumerable<PontoReal> serie, double inicial, DateOnly inicio)
+    {
+        var mensal = serie.OrderBy(p => p.Data)
+            .GroupBy(p => (p.Data.Year, p.Data.Month))
+            .Select(g => (Mes: new DateOnly(g.Key.Year, g.Key.Month, 1), Valor: g.Last().Valor))
+            .ToList();
+        int n = Math.Max(1, e.JanelaMeses);
+        var somas = new List<(DateOnly Quando, double Soma)>();
+        for (int i = n - 1; i < mensal.Count; i++)
+        {
+            double s = 0;
+            for (int k = 0; k < n; k++) s += mensal[i - k].Valor;
+            somas.Add((mensal[i].Mes.AddMonths(1), s));
+        }
+        // referência: a última janela já conhecida no início do cenário
+        var anteriores = somas.Where(x => x.Quando <= inicio).ToList();
+        if (anteriores.Count == 0 || anteriores[^1].Soma <= 0) return new();
+        double referencia = anteriores[^1].Soma;
+        return somas.Where(x => x.Quando >= inicio)
+            .Select(x => new PontoReal(x.Quando, Math.Round(inicial + e.Elasticidade * (x.Soma / referencia - 1), 4)))
+            .ToList();
+    }
+
     public static CalibracaoArquivo Calibrar(Cenario cenario, RepositorioDados dados,
         IReadOnlyDictionary<string, (string Serie, List<PontoReal> Pontos)> alvos)
     {
