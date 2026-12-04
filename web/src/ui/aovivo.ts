@@ -34,7 +34,22 @@ const ESCALAS: Record<Exclude<Camada, "normal">, { min: number; max: number; de:
   clima: { min: 14, max: 36, de: "#5aa9ff", ate: "#ff5a36", fmt: (v) => v.toFixed(0) + " °C" },
 };
 
-type TipoBalao = "crime" | "pobreza" | "renda" | "clima" | "lei";
+type TipoBalao = "crime" | "pobreza" | "renda" | "clima" | "lei" | "pais";
+
+/** Crimes do Sinesp que viram balões "no país", com o ícone e como chamar um caso. */
+const CRIMES_PAIS: { id: string; icone: string; um: string }[] = [
+  { id: "roubo_veiculo", icone: "🚗", um: "um veículo roubado" },
+  { id: "furto_veiculo", icone: "🔑", um: "um veículo furtado" },
+  { id: "roubo_carga", icone: "🚚", um: "uma carga roubada" },
+  { id: "latrocinio", icone: "⚠️", um: "um latrocínio (roubo com morte)" },
+  { id: "estupro", icone: "🛑", um: "um estupro registrado" },
+  { id: "feminicidio", icone: "💔", um: "um feminicídio" },
+  { id: "mortes_intervencao", icone: "🚔", um: "uma morte por intervenção policial" },
+  { id: "desaparecidos", icone: "🔎", um: "uma pessoa desaparecida" },
+  { id: "mortes_transito", icone: "🚦", um: "uma morte no trânsito" },
+  { id: "armas_apreendidas", icone: "🔫", um: "uma arma apreendida" },
+];
+const fmtMesAno = new Intl.DateTimeFormat("pt-BR", { month: "short", year: "numeric", timeZone: "UTC" });
 interface Balao { el: HTMLElement; ancora: THREE.Vector3; nasceu: number; vida: number; uf: string; largura?: number }
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, texto?: string): HTMLElementTagNameMap[K] {
@@ -67,6 +82,7 @@ export class AoVivo {
   private leisVistas = new Set<string>();
   private indicadores: Map<string, IndicadorInfo>;
   private pausado = false;
+  private crimesPais: { icone: string; um: string; minutos: number; ate: string; nome: string }[] = [];
 
   constructor(private mundo: Mundo, private r: Resultado, private inicial: Record<string, number>) {
     this.indicadores = new Map(r.indicadores.map((i) => [i.id, i]));
@@ -80,6 +96,23 @@ export class AoVivo {
     document.addEventListener("visibilitychange", () => { this.pausado = document.hidden; });
     this.carregarTempo();
     setInterval(() => this.carregarTempo(), 15 * 60_000);
+  }
+
+  /**
+   * Crimes do Brasil real (Sinesp): soma dos últimos 12 meses publicados, convertida em "um a cada X minutos".
+   * São dados observados, não simulados: o balão diz isso.
+   */
+  definirCrimes(series: readonly { id: string; nome: string; valores: [string, number][] }[]) {
+    this.crimesPais = [];
+    for (const c of CRIMES_PAIS) {
+      const s = series.find((x) => x.id === c.id);
+      if (!s || s.valores.length < 12) continue;
+      const ult = s.valores.slice(-12);
+      const soma = ult.reduce((a, [, v]) => a + v, 0);
+      if (!(soma > 0)) continue;
+      this.crimesPais.push({ icone: c.icone, um: c.um, minutos: (365 * 24 * 60) / soma, nome: s.nome,
+        ate: fmtMesAno.format(new Date(ult[ult.length - 1][0] + "T12:00:00Z")) });
+    }
   }
 
   private async carregarTempo() {
@@ -244,9 +277,10 @@ export class AoVivo {
   }
 
   private balaoDaVez() {
-    const ordem: TipoBalao[] = ["crime", "pobreza", "crime", "renda", "clima"];
+    const ordem: TipoBalao[] = ["crime", "pais", "pobreza", "crime", "renda", "pais", "clima"];
     let tipo = ordem[this.rodada++ % ordem.length];
     if (tipo === "clima" && !this.tempo.length) tipo = "crime";
+    if (tipo === "pais" && !this.crimesPais.length) tipo = "pobreza";
     const a = this.atual!, ref = this.ref;
     const ocupadas = new Set(this.baloes.map((b) => b.uf));
     // Só estados que aparecem na área livre da tela (fora dos painéis) e sem balão agora.
@@ -290,6 +324,13 @@ export class AoVivo {
       this.criarBalao("renda", uf, `<strong>💰 ${reais(i.renda)} por pessoa/mês</strong>` +
         `Renda média por pessoa em ${uf}, ${i.renda >= a.renda ? "acima" : "abaixo"} da média do país (${reais(a.renda)})` +
         comparar(uf, (x) => x.renda, (n) => reais(n), false));
+    } else if (tipo === "pais") {
+      const c = this.crimesPais[Math.floor(this.aleatorio() * this.crimesPais.length)];
+      const uf = sortearUf(pesos((i) => i.populacao), this.aleatorio());
+      const m = c.minutos;
+      const intervalo = m < 1 ? `${(60 * m).toFixed(0)} segundos` : m < 90 ? `${Math.round(m)} min` : m < 48 * 60 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} dias`;
+      this.criarBalao("pais", uf, `<strong>${c.icone} No país, ${c.um} a cada ${intervalo}</strong>` +
+        `Dado real, não simulado: média dos 12 meses até ${c.ate}<small class="fonte">Sinesp (Ministério da Justiça)</small>`);
     } else {
       const livres = this.tempo.filter((x) => !ocupadas.has(x.uf) && (!naTela.length || naTela.some((i) => i.uf === x.uf)));
       const chovendo = livres.filter((x) => x.chuva >= 0.1);

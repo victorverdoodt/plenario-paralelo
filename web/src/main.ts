@@ -6,6 +6,7 @@ import { Gaveta } from "./ui/votacoes";
 import { Montador } from "./ui/montar";
 import { Teste } from "./ui/teste";
 import { AoVivo } from "./ui/aovivo";
+import { Projecoes } from "./ui/projecoes";
 import type { EstadoDia, Resultado } from "./tipos";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
@@ -69,7 +70,8 @@ async function mostrarAtualizacao(base: string) {
 async function iniciar() {
   mostrarAtualizacao(baseDados());
   const gaveta = new Gaveta(baseDados());
-  gaveta.carregar().then((n) => { $("#n-abertas").textContent = String(n); });
+  const gavetaPronta = gaveta.carregar();
+  gavetaPronta.then((n) => { $("#n-abertas").textContent = String(n); });
   $("#abrir-abertas").onclick = () => gaveta.abrir("abertas");
   $("#abrir-votos").onclick = () => gaveta.abrir("votos");
   $("#abrir-real").onclick = () => gaveta.abrir("real");
@@ -108,12 +110,15 @@ async function iniciar() {
   if (foco) mundo.focar(foco, true);
   const inicio = data(r.inicio).getTime(), fim = data(r.fim).getTime();
   const totalDias = Math.round((fim - inicio) / DIA);
-  let dia = 0;
+  // A linha do tempo abre em "hoje" e anda para o futuro; o passado fica à esquerda, mais apagado.
+  const diaHoje = r.hoje ? Math.min(totalDias, Math.max(0, Math.round((data(r.hoje).getTime() - inicio) / DIA))) : 0;
+  let dia = diaHoje;
   let tocando = true;
   let velocidade = 6; // dias por segundo
   let socId = r.sociedades[0].id;
   const inicial = Object.fromEntries(r.indicadores.map((i) => [i.id, i.inicial]));
   const aoVivo = new AoVivo(mundo, r, inicial);
+  gavetaPronta.then(() => aoVivo.definirCrimes(gaveta.seriesReais()));
 
   $("#cenario").textContent = r.nomeCenario;
   const hash = $("#hash");
@@ -144,16 +149,33 @@ async function iniciar() {
   const marcarAba = () => abas.querySelectorAll<HTMLButtonElement>("button[data-id]").forEach((b) => b.classList.toggle("ativa", b.dataset.id === socId));
   desenharAbas();
   $("#montar").onclick = () => montador.abrir();
+  const projecoes = new Projecoes(r, () => socId);
+  $("#abrir-projecoes").onclick = () => projecoes.abrir();
+  // Clicar num indicador abre o gráfico dele.
+  $("#indicadores").addEventListener("click", (e) => {
+    const card = (e.target as HTMLElement).closest<HTMLElement>(".indicador[data-ind]");
+    if (card) projecoes.abrir(card.dataset.ind!);
+  });
+  if (location.hash === "#projecoes") projecoes.abrir();
   const teste = new Teste((alvo) => montador.comoVoce(alvo));
   $("#abrir-teste").onclick = () => teste.abrir();
   if (location.hash === "#teste") teste.abrir();
 
   const slider = $("#linha-do-tempo") as HTMLInputElement;
   slider.max = String(totalDias);
+  if (r.hoje) {
+    const pct = (diaHoje / Math.max(1, totalDias)) * 100;
+    slider.style.setProperty("--hoje", `${pct}%`);
+    slider.classList.add("com-hoje");
+    const marca = $("#marca-hoje");
+    marca.hidden = false;
+    marca.style.left = `${pct}%`;
+    marca.onclick = () => { dia = diaHoje; };
+  }
   slider.oninput = () => { dia = Number(slider.value); };
   const botao = $("#tocar") as HTMLButtonElement;
   const atualizarBotao = () => (botao.textContent = tocando ? "❚❚" : "▶");
-  botao.onclick = () => { tocando = !tocando; if (dia >= totalDias) dia = 0; atualizarBotao(); };
+  botao.onclick = () => { tocando = !tocando; if (dia >= totalDias) dia = diaHoje; atualizarBotao(); };
   atualizarBotao();
   ($("#velocidade") as HTMLSelectElement).onchange = (e) => (velocidade = Number((e.target as HTMLSelectElement).value));
 
@@ -184,7 +206,10 @@ async function iniciar() {
     if (diaInteiro !== ultimoDiaDesenhado) {
       ultimoDiaDesenhado = diaInteiro;
       slider.value = String(diaInteiro);
+      const projecao = r.hoje !== undefined && r.hoje !== null && diaInteiro > diaHoje;
       $("#data").textContent = fmt.format(quando);
+      $("#data").classList.toggle("projecao", projecao);
+      document.body.classList.toggle("no-futuro", projecao);
       desenharPainel(quando);
       const recentes = eventosRecentes(r, quando);
       mundo.definirEventos(recentes, agora / 1000);

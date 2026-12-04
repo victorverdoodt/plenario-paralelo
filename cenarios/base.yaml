@@ -12,6 +12,8 @@ descricao: Três sociedades a partir do mesmo Brasil de fevereiro de 2025, decid
 semente: 20250201
 inicio: 2025-02-01
 fim: 2026-12-31
+# A rodada diária passa --set hoje=<data>: o fim vira hoje + horizonte, e daí em diante é projeção.
+horizonte_meses: 24
 
 populacao:
   agentes: 20000

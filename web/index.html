@@ -20,6 +20,7 @@
       <nav id="acoes" aria-label="Menu">
         <button id="abrir-abertas" class="botao-gaveta">Em votação <b id="n-abertas">0</b></button>
         <button id="abrir-votos" class="botao-gaveta">Como votaram</button>
+        <button id="abrir-projecoes" class="botao-gaveta">Projeções</button>
         <button id="abrir-real" class="botao-gaveta">Brasil real</button>
         <button id="abrir-teste" class="botao-gaveta destaque">Teste de eixos</button>
         <button id="abrir-legenda" class="botao-gaveta so-menu">Como ler o mapa</button>
@@ -35,7 +36,10 @@
     <footer id="controles">
       <button id="tocar" aria-label="Tocar ou pausar"></button>
       <div class="tempo">
-        <input id="linha-do-tempo" type="range" min="0" value="0" aria-label="Data" />
+        <div class="trilho-tempo">
+          <input id="linha-do-tempo" type="range" min="0" value="0" aria-label="Data" />
+          <button id="marca-hoje" hidden title="Voltar para hoje">hoje</button>
+        </div>
         <span id="data" aria-live="off"></span>
       </div>
       <select id="velocidade" aria-label="Velocidade">

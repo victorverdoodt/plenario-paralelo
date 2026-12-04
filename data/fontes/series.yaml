@@ -43,3 +43,23 @@ series:
   - { id: homicidios_sinesp, nome: "Vítimas de homicídio doloso por mês (Sinesp)", unidade: vítimas, fonte: sinesp-vde, codigo: "Homicídio doloso",
       grupo: violencia, desde: "2019-01-01", verificada: false,
       nota: "Ministério da Justiça, Sinesp VDE: soma dos municípios. Mensal e recente, mas com revisões; na simulação entra a soma de 12 meses." }
+  - { id: roubo_veiculo, nome: "Roubos de veículo por mês (Sinesp)", unidade: ocorrências, fonte: sinesp-vde, codigo: "Roubo de veículo", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: furto_veiculo, nome: "Furtos de veículo por mês (Sinesp)", unidade: ocorrências, fonte: sinesp-vde, codigo: "Furto de veículo", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: roubo_carga, nome: "Roubos de carga por mês (Sinesp)", unidade: ocorrências, fonte: sinesp-vde, codigo: "Roubo de carga", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: latrocinio, nome: "Latrocínios (roubo seguido de morte) por mês (Sinesp)", unidade: vítimas, fonte: sinesp-vde, codigo: "Roubo seguido de morte (latrocínio)", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: estupro, nome: "Estupros por mês (Sinesp)", unidade: vítimas, fonte: sinesp-vde, codigo: "Estupro", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: feminicidio, nome: "Feminicídios por mês (Sinesp)", unidade: vítimas, fonte: sinesp-vde, codigo: "Feminicídio", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: mortes_intervencao, nome: "Mortes por intervenção de agente do Estado por mês (Sinesp)", unidade: vítimas, fonte: sinesp-vde, codigo: "Morte por intervenção de agente do Estado", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: armas_apreendidas, nome: "Armas de fogo apreendidas por mês (Sinesp)", unidade: armas, fonte: sinesp-vde, codigo: "Arma de fogo apreendida", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: desaparecidos, nome: "Pessoas desaparecidas por mês (Sinesp)", unidade: pessoas, fonte: sinesp-vde, codigo: "Pessoa desaparecida", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
+  - { id: mortes_transito, nome: "Mortes no trânsito por mês (Sinesp)", unidade: vítimas, fonte: sinesp-vde, codigo: "Mortes no trânsito", grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }

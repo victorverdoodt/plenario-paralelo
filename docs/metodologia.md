@@ -80,6 +80,8 @@ A faixa "ao vivo", os balões e as camadas do mapa traduzem os indicadores nacio
 
 As elasticidades são **suposições** de visualização, na faixa da literatura de crescimento e pobreza (Bourguignon, 2003). Elas servem para mostrar a direção e a ordem de grandeza, não para prever o número exato. A população é a do Censo 2022.
 
+Os balões "no país" (roubo e furto de veículo, roubo de carga, latrocínio, estupro, feminicídio, mortes por intervenção policial, desaparecidos, mortes no trânsito, armas apreendidas) usam a soma real dos últimos 12 meses do Sinesp (MJSP), e não a simulação. O assalto de rua (roubo a pedestre, de celular) não está na base nacional.
+
 O contador "desde que você chegou" soma as mortes violentas no ritmo do cenário escolhido durante o tempo real em que a página está aberta. Os balões sorteiam um estado com chance proporcional ao número (mortes, pessoas na pobreza ou população) e comparam a sociedade escolhida com o Congresso (ou com a Direta, quando o Congresso é a escolhida).
 
 ## Placar da plataforma
@@ -91,6 +93,14 @@ Com 10 votos ou mais numa proposição, a API publica a divisão sim/não/absten
 - **100 ou mais**: margem de erro de 95% sobre sim × não, 1,96·√(p(1−p)/n). Quando a diferença é menor que duas margens, o site diz "empate técnico".
 
 Quem vota escolheu participar, e a amostra não é sorteada, então a margem é um piso. Enquanto menos de 5.000 pessoas tiverem votado, a gaveta mostra o selo "base ainda pequena".
+
+## Futuro e projeções
+
+A rodada diária roda os cenários com `--set hoje=<data>`. O cenário base tem `horizonte_meses: 24`, então o fim vira hoje + 24 meses. Até hoje, o motor usa os choques reais (séries oficiais) e as leis votadas. Depois de hoje, não há choque novo: cada indicador segue a tendência e a reversão calibradas, mais o efeito das leis que cada sociedade aprovou. O site abre a linha do tempo em "hoje" e marca o trecho projetado.
+
+**Faixa de incerteza.** A calibração separa os últimos 6 meses com dado real e mede o erro do modelo neles sem tê-los usado (`erro_validacao`). O resultado publica esse erro por indicador em `incerteza`. O site desenha a faixa de 80% (P10 a P90) em volta da sociedade escolhida: ±1,28 × erro × √(meses desde hoje ÷ 6). Indicador sem série oficial (serviços, segurança, meio ambiente, liberdades) não tem como medir o erro, e a projeção aparece sem faixa.
+
+**Ainda não entra** (próximos passos): as expectativas do boletim Focus do Banco Central como choques futuros (IPCA, Selic, câmbio, PIB), o voto da plataforma decidindo a Direta a partir da data em que a votação fecha, e a comparação "projetamos X, aconteceu Y".
 
 ## Limites que precisam estar claros
 

@@ -50,6 +50,8 @@ export function desenharIndicadores(alvo: HTMLElement, r: Resultado, socId: stri
     const delta = v - ind.inicial;
     const melhor = delta * ind.sentido > 1e-9, pior = delta * ind.sentido < -1e-9;
     const card = el("div", "indicador");
+    card.dataset.ind = ind.id;
+    card.title = "Ver a projeção deste indicador";
     const cab = el("div", "cab");
     cab.append(el("span", "nome", ind.nome), el("span", "valor", formatar(ind, v)));
     const var_ = el("div", "variacao " + (melhor ? "bom" : pior ? "ruim" : ""),

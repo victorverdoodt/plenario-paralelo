@@ -5,6 +5,9 @@ id: exemplo
 nome: Demonstração com dados fictícios
 inicio: 2025-02-01
 fim: 2025-12-31
+# No exemplo, "hoje" é fixo: antes dele o site mostra o passado, depois a projeção.
+hoje: 2025-08-15
+horizonte_meses: 0
 populacao:
   agentes: 5000
 dados:

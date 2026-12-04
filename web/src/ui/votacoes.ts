@@ -88,6 +88,9 @@ export class Gaveta {
   }
 
   /** Nome e link oficial de cada série, para a linha do tempo mostrar "dado oficial" com a fonte. */
+  /** Séries reais já carregadas (para os balões de crimes do mapa). */
+  seriesReais(): readonly SerieReal[] { return this.series; }
+
   infoSeries(): Map<string, { nome: string; url: string; unidade: string | null }> {
     return new Map(this.series.map((x) => [x.id, { nome: x.nome, url: x.url, unidade: x.unidade }]));
   }
