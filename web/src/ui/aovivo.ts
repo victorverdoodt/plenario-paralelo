@@ -87,6 +87,8 @@ export class AoVivo {
   // Sequência fixa (não depende de Math.random), para os prints saírem iguais.
   private aleatorio = rng(20261204);
   private contador!: HTMLElement;
+  /** No celular a faixa mostra um item por vez, alternando; este é o índice do item da vez. */
+  private vez = 0;
   private leisVistas = new Set<string>();
   private indicadores: Map<string, IndicadorInfo>;
   private pausado = false;
@@ -104,6 +106,8 @@ export class AoVivo {
     document.addEventListener("visibilitychange", () => { this.pausado = document.hidden; });
     this.carregarTempo();
     setInterval(() => this.carregarTempo(), 15 * 60_000);
+    // Celular: a faixa não cabe inteira, então alterna os itens (o CSS só mostra o que tem a classe "vez").
+    setInterval(() => { if (!this.pausado) { this.vez++; this.marcarVez(); } }, 4000);
   }
 
   /**
@@ -209,6 +213,15 @@ export class AoVivo {
     this.contador = this.faixa.querySelector(".contador b")!;
     this.contadorDetalhe = this.faixa.querySelector(".contador small")!;
     this.atualizarContador();
+    this.marcarVez();
+  }
+
+  /** Marca o item da vez (a faixa é redesenhada a cada dia simulado, então a marca é refeita aqui também). */
+  private marcarVez() {
+    const itens = this.faixa.querySelectorAll<HTMLElement>(".itens .item");
+    if (!itens.length) return;
+    const i = this.vez % itens.length;
+    itens.forEach((e, k) => e.classList.toggle("vez", k === i));
   }
 
   private atualizarContador() {
