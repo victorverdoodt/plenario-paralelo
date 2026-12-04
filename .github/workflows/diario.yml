@@ -91,7 +91,13 @@ jobs:
           if ! git diff --cached --quiet; then
             { echo "dados: coleta diária até $(date -u +%F)"; echo; cat catalogacao.txt 2>/dev/null || true; echo; cat calibracao.txt 2>/dev/null || true; } > msg.txt
             git commit -F msg.txt
-            git push
+            # a main pode ter andado durante a rodada (um merge, por exemplo): rebase e tenta de novo
+            for t in 1 2 3 4; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              echo "::warning::push recusado (tentativa $t); tentando de novo"
+              sleep $((t * 10))
+              [ "$t" = 4 ] && exit 1
+            done
           fi
 
       - name: Roda os cenários
