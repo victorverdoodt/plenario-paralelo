@@ -1,0 +1,2 @@
+# custos da IA: cada rodada acrescenta linhas; num conflito entre rodadas, fica com as linhas das duas
+data/ia/custos.csv merge=union
