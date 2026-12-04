@@ -45,6 +45,19 @@ proposição nos 12 eixos do teste (ADR-7) e o efeito esperado no próprio bem-e
 imitar quem de fato vota em plataformas online. Quando há votos reais para a proposição, eles substituem os
 sintéticos (`eleitorado.fonte: misto`).
 
+### Votos da plataforma no simulador
+
+Toda manhã, antes de simular, a rodada conta os votos dentro do D1 por proposição, voto e faixas do perfil, e grava
+`data/votos-cidadaos/<proposição>.json` (`web/scripts/exportar-votos.ts`). Nenhum id sai do banco. Cada grupo
+publicado tem pelo menos 10 pessoas: células menores perdem um atributo por vez (idade, escolaridade, raciocínio,
+renda, região) até chegar a 10. O que sobra fica só com o voto, e só sai quando a proposição tem 10 votos ou mais,
+a mesma regra do placar. Com o eleitorado `misto`, a proposição que tem esse arquivo é decidida pelos votos reais nas
+sociedades direta e ponderada. As outras seguem com o eleitorado sintético.
+
+Conversões: UF vira região. A renda por pessoa em salários mínimos vira quintil (até ½ = q1, ½ a 1 = q2, 1 a 2 = q3,
+2 a 5 = q4, mais de 5 = q5; aproximação dos cortes da PNAD). A faixa do teste de matrizes vira o score de raciocínio
+no centro da faixa (0,21, 0,625 ou 0,917).
+
 ## Monte a sua sociedade
 
 O motor publica, ao lado de cada resultado, o arquivo `<cenario>-sociedades.json`. Ele contém os votos de cada

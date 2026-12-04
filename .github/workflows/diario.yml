@@ -77,6 +77,26 @@ jobs:
           dotnet run --project src/Plenario.Cli -c Release --no-build -- exportar-series --saida out/series.json
           dotnet run --project src/Plenario.Cli -c Release --no-build -- candidatas | tee candidatas.txt
 
+      - uses: actions/setup-node@v4
+        if: ${{ env.TEM_CF == 'true' }}
+        with:
+          node-version-file: web/.nvmrc
+
+      # Votos da plataforma, já contados dentro do D1 e agregados em grupos de 10 ou mais (ADR-4). O motor usa esses
+      # arquivos nas sociedades direta e ponderada (eleitorado "misto"). Se falhar, a rodada segue com o sintético.
+      - name: Exporta os votos da plataforma (agregados)
+        if: ${{ env.TEM_CF == 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          cd web
+          # as tabelas precisam estar na versão do código antes da consulta (idempotente)
+          npx --yes wrangler@4 d1 migrations apply plenario-paralelo-votos --remote \
+            || echo "::warning::não consegui aplicar as migrações do D1"
+          node --experimental-strip-types --no-warnings scripts/exportar-votos.ts ../data/votos-cidadaos \
+            || echo "::warning::não consegui exportar os votos da plataforma; seguindo com o eleitorado sintético"
+
       # Reajusta tendências e escalas contra as séries reais; o arquivo vai no commit, com o erro de cada indicador.
       - name: Calibra contra o Brasil real
         run: |
@@ -88,7 +108,7 @@ jobs:
         run: |
           git config user.name "plenario-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/calibracao data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
+          git add data/votos-cidadaos data/calibracao data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
           if ! git diff --cached --quiet; then
             { echo "dados: coleta diária até $(date -u +%F)"; echo; cat catalogacao.txt 2>/dev/null || true; echo; cat calibracao.txt 2>/dev/null || true; } > msg.txt
             git commit -F msg.txt
