@@ -1,12 +1,12 @@
-// Prédios reais das capitais (Overture Maps, scripts/geo/predios), carregados só quando a câmera chega perto.
+// Prédios reais das capitais e das cidades com 100 mil habitantes ou mais (Overture Maps, scripts/geo/predios),
+// carregados só quando a câmera chega perto.
 // Três níveis de detalhe, como num mapa de ruas: de longe, a mancha da cidade em células de ~1 km; mais perto, células
 // de ~280 m no centro; bem perto, os prédios um a um. Cada nível só existe na memória da cidade que está na tela.
 import * as THREE from "three";
 import { projetar, UFS, type Uf } from "../dados/geografia";
 
 interface Celulas { raio: number; passo: number; celulas: number[][] }
-interface Arquivo {
-  uf: Uf; centro: [number, number]; fonte: string;
+interface Arquivo { centro: [number, number]; fonte: string;
   niveis: { cidade: Celulas; bairro: Celulas; rua: { raio: number; predios: number[][] } };
 }
 
@@ -17,7 +17,9 @@ const ALTURA_PADRAO = 6;
 /** Metros em unidades da cena (1 unidade = 1 grau). */
 const METRO = 1 / 111_000;
 
-const CAPITAIS = UFS.map((u) => ({ uf: u.uf, pos: projetar(u.capitalPos[0], u.capitalPos[1]) }));
+/** Um lugar com prédios reais: a capital (arquivo predios/UF.json) ou outra cidade grande (predios/m/<código IBGE>.json). */
+interface Lugar { id: string; uf: Uf; pos: [number, number]; arquivo: string }
+const CAPITAIS: Lugar[] = UFS.map((u) => ({ id: u.uf, uf: u.uf, pos: projetar(u.capitalPos[0], u.capitalPos[1]), arquivo: `${u.uf}.json` }));
 
 /** Quanto a altura é exagerada: muito de longe (senão a cidade some), quase nada de perto. */
 export function exagero(distancia: number): number {
@@ -30,7 +32,7 @@ export function nivelPara(distancia: number): Nivel {
 }
 
 interface Cidade {
-  uf: Uf;
+  id: string;
   grupos: Record<"cidadeFora" | "cidadeDentro" | "bairroFora" | "bairroDentro" | "rua", THREE.InstancedMesh>;
 }
 
@@ -39,9 +41,12 @@ export class PrediosReais {
   private escala = { value: exagero(50) * METRO };
   private material: THREE.MeshStandardMaterial;
   private geo = new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0);
-  private arquivos = new Map<Uf, Promise<Arquivo | null>>();
+  private arquivos = new Map<string, Promise<Arquivo | null>>();
   private cidade: Cidade | null = null;
-  private carregando: Uf | null = null;
+  private carregando: string | null = null;
+  private lugares: Lugar[] = [...CAPITAIS];
+  /** O lugar na tela (capital ou cidade) e a UF dele. */
+  lugarAtivo: Lugar | null = null;
   ufAtiva: Uf | null = null;
   nivel: Nivel = "longe";
 
@@ -53,14 +58,24 @@ export class PrediosReais {
       s.vertexShader = "uniform float uEscala;\n" + s.vertexShader.replace(
         "#include <begin_vertex>", "#include <begin_vertex>\ntransformed.y *= uEscala;");
     };
+    // As outras cidades grandes entram quando o índice chegar; até lá, só as capitais.
+    fetch(`${base}predios/m/indice.json`).then((r) => (r.ok ? r.json() : null)).then((ind: { cidades: [string, Uf, string, number, number, number][] } | null) => {
+      for (const [cod, uf, , lat, lon] of ind?.cidades ?? [])
+        this.lugares.push({ id: cod, uf, pos: projetar(lat, lon), arquivo: `m/${cod}.json` });
+    }).catch(() => undefined);
   }
 
   /** A capital mais próxima do ponto (x, z) da cena, se estiver a menos de `raio`. */
   static capitalPerto(x: number, z: number, raio = 1): Uf | null {
-    let melhor: Uf | null = null, menor = raio;
-    for (const c of CAPITAIS) {
+    return PrediosReais.maisPerto(CAPITAIS, x, z, raio)?.uf ?? null;
+  }
+
+  /** O lugar com prédios reais (capital ou cidade grande) mais perto do ponto (x, z), se estiver a menos de `raio`. */
+  static maisPerto(lugares: Lugar[], x: number, z: number, raio = 1): Lugar | null {
+    let melhor: Lugar | null = null, menor = raio;
+    for (const c of lugares) {
       const d = Math.hypot(c.pos[0] - x, c.pos[1] - z);
-      if (d < menor) { menor = d; melhor = c.uf; }
+      if (d < menor) { menor = d; melhor = c; }
     }
     return melhor;
   }
@@ -68,13 +83,14 @@ export class PrediosReais {
   /** Chamado com a distância da câmera e o alvo: escolhe a cidade e o nível, carrega o que faltar. */
   atualizar(distancia: number, alvoX: number, alvoZ: number) {
     const nivel = nivelPara(distancia);
-    const uf = nivel === "longe" ? null : PrediosReais.capitalPerto(alvoX, alvoZ);
+    const lugar = nivel === "longe" ? null : PrediosReais.maisPerto(this.lugares, alvoX, alvoZ);
     this.escala.value = exagero(distancia) * METRO;
-    this.nivel = uf ? nivel : "longe";
-    if (uf !== this.ufAtiva) {
-      this.ufAtiva = uf;
-      if (this.cidade && this.cidade.uf !== uf) this.descartar();
-      if (uf && this.carregando !== uf) void this.montar(uf);
+    this.nivel = lugar ? nivel : "longe";
+    this.ufAtiva = lugar?.uf ?? null;
+    if (lugar?.id !== this.lugarAtivo?.id) {
+      this.lugarAtivo = lugar;
+      if (this.cidade && this.cidade.id !== lugar?.id) this.descartar();
+      if (lugar && this.carregando !== lugar.id) void this.montar(lugar);
     }
     if (this.cidade) {
       const g = this.cidade.grupos, n = this.nivel;
@@ -88,10 +104,10 @@ export class PrediosReais {
 
   get fonte() { return "Prédios: Overture Maps Foundation (ODbL; inclui © colaboradores do OpenStreetMap)"; }
 
-  private ler(uf: Uf) {
-    if (!this.arquivos.has(uf))
-      this.arquivos.set(uf, fetch(`${this.base}predios/${uf}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null));
-    return this.arquivos.get(uf)!;
+  private ler(l: Lugar) {
+    if (!this.arquivos.has(l.id))
+      this.arquivos.set(l.id, fetch(`${this.base}predios/${l.arquivo}`).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+    return this.arquivos.get(l.id)!;
   }
 
   private descartar() {
@@ -100,11 +116,11 @@ export class PrediosReais {
     this.cidade = null;
   }
 
-  private async montar(uf: Uf) {
-    this.carregando = uf;
-    const a = await this.ler(uf);
+  private async montar(l: Lugar) {
+    this.carregando = l.id;
+    const a = await this.ler(l);
     this.carregando = null;
-    if (!a || this.ufAtiva !== uf) return;
+    if (!a || this.lugarAtivo?.id !== l.id) return;
     const [lat0, lon0] = a.centro;
     const { cidade, bairro, rua } = a.niveis;
     const tmp = new THREE.Matrix4(), pos = new THREE.Vector3(), esc = new THREE.Vector3(), q = new THREE.Quaternion(), cor = new THREE.Color();
@@ -140,6 +156,6 @@ export class PrediosReais {
       if (m.instanceColor) m.instanceColor.needsUpdate = true;
       this.grupo.add(m);
     }
-    this.cidade = { uf, grupos: g };
+    this.cidade = { id: l.id, grupos: g };
   }
 }
