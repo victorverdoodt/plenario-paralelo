@@ -11,7 +11,7 @@ public enum OrigemCedula { Agente, Grupo }
 /// para um agente sintético, o peso populacional relativo; para um grupo da plataforma, o tamanho do grupo.
 /// </summary>
 public sealed record Cedula(string Voto, double Representacao, IReadOnlyDictionary<string, string> Atributos,
-    IReadOnlyDictionary<string, double> Scores, OrigemCedula Origem = OrigemCedula.Agente, int Agente = -1);
+    IReadOnlyDictionary<string, double> Scores, OrigemCedula Origem = OrigemCedula.Agente, int Agente = -1, int Pessoas = 0);
 
 public sealed record ResultadoDecisao(
     bool Aprovada,
@@ -47,7 +47,7 @@ public static class Decisor
         foreach (var c in cedulas)
         {
             if (c.Voto is not ("sim" or "nao")) continue;
-            participantes += c.Origem == OrigemCedula.Grupo ? (int)c.Representacao : 1;
+            participantes += c.Origem == OrigemCedula.Grupo ? (c.Pessoas > 0 ? c.Pessoas : (int)c.Representacao) : 1;
             double peso = c.Representacao;
             if (soc.Metodo == MetodoDecisao.Ponderada) peso *= PesoDoVoto(soc.Peso!, c.Scores);
             if (fatorEstrato != null) peso *= fatorEstrato[Estrato(soc.PosEstratificacao, c.Atributos)];

@@ -201,7 +201,8 @@ async function iniciar() {
   }
 
   function quadro(agora: number) {
-    const dt = Math.min(0.1, (agora - ultimoTempo) / 1000);
+    // Tempo real com teto de 1 s: em máquina lenta (poucos quadros por segundo) a linha do tempo não fica mais lenta.
+    const dt = Math.min(1, (agora - ultimoTempo) / 1000);
     ultimoTempo = agora;
     if (tocando) {
       dia = Math.min(totalDias, dia + dt * velocidade);

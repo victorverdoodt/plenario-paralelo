@@ -67,6 +67,7 @@ const sessao = (r: Response) => r.headers.getSetCookie().find((c) => c.startsWit
 test("link por e-mail entra, vota, troca o voto e o banco não guarda o e-mail", async () => {
   const env = ambiente();
   emails.length = 0;
+  assert.equal((await tratar(post("/api/entrar/email", { email: "x@yopmail.com", turnstile: "ok" }), env, rede)).status, 400); // descartável (ADR-8)
   assert.equal((await tratar(post("/api/entrar/email", { email: "a@b.com", turnstile: "ruim" }), env, rede)).status, 400);
   assert.equal((await tratar(post("/api/entrar/email", { email: "a@b.com", turnstile: "ok" }), env, rede)).status, 200);
   const link = emails[0].text.match(/https:\S+/)![0];

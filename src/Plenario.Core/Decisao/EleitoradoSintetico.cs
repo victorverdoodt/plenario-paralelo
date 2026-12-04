@@ -53,9 +53,9 @@ public sealed class EleitoradoSintetico
     }
 
     public static List<Cedula> DeVotosReais(IEnumerable<VotoCidadao> votos) =>
-        votos.Where(v => v.Quantidade > 0)
+        votos.Where(v => v.Quantidade > 0 && (v.Peso ?? v.Quantidade) > 0)
              .OrderBy(Chave, StringComparer.Ordinal)
-             .Select(v => new Cedula(v.Voto, v.Quantidade, v.Atributos, v.Scores, OrigemCedula.Grupo)).ToList();
+             .Select(v => new Cedula(v.Voto, v.Peso ?? v.Quantidade, v.Atributos, v.Scores, OrigemCedula.Grupo, Pessoas: v.Quantidade)).ToList();
 
     private static string Chave(VotoCidadao v) =>
         v.Voto + "|" + string.Join(",", v.Atributos.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => x.Key + "=" + x.Value))
