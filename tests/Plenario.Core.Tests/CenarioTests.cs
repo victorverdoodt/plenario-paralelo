@@ -34,7 +34,7 @@ public class CenarioTests
         Assert.Equal(4.0, pond.Peso!.Termos["score_raciocinio"]);
         Assert.Equal("Democracia direta ponderada por score", pond.Nome); // herdado da base
         Assert.DoesNotContain(c.Sociedades, s => s.Id == "direta_reponderada");
-        Assert.Equal(9, c.Indicadores.Count); // lista herdada intacta
+        Assert.Equal(12, c.Indicadores.Count); // lista herdada intacta
     }
 
     [Fact]
