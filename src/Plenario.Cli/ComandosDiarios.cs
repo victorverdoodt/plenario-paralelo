@@ -385,6 +385,21 @@ static class ComandosDiarios
             var pontos = JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new();
             alvos[s.Calibra!.Indicador] = (s.Id, s.Calibra.Aplicar(pontos));
         }
+        // Índices sem série oficial própria (ex.: segurança) usam a série que o cenário já liga a eles como exógena
+        // relativa e absoluta (ex.: homicídios do Sinesp, soma de 12 meses). Só quando há exatamente uma ligação assim.
+        foreach (var ind in cenario.Indicadores.Where(i => !alvos.ContainsKey(i.Id)))
+        {
+            var ligacoes = cenario.Exogenas.Where(e => e.Indicador == ind.Id && e.Variacao == "relativa" && e.Tipo == "absoluto").ToList();
+            if (ligacoes.Count != 1) continue;
+            var e = ligacoes[0];
+            var arq = Path.Combine(raiz, cenario.Dados.Series, e.Serie + ".json");
+            if (!File.Exists(arq)) { Console.WriteLine($"  sem dados de {e.Serie} para derivar {ind.Id} (rode ingerir series)"); continue; }
+            var pontos = JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new();
+            var alvo = Calibrador.AlvoDerivado(e, pontos, ind.Inicial, cenario.Inicio);
+            if (alvo.Count < 3) { Console.WriteLine($"  {e.Serie}: poucos meses para derivar {ind.Id}"); continue; }
+            alvos[ind.Id] = (e.Serie, alvo);
+            Console.WriteLine($"  {ind.Id}: alvo derivado de {e.Serie} (janela {Math.Max(1, e.JanelaMeses)} meses, elasticidade {e.Elasticidade}), {alvo.Count} pontos");
+        }
         if (alvos.Count == 0) { Console.Error.WriteLine("erro: nenhuma série real para calibrar"); return 1; }
 
         var cal = Calibrador.Calibrar(cenario, dados, alvos);
