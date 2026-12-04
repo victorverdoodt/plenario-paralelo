@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - run: dotnet build --configuration Release
+      - run: dotnet test --configuration Release --no-build
+      - name: Valida todos os cenários
+        run: |
+          for c in cenarios/*.yaml exemplos/*.yaml; do
+            dotnet run --project src/Plenario.Cli -c Release --no-build -- cenario --cenario "$c" > /dev/null
+          done
+      - name: Roda o exemplo
+        run: dotnet run --project src/Plenario.Cli -c Release --no-build -- simular --cenario exemplos/cenario-exemplo.yaml

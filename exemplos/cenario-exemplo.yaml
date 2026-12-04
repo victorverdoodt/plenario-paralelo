@@ -1,0 +1,14 @@
+# Cenário de demonstração com dados FICTÍCIOS (proposições EXEMPLO-*).
+# Serve para ver o motor funcionando e para os testes. Não tire conclusões dele.
+extends: ../cenarios/base.yaml
+id: exemplo
+nome: Demonstração com dados fictícios
+inicio: 2025-02-01
+fim: 2025-12-31
+populacao:
+  agentes: 5000
+dados:
+  proposicoes: exemplos/dados/proposicoes
+  votacoes: exemplos/dados/votacoes
+  choques: exemplos/dados/choques
+  votos_cidadaos: exemplos/dados/votos-cidadaos

@@ -1,0 +1,10 @@
+id: EXEMPLO-3-2025
+titulo: "(Fictícia) Aumento de penas e de efetivo policial"
+votacoes: [camara:EX-3]
+posicao: { economica: 0.0, social: 0.6 }
+efeitos:
+  - { indicador: seguranca, tipo: absoluto, valor: 3, defasagem_dias: 180, duracao_dias: 365, persistente: true }
+  - { indicador: liberdades, tipo: absoluto, valor: -2, defasagem_dias: 30, duracao_dias: 180, persistente: true }
+  - { indicador: divida_publica, tipo: absoluto, valor: 0.1, defasagem_dias: 30, duracao_dias: 365, persistente: true }
+fonte: exemplo fictício para demonstração
+status: exemplo

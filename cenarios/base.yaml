@@ -1,0 +1,193 @@
+# Cenário base do Plenário Paralelo.
+# Tudo aqui é parâmetro: para testar outra hipótese, crie um arquivo com `extends: base.yaml`
+# e mude só o que precisa, ou rode com `--set caminho=valor`.
+#
+# ATENÇÃO: os valores iniciais dos indicadores e as distribuições abaixo são aproximações para
+# começar. Cada um tem a fonte a conferir no comentário; calibrar é parte da etapa 1.
+
+id: base
+nome: Brasil, legislatura 2023-2027
+descricao: Três sociedades a partir do mesmo Brasil de fevereiro de 2025, decidindo as mesmas proposições.
+semente: 20250201
+inicio: 2025-02-01
+fim: 2026-12-31
+
+populacao:
+  agentes: 20000
+  ufs: data/ibge/populacao-uf.yaml
+  categoricos:
+    renda_quintil:
+      # Quintis nacionais de renda domiciliar per capita: 20% em cada por definição.
+      # Por região, a proporção muda (aprox. PNAD Contínua; conferir na tabela SIDRA 7428).
+      distribuicao: { q1: 0.2, q2: 0.2, q3: 0.2, q4: 0.2, q5: 0.2 }
+      por_regiao:
+        N:  { q1: 0.30, q2: 0.24, q3: 0.20, q4: 0.15, q5: 0.11 }
+        NE: { q1: 0.34, q2: 0.24, q3: 0.18, q4: 0.14, q5: 0.10 }
+        CO: { q1: 0.13, q2: 0.18, q3: 0.21, q4: 0.23, q5: 0.25 }
+        SE: { q1: 0.12, q2: 0.17, q3: 0.21, q4: 0.24, q5: 0.26 }
+        S:  { q1: 0.09, q2: 0.17, q3: 0.22, q4: 0.25, q5: 0.27 }
+    escolaridade:
+      # Pessoas de 25 anos ou mais (aprox. PNAD Contínua Educação 2023).
+      distribuicao: { ate_fundamental: 0.42, medio: 0.37, superior: 0.21 }
+    faixa_etaria:
+      # Eleitorado por idade (aprox. TSE 2024).
+      distribuicao: { "16_29": 0.24, "30_44": 0.30, "45_59": 0.25, "60_mais": 0.21 }
+  continuos:
+    # Eixo econômico: -1 = mais Estado, +1 = mais mercado.
+    ideologia_economica:
+      media: 0.0
+      desvio: 0.4
+      min: -1
+      max: 1
+      ajustes:
+        renda_quintil: { q1: -0.15, q5: 0.15 }
+        regiao: { NE: -0.10, S: 0.08, CO: 0.08 }
+    # Eixo social: -1 = progressista, +1 = conservador.
+    ideologia_social:
+      media: 0.1
+      desvio: 0.4
+      min: -1
+      max: 1
+      ajustes:
+        faixa_etaria: { "16_29": -0.12, "60_mais": 0.12 }
+        escolaridade: { superior: -0.10 }
+    # Scores dos testes (0 a 1). Na população sintética são suposições; na plataforma vêm dos testes reais.
+    score_raciocinio:
+      media: 0.5
+      desvio: 0.18
+      min: 0
+      max: 1
+    score_conhecimento_politico:
+      media: 0.45
+      desvio: 0.2
+      min: 0
+      max: 1
+      ajustes:
+        escolaridade: { superior: 0.10, ate_fundamental: -0.08 }
+
+indicadores:
+  # Valores iniciais aproximados para o começo de 2025. Conferir e citar a fonte de cada um.
+  - id: renda_media
+    nome: Rendimento médio habitual do trabalho
+    unidade: R$
+    inicial: 3300      # PNAD Contínua (IBGE)
+    min: 0
+    reversao: 0.001
+    sentido: 1
+  - id: desemprego
+    nome: Taxa de desocupação
+    unidade: "%"
+    inicial: 6.5       # PNAD Contínua (IBGE)
+    min: 0
+    max: 40
+    reversao: 0.003
+    sentido: -1
+  - id: inflacao
+    nome: IPCA acumulado em 12 meses
+    unidade: "%"
+    inicial: 4.8       # IBGE
+    reversao: 0.004
+    sentido: -1
+  - id: desigualdade
+    nome: Índice de Gini da renda domiciliar per capita
+    inicial: 0.52      # IBGE
+    min: 0
+    max: 1
+    reversao: 0.0005
+    sentido: -1
+  - id: divida_publica
+    nome: Dívida bruta do governo geral
+    unidade: "% do PIB"
+    inicial: 76        # Banco Central
+    min: 0
+    reversao: 0.0
+    sentido: -1
+  - id: servicos_publicos
+    nome: Qualidade percebida dos serviços públicos
+    unidade: índice 0-100
+    inicial: 50
+    min: 0
+    max: 100
+    reversao: 0.002
+    sentido: 1
+  - id: seguranca
+    nome: Segurança pública
+    unidade: índice 0-100
+    inicial: 50
+    min: 0
+    max: 100
+    reversao: 0.002
+    sentido: 1
+  - id: meio_ambiente
+    nome: Qualidade ambiental
+    unidade: índice 0-100
+    inicial: 50
+    min: 0
+    max: 100
+    reversao: 0.001
+    sentido: 1
+  - id: liberdades
+    nome: Liberdades civis
+    unidade: índice 0-100
+    inicial: 70
+    min: 0
+    max: 100
+    reversao: 0.001
+    sentido: 1
+
+bem_estar:
+  pesos:
+    renda_media: 0.25
+    desemprego: 0.15
+    inflacao: 0.15
+    desigualdade: 0.05
+    divida_publica: 0.05
+    servicos_publicos: 0.12
+    seguranca: 0.10
+    meio_ambiente: 0.06
+    liberdades: 0.07
+  por_grupo:
+    renda_quintil:
+      q1: { inflacao: 0.10, servicos_publicos: 0.08, desemprego: 0.05 }
+      q2: { inflacao: 0.05, servicos_publicos: 0.04 }
+      q5: { renda_media: 0.05, divida_publica: 0.03 }
+  agregar: [regiao, renda_quintil, escolaridade]
+
+sociedades:
+  - id: indireta
+    nome: Democracia indireta (Congresso real)
+    metodo: indireta
+  - id: direta
+    nome: Democracia direta (1 pessoa, 1 voto)
+    metodo: direta
+  - id: ponderada
+    nome: Democracia direta ponderada por score
+    metodo: ponderada
+    peso:
+      base: 0.5
+      termos: { score_raciocinio: 1.0, score_conhecimento_politico: 0.5 }
+      min: 0.25
+      max: 3
+  - id: direta_reponderada
+    nome: Democracia direta com amostra corrigida pela população
+    metodo: direta
+    pos_estratificacao: [regiao, renda_quintil]
+
+eleitorado:
+  # misto: usa os votos da plataforma quando existem para a proposição; senão, o eleitorado sintético.
+  fonte: misto
+  participacao: 0.3
+  vies_participacao:
+    escolaridade: { superior: 1.6, ate_fundamental: 0.7 }
+    renda_quintil: { q1: 0.7, q5: 1.4 }
+  ruido: 0.25
+  peso_interesse: 0.5
+
+dados:
+  proposicoes: data/proposicoes
+  votacoes: data/votacoes
+  choques: data/choques
+  votos_cidadaos: data/votos-cidadaos
+
+saida:
+  intervalo_dias: 7

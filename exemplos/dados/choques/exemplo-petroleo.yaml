@@ -1,0 +1,6 @@
+id: exemplo-petroleo
+data: 2025-04-01
+titulo: "(Fictício) Alta do petróleo no mercado internacional"
+fonte: exemplo fictício
+efeitos:
+  - { indicador: inflacao, tipo: absoluto, valor: 0.6, duracao_dias: 90 }

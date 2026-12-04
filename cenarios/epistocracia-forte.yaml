@@ -1,0 +1,13 @@
+# Variante: o score dos testes pesa muito mais no voto ponderado.
+extends: base.yaml
+id: epistocracia-forte
+nome: Peso forte para o score de raciocínio
+sociedades:
+  - id: ponderada
+    peso:
+      base: 0
+      termos: { score_raciocinio: 4.0, score_conhecimento_politico: 1.0 }
+      min: 0.05
+      max: 10
+  - id: direta_reponderada
+    remover: true

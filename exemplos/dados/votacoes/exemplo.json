@@ -1,0 +1,6 @@
+[
+  { "id": "camara:EX-1", "casa": "camara", "data": "2025-06-10", "proposicoes": ["EXEMPLO-1-2025"], "descricao": "Fictícia", "aprovada": true,  "placar": { "sim": 430, "nao": 40, "abstencao": 2, "outros": 41 }, "nominais": [] },
+  { "id": "senado:EX-1", "casa": "senado", "data": "2025-08-05", "proposicoes": ["EXEMPLO-1-2025"], "descricao": "Fictícia", "aprovada": true,  "placar": { "sim": 68, "nao": 5, "abstencao": 0, "outros": 8 }, "nominais": [] },
+  { "id": "camara:EX-2", "casa": "camara", "data": "2025-07-15", "proposicoes": ["EXEMPLO-2-2025"], "descricao": "Fictícia", "aprovada": true,  "placar": { "sim": 290, "nao": 150, "abstencao": 3, "outros": 70 }, "nominais": [] },
+  { "id": "camara:EX-3", "casa": "camara", "data": "2025-09-23", "proposicoes": ["EXEMPLO-3-2025"], "descricao": "Fictícia", "aprovada": false, "placar": { "sim": 210, "nao": 240, "abstencao": 5, "outros": 58 }, "nominais": [] }
+]

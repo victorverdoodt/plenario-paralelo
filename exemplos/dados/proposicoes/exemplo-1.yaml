@@ -1,0 +1,10 @@
+id: EXEMPLO-1-2025
+titulo: "(Fictícia) Isenção de IR para quem ganha até R$ 5 mil, compensada por imposto mínimo sobre altas rendas"
+votacoes: [camara:EX-1, senado:EX-1]
+posicao: { economica: -0.4, social: 0.0 }
+efeitos:
+  - { indicador: renda_media, tipo: relativo, valor: 0.012, defasagem_dias: 60, duracao_dias: 120 }
+  - { indicador: desigualdade, tipo: absoluto, valor: -0.004, defasagem_dias: 60, duracao_dias: 365, persistente: true }
+  - { indicador: divida_publica, tipo: absoluto, valor: 0.2, defasagem_dias: 30, duracao_dias: 365, persistente: true }
+fonte: exemplo fictício para demonstração
+status: exemplo
