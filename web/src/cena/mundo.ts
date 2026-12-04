@@ -7,6 +7,7 @@ import {
 import { rng, ruido } from "./aleatorio";
 import { hexReal, perdaReal, RIOS, RODOVIAS, ANOS_PERDA, type HexReal, type PerdaReal } from "../dados/malha";
 import * as P from "./pecas";
+import { TENDENCIA_ATUAL } from "../dados/prodes";
 import { PrediosReais, type Nivel } from "./predios";
 import type { EstadoDia, Evento } from "../tipos";
 
@@ -671,7 +672,8 @@ export class Mundo {
     const ANO = 365.25 * 864e5, fimDado = Date.UTC(ANOS_PERDA[ANOS_PERDA.length - 1] + 1, 0, 1);
     const t0 = Math.max(fimDado, inicio?.getTime() ?? fimDado), t = estado.data.getTime();
     const anos = Math.max(0, Math.min(t, t0) - fimDado) / ANO + Math.max(0, t - t0) / ANO * fator;
-    this.perdaFutura = this.hexes.map((h) => (h.perda ? h.perda.recente * anos : 0));
+    // O ritmo do satélite (2020-2024) é corrigido pela queda medida pelo PRODES desde então (Amazônia e Cerrado).
+    this.perdaFutura = this.hexes.map((h) => (h.perda ? h.perda.recente * TENDENCIA_ATUAL[h.bioma] * anos : 0));
     if (this.escalaDesmatamento) this.definirCamadaDesmatamento(this.escalaDesmatamento);
     this.queimadas = THREE.MathUtils.clamp(((inicial["meio_ambiente"] ?? 50) - amb) / 10, 0, 1) * 0.8 + 0.06;
     const desemprego = ind["desemprego"] ?? 6.5;
