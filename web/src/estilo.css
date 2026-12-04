@@ -435,6 +435,12 @@ button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-v
 }
 @media (max-width: 980px) {
   .ao-vivo { right: 14px; }
+  /* Tablet: em vez de rolar de lado sem aviso, os itens quebram em duas colunas e o selo vira uma faixa no topo. */
+  .ao-vivo .itens { flex-wrap: wrap; overflow: visible; }
+  .selo-vivo { flex: 0 0 100%; padding: 4px 12px; border-radius: 14px 14px 0 0; }
+  .ao-vivo .item { flex: 1 1 calc(50% - 1px); min-width: 0; white-space: normal; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+  /* filhos: 1 = selo, 2 a 5 = itens; os da coluna esquerda (2 e 4) não têm borda à esquerda */
+  .ao-vivo .itens > .item:nth-child(even) { border-left: 0; }
 }
 @media (max-width: 760px) {
   .ao-vivo { top: 104px; left: 8px; right: 8px; }
@@ -442,7 +448,11 @@ button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-v
   .ao-vivo .item { padding: 6px 10px; }
   .selo-vivo small { display: none; }
   .selo-vivo { padding: 0 10px; }
-  .ao-vivo .itens { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  /* Celular: selo à esquerda e um item por vez, alternando (classe "vez", posta pelo aovivo.ts). */
+  .ao-vivo .itens { flex-wrap: nowrap; overflow: hidden; }
+  .selo-vivo { flex: 0 0 auto; padding: 0 10px; border-radius: 12px 0 0 12px; }
+  .ao-vivo .item { display: none; flex: 1 1 auto; border-top: 0; border-left: 0; }
+  .ao-vivo .item.vez { display: flex; }
   .camadas { align-self: stretch; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; border-radius: 12px; }
   .camadas .rotulo { display: none; }
   .camadas button { white-space: nowrap; flex-shrink: 0; }
