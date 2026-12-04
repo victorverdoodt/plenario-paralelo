@@ -4,7 +4,7 @@
 # verificada: o código foi conferido na fonte em 2026-12-04.
 series:
   # --- mercado ---
-  - { id: selic_meta, nome: "Selic (meta)", unidade: "% a.a.", fonte: bcb-sgs, codigo: "432", grupo: mercado, verificada: true }
+  - { id: selic_meta, nome: "Selic (meta)", unidade: "% a.a.", fonte: bcb-sgs, codigo: "432", grupo: mercado, verificada: true, pagina: "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom" }
   - { id: dolar, nome: "Dólar comercial (venda)", unidade: "R$", fonte: bcb-sgs, codigo: "1", grupo: mercado, verificada: true }
   - { id: ibovespa, nome: Ibovespa, unidade: pontos, fonte: yahoo, codigo: "^BVSP", grupo: mercado, verificada: false,
       nota: "Cotação de fechamento via Yahoo Finance; a B3 não oferece API pública gratuita." }
