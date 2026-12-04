@@ -3,7 +3,11 @@
 
 export type Voto = "sim" | "nao" | "abstencao";
 /** Com o mínimo de votos vem a divisão; abaixo dele, só o total. */
-export interface Placar { sim?: number; nao?: number; abstencao?: number; total: number }
+export interface Placar {
+  sim?: number; nao?: number; abstencao?: number; total: number;
+  /** Dia com votos muito acima do normal (ADR-8): o placar também sai sem eles. */
+  pico?: { dia: string; votos: number; esperado: number; z: number; semPico: { sim: number; nao: number; abstencao: number; total: number } };
+}
 
 interface Config { google: boolean; email: boolean; turnstile: string | null; minimoPlacar: number }
 
