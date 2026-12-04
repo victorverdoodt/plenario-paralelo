@@ -59,16 +59,38 @@ public sealed class Motor
 
             if (choquesPorData.TryGetValue(data, out var choques))
                 foreach (var ch in choques)
+                {
                     foreach (var est in estados.Values)
                         est.Agendar(ch.Efeitos, dia, bemEstar.Indice, "choque:" + ch.Id);
+                    var ev = new Evento
+                    {
+                        Data = data, Tipo = "choque", Id = ch.Id, Titulo = ch.Titulo, Descricao = ch.Descricao,
+                        Locais = ch.Locais.ToList(),
+                        Fontes = ch.Fontes.Select(f => new FonteEvento(f.Titulo, f.Url))
+                            .Concat(ch.Fonte is { } fo ? new[] { new FonteEvento(fo, null) } : Array.Empty<FonteEvento>()).ToList(),
+                    };
+                    foreach (var s in sociedades) ev.PorSociedade[s.Id] = Mudanca(true, ch.Efeitos);
+                    resultado.Eventos.Add(ev);
+                }
 
             if (eventos.TryGetValue(data, out var props))
             {
-                foreach (var (prop, votacoes) in props)
+                foreach (var (prop, votacoes, ato) in props)
                 {
-                    var indireta = Decisor.Indireta(votacoes);
+                    var indireta = ato != null
+                        ? new ResultadoDecisao(true, 0, 0, 0, "ato:" + ato.Id)
+                        : Decisor.Indireta(votacoes);
                     var (cedulas, origem) = Cedulas(prop, eleitorado);
                     var dec = new DecisaoComparada { Data = data, Proposicao = prop.Id, Titulo = prop.Titulo };
+                    var evento = new Evento
+                    {
+                        Data = data, Tipo = ato != null ? "ato" : "lei", Id = prop.Id, Titulo = prop.Titulo, Descricao = prop.Ementa,
+                        Locais = prop.Locais.ToList(),
+                        Fontes = (ato != null
+                                ? new[] { new FonteEvento($"{ato.Tipo} {ato.Numero}: {ato.Ementa}", ato.Url) }
+                                : votacoes.Select(v => new FonteEvento($"Votação {(v.Casa == "camara" ? "na Câmara" : "no Senado")} em {v.Data:dd/MM/yyyy}: {v.Placar.Sim} sim, {v.Placar.Nao} não", v.Url)))
+                            .Concat(prop.Fontes.Select(f => new FonteEvento(f.Titulo, f.Url))).ToList(),
+                    };
                     foreach (var s in sociedades)
                     {
                         var r = s.Metodo == MetodoDecisao.Indireta
@@ -77,8 +99,10 @@ public sealed class Motor
                         dec.PorSociedade[s.Id] = new ResultadoSociedade(r.Aprovada, Math.Round(r.ProporcaoSim, 4),
                             Math.Round(r.PesoSim, 2), Math.Round(r.PesoNao, 2), r.Participantes, r.Origem);
                         if (r.Aprovada) estados[s.Id].Agendar(prop.Efeitos, dia, bemEstar.Indice, "lei:" + prop.Id);
+                        evento.PorSociedade[s.Id] = Mudanca(r.Aprovada, prop.Efeitos);
                     }
                     resultado.Decisoes.Add(dec);
+                    resultado.Eventos.Add(evento);
                 }
             }
 
@@ -91,6 +115,20 @@ public sealed class Motor
         return resultado;
     }
 
+    private MudancaSociedade Mudanca(bool emVigor, IEnumerable<Efeito> efeitos)
+    {
+        var m = new MudancaSociedade { EmVigor = emVigor };
+        if (!emVigor) return m;
+        foreach (var e in efeitos)
+        {
+            var ind = _cenario.Indicadores.FirstOrDefault(i => i.Id == e.Indicador);
+            if (ind is null) continue;
+            double delta = e.Tipo == "relativo" ? e.Valor * ind.Inicial : e.Valor;
+            m.Indicadores[e.Indicador] = Math.Round(m.Indicadores.GetValueOrDefault(e.Indicador) + delta, 6);
+        }
+        return m;
+    }
+
     private (List<Cedula>, string) Cedulas(Proposicao prop, EleitoradoSintetico eleitorado)
     {
         var fonte = _cenario.Eleitorado.Fonte;
@@ -100,22 +138,36 @@ public sealed class Motor
         return (eleitorado.Votar(prop), "sintetico");
     }
 
-    /// <summary>Data de decisão de cada proposição: a da última votação real que a decide.</summary>
-    private Dictionary<DateOnly, List<(Proposicao, List<Votacao>)>> MontarEventos(List<Pendencia> pendencias)
+    /// <summary>
+    /// Data de decisão de cada proposição. Com ato do Executivo, é a data do primeiro ato (a proposição entra em vigor
+    /// sem votação). Senão, é a da última votação real que a decide.
+    /// </summary>
+    private Dictionary<DateOnly, List<(Proposicao, List<Votacao>, AtoExecutivo?)>> MontarEventos(List<Pendencia> pendencias)
     {
-        var r = new Dictionary<DateOnly, List<(Proposicao, List<Votacao>)>>();
+        var r = new Dictionary<DateOnly, List<(Proposicao, List<Votacao>, AtoExecutivo?)>>();
+        void Add(DateOnly data, Proposicao p, List<Votacao> v, AtoExecutivo? ato)
+        {
+            if (data < _cenario.Inicio || data > _cenario.Fim) { pendencias.Add(new(p.Id, $"decidida em {data:yyyy-MM-dd}, fora do período do cenário")); return; }
+            if (!r.TryGetValue(data, out var lista)) r[data] = lista = new();
+            lista.Add((p, v, ato));
+        }
         foreach (var prop in _dados.Proposicoes.Values.OrderBy(p => p.Id, StringComparer.Ordinal))
         {
-            if (prop.Votacoes.Count == 0) { pendencias.Add(new(prop.Id, "nenhuma votação associada")); continue; }
+            if (prop.Atos.Count > 0)
+            {
+                var faltandoAtos = prop.Atos.Where(a => !_dados.Atos.ContainsKey(a)).ToList();
+                if (faltandoAtos.Count > 0) { pendencias.Add(new(prop.Id, "atos ainda não ingeridos: " + string.Join(", ", faltandoAtos))); continue; }
+                var primeiro = prop.Atos.Select(a => _dados.Atos[a]).OrderBy(a => a.Data).ThenBy(a => a.Id, StringComparer.Ordinal).First();
+                Add(primeiro.Data, prop, new List<Votacao>(), primeiro);
+                continue;
+            }
+            if (prop.Votacoes.Count == 0) { pendencias.Add(new(prop.Id, "nenhuma votação ou ato associado")); continue; }
             var faltando = prop.Votacoes.Where(v => !_dados.Votacoes.ContainsKey(v)).ToList();
             if (faltando.Count > 0) { pendencias.Add(new(prop.Id, "votações ainda não ingeridas: " + string.Join(", ", faltando))); continue; }
             var votacoes = prop.Votacoes.Select(v => _dados.Votacoes[v]).OrderBy(v => v.Data).ThenBy(v => v.Id, StringComparer.Ordinal).ToList();
             var sem = votacoes.Where(v => v.Aprovada is null).Select(v => v.Id).ToList();
             if (sem.Count > 0) { pendencias.Add(new(prop.Id, "votação sem resultado: " + string.Join(", ", sem))); continue; }
-            var data = votacoes[^1].Data;
-            if (data < _cenario.Inicio || data > _cenario.Fim) { pendencias.Add(new(prop.Id, $"decidida em {data:yyyy-MM-dd}, fora do período do cenário")); continue; }
-            if (!r.TryGetValue(data, out var lista)) r[data] = lista = new();
-            lista.Add((prop, votacoes));
+            Add(votacoes[^1].Data, prop, votacoes, null);
         }
         return r;
     }

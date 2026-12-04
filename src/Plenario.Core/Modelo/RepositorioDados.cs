@@ -11,6 +11,7 @@ public sealed class RepositorioDados
     public IReadOnlyDictionary<string, long> PopulacaoUf { get; private init; } = new Dictionary<string, long>();
     public IReadOnlyDictionary<string, Proposicao> Proposicoes { get; private init; } = new Dictionary<string, Proposicao>();
     public IReadOnlyDictionary<string, Votacao> Votacoes { get; private init; } = new Dictionary<string, Votacao>();
+    public IReadOnlyDictionary<string, AtoExecutivo> Atos { get; private init; } = new Dictionary<string, AtoExecutivo>();
     public IReadOnlyList<Choque> Choques { get; private init; } = Array.Empty<Choque>();
     public IReadOnlyDictionary<string, List<VotoCidadao>> VotosCidadaos { get; private init; } = new Dictionary<string, List<VotoCidadao>>();
     /// <summary>Arquivos lidos, para o hash de reprodutibilidade.</summary>
@@ -47,6 +48,11 @@ public sealed class RepositorioDados
             foreach (var v in JsonSerializer.Deserialize<List<Votacao>>(File.ReadAllText(f), Json) ?? new())
                 votacoes[v.Id] = v;
 
+        var atos = new Dictionary<string, AtoExecutivo>();
+        foreach (var f in Arquivos(cenario.Dados.Atos, "*.json"))
+            foreach (var at in JsonSerializer.Deserialize<List<AtoExecutivo>>(File.ReadAllText(f), Json) ?? new())
+                atos[at.Id] = at;
+
         var choques = new List<Choque>();
         foreach (var f in Arquivos(cenario.Dados.Choques, "*.yaml", "*.yml"))
             choques.Add(CarregadorCenario.Yaml.Deserialize<Choque>(File.ReadAllText(f)));
@@ -61,6 +67,7 @@ public sealed class RepositorioDados
             PopulacaoUf = ufDoc.Ufs,
             Proposicoes = proposicoes,
             Votacoes = votacoes,
+            Atos = atos,
             Choques = choques.OrderBy(c => c.Data).ThenBy(c => c.Id, StringComparer.Ordinal).ToList(),
             VotosCidadaos = votosCid,
             ArquivosLidos = lidos,

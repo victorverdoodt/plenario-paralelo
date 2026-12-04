@@ -1,0 +1,10 @@
+id: exemplo-enchente
+data: 2025-05-10
+titulo: "(Fictício) Enchentes no Sul"
+descricao: Chuvas extremas destroem infraestrutura e afetam a produção.
+fontes:
+  - titulo: Exemplo fictício, sem notícia real
+locais: [RS, SC]
+efeitos:
+  - { indicador: servicos_publicos, tipo: absoluto, valor: -2, duracao_dias: 30 }
+  - { indicador: desemprego, tipo: absoluto, valor: 0.1, duracao_dias: 60 }

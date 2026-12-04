@@ -124,6 +124,7 @@ public sealed class DadosConfig
     public string Votacoes { get; set; } = "data/votacoes";
     public string Choques { get; set; } = "data/choques";
     public string VotosCidadaos { get; set; } = "data/votos-cidadaos";
+    public string Atos { get; set; } = "data/atos";
 }
 
 public sealed class SaidaConfig

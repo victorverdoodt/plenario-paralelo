@@ -2,8 +2,9 @@
 # Tudo aqui é parâmetro: para testar outra hipótese, crie um arquivo com `extends: base.yaml`
 # e mude só o que precisa, ou rode com `--set caminho=valor`.
 #
-# ATENÇÃO: os valores iniciais dos indicadores e as distribuições abaixo são aproximações para
-# começar. Cada um tem a fonte a conferir no comentário; calibrar é parte da etapa 1.
+# Calibração: os indicadores econômicos usam o último dado oficial antes de 1º/02/2025, com a fonte
+# no comentário. Índices sem estatística oficial única (serviços, segurança, meio ambiente, liberdades)
+# começam em valores de referência e estão marcados como suposição. Ver docs/calibracao.md.
 
 id: base
 nome: Brasil, legislatura 2023-2027
@@ -70,14 +71,14 @@ indicadores:
   - id: renda_media
     nome: Rendimento médio habitual do trabalho
     unidade: R$
-    inicial: 3300      # PNAD Contínua (IBGE)
+    inicial: 3343      # IBGE, PNAD Contínua, trimestre nov/2024-jan/2025 (rendimento real habitual de todos os trabalhos)
     min: 0
     reversao: 0.001
     sentido: 1
   - id: desemprego
     nome: Taxa de desocupação
     unidade: "%"
-    inicial: 6.5       # PNAD Contínua (IBGE)
+    inicial: 6.5       # IBGE, PNAD Contínua, trimestre nov/2024-jan/2025
     min: 0
     max: 40
     reversao: 0.003
@@ -85,12 +86,12 @@ indicadores:
   - id: inflacao
     nome: IPCA acumulado em 12 meses
     unidade: "%"
-    inicial: 4.8       # IBGE
+    inicial: 4.56      # IBGE, IPCA acumulado em 12 meses até jan/2025
     reversao: 0.004
     sentido: -1
   - id: desigualdade
     nome: Índice de Gini da renda domiciliar per capita
-    inicial: 0.52      # IBGE
+    inicial: 0.506     # IBGE, PNAD Contínua Rendimento de todas as fontes 2024
     min: 0
     max: 1
     reversao: 0.0005
@@ -98,14 +99,14 @@ indicadores:
   - id: divida_publica
     nome: Dívida bruta do governo geral
     unidade: "% do PIB"
-    inicial: 76        # Banco Central
+    inicial: 76.1      # Banco Central, Estatísticas Fiscais, dez/2024
     min: 0
     reversao: 0.0
     sentido: -1
   - id: servicos_publicos
     nome: Qualidade percebida dos serviços públicos
     unidade: índice 0-100
-    inicial: 50
+    inicial: 50        # suposição: índice de referência
     min: 0
     max: 100
     reversao: 0.002
@@ -113,7 +114,7 @@ indicadores:
   - id: seguranca
     nome: Segurança pública
     unidade: índice 0-100
-    inicial: 50
+    inicial: 50        # suposição: índice de referência
     min: 0
     max: 100
     reversao: 0.002
@@ -121,7 +122,7 @@ indicadores:
   - id: meio_ambiente
     nome: Qualidade ambiental
     unidade: índice 0-100
-    inicial: 50
+    inicial: 50        # suposição: índice de referência
     min: 0
     max: 100
     reversao: 0.001
@@ -129,7 +130,7 @@ indicadores:
   - id: liberdades
     nome: Liberdades civis
     unidade: índice 0-100
-    inicial: 70
+    inicial: 70        # suposição: índice de referência
     min: 0
     max: 100
     reversao: 0.001

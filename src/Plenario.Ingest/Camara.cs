@@ -41,7 +41,11 @@ public sealed class IngestorCamara
     {
         using var det = await _http.GetJson($"{Base}/votacoes/{id}", ct);
         using var votos = await _http.GetJson($"{Base}/votacoes/{id}/votos", ct);
-        return Mapear(det.RootElement.GetProperty("dados"), votos.RootElement);
+        using var orient = await _http.GetJson($"{Base}/votacoes/{id}/orientacoes", ct);
+        var v = Mapear(det.RootElement.GetProperty("dados"), votos.RootElement);
+        foreach (var o in orient.RootElement.Arr("dados"))
+            if (o.Str("siglaBancada") is { } b) v.Orientacoes[b] = NormalizarVoto.De(o.Str("orientacaoVoto") ?? o.Str("orientacao"));
+        return v;
     }
 
     public static Votacao Mapear(JsonElement dados, JsonElement votosRaiz)
@@ -50,10 +54,12 @@ public sealed class IngestorCamara
         {
             Id = "camara:" + dados.Str("id"),
             Casa = "camara",
+            Url = $"{Base}/votacoes/{dados.Str("id")}",
             Data = DateOnly.Parse((dados.Str("data") ?? dados.Str("dataHoraRegistro")!)[..10], CultureInfo.InvariantCulture),
             Descricao = dados.Str("descricao") ?? dados.Str("descUltimaAberturaVotacao"),
             Aprovada = dados.Int("aprovacao") switch { 1 => true, 0 => false, _ => null },
         };
+        v.Procedimental = Classificacao.EhProcedimental(v.Descricao);
         foreach (var p in dados.Arr("proposicoesAfetadas"))
         {
             var sigla = p.Str("siglaTipo");

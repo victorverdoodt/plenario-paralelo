@@ -1,0 +1,47 @@
+---
+type: guide
+id: calibracao
+status: em andamento
+---
+# Calibração do cenário base
+
+Cada número do `cenarios/base.yaml` com a origem e o estado. "Verificado" quer dizer conferido na fonte oficial;
+"suposição" quer dizer valor de partida que precisa de fonte ou de estimativa melhor. Toda troca de valor entra por
+pull request citando a fonte.
+
+## Indicadores (1º/02/2025)
+
+| Indicador | Valor | Fonte | Estado |
+| --- | --- | --- | --- |
+| `renda_media` | R$ 3.343 | IBGE, PNAD Contínua, trimestre nov/24 a jan/25, rendimento real habitual de todos os trabalhos ([Agência Brasil](https://agenciabrasil.ebc.com.br/economia/noticia/2025-02/taxa-de-desemprego-sobe-para-65-no-trimestre-encerrado-em-janeiro)) | verificado |
+| `desemprego` | 6,5% | IBGE, PNAD Contínua, mesmo trimestre ([IBGE](https://agenciadenoticias.ibge.gov.br/agencia-noticias/42753-taxa-de-desocupacao-vai-a-6-5-no-trimestre-encerrado-em-janeiro.html)) | verificado |
+| `inflacao` | 4,56% | IBGE, IPCA 12 meses até jan/25 ([IBGE](https://agenciadenoticias.ibge.gov.br/agencia-noticias/42631-ipca-desacelera-para-0-16-menor-taxa-para-janeiro-desde-1994.html)) | verificado |
+| `desigualdade` | 0,506 | IBGE, Gini do rendimento domiciliar per capita 2024 ([Agência Gov](https://agenciagov.ebc.com.br/noticias/202505/desigualdade-cai-ao-menor-nivel-desde-2012-indica-ibge)) | verificado |
+| `divida_publica` | 76,1% do PIB | Banco Central, dívida bruta do governo geral, dez/24 ([BCB](https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202501_Texto_de_estatisticas_fiscais.pdf)) | verificado |
+| `servicos_publicos` | 50 | índice de referência | suposição |
+| `seguranca` | 50 | índice de referência; candidato: taxa de homicídios do Atlas da Violência (Ipea/FBSP) | suposição |
+| `meio_ambiente` | 50 | índice de referência; candidato: desmatamento anual do PRODES (Inpe) | suposição |
+| `liberdades` | 70 | índice de referência; candidato: subíndice de liberdades civis do V-Dem | suposição |
+
+## População
+
+| Parâmetro | Fonte | Estado |
+| --- | --- | --- |
+| População por UF | IBGE, Censo 2022, SIDRA 4709 | verificado |
+| Renda por região | Proporções por quintil são estimativas. Referência para calibrar: renda domiciliar per capita 2024 de R$ 2.020 no Brasil, R$ 2.499 no Sul e R$ 1.319 no Nordeste (IBGE) | suposição |
+| Escolaridade | aproximação da PNAD Contínua Educação 2023 | suposição |
+| Faixa etária do eleitorado | aproximação do TSE 2024 | suposição |
+| Ideologia (eixos e ajustes) | sem fonte ainda; candidatos: Estudo Eleitoral Brasileiro (ESEB), LAPOP/Barômetro das Américas | suposição |
+| Scores de raciocínio e conhecimento | sintéticos até haver dados da plataforma | suposição |
+
+## Dinâmica
+
+Taxas de reversão, pesos do bem-estar e o viés de participação do eleitorado sintético são escolhas de modelo, não
+medidas. Ficam como suposição até haver séries históricas para ajustar (por exemplo, quanto tempo o desemprego leva
+para voltar à tendência depois de um choque).
+
+## Próximos passos
+
+1. Trocar os quatro índices de referência por séries oficiais (Atlas da Violência, PRODES, V-Dem).
+2. Calibrar renda e escolaridade por região a partir das tabelas do SIDRA, gerando o YAML por script.
+3. Estimar a ideologia por região e renda a partir do ESEB.

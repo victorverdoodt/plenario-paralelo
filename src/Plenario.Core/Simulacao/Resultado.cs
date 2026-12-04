@@ -13,6 +13,8 @@ public sealed class ResultadoSimulacao
     public List<IndicadorInfo> Indicadores { get; set; } = new();
     public List<SerieSociedade> Sociedades { get; set; } = new();
     public List<DecisaoComparada> Decisoes { get; set; } = new();
+    /// <summary>Linha do tempo: cada lei, ato e choque, com as fontes e o que mudou em cada sociedade.</summary>
+    public List<Evento> Eventos { get; set; } = new();
     public List<Pendencia> Pendencias { get; set; } = new();
 }
 
@@ -45,3 +47,25 @@ public sealed class DecisaoComparada
 public sealed record ResultadoSociedade(bool Aprovada, double ProporcaoSim, double PesoSim, double PesoNao, int Participantes, string Origem);
 
 public sealed record Pendencia(string Proposicao, string Motivo);
+
+public sealed class Evento
+{
+    public DateOnly Data { get; set; }
+    /// <summary>lei, ato ou choque.</summary>
+    public string Tipo { get; set; } = "";
+    public string Id { get; set; } = "";
+    public string Titulo { get; set; } = "";
+    public string? Descricao { get; set; }
+    public List<string> Locais { get; set; } = new();
+    public List<FonteEvento> Fontes { get; set; } = new();
+    /// <summary>Por sociedade: se entrou em vigor e quanto cada indicador vai mudar no total.</summary>
+    public Dictionary<string, MudancaSociedade> PorSociedade { get; set; } = new();
+}
+
+public sealed record FonteEvento(string Titulo, string? Url);
+
+public sealed class MudancaSociedade
+{
+    public bool EmVigor { get; set; }
+    public Dictionary<string, double> Indicadores { get; set; } = new();
+}

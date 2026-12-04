@@ -16,6 +16,7 @@ try
         "cenario" => Comandos.MostrarCenario(opcoes),
         "ingerir" => await Comandos.Ingerir(opcoes),
         "candidatas" => Comandos.Candidatas(opcoes),
+        "alinhamento" => Comandos.Alinhamento(opcoes),
         _ => Comandos.Ajuda(),
     };
 }
@@ -57,9 +58,15 @@ static class Comandos
             cenario   --cenario <arquivo.yaml> [--set caminho=valor ...]
                       Mostra o cenário com a herança e as sobrescritas aplicadas.
             ingerir   camara|senado --de AAAA-MM-DD --ate AAAA-MM-DD [--saida data/votacoes]
+                      Atualização incremental pelas APIs (uma ou duas chamadas por votação).
+            ingerir   camara-ano --ano AAAA [--saida data/votacoes]
+                      Carga do ano inteiro da Câmara pelos arquivos em lote (4 downloads).
+            ingerir   mpv|decretos --ano AAAA [--saida data/atos]
             ingerir   ibge [--saida data/ibge/populacao-uf.yaml]
-            candidatas [--raiz .]
-                      Lista proposições votadas que ainda não têm arquivo de efeitos em data/proposicoes.
+            candidatas [--raiz .] [--todas]
+                      Proposições com votação de mérito no Plenário que ainda não têm arquivo de efeitos.
+            alinhamento [--raiz .] [--bancada Governo]
+                      Quanto cada partido segue a orientação de uma bancada nas votações de mérito.
 
             Exemplo de sobrescrita: --set sociedades.ponderada.peso.termos.score_raciocinio=2
             """);
@@ -116,44 +123,96 @@ static class Comandos
             return 0;
         }
 
-        var de = DateOnly.Parse(a.Exigir("de"));
-        var ate = DateOnly.Parse(a.Exigir("ate"));
-        List<Votacao> votacoes = a.Sub switch
+        if (a.Sub is "mpv" or "decretos")
         {
-            "camara" => await new IngestorCamara(http).Votacoes(de, ate),
-            "senado" => await new IngestorSenado(http).Votacoes(de, ate),
-            _ => throw new ArgumentException("use: ingerir camara|senado|ibge"),
-        };
-        var dir = a.Get("saida", "data/votacoes");
-        Directory.CreateDirectory(dir);
-        // Um arquivo por casa e mês. Votações já gravadas são mantidas; as reingeridas são atualizadas pelo id.
-        foreach (var mes in votacoes.GroupBy(v => v.Data.ToString("yyyy-MM")))
-        {
-            var arq = Path.Combine(dir, $"{a.Sub}-{mes.Key}.json");
-            var porId = File.Exists(arq)
-                ? (JsonSerializer.Deserialize<List<Votacao>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new()).ToDictionary(v => v.Id)
-                : new Dictionary<string, Votacao>();
-            int antes = porId.Count;
-            foreach (var v in mes) porId[v.Id] = v;
-            File.WriteAllText(arq, JsonSerializer.Serialize(porId.Values.OrderBy(v => v.Data).ThenBy(v => v.Id, StringComparer.Ordinal).ToList(), RepositorioDados.Json));
-            Console.WriteLine($"{porId.Count - antes,4} novas, {porId.Count,4} no total → {arq}");
+            int anoAto = int.Parse(a.Exigir("ano"));
+            var exec = new IngestorExecutivo(http);
+            var atos = a.Sub == "mpv" ? await exec.MedidasProvisorias(anoAto) : await exec.Decretos(anoAto);
+            var dirAtos = a.Get("saida", "data/atos");
+            Gravar(Path.Combine(dirAtos, $"{a.Sub}-{anoAto}.json"), atos, x => x.Id, x => (x.Data, x.Id));
+            return 0;
         }
+
+        List<Votacao> votacoes;
+        if (a.Sub == "camara-ano")
+        {
+            votacoes = await new IngestorCamaraAnual(http).Ano(int.Parse(a.Exigir("ano")));
+        }
+        else
+        {
+            var de = DateOnly.Parse(a.Exigir("de"));
+            var ate = DateOnly.Parse(a.Exigir("ate"));
+            votacoes = a.Sub switch
+            {
+                "camara" => await new IngestorCamara(http).Votacoes(de, ate),
+                "senado" => await new IngestorSenado(http).Votacoes(de, ate),
+                _ => throw new ArgumentException("use: ingerir camara|camara-ano|senado|mpv|decretos|ibge"),
+            };
+        }
+        var dir = a.Get("saida", "data/votacoes");
+        var casa = a.Sub == "camara-ano" ? "camara" : a.Sub;
+        // Um arquivo por casa e mês. O que já estava gravado fica; o reingerido é atualizado pelo id.
+        foreach (var mes in votacoes.GroupBy(v => v.Data.ToString("yyyy-MM")))
+            Gravar(Path.Combine(dir, $"{casa}-{mes.Key}.json"), mes.ToList(), x => x.Id, x => (x.Data, x.Id));
         return 0;
+    }
+
+    private static void Gravar<T>(string arquivo, List<T> novos, Func<T, string> id, Func<T, (DateOnly, string)> ordem)
+    {
+        Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(arquivo))!);
+        var porId = File.Exists(arquivo)
+            ? (JsonSerializer.Deserialize<List<T>>(File.ReadAllText(arquivo), RepositorioDados.Json) ?? new()).ToDictionary(id)
+            : new Dictionary<string, T>();
+        int antes = porId.Count;
+        foreach (var n in novos) porId[id(n)] = n;
+        var lista = porId.Values.OrderBy(x => ordem(x).Item1).ThenBy(x => ordem(x).Item2, StringComparer.Ordinal).ToList();
+        File.WriteAllText(arquivo, JsonSerializer.Serialize(lista, RepositorioDados.Json));
+        Console.WriteLine($"{porId.Count - antes,5} novos, {porId.Count,5} no total → {arquivo}");
     }
 
     public static int Candidatas(Argumentos a)
     {
         var raiz = Path.GetFullPath(a.Get("raiz", "."));
-        var cenario = new Cenario { Id = "candidatas" };
-        var dados = RepositorioDados.Carregar(cenario, raiz);
+        var dados = RepositorioDados.Carregar(new Cenario { Id = "candidatas" }, raiz);
         var modeladas = dados.Proposicoes.Keys.ToHashSet();
+        bool todas = a.Valores.ContainsKey("todas");
         var contagem = dados.Votacoes.Values
+            .Where(v => todas || !v.Procedimental)
             .SelectMany(v => v.Proposicoes.Select(p => (p, v)))
             .Where(x => !modeladas.Contains(x.p))
             .GroupBy(x => x.p)
             .OrderByDescending(g => g.Count()).ThenBy(g => g.Key, StringComparer.Ordinal);
         foreach (var g in contagem)
-            Console.WriteLine($"{g.Key,-20} {g.Count(),3} votações  última {g.Max(x => x.v.Data):yyyy-MM-dd}  {string.Join(", ", g.Select(x => x.v.Id).Distinct().Take(4))}");
+        {
+            var ultima = g.OrderBy(x => x.v.Data).Last().v;
+            var gov = ultima.Orientacoes.TryGetValue("Governo", out var o) ? o : "-";
+            Console.WriteLine($"{g.Key,-20} {g.Count(),3} votações  última {ultima.Data:yyyy-MM-dd} {(ultima.Aprovada == true ? "aprovada" : ultima.Aprovada == false ? "rejeitada" : "?"),-9} governo={gov,-9} {ultima.Id}");
+        }
+        return 0;
+    }
+
+    public static int Alinhamento(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var bancada = a.Get("bancada", "Governo");
+        var dados = RepositorioDados.Carregar(new Cenario { Id = "alinhamento" }, raiz);
+        // Método usado em estudos de governismo: só votações nominais de mérito com orientação explícita (sim/não);
+        // ausência, abstenção e obstrução contam como não seguir. "Liberado" fica de fora.
+        var porPartido = new Dictionary<string, (int segue, int total)>();
+        int votacoesUsadas = 0;
+        foreach (var v in dados.Votacoes.Values.Where(v => !v.Procedimental && v.Nominais.Count > 0))
+        {
+            if (!v.Orientacoes.TryGetValue(bancada, out var o) || o is not ("sim" or "nao")) continue;
+            votacoesUsadas++;
+            foreach (var n in v.Nominais.Where(n => n.Partido != null))
+            {
+                var (s, t) = porPartido.GetValueOrDefault(n.Partido!);
+                porPartido[n.Partido!] = (s + (n.Voto == o ? 1 : 0), t + 1);
+            }
+        }
+        Console.WriteLine($"{votacoesUsadas} votações de mérito com orientação de '{bancada}'");
+        foreach (var (p, (s, t)) in porPartido.OrderByDescending(x => (double)x.Value.segue / x.Value.total))
+            Console.WriteLine($"  {p,-14} {(double)s / t,6:P1}  ({t} votos)");
         return 0;
     }
 }

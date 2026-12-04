@@ -34,6 +34,9 @@ jobs:
           ate="$(date -u +%F)"
           dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir camara --de "$de" --ate "$ate"
           dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir senado --de "$de" --ate "$ate"
+          ano="$(date -u +%Y)"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir mpv --ano "$ano"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir decretos --ano "$ano"
 
       - name: Lista proposições sem modelo
         run: dotnet run --project src/Plenario.Cli -c Release --no-build -- candidatas | tee candidatas.txt
@@ -42,8 +45,8 @@ jobs:
         run: |
           git config user.name "plenario-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/votacoes
-          git diff --cached --quiet || git commit -m "dados: votações até $(date -u +%F)"
+          git add data/votacoes data/atos
+          git diff --cached --quiet || git commit -m "dados: votações e atos até $(date -u +%F)"
           git push
 
       - name: Roda os cenários

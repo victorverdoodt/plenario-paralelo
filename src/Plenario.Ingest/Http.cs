@@ -68,6 +68,7 @@ public static class NormalizarVoto
             "sim" => "sim",
             "não" or "nao" => "nao",
             "abstenção" or "abstencao" or "abst." => "abstencao",
+            "liberado" => "liberado",
             "obstrução" or "obstrucao" => "obstrucao",
             "" => "ausente",
             _ when t.StartsWith("art. 17") || t.StartsWith("artigo 17") => "presidente",

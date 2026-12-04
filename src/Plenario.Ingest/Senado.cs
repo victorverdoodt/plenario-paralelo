@@ -32,10 +32,12 @@ public sealed class IngestorSenado
         {
             Id = "senado:" + e.Str("codigoSessaoVotacao"),
             Casa = "senado",
+            Url = e.Str("codigoMateria") is { } mat ? $"https://www25.senado.leg.br/web/atividade/materias/-/materia/{mat}" : null,
             Data = DateOnly.FromDateTime(DateTime.Parse(dataTexto, CultureInfo.InvariantCulture)),
             Descricao = e.Str("descricaoVotacao") ?? e.Str("ementa"),
             Aprovada = e.Str("resultadoVotacao") switch { "A" => true, "R" => false, _ => null },
         };
+        v.Procedimental = Classificacao.EhProcedimental(v.Descricao);
         var ident = e.Str("identificacao");
         var prop = ident != null ? IdProposicao.DeIdentificacao(ident) : null;
         if (prop is null && e.Str("sigla") is { } s && e.Str("numero") is { } n && e.Int("ano") is { } a)

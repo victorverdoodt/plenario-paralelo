@@ -42,6 +42,33 @@ public class MotorTests
     }
 
     [Fact]
+    public void Decreto_vale_na_data_do_ato_na_indireta_e_vai_a_voto_nas_diretas()
+    {
+        var d = Rodar().Decisoes.Single(x => x.Proposicao == "EXEMPLO-DEC-99999-2025");
+        Assert.Equal(new DateOnly(2025, 5, 2), d.Data);
+        Assert.True(d.PorSociedade["indireta"].Aprovada);
+        Assert.Equal("ato:decreto:99999-2025", d.PorSociedade["indireta"].Origem);
+        Assert.Equal("sintetico", d.PorSociedade["direta"].Origem);
+    }
+
+    [Fact]
+    public void Linha_do_tempo_traz_fontes_e_o_que_mudou_em_cada_sociedade()
+    {
+        var r = Rodar();
+        Assert.Equal(r.Eventos.OrderBy(e => e.Data).Select(e => e.Id), r.Eventos.Select(e => e.Id));
+        var lic = r.Eventos.Single(e => e.Id == "EXEMPLO-2-2025");
+        Assert.Equal("lei", lic.Tipo);
+        Assert.Equal(new[] { "PA", "AM", "MT" }, lic.Locais);
+        Assert.Contains(lic.Fontes, f => f.Titulo.StartsWith("Votação na Câmara"));
+        Assert.True(lic.PorSociedade["indireta"].EmVigor);
+        Assert.Equal(-6, lic.PorSociedade["indireta"].Indicadores["meio_ambiente"]);
+        Assert.Empty(lic.PorSociedade["direta"].Indicadores);
+        var enchente = r.Eventos.Single(e => e.Id == "exemplo-enchente");
+        Assert.Equal("choque", enchente.Tipo);
+        Assert.All(enchente.PorSociedade.Values, m => Assert.True(m.EmVigor));
+    }
+
+    [Fact]
     public void Votos_da_plataforma_substituem_o_eleitorado_sintetico()
     {
         var d = Rodar().Decisoes.Single(x => x.Proposicao == "EXEMPLO-3-2025");

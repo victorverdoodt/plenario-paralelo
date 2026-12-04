@@ -1,6 +1,9 @@
 id: exemplo-petroleo
 data: 2025-04-01
 titulo: "(Fictício) Alta do petróleo no mercado internacional"
-fonte: exemplo fictício
+descricao: Choque externo que encarece combustíveis e fretes.
+fontes:
+  - titulo: Exemplo fictício, sem notícia real
+locais: []
 efeitos:
   - { indicador: inflacao, tipo: absoluto, valor: 0.6, duracao_dias: 90 }
