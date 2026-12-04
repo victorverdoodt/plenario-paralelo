@@ -19,7 +19,7 @@ pull request citando a fonte.
 | `desigualdade` | 0,506 | IBGE, Gini do rendimento domiciliar per capita 2024 ([Agência Gov](https://agenciagov.ebc.com.br/noticias/202505/desigualdade-cai-ao-menor-nivel-desde-2012-indica-ibge)) | verificado |
 | `divida_publica` | 76,1% do PIB | Banco Central, dívida bruta do governo geral, dez/24 ([BCB](https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202501_Texto_de_estatisticas_fiscais.pdf)) | verificado |
 | `servicos_publicos` | 50 | índice de referência | suposição |
-| `seguranca` | 50 | índice de referência; calibrado pelos homicídios do Sinesp (soma de 12 meses, ver "Calibração automática") | suposição calibrada |
+| `seguranca` | 59,4 | 100 − 2,5 × homicídios por 100 mil habitantes em 12 meses (Sinesp, mar/24 a fev/25: 16,3); ver "Calibração automática" | convenção calibrada |
 | `meio_ambiente` | 50 | índice de referência; candidato: desmatamento anual do PRODES (Inpe) | suposição |
 | `liberdades` | 70 | índice de referência; candidato: subíndice de liberdades civis do V-Dem | suposição |
 
@@ -78,13 +78,14 @@ desocupação da PNAD (desemprego), IPCA em 12 meses (inflação) e dívida brut
 | `reversao` | quão rápido ele anda até a tendência (fração por dia), escolhida numa grade de 0 a 0,03. |
 | `escala_exogenas` | multiplica as elasticidades das exógenas desse indicador, de 0 a 3. 1 = as suposições do cenário. |
 
-A **segurança** não tem estatística oficial única de 0 a 100, então o alvo dela é derivado da série que o cenário já
-liga a ela: as vítimas de homicídio do Sinesp, em soma de 12 meses. O índice "real" do mês é
-`50 + elasticidade × (soma de 12 meses / soma de 12 meses no início do cenário − 1)`. Com a elasticidade −30 do
-base.yaml, 10% menos homicídios do que em janeiro de 2025 dão +3 pontos. A regra vale para qualquer índice sem série
-própria que tenha exatamente uma exógena relativa e absoluta (`Calibrador.AlvoDerivado`). O que o calibrador ganha
-com isso é a tendência e a reversão da segurança, que é o que mantém a projeção do futuro coerente com o ritmo real
-dos homicídios.
+A **segurança** não tem estatística oficial única de 0 a 100, então o alvo dela vem dos homicídios dolosos do Sinesp
+por uma conversão escrita no `series.yaml` (campo `calibra` da série `homicidios_sinesp`): a soma dos últimos 12 meses
+vira taxa por 100 mil habitantes (213,4 milhões, estimativa do IBGE para 2025) e o índice é `100 − 2,5 × taxa`, ou seja,
+0 com 40 homicídios por 100 mil e 100 com nenhum. O valor inicial do cenário (59,4) é essa conta em fevereiro de 2025.
+Quando um índice não tem série nem conversão assim, mas tem exatamente uma exógena relativa e absoluta, o alvo é
+derivado dela (`Calibrador.AlvoDerivado`): `inicial + elasticidade × (soma de 12 meses / soma no início − 1)`. O que o
+calibrador ganha com isso é a tendência e a reversão, que mantêm a projeção do futuro coerente com o ritmo real dos
+homicídios.
 
 A busca é determinística: grade para escala e reversão, mínimos quadrados para a tendência. Uma penalidade leve puxa
 a escala para 1 e a tendência para o valor inicial, para o ajuste não decorar ruído. O resultado vai para

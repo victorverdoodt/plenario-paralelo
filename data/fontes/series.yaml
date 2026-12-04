@@ -42,7 +42,10 @@ series:
       nota: "Atlas da Violência (Ipea/FBSP), anual, Brasil. Série 20 da API do Atlas; 2024 = 20,0. Sai com cerca de 1 ano e meio de atraso." }
   - { id: homicidios_sinesp, nome: "Vítimas de homicídio doloso por mês (Sinesp)", unidade: vítimas, fonte: sinesp-vde, codigo: "Homicídio doloso",
       grupo: violencia, desde: "2019-01-01", verificada: false,
-      nota: "Ministério da Justiça, Sinesp VDE: soma dos municípios. Mensal e recente, mas com revisões; na simulação entra a soma de 12 meses." }
+      nota: "Ministério da Justiça, Sinesp VDE: soma dos municípios. Mensal e recente, mas com revisões; na simulação entra a soma de 12 meses.",
+      # Calibra o índice de segurança (0 a 100): taxa anual por 100 mil (soma de 12 meses ÷ 213,4 milhões de habitantes,
+      # estimativa do IBGE para 2025) e índice = 100 − 2,5 × taxa, ou seja, 0 com 40 homicídios por 100 mil, 100 com nenhum.
+      calibra: { indicador: seguranca, janela_meses: 12, populacao: 213421037, por: 100000, base: 100, fator: -2.5 } }
   - { id: roubo_veiculo, nome: "Roubos de veículo por mês (Sinesp)", unidade: ocorrências, fonte: sinesp-vde, codigo: "Roubo de veículo", grupo: violencia, desde: "2019-01-01", verificada: false,
       nota: "Sinesp VDE (MJSP), soma dos municípios; mesma planilha dos homicídios. Só informação: não entra na simulação." }
   - { id: furto_veiculo, nome: "Furtos de veículo por mês (Sinesp)", unidade: ocorrências, fonte: sinesp-vde, codigo: "Furto de veículo", grupo: violencia, desde: "2019-01-01", verificada: false,

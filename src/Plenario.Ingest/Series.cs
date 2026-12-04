@@ -31,6 +31,11 @@ public sealed class SerieConfig
     /// <summary>Só para fonte publicacao: data (AAAA-MM-DD, fim do período) → valor publicado.</summary>
     public Dictionary<string, double>? Valores { get; set; }
 
+    /// <summary>Usa esta série para calibrar um indicador que ela não mede na mesma unidade (ex. homicídios por mês →
+    /// índice de segurança), com uma conversão escrita no series.yaml. Diferente de <see cref="Indicador"/>, não
+    /// aparece no site como "real × simulado".</summary>
+    public AlvoCalibracao? Calibra { get; set; }
+
     /// <summary>
     /// Página onde qualquer pessoa confere o número na fonte. No Banco Central, a página do conjunto no Portal de Dados
     /// Abertos quando ela existe (campo pagina no series.yaml); sem ela, os últimos 24 valores direto da API oficial
@@ -45,6 +50,37 @@ public sealed class SerieConfig
         "sidra" => "https://sidra.ibge.gov.br/tabela/" + Codigo.Split('/', StringSplitOptions.RemoveEmptyEntries).ElementAtOrDefault(1),
         _ => "",
     };
+}
+
+/// <summary>
+/// Conversão de uma série real para a unidade de um indicador, só para a calibração:
+/// soma dos últimos <see cref="JanelaMeses"/> meses (tira a sazonalidade), dividida pela população e multiplicada por
+/// <see cref="Por"/> (taxa anual por 100 mil), e então <c>indicador = Base + Fator × taxa</c>.
+/// </summary>
+public sealed class AlvoCalibracao
+{
+    public string Indicador { get; set; } = "";
+    public int JanelaMeses { get; set; } = 1;
+    public double Populacao { get; set; } = 1;
+    public double Por { get; set; } = 1;
+    public double Base { get; set; }
+    public double Fator { get; set; } = 1;
+
+    public List<PontoReal> Aplicar(IReadOnlyList<PontoReal> pontos)
+    {
+        var ordenados = pontos.OrderBy(p => p.Data).ToList();
+        var r = new List<PontoReal>();
+        for (int i = JanelaMeses - 1; i < ordenados.Count; i++)
+        {
+            // só soma janelas de meses seguidos: um buraco na série não vira uma taxa menor
+            var ini = ordenados[i - JanelaMeses + 1].Data;
+            if ((ordenados[i].Data.Year - ini.Year) * 12 + ordenados[i].Data.Month - ini.Month != JanelaMeses - 1) continue;
+            double soma = 0;
+            for (int k = i - JanelaMeses + 1; k <= i; k++) soma += ordenados[k].Valor;
+            r.Add(new PontoReal(ordenados[i].Data, Math.Round(Base + Fator * soma / Populacao * Por, 4)));
+        }
+        return r;
+    }
 }
 
 public sealed class ListaSeries
