@@ -6,7 +6,7 @@ pages_build_output_dir = "dist"
 compatibility_date = "2026-11-01"
 
 [vars]
-TURNSTILE_SITE_KEY = ""
+TURNSTILE_SITE_KEY = "0x4AAAAAAGgSwATPjQqQ0P3e"
 
 [[d1_databases]]
 binding = "DB"
