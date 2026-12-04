@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3716-2026
+titulo: 'PL 3716/2026: Revoga dispositivo da lei de comercialização de energia elétrica sobre rateio do custo de armazenamento'
+ementa: Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.
+resumo: O projeto revoga um dispositivo da Lei nº 10.848, de 2004, que trata do rateio do custo de armazenamento de energia elétrica entre agentes do setor, cuja regulamentação cabe à Aneel.
+argumentos_favor:
+- Retira um mecanismo de rateio que pode transferir custos de armazenamento a consumidores que não se beneficiam dele.
+- Simplifica as regras do setor elétrico.
+argumentos_contra:
+- O rateio pode ser necessário para viabilizar investimentos em armazenamento e dar estabilidade ao sistema.
+- Mudar regras do setor pode gerar insegurança para investimentos já planejados.
+posicao:
+  economica: 0.2
+  social: 0
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3716/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639692
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162743
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: 09cfdbff9dff729a8c32eb8c8012ec6fb39553d2f79656986a8c51c0ed7e532f
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: baixa
+  ajustes: []

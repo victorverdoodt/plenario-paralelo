@@ -1,0 +1,48 @@
+# Fontes de notícias coletadas todo dia. Só veículos com redação profissional e agências públicas.
+# qualidade:
+#   agencia  = agência pública com redação própria (EBC, Câmara, Senado)
+#   imprensa = veículo profissional com política de correção pública
+#   governo  = comunicado do próprio Executivo (serve para fatos, nunca sozinho para efeitos)
+# "verificada" diz se o endereço do feed já foi conferido de ponta a ponta.
+fontes:
+  - id: agencia-brasil
+    nome: Agência Brasil (EBC)
+    url: https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
+    qualidade: agencia
+    verificada: true
+  - id: agencia-camara
+    nome: Agência Câmara de Notícias
+    url: https://www.camara.leg.br/noticias/rss/ultimas-noticias
+    qualidade: agencia
+    verificada: true
+  - id: agencia-senado
+    nome: Agência Senado
+    url: https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS
+    qualidade: agencia
+    verificada: true
+  - id: gov-br
+    nome: Portal gov.br, últimas notícias
+    url: https://www.gov.br/pt-br/noticias/ultimas-noticias/ultimas-noticias/RSS
+    qualidade: governo
+    verificada: true
+    ativa: false   # 404 em 2026-12-04: o portal mudou o endereço do feed
+  - id: folha-mercado
+    nome: Folha de S.Paulo, Mercado
+    url: https://feeds.folha.uol.com.br/mercado/rss091.xml
+    qualidade: imprensa
+    verificada: true
+  - id: folha-poder
+    nome: Folha de S.Paulo, Poder
+    url: https://feeds.folha.uol.com.br/poder/rss091.xml
+    qualidade: imprensa
+    verificada: true
+  - id: g1-economia
+    nome: g1, Economia
+    url: https://g1.globo.com/rss/g1/economia/
+    qualidade: imprensa
+    verificada: true
+  - id: g1-politica
+    nome: g1, Política
+    url: https://g1.globo.com/rss/g1/politica/
+    qualidade: imprensa
+    verificada: true

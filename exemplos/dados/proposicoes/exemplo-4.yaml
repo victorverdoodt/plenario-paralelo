@@ -1,0 +1,9 @@
+id: EXEMPLO-DEC-99999-2025
+titulo: "(Fictício) Decreto que reajusta um programa de transferência de renda"
+atos: [decreto:99999-2025]
+posicao: { economica: -0.5, social: 0.0 }
+efeitos:
+  - { indicador: desigualdade, tipo: absoluto, valor: -0.003, defasagem_dias: 30, duracao_dias: 180, persistente: true }
+  - { indicador: divida_publica, tipo: absoluto, valor: 0.15, defasagem_dias: 30, duracao_dias: 365, persistente: true }
+fonte: exemplo fictício para demonstração
+status: exemplo

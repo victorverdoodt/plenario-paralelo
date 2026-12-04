@@ -1,0 +1,10 @@
+id: EXEMPLO-2-2025
+titulo: "(Fictícia) Flexibilização do licenciamento ambiental"
+votacoes: [camara:EX-2]
+posicao: { economica: 0.5, social: 0.2 }
+efeitos:
+  - { indicador: meio_ambiente, tipo: absoluto, valor: -6, defasagem_dias: 90, duracao_dias: 720, persistente: true }
+  - { indicador: desemprego, tipo: absoluto, valor: -0.15, defasagem_dias: 120, duracao_dias: 365 }
+fonte: exemplo fictício para demonstração
+locais: [PA, AM, MT]
+status: exemplo

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/docs.json",
+  "title": "Plenário Paralelo",
+  "subtitle": "Simulação do Brasil sob democracia indireta, direta e direta ponderada",
+  "organization": "Plenário Paralelo",
+  "version": "0.1",
+  "cover": true,
+  "toc": true,
+  "numberHeadings": true,
+  "header": { "right": "{{title}} · v{{version}}" },
+  "footer": { "center": "{{page}} / {{pages}}" }
+}

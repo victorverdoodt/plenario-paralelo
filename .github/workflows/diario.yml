@@ -1,0 +1,140 @@
+name: Simulação diária
+
+on:
+  schedule:
+    - cron: "0 9 * * *" # 06:00 em Brasília
+  workflow_dispatch:
+    inputs:
+      de:
+        description: "Ingerir a partir de (AAAA-MM-DD). Vazio = últimos 7 dias."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diario
+  cancel-in-progress: false
+
+jobs:
+  simular:
+    runs-on: ubuntu-latest
+    env:
+      # só um sinal de que o segredo existe; a chave em si vai apenas para o passo da IA
+      TEM_IA: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+      TEM_CF: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - run: dotnet build src/Plenario.Cli --configuration Release
+
+      - name: Ingere votações novas
+        env:
+          DE: ${{ inputs.de }}
+        run: |
+          de="${DE:-$(date -u -d '7 days ago' +%F)}"
+          ate="$(date -u +%F)"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir camara --de "$de" --ate "$ate"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir senado --de "$de" --ate "$ate"
+          ano="$(date -u +%Y)"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir mpv --ano "$ano"
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir decretos --ano "$ano"
+
+      - name: Coleta notícias, pauta e proposições novas
+        run: |
+          cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
+          $cli ingerir noticias --dias 2
+          $cli ingerir series
+          $cli ingerir pauta
+          $cli ingerir proposicoes
+
+      # A IA só roda se o segredo existir. Sem ele, tudo o mais continua funcionando.
+      - name: Cataloga com IA (notícias de ontem e proposições em pauta)
+        if: ${{ env.TEM_IA == 'true' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
+          ontem="$(TZ=America/Sao_Paulo date -d 'yesterday' +%F)"
+          $cli catalogar choques --dia "$ontem" | tee -a catalogacao.txt
+          $cli catalogar proposicoes | tee -a catalogacao.txt
+
+      - name: Lista o que o cidadão pode votar
+        run: |
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- abertas --saida out/abertas.json
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- exportar-votacoes --saida out/votacoes
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- exportar-series --saida out/series.json
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- candidatas | tee candidatas.txt
+
+      # Reajusta tendências e escalas contra as séries reais; o arquivo vai no commit, com o erro de cada indicador.
+      - name: Calibra contra o Brasil real
+        run: dotnet run --project src/Plenario.Cli -c Release --no-build -- calibrar --cenario cenarios/base.yaml | tee calibracao.txt
+
+      # Publicação automática: o commit é a trilha de auditoria (o que entrou, quando e com qual prompt).
+      - name: Grava os dados no repositório
+        run: |
+          git config user.name "plenario-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/calibracao data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
+          if ! git diff --cached --quiet; then
+            { echo "dados: coleta diária até $(date -u +%F)"; echo; cat catalogacao.txt 2>/dev/null || true; echo; cat calibracao.txt 2>/dev/null || true; } > msg.txt
+            git commit -F msg.txt
+            git push
+          fi
+
+      - name: Roda os cenários
+        run: |
+          for c in cenarios/*.yaml; do
+            dotnet run --project src/Plenario.Cli -c Release --no-build -- simular --cenario "$c" --saida out
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resultados
+          path: |
+            out/**/*.json
+            candidatas.txt
+            catalogacao.txt
+
+      - name: Publica no Cloudflare R2
+        if: ${{ vars.R2_BUCKET != '' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+        run: |
+          cd out
+          find . -name '*.json' | while read -r f; do
+            npx --yes wrangler@4 r2 object put "$R2_BUCKET/resultados/${f#./}" --file "$f" --content-type application/json --remote
+          done
+
+      - uses: actions/setup-node@v4
+        if: ${{ env.TEM_CF == 'true' }}
+        with:
+          node-version-file: web/.nvmrc
+
+      # O site é estático: sem DADOS_URL, os resultados vão dentro dele, em resultados/ (sem precisar de bucket).
+      # O projeto do Pages é criado na primeira vez; o nome padrão é plenario-paralelo.
+      - name: Publica o site no Cloudflare Pages
+        if: ${{ env.TEM_CF == 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJETO: ${{ vars.CF_PAGES_PROJECT || 'plenario-paralelo' }}
+          DADOS_URL: ${{ vars.DADOS_URL }}
+        run: |
+          if [ -z "$DADOS_URL" ]; then
+            mkdir -p web/public/resultados
+            cp -r out/. web/public/resultados/
+            export VITE_DADOS_URL=.
+          else
+            export VITE_DADOS_URL="$DADOS_URL"
+          fi
+          cd web
+          npm ci
+          npm run build
+          npx --yes wrangler@4 pages project list | grep -qw "$PROJETO" \
+            || npx --yes wrangler@4 pages project create "$PROJETO" --production-branch main
+          npx --yes wrangler@4 pages deploy dist --project-name "$PROJETO" --branch main

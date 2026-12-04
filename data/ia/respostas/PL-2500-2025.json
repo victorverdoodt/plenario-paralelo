@@ -1,0 +1,28 @@
+{
+  "titulo": "Endurece requisitos de progressão de regime e livramento condicional para reincidentes em crimes patrimoniais com violência",
+  "resumo": "O projeto altera o Código Penal e a Lei de Execução Penal para exigir mais tempo de pena cumprida antes da progressão de regime e do livramento condicional de reincidentes em crimes contra o patrimônio cometidos com violência ou grave ameaça, como roubo.",
+  "argumentos_favor": [
+    "Mantém por mais tempo afastados da sociedade os condenados que voltaram a cometer crimes violentos.",
+    "Aumenta o custo de reincidir e pode desestimular novos roubos."
+  ],
+  "argumentos_contra": [
+    "Aumenta a população carcerária em um sistema já superlotado, com custo para o Estado.",
+    "Há pouca evidência de que penas mais longas reduzam a reincidência; a ressocialização pode piorar."
+  ],
+  "posicao": {
+    "economica": 0,
+    "social": 0.4
+  },
+  "efeitos": [
+    {
+      "indicador": "seguranca",
+      "tipo": "absoluto",
+      "valor": 0.1,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

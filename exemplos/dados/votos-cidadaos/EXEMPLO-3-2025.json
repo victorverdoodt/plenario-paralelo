@@ -1,0 +1,6 @@
+[
+  { "voto": "sim", "quantidade": 40, "atributos": { "regiao": "SE", "renda_quintil": "q4" }, "scores": { "score_raciocinio": 0.65, "score_conhecimento_politico": 0.55 } },
+  { "voto": "nao", "quantidade": 35, "atributos": { "regiao": "NE", "renda_quintil": "q2" }, "scores": { "score_raciocinio": 0.55, "score_conhecimento_politico": 0.45 } },
+  { "voto": "nao", "quantidade": 22, "atributos": { "regiao": "S",  "renda_quintil": "q5" }, "scores": { "score_raciocinio": 0.85, "score_conhecimento_politico": 0.75 } },
+  { "voto": "sim", "quantidade": 12, "atributos": { "regiao": "N",  "renda_quintil": "q1" }, "scores": { "score_raciocinio": 0.35, "score_conhecimento_politico": 0.25 } }
+]

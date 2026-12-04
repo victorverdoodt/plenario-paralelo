@@ -1,0 +1,19 @@
+{
+  "titulo": "Proíbe que autores de atos ilícitos lucrem com a exploração desses atos em obras e conteúdos",
+  "resumo": "O projeto veda o proveito econômico obtido por condenados com a exploração do próprio crime, como em livros, obras audiovisuais e conteúdos digitais. A proposta trata da monetização de relatos sobre crimes pelos próprios autores.",
+  "argumentos_favor": [
+    "Impede que a pessoa condenada lucre com o dano causado à vítima e à sociedade.",
+    "Reduz incentivos à exposição midiática de crimes e protege a memória e a dignidade das vítimas."
+  ],
+  "argumentos_contra": [
+    "Pode restringir a liberdade de expressão e o direito de contar a própria história.",
+    "A definição do que é exploração do crime pode ser ampla e alcançar obras de interesse jornalístico ou histórico."
+  ],
+  "posicao": {
+    "economica": 0,
+    "social": 0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

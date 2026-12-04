@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5742-2026
+titulo: 'PL 5742/2026: Define medidas tributárias e aduaneiras para a Copa do Mundo Feminina da FIFA de 2027 no Brasil'
+ementa: Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.
+resumo: O projeto estabelece isenções de impostos federais e de contribuições na importação, além de regime aduaneiro especial de admissão temporária, para bens e serviços ligados à organização da Copa do Mundo Feminina de 2027 no Brasil.
+argumentos_favor:
+- Cumpre compromissos assumidos para sediar o evento e reduz custos de organização.
+- O evento traz turismo, visibilidade e investimentos ao futebol feminino.
+argumentos_contra:
+- As isenções reduzem a arrecadação em benefício de uma entidade privada internacional.
+- Benefícios fiscais a eventos esportivos já foram criticados por custos maiores que o retorno.
+posicao:
+  economica: 0.2
+  social: 0
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5742/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650051
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188506
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: b1fa48fd1d6709be39625f6afb66a461fb7ed8950f34fd06f8b08d72b1e22711
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: media
+  ajustes: []

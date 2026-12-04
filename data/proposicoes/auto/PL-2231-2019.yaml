@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2231-2019
+titulo: 'PL 2231/2019: Obriga concessionárias de telecomunicações e de energia a remover de locais públicos os equipamentos e fios sem uso'
+ementa: Dispõe sobre a obrigatoriedade de remoção de locais públicos de dispositivos inservíveis por parte das concessionárias, permissionárias e autorizadas dos serviços de telecomunicações e de distribuição de energia elétrica.
+resumo: O projeto obriga concessionárias, permissionárias e autorizadas de telecomunicações e de distribuição de energia elétrica a retirar de vias e locais públicos os dispositivos que não servem mais, como fios e cabos abandonados. A medida trata da ocupação do espaço público por equipamentos inservíveis.
+argumentos_favor:
+- Fios e equipamentos abandonados poluem a paisagem, atrapalham a circulação e podem causar acidentes.
+- Quem instalou o equipamento deve arcar com sua retirada, em vez de o custo ficar com o poder público.
+argumentos_contra:
+- A obrigação gera custos para as empresas, que podem ser repassados às tarifas.
+- Em postes compartilhados é difícil identificar o dono de cada fio, o que pode gerar disputas e baixa efetividade.
+posicao:
+  economica: -0.2
+  social: 0
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: 0.1
+  defasagem_dias: 180
+  duracao_dias: 365
+  persistente: true
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2231/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2197712
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1731413
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: 2c94e74718f2596f61e578afc397a9a135ccb752cbe93eddb2af7070c70b7103
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: baixa
+  ajustes: []

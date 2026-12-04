@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plenário Paralelo</title>
+    <meta name="description" content="Simulação do Brasil sob democracia indireta, direta e direta ponderada, com dados públicos e auditáveis." />
+  </head>
+  <body>
+    <div id="cena"></div>
+    <header id="topo">
+      <div class="marca">
+        <h1>Plenário Paralelo</h1>
+        <span id="cenario"></span>
+      </div>
+      <nav id="sociedades" aria-label="Sociedade"></nav>
+      <button id="abrir-abertas" class="botao-gaveta">Em votação <b id="n-abertas">0</b></button>
+      <button id="abrir-votos" class="botao-gaveta">Como votaram</button>
+      <button id="abrir-real" class="botao-gaveta">Brasil real</button>
+      <a id="hash" href="https://github.com/victorverdoodt/plenario-paralelo" target="_blank" rel="noopener"></a>
+    </header>
+    <aside id="indicadores" aria-label="Indicadores"></aside>
+    <aside id="lado-feed" aria-label="Linha do tempo">
+      <h2>O que aconteceu</h2>
+      <div id="feed"></div>
+    </aside>
+    <footer id="controles">
+      <button id="tocar" aria-label="Tocar ou pausar"></button>
+      <input id="linha-do-tempo" type="range" min="0" value="0" aria-label="Data" />
+      <span id="data"></span>
+      <select id="velocidade" aria-label="Velocidade">
+        <option value="2">2 dias/s</option>
+        <option value="6" selected>6 dias/s</option>
+        <option value="15">15 dias/s</option>
+        <option value="40">40 dias/s</option>
+      </select>
+    </footer>
+    <details id="legenda">
+      <summary>Como ler o mapa</summary>
+      <ul>
+        <li><b>Pessoas</b>: a cor é o humor da região (verde melhor, vermelho pior que no início); quem está parado representa o desemprego.</li>
+        <li><b>Prédios</b> crescem com a renda; as janelas acendem à noite conforme os serviços públicos.</li>
+        <li><b>Veículos</b> nas estradas acompanham a atividade econômica.</li>
+        <li><b>Árvores</b> somem e surgem <b>queimadas</b> quando o meio ambiente piora.</li>
+        <li><b>Sirenes</b> piscam mais quando a segurança cai.</li>
+        <li><b>Feixes</b> marcam os eventos dos últimos 45 dias: azul lei, roxo ato do Executivo, laranja notícia.</li>
+      </ul>
+    </details>
+    <aside id="gaveta" aria-label="Votações">
+      <header>
+        <nav>
+          <button data-aba="abertas">Em votação</button>
+          <button data-aba="votos">Como votaram</button>
+          <button data-aba="real">Brasil real</button>
+        </nav>
+        <button class="fechar" aria-label="Fechar">✕</button>
+      </header>
+      <div class="corpo"></div>
+    </aside>
+    <div id="carregando">Carregando o Brasil…</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

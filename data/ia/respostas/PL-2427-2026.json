@@ -1,0 +1,40 @@
+{
+  "titulo": "Permite que os fundos constitucionais de financiamento e o FDNE ofereçam garantias a operações de crédito para projetos estruturantes",
+  "resumo": "O projeto autoriza os fundos constitucionais do Norte, do Nordeste e do Centro-Oeste e o Fundo de Desenvolvimento do Nordeste a oferecer garantias a empréstimos destinados a projetos estruturantes. A medida usa os recursos dos fundos para cobrir parte do risco dessas operações.",
+  "argumentos_favor": [
+    "As garantias podem destravar crédito para obras de infraestrutura nas regiões com menor acesso a financiamento.",
+    "Usar os fundos como garantidores multiplica o volume de investimento com o mesmo recurso."
+  ],
+  "argumentos_contra": [
+    "As garantias criam risco de perdas para os fundos, que podem ter menos recursos para emprestar diretamente.",
+    "A concentração de risco em poucos projetos grandes pode beneficiar empresas maiores em vez de pequenos tomadores."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "social": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "AC",
+    "AP",
+    "AM",
+    "PA",
+    "RO",
+    "RR",
+    "TO",
+    "AL",
+    "BA",
+    "CE",
+    "MA",
+    "PB",
+    "PE",
+    "PI",
+    "RN",
+    "SE",
+    "DF",
+    "GO",
+    "MT",
+    "MS"
+  ],
+  "confianca": "baixa"
+}

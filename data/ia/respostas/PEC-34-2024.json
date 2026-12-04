@@ -1,0 +1,19 @@
+{
+  "titulo": "Inclui a primeira infância entre os beneficiários de direitos e garantias na Constituição",
+  "resumo": "A proposta inclui a primeira infância no texto constitucional como grupo com direitos e garantias próprios. Isso pode orientar orçamento, programas e divulgação de políticas voltadas a crianças pequenas e a suas mães. A regulamentação e os recursos dependem de leis e orçamentos futuros.",
+  "argumentos_favor": [
+    "Os primeiros anos de vida concentram o desenvolvimento físico e cognitivo, e a proteção constitucional dá prioridade estável a esse período.",
+    "A menção expressa facilita exigir políticas e recursos para a primeira infância de forma contínua, independente de governo."
+  ],
+  "argumentos_contra": [
+    "A Constituição e o Estatuto da Criança e do Adolescente já protegem crianças; a mudança pode ser só declaratória.",
+    "Novas obrigações constitucionais sem fonte de recursos definida podem gerar pressão sobre o orçamento e disputas judiciais."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "social": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

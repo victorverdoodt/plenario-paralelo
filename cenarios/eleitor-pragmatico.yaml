@@ -1,0 +1,7 @@
+# Variante: eleitores votam quase só pelo efeito no próprio bolso, não pela ideologia.
+extends: base.yaml
+id: eleitor-pragmatico
+nome: Eleitorado pragmático
+eleitorado:
+  peso_interesse: 0.9
+  ruido: 0.15

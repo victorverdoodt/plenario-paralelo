@@ -1,0 +1,19 @@
+{
+  "titulo": "Revoga dispositivo da lei de comercialização de energia elétrica sobre rateio do custo de armazenamento",
+  "resumo": "O projeto revoga um dispositivo da Lei nº 10.848, de 2004, que trata do rateio do custo de armazenamento de energia elétrica entre agentes do setor, cuja regulamentação cabe à Aneel.",
+  "argumentos_favor": [
+    "Retira um mecanismo de rateio que pode transferir custos de armazenamento a consumidores que não se beneficiam dele.",
+    "Simplifica as regras do setor elétrico."
+  ],
+  "argumentos_contra": [
+    "O rateio pode ser necessário para viabilizar investimentos em armazenamento e dar estabilidade ao sistema.",
+    "Mudar regras do setor pode gerar insegurança para investimentos já planejados."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "social": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

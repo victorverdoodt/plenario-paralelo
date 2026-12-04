@@ -483,3 +483,6 @@ $RECYCLE.BIN/
 # Vim temporary swap files
 *.swp
 out/
+web/node_modules/
+web/dist/
+web/public/resultados/

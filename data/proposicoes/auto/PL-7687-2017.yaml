@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-7687-2017
+titulo: 'PL 7687/2017: Estabelece sanções para a discriminação contra profissionais de limpeza pública'
+ementa: Estabelece sanções para a discriminação contra profissionais de limpeza pública.
+resumo: O projeto define punições para atos de discriminação contra garis e outros profissionais de limpeza urbana no exercício da função.
+argumentos_favor:
+- Protege uma categoria que relata discriminação frequente no trabalho.
+- Reconhece a importância do serviço de limpeza pública.
+argumentos_contra:
+- A legislação já pune ofensas e injúrias, e a nova norma pode ter pouco efeito prático.
+- Criar regras específicas para cada profissão fragmenta a legislação.
+posicao:
+  economica: -0.1
+  social: -0.2
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 7687/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2138680
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1561405
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: 61749713ac694dd2cce1fac91bb1cd28cdfc0ff8889ec193fc43f031ea6d6fe5
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4754-2024
+titulo: 'PL 4754/2024: Prevê a perda automática de cargo, função pública ou mandato em caso de condenação por estupro de vulnerável'
+ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.
+resumo: O projeto altera o Código Penal para que a condenação por estupro de vulnerável tenha como efeito automático a perda de cargo, função pública ou mandato eletivo, sem necessidade de o juiz declarar esse efeito na sentença.
+argumentos_favor:
+- Impede que condenados por crime grave contra crianças e vulneráveis continuem exercendo funções públicas.
+- Torna a consequência uniforme, sem depender da decisão de cada juiz.
+argumentos_contra:
+- Efeitos automáticos retiram do juiz a avaliação do caso concreto.
+- A Constituição já regula a perda de mandato de parlamentares, o que pode gerar conflito de normas.
+posicao:
+  economica: 0
+  social: 0.2
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4754/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476909
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2836245
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: 01c457327324c89999ec350a7f6c0a12bc15b0616a8b4ad1b36c09a3e185e08a
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: media
+  ajustes: []

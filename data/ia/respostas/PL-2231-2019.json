@@ -1,0 +1,28 @@
+{
+  "titulo": "Obriga concessionárias de telecomunicações e de energia a remover de locais públicos os equipamentos e fios sem uso",
+  "resumo": "O projeto obriga concessionárias, permissionárias e autorizadas de telecomunicações e de distribuição de energia elétrica a retirar de vias e locais públicos os dispositivos que não servem mais, como fios e cabos abandonados. A medida trata da ocupação do espaço público por equipamentos inservíveis.",
+  "argumentos_favor": [
+    "Fios e equipamentos abandonados poluem a paisagem, atrapalham a circulação e podem causar acidentes.",
+    "Quem instalou o equipamento deve arcar com sua retirada, em vez de o custo ficar com o poder público."
+  ],
+  "argumentos_contra": [
+    "A obrigação gera custos para as empresas, que podem ser repassados às tarifas.",
+    "Em postes compartilhados é difícil identificar o dono de cada fio, o que pode gerar disputas e baixa efetividade."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "social": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "meio_ambiente",
+      "tipo": "absoluto",
+      "valor": 0.1,
+      "defasagem_dias": 180,
+      "duracao_dias": 365,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

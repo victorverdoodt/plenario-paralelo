@@ -1,0 +1,52 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2427-2026
+titulo: 'PL 2427/2026: Permite que os fundos constitucionais de financiamento e o FDNE ofereçam garantias a operações de crédito para projetos estruturantes'
+ementa: Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.
+resumo: O projeto autoriza os fundos constitucionais do Norte, do Nordeste e do Centro-Oeste e o Fundo de Desenvolvimento do Nordeste a oferecer garantias a empréstimos destinados a projetos estruturantes. A medida usa os recursos dos fundos para cobrir parte do risco dessas operações.
+argumentos_favor:
+- As garantias podem destravar crédito para obras de infraestrutura nas regiões com menor acesso a financiamento.
+- Usar os fundos como garantidores multiplica o volume de investimento com o mesmo recurso.
+argumentos_contra:
+- As garantias criam risco de perdas para os fundos, que podem ter menos recursos para emprestar diretamente.
+- A concentração de risco em poucos projetos grandes pode beneficiar empresas maiores em vez de pequenos tomadores.
+posicao:
+  economica: -0.3
+  social: 0
+efeitos: []
+locais:
+- AC
+- AP
+- AM
+- PA
+- RO
+- RR
+- TO
+- AL
+- BA
+- CE
+- MA
+- PB
+- PE
+- PI
+- RN
+- SE
+- DF
+- GO
+- MT
+- MS
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2427/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625306
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131334
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: 71b4d14597284d39ea13f3c63e2e8b1651a29b530ad0e6ed0cd4d191b9c2b31d
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: baixa
+  ajustes: []

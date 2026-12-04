@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2263-2026
+titulo: 'PL 2263/2026: Proíbe que autores de atos ilícitos lucrem com a exploração desses atos em obras e conteúdos'
+ementa: Dispõe sobre a vedação ao proveito econômico decorrente da exploração de ato ilícito próprio e dá outras providências
+resumo: O projeto veda o proveito econômico obtido por condenados com a exploração do próprio crime, como em livros, obras audiovisuais e conteúdos digitais. A proposta trata da monetização de relatos sobre crimes pelos próprios autores.
+argumentos_favor:
+- Impede que a pessoa condenada lucre com o dano causado à vítima e à sociedade.
+- Reduz incentivos à exposição midiática de crimes e protege a memória e a dignidade das vítimas.
+argumentos_contra:
+- Pode restringir a liberdade de expressão e o direito de contar a própria história.
+- A definição do que é exploração do crime pode ser ampla e alcançar obras de interesse jornalístico ou histórico.
+posicao:
+  economica: 0
+  social: 0.2
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2263/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622965
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3125774
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: 024c9f99cb9f356b21d3b9c16c3db1379f9e8f7f1c261f457317835165f4ca42
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: baixa
+  ajustes: []

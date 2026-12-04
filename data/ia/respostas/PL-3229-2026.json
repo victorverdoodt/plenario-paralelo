@@ -1,0 +1,19 @@
+{
+  "titulo": "Define critérios técnicos para criar, desmembrar e alterar a área de atuação de cartórios",
+  "resumo": "O projeto altera a Lei dos Cartórios para exigir critérios técnicos, como estudo de impacto socioeconômico, nas decisões dos tribunais de justiça sobre modificação de serviços e competência territorial de cartórios de notas e de registro, inclusive em casos de desmembramento e vacância.",
+  "argumentos_favor": [
+    "Torna mais objetivas e transparentes as decisões sobre criação e divisão de cartórios.",
+    "Evita mudanças que deixem regiões sem atendimento ou cartórios sem viabilidade econômica."
+  ],
+  "argumentos_contra": [
+    "Exigências técnicas podem atrasar a criação de novos cartórios em regiões mal atendidas.",
+    "Pode proteger titulares atuais da concorrência ao dificultar desmembramentos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "social": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

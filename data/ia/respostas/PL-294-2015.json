@@ -1,0 +1,19 @@
+{
+  "titulo": "Inclui ministros de religiões de matriz africana como segurados individuais da Previdência Social",
+  "resumo": "O projeto altera as leis de custeio e de benefícios da Previdência Social para incluir expressamente o ministro de confissão religiosa de matriz africana como contribuinte individual, na mesma condição já prevista para ministros de outras religiões.",
+  "argumentos_favor": [
+    "Garante tratamento igual entre religiões no acesso à Previdência.",
+    "Dá segurança jurídica a sacerdotes de religiões afro-brasileiras que hoje enfrentam dúvidas no enquadramento."
+  ],
+  "argumentos_contra": [
+    "A lei já prevê ministros de confissão religiosa em geral; citar uma religião específica pode ser desnecessário.",
+    "Listar religiões na lei pode abrir pedidos de outros grupos e dificultar a definição de quem se enquadra."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "social": -0.3
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

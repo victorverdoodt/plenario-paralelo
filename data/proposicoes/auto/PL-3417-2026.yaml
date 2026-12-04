@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3417-2026
+titulo: 'PL 3417/2026: Cria varas federais em municípios do Pará, Mato Grosso, Paraná e Santa Catarina'
+ementa: Dispõe sobre a criação de varas Federais no âmbito da Justiça Federal.
+resumo: O projeto cria novas varas da Justiça Federal em municípios do Pará, de Mato Grosso, do Paraná e de Santa Catarina, com os respectivos cargos de juiz federal, cargos efetivos, cargos em comissão e funções comissionadas.
+argumentos_favor:
+- Aproxima a Justiça Federal da população e reduz o tempo de tramitação dos processos nessas regiões.
+- Atende a aumento de demanda em regiões que cresceram economicamente.
+argumentos_contra:
+- Cria despesas permanentes com pessoal em um momento de restrição fiscal.
+- Parte da demanda poderia ser atendida com processo eletrônico e redistribuição, sem novos cargos.
+posicao:
+  economica: -0.2
+  social: 0
+efeitos: []
+locais:
+- PA
+- MT
+- PR
+- SC
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3417/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636464
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3155401
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: a81e77ac71d685526ecb1888a541dd32be3692ca199da77223519cacb15f0111
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: baixa
+  ajustes: []

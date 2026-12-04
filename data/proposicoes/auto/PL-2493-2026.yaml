@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2493-2026
+titulo: 'PL 2493/2026: Tipifica a indução, instigação e auxílio ao suicídio no contexto de violência doméstica'
+ementa: Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica
+resumo: O projeto altera o Código Penal e o Código de Processo Penal para tratar como crime específico a indução, a instigação e o auxílio ao suicídio ou à automutilação quando ocorrem em contexto de violência doméstica, com aumento de pena. A proposta mira casos em que a vítima, em geral mulher, é levada ao suicídio pelo agressor.
+argumentos_favor:
+- Dá nome e pena própria a uma forma de violência doméstica que hoje é difícil de punir.
+- Facilita a responsabilização de agressores e a produção de estatísticas sobre esses casos.
+argumentos_contra:
+- O Código Penal já pune a indução e o auxílio ao suicídio; a mudança pode ter pouco efeito prático.
+- Provar a relação entre a violência e o suicídio é difícil, o que pode limitar a aplicação.
+posicao:
+  economica: 0
+  social: 0
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2493/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626137
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132976
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: f41a11c9c5def4d5a68b2b80b325f746a19509a366497fbe8acb1f74d0700b22
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: media
+  ajustes: []
