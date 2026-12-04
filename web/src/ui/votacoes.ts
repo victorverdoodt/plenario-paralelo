@@ -273,8 +273,10 @@ export class Gaveta {
         if (pessoas.length > 30) saida.push(el("p", "vazio", `Mais ${pessoas.length - 30}: refine a busca.`));
       }
     }
+    // buscando um nome, a lista de votações vazia só confunde: o que importa são os parlamentares acima
+    if (votacoes.length === 0 && saida.length > 0) return saida;
     saida.push(el("h3", "subtitulo", `Votações (${votacoes.length})`));
-    if (votacoes.length === 0) saida.push(el("p", "vazio", "Nenhuma votação encontrada."));
+    if (votacoes.length === 0) saida.push(el("p", "vazio", "Nenhuma votação nem parlamentar encontrado."));
     for (const v of votacoes.slice(0, 50)) saida.push(this.linhaVotacao(v));
     return saida;
   }

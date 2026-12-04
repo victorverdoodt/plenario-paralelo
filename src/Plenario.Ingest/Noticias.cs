@@ -172,7 +172,8 @@ public sealed class ColetorNoticias
 
     public ColetorNoticias(HttpClient? http = null)
     {
-        _http = http ?? new HttpClient { Timeout = TimeSpan.FromSeconds(30) };
+        // o g1 manda gzip mesmo sem o cliente pedir
+        _http = http ?? new HttpClient(new HttpClientHandler { AutomaticDecompression = DecompressionMethods.All }) { Timeout = TimeSpan.FromSeconds(30) };
         if (!_http.DefaultRequestHeaders.Contains("User-Agent"))
             _http.DefaultRequestHeaders.Add("User-Agent", "plenario-paralelo/0.1 (pesquisa; +https://github.com/victorverdoodt/plenario-paralelo)");
     }
@@ -247,7 +248,8 @@ public sealed class ColetorNoticias
         var existentes = File.Exists(arquivo)
             ? JsonSerializer.Deserialize<List<Noticia>>(File.ReadAllText(arquivo), Json) ?? new()
             : new();
-        var tudo = Deduplicar(existentes.Concat(novas));
+        // a coleta nova vem primeiro: se a mesma notícia já estava gravada, vale a versão de agora (corrige erros antigos)
+        var tudo = Deduplicar(novas.Concat(existentes));
         Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(arquivo))!);
         File.WriteAllText(arquivo, JsonSerializer.Serialize(tudo, Json) + "\n");
         return tudo;

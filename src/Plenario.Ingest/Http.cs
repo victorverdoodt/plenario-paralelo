@@ -11,7 +11,7 @@ public sealed class ClienteHttp
 
     public ClienteHttp(HttpClient? http = null, TimeSpan? pausa = null)
     {
-        _http = http ?? new HttpClient { Timeout = TimeSpan.FromSeconds(60) };
+        _http = http ?? new HttpClient(new HttpClientHandler { AutomaticDecompression = DecompressionMethods.All }) { Timeout = TimeSpan.FromSeconds(60) };
         if (!_http.DefaultRequestHeaders.Contains("User-Agent"))
             _http.DefaultRequestHeaders.Add("User-Agent", "plenario-paralelo/0.1 (pesquisa)");
         _pausa = pausa ?? TimeSpan.FromMilliseconds(200);

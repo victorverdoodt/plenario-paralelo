@@ -100,3 +100,17 @@ public class ArquivosDeFontesTests
         Assert.Equal("claude-opus-5-5", ia.Modelo);
     }
 }
+
+public class GravarDiaTests
+{
+    [Fact]
+    public void ColetaNovaCorrigeNoticiaGravadaComErro()
+    {
+        var arq = Path.Combine(Path.GetTempPath(), $"noticias-{Guid.NewGuid():N}.json");
+        var quando = new DateTimeOffset(2026, 12, 4, 10, 0, 0, TimeSpan.Zero);
+        ColetorNoticias.GravarDia(arq, new() { new Noticia { Id = "a", Titulo = "Ex-ministro ser� presidente", Url = "u", Publicada = quando } });
+        var tudo = ColetorNoticias.GravarDia(arq, new() { new Noticia { Id = "a", Titulo = "Ex-ministro será presidente", Url = "u", Publicada = quando } });
+        Assert.Equal("Ex-ministro será presidente", Assert.Single(tudo).Titulo);
+        File.Delete(arq);
+    }
+}

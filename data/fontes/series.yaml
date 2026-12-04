@@ -18,5 +18,5 @@ series:
   - { id: comprometimento_renda, nome: Comprometimento da renda das famílias com dívidas, unidade: "% da renda", fonte: bcb-sgs, codigo: "29265", grupo: familias, verificada: true }
   - { id: inadimplencia_pf, nome: Inadimplência das pessoas físicas, unidade: "%", fonte: bcb-sgs, codigo: "21084", grupo: familias, verificada: false }
   # --- violência ---
-  - { id: homicidios_taxa, nome: Taxa de homicídios por 100 mil habitantes, unidade: por 100 mil, fonte: ipea-atlas, codigo: "328", grupo: violencia, verificada: false,
-      nota: "Atlas da Violência (Ipea/FBSP), anual. Código da série a conferir na API." }
+  - { id: homicidios_taxa, nome: Taxa de homicídios por 100 mil habitantes, unidade: por 100 mil, fonte: ipea-atlas, codigo: "328", grupo: violencia, verificada: false, ativa: false,
+      nota: "Atlas da Violência (Ipea/FBSP), anual. Desativada: o endereço da API respondeu 404 em 2026-12-04; falta achar o endpoint atual." }

@@ -51,9 +51,22 @@ static class ComandosDiarios
         var ate = DateOnly.Parse(a.Get("ate", Hoje().AddDays(14).ToString("yyyy-MM-dd")));
         var itens = await new IngestorPautaCamara(new ClienteHttp()).Pauta(de, ate);
         var dir = a.Get("saida", "data/pauta");
-        foreach (var mes in itens.GroupBy(i => i.Data.ToString("yyyy-MM")))
-            Comandos.Gravar(Path.Combine(dir, $"camara-{mes.Key}.json"), mes.ToList(),
-                i => $"{i.Evento}|{i.Proposicao}|{i.Motivo}", i => (i.Data, i.Proposicao));
+        // a pauta da janela consultada substitui a gravada (a Câmara muda a pauta; e itens antigos podem estar errados)
+        var meses = Enumerable.Range(0, (ate.Year - de.Year) * 12 + ate.Month - de.Month + 1)
+            .Select(k => new DateOnly(de.Year, de.Month, 1).AddMonths(k).ToString("yyyy-MM"));
+        foreach (var mes in meses)
+        {
+            var arq = Path.Combine(dir, $"camara-{mes}.json");
+            var fora = File.Exists(arq)
+                ? (JsonSerializer.Deserialize<List<ItemPauta>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new()).Where(i => i.Data < de || i.Data > ate)
+                : Enumerable.Empty<ItemPauta>();
+            var lista = fora.Concat(itens.Where(i => i.Data.ToString("yyyy-MM") == mes))
+                .OrderBy(i => i.Data).ThenBy(i => i.Proposicao, StringComparer.Ordinal).ToList();
+            if (lista.Count == 0) continue;
+            Directory.CreateDirectory(dir);
+            File.WriteAllText(arq, JsonSerializer.Serialize(lista, RepositorioDados.Json));
+            Console.WriteLine($"{lista.Count,5} itens → {arq}");
+        }
         Console.WriteLine($"{itens.Select(i => i.Proposicao).Distinct().Count()} proposições na pauta entre {de:yyyy-MM-dd} e {ate:yyyy-MM-dd}");
         return 0;
     }
@@ -187,12 +200,21 @@ static class ComandosDiarios
         var dados = RepositorioDados.Carregar(CenarioDados(a, raiz), raiz);
         var saida = a.Get("saida", "out/votacoes");
         Directory.CreateDirectory(saida);
-        var titulos = dados.Proposicoes.Values.ToDictionary(p => p.Id, p => p.Titulo);
+        // título legível: o do modelo, se houver; senão sigla + ementa vindas da pauta ou do catálogo de proposições
+        var titulos = new Dictionary<string, string>();
+        foreach (var i in LerPauta(raiz, CenarioDados(a, raiz)).Where(i => i.Ementa != null))
+            titulos[i.Proposicao] = $"{i.Sigla}: {i.Ementa}";
+        var dirCat = Path.Combine(raiz, "data/proposicoes-camara");
+        if (Directory.Exists(dirCat))
+            foreach (var f in Directory.EnumerateFiles(dirCat, "*.json").OrderBy(x => x, StringComparer.Ordinal))
+                foreach (var p in JsonSerializer.Deserialize<List<ProposicaoCamara>>(File.ReadAllText(f), RepositorioDados.Json) ?? new())
+                    if (p.Ementa != null) titulos.TryAdd(p.Id, $"{p.Sigla}: {p.Ementa}");
+        foreach (var p in dados.Proposicoes.Values) titulos[p.Id] = p.Titulo;
         var ordenadas = dados.Votacoes.Values.OrderByDescending(v => v.Data).ThenBy(v => v.Id, StringComparer.Ordinal).ToList();
         var indice = ordenadas.Select(v => new
         {
             v.Id, v.Casa, Data = v.Data.ToString("yyyy-MM-dd"), Mes = v.Data.ToString("yyyy-MM"), v.Descricao, v.Url,
-            v.Proposicoes, Titulos = v.Proposicoes.Select(p => titulos.GetValueOrDefault(p)).ToList(),
+            v.Proposicoes, Titulos = v.Proposicoes.Select(p => titulos.GetValueOrDefault(p) ?? Legivel(p)).ToList(),
             v.Aprovada, v.Procedimental, v.Placar, v.Orientacoes, TemNominais = v.Nominais.Count > 0,
         }).ToList();
         File.WriteAllText(Path.Combine(saida, "indice.json"), JsonSerializer.Serialize(indice, RepositorioDados.Json));
@@ -264,5 +286,12 @@ static class ComandosDiarios
         File.WriteAllText(destino, JsonSerializer.Serialize(saida, RepositorioDados.Json));
         Console.WriteLine($"{saida.Count} séries → {destino}");
         return 0;
+    }
+
+    /// <summary>"PL-4675-2025" vira "PL 4675/2025" quando não há ementa conhecida.</summary>
+    private static string Legivel(string id)
+    {
+        var partes = id.Split('-');
+        return partes.Length == 3 ? $"{partes[0]} {partes[1]}/{partes[2]}" : id;
     }
 }
