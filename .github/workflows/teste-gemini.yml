@@ -1,0 +1,27 @@
+name: Teste da chave do Gemini
+on:
+  push:
+    branches: [teste-gemini]
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lista modelos Gemini 4 e faz um pedido curto
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -u
+          if [ -z "${GEMINI_API_KEY:-}" ]; then echo "::error::secret GEMINI_API_KEY vazio ou ausente"; exit 1; fi
+          echo "== modelos com 'gemini-4' =="
+          curl -sS -H "x-goog-api-key: $GEMINI_API_KEY" "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200" \
+            | jq -r '.error.message // empty, (.models // [] | .[] | select(.name|test("gemini-4")) | "\(.name)  \(.displayName)  in=\(.inputTokenLimit) out=\(.outputTokenLimit)")'
+          MODELO=$(curl -sS -H "x-goog-api-key: $GEMINI_API_KEY" "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200" \
+            | jq -r '[.models[]?.name | select(test("hydrogen"))] | sort | .[0] // empty')
+          echo "modelo escolhido: ${MODELO:-nenhum}"
+          [ -n "$MODELO" ] || exit 1
+          corpo='{"contents":[{"parts":[{"text":"Responda em JSON: qual a capital do Brasil?"}]}],"generationConfig":{"responseMimeType":"application/json","responseSchema":{"type":"OBJECT","properties":{"capital":{"type":"STRING"}},"required":["capital"]}}}'
+          curl -sS -H "x-goog-api-key: $GEMINI_API_KEY" -H "Content-Type: application/json" -d "$corpo" \
+            "https://generativelanguage.googleapis.com/v1beta/$MODELO:generateContent" \
+            | jq '{erro: .error.message, texto: .candidates[0].content.parts[-1].text, uso: .usageMetadata, versao: .modelVersion}'
