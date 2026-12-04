@@ -129,6 +129,12 @@ perto, células de ~280 m no centro; bem perto, os 12 mil maiores prédios do ce
 Brasília, Fortaleza e parte do Rio; nos demais, dois andares (6 m). Ela é exagerada para a maquete: até 600 vezes de
 longe e cerca de 2 vezes na rua.
 
+As outras 289 cidades com 100 mil habitantes ou mais (Censo 2022 do IBGE) têm os prédios do mesmo release, extraídos
+por `scripts/geo/predios/ov_cidades.py` num raio que cresce com a população (0,05 grau para 100 mil habitantes, até
+0,15 grau para as maiores), com células de ~450 m de longe, de ~220 m no centro e até 5 mil prédios um a um. Ficam em
+`web/public/predios/m/<código IBGE>.json`, com o índice em `indice.json`. A câmera mostra os prédios do lugar mais próximo
+do centro da tela, seja capital ou não.
+
 ### Desmatamento
 
 `web/src/dados/desmatamento.json`, gerado por `scripts/geo/gerar_desmatamento.py`, traz para cada hexágono a perda de
