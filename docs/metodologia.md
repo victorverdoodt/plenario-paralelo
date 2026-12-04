@@ -34,11 +34,16 @@ agenda efeitos: quanto muda, em quanto tempo começa (`defasagem_dias`), por qua
 (`duracao_dias`) e se a mudança é estrutural (`persistente`, que desloca a tendência) ou passageira.
 
 Além dos indicadores de renda, emprego, preços, dívida, serviços, segurança, ambiente e liberdades, três medem o custo
-de fazer as coisas no país: a carga tributária bruta (Tesouro Nacional, 32,32% do PIB em 2024), a produtividade do
+de fazer as coisas no país: a carga tributária bruta (Tesouro Nacional, 32,22% do PIB em 2024, número revisto no boletim de 2025), a produtividade do
 trabalho por hora (FGV IBRE, índice 4º tri 2019 = 100) e o tempo para abrir uma empresa (Mapa de Empresas, em horas).
 Eles pesam 3%, 4% e 2% no bem-estar. Sobre o sentido: carga tributária mais alta conta como piora por convenção; o que
 ela paga aparece nos outros indicadores (serviços, dívida), que a mesma lei também mexe. As proposições catalogadas antes
 desses indicadores existirem não têm efeito sobre eles até serem catalogadas de novo.
+As séries reais dos três vêm de relatórios sem API (Boletim da Carga Tributária do Tesouro, boletins trimestrais da
+FGV IBRE e Mapa de Empresas): os números de cada publicação ficam escritos em `data/fontes/series.yaml` (fonte
+`publicacao`), com o link para o documento, e entram na comparação real × simulado como as demais. A da FGV tem só os
+trimestres com número no texto (o resto dos boletins está em gráfico), e a do Mapa de Empresas junta boletins
+quadrimestrais e notas do governo; por isso ela fica como não verificada.
 
 ## Bem-estar
 

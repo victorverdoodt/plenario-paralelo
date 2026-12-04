@@ -11,7 +11,8 @@ public sealed class SerieConfig
     public string Id { get; set; } = "";
     public string Nome { get; set; } = "";
     public string? Unidade { get; set; }
-    /// <summary>bcb-sgs (Banco Central), sidra (IBGE), yahoo (cotações de bolsa e commodities) ou ipea-atlas (Atlas da Violência).</summary>
+    /// <summary>bcb-sgs (Banco Central), sidra (IBGE), yahoo (cotações de bolsa e commodities), ipea-atlas (Atlas da Violência),
+    /// sinesp-vde (MJSP) ou publicacao (números de um relatório oficial sem API, copiados no series.yaml com a página de cada um).</summary>
     public string Fonte { get; set; } = "bcb-sgs";
     public string Codigo { get; set; } = "";
     /// <summary>Filtro opcional dentro da série (ex. sigla da UF no Atlas da Violência).</summary>
@@ -26,6 +27,9 @@ public sealed class SerieConfig
 
     /// <summary>Página da série escrita à mão no series.yaml, quando a regra abaixo não acha a certa.</summary>
     public string? Pagina { get; set; }
+
+    /// <summary>Só para fonte publicacao: data (AAAA-MM-DD, fim do período) → valor publicado.</summary>
+    public Dictionary<string, double>? Valores { get; set; }
 
     /// <summary>
     /// Página onde qualquer pessoa confere o número na fonte. No Banco Central, a página do conjunto no Portal de Dados
@@ -127,6 +131,13 @@ public sealed class ColetorSeries
                 }
                 return r;
             }
+            case "publicacao":
+                // Relatórios oficiais sem API (Tesouro, FGV IBRE, Mapa de Empresas): os números ficam no series.yaml,
+                // cada série com a página da publicação. Atualizar quando sair um relatório novo.
+                return (s.Valores ?? new())
+                    .Select(kv => new PontoReal(DateOnly.Parse(kv.Key, CultureInfo.InvariantCulture), kv.Value))
+                    .Where(p => p.Data >= desde && p.Data <= ate)
+                    .OrderBy(p => p.Data).ToList();
             default:
                 throw new ArgumentException($"fonte de série desconhecida: {s.Fonte}");
         }
