@@ -24,10 +24,17 @@ public sealed class SerieConfig
     public bool Ativa { get; set; } = true;
     public string? Nota { get; set; }
 
-    /// <summary>Página onde qualquer pessoa confere o número na fonte.</summary>
-    public string UrlPublica => Fonte switch
+    /// <summary>Página da série escrita à mão no series.yaml, quando a regra abaixo não acha a certa.</summary>
+    public string? Pagina { get; set; }
+
+    /// <summary>
+    /// Página onde qualquer pessoa confere o número na fonte. No Banco Central, a página do conjunto no Portal de Dados
+    /// Abertos (o link antigo do SGS abre em branco sem uma sessão): a busca pelo nome, que começa pelo código da série.
+    /// </summary>
+    public string UrlPublica => Pagina ?? Fonte switch
     {
-        "bcb-sgs" => $"https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie={Codigo}",
+        "bcb-sgs" => $"https://dadosabertos.bcb.gov.br/dataset?q=name:{Codigo}-*",
+        "sinesp-vde" => "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/base-de-dados-e-notas-metodologicas-dos-gestores-estaduais-sinesp-vde-2015-a-2025",
         "yahoo" => $"https://finance.yahoo.com/quote/{Uri.EscapeDataString(Codigo)}/history",
         "ipea-atlas" => "https://www.ipea.gov.br/atlasviolencia/dados-series",
         "sidra" => "https://sidra.ibge.gov.br/tabela/" + Codigo.Split('/', StringSplitOptions.RemoveEmptyEntries).ElementAtOrDefault(1),
