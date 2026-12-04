@@ -1,0 +1,19 @@
+{
+  "titulo": "Regula o registro da representação digital de direitos sobre imóveis no Sistema de Registro Eletrônico de Imóveis",
+  "resumo": "O projeto altera a Lei dos Registros Públicos para permitir e disciplinar o registro, no Sistema de Registro Eletrônico de Imóveis, da representação digital de direitos relativos a imóveis. Define diretrizes sobre anterioridade, averbação e matrícula desses registros.",
+  "argumentos_favor": [
+    "Moderniza o registro de imóveis e pode reduzir custos e prazos nas transações.",
+    "Dá segurança jurídica a operações com imóveis representados em meio digital."
+  ],
+  "argumentos_contra": [
+    "A digitalização de direitos sobre imóveis traz riscos de fraude e de falhas de segurança.",
+    "Pode abrir espaço para operações especulativas pouco reguladas com ativos imobiliários."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "social": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

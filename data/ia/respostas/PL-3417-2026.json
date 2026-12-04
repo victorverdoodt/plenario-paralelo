@@ -1,0 +1,24 @@
+{
+  "titulo": "Cria varas federais em municípios do Pará, Mato Grosso, Paraná e Santa Catarina",
+  "resumo": "O projeto cria novas varas da Justiça Federal em municípios do Pará, de Mato Grosso, do Paraná e de Santa Catarina, com os respectivos cargos de juiz federal, cargos efetivos, cargos em comissão e funções comissionadas.",
+  "argumentos_favor": [
+    "Aproxima a Justiça Federal da população e reduz o tempo de tramitação dos processos nessas regiões.",
+    "Atende a aumento de demanda em regiões que cresceram economicamente."
+  ],
+  "argumentos_contra": [
+    "Cria despesas permanentes com pessoal em um momento de restrição fiscal.",
+    "Parte da demanda poderia ser atendida com processo eletrônico e redistribuição, sem novos cargos."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "social": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "PA",
+    "MT",
+    "PR",
+    "SC"
+  ],
+  "confianca": "baixa"
+}

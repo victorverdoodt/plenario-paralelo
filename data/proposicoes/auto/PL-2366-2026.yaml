@@ -1,0 +1,44 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2366-2026
+titulo: 'PL 2366/2026: Define regras de investigação digital e de cooperação entre órgãos públicos e plataformas na repressão a crimes'
+ementa: Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes
+resumo: O projeto altera o Estatuto da Criança e do Adolescente e o Código Penal para tratar de crimes no ambiente digital, como abuso sexual de menores transmitido ao vivo. Prevê preservação e fornecimento de dados por provedores, canais de comunicação com autoridades, aumento de penas em alguns casos e uso de recursos do Fundo Nacional de Segurança Pública.
+argumentos_favor:
+- Dá às autoridades meios mais rápidos para obter provas digitais e identificar autores de crimes contra crianças.
+- Cria obrigações claras para as plataformas cooperarem com investigações.
+argumentos_contra:
+- A ampliação do acesso a dados de usuários pode afetar a privacidade e ser usada de forma abusiva.
+- Obrigações técnicas a provedores podem elevar custos e levar à remoção excessiva de conteúdo.
+posicao:
+  economica: -0.1
+  social: 0.2
+efeitos:
+- indicador: seguranca
+  tipo: absoluto
+  valor: 0.1
+  defasagem_dias: 180
+  duracao_dias: 730
+  persistente: true
+- indicador: liberdades
+  tipo: absoluto
+  valor: -0.1
+  defasagem_dias: 180
+  duracao_dias: 730
+  persistente: true
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2366/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624348
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3128549
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: a1f07adbf67685b390a13634ffaae9de86565192b22036796e608d80aabc1ef5
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: baixa
+  ajustes: []

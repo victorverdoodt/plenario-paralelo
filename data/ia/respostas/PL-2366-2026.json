@@ -1,0 +1,36 @@
+{
+  "titulo": "Define regras de investigação digital e de cooperação entre órgãos públicos e plataformas na repressão a crimes",
+  "resumo": "O projeto altera o Estatuto da Criança e do Adolescente e o Código Penal para tratar de crimes no ambiente digital, como abuso sexual de menores transmitido ao vivo. Prevê preservação e fornecimento de dados por provedores, canais de comunicação com autoridades, aumento de penas em alguns casos e uso de recursos do Fundo Nacional de Segurança Pública.",
+  "argumentos_favor": [
+    "Dá às autoridades meios mais rápidos para obter provas digitais e identificar autores de crimes contra crianças.",
+    "Cria obrigações claras para as plataformas cooperarem com investigações."
+  ],
+  "argumentos_contra": [
+    "A ampliação do acesso a dados de usuários pode afetar a privacidade e ser usada de forma abusiva.",
+    "Obrigações técnicas a provedores podem elevar custos e levar à remoção excessiva de conteúdo."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "social": 0.2
+  },
+  "efeitos": [
+    {
+      "indicador": "seguranca",
+      "tipo": "absoluto",
+      "valor": 0.1,
+      "defasagem_dias": 180,
+      "duracao_dias": 730,
+      "persistente": true
+    },
+    {
+      "indicador": "liberdades",
+      "tipo": "absoluto",
+      "valor": -0.1,
+      "defasagem_dias": 180,
+      "duracao_dias": 730,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

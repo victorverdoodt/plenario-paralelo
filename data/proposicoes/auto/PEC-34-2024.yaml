@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-34-2024
+titulo: 'PEC 34/2024: Inclui a primeira infância entre os beneficiários de direitos e garantias na Constituição'
+ementa: Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.
+resumo: A proposta inclui a primeira infância no texto constitucional como grupo com direitos e garantias próprios. Isso pode orientar orçamento, programas e divulgação de políticas voltadas a crianças pequenas e a suas mães. A regulamentação e os recursos dependem de leis e orçamentos futuros.
+argumentos_favor:
+- Os primeiros anos de vida concentram o desenvolvimento físico e cognitivo, e a proteção constitucional dá prioridade estável a esse período.
+- A menção expressa facilita exigir políticas e recursos para a primeira infância de forma contínua, independente de governo.
+argumentos_contra:
+- A Constituição e o Estatuto da Criança e do Adolescente já protegem crianças; a mudança pode ser só declaratória.
+- Novas obrigações constitucionais sem fonte de recursos definida podem gerar pressão sobre o orçamento e disputas judiciais.
+posicao:
+  economica: -0.2
+  social: 0
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 34/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478291
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: fcf3677dccb747ec0f8fb912f111cc44a8cb33b19b8741b3419a9aa70b676577
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: media
+  ajustes: []

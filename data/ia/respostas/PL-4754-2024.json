@@ -1,0 +1,19 @@
+{
+  "titulo": "Prevê a perda automática de cargo, função pública ou mandato em caso de condenação por estupro de vulnerável",
+  "resumo": "O projeto altera o Código Penal para que a condenação por estupro de vulnerável tenha como efeito automático a perda de cargo, função pública ou mandato eletivo, sem necessidade de o juiz declarar esse efeito na sentença.",
+  "argumentos_favor": [
+    "Impede que condenados por crime grave contra crianças e vulneráveis continuem exercendo funções públicas.",
+    "Torna a consequência uniforme, sem depender da decisão de cada juiz."
+  ],
+  "argumentos_contra": [
+    "Efeitos automáticos retiram do juiz a avaliação do caso concreto.",
+    "A Constituição já regula a perda de mandato de parlamentares, o que pode gerar conflito de normas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "social": 0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

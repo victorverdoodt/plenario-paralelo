@@ -1,0 +1,28 @@
+# Gerado automaticamente a partir de notícias. Para corrigir, edite ou apague este arquivo.
+id: noticia-2026-12-03-mexico-restringe-importacao-de-carnes-com-tarifa-z
+data: 2026-12-03
+titulo: México restringe importação de carnes com tarifa zero a partir de 2027
+descricao: O governo do México definiu cotas menores para a entrada de carnes importadas sem tarifa em 2027, incluindo frango, carne bovina e suína. Fora da cota, o frango brasileiro pode pagar tarifa de até 75%. O México é o 7º maior destino do frango brasileiro, o 6º da carne bovina e o 8º da suína em valor exportado.
+fontes:
+- titulo: México limita importação de carnes com tarifa zero e frango brasileiro pode ter taxa de até 75% (g1-economia)
+  url: https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml
+locais:
+- PR
+- SC
+- RS
+efeitos:
+- indicador: renda_media
+  tipo: relativo
+  valor: -0.0003
+  defasagem_dias: 28
+  duracao_dias: 365
+  persistente: false
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/choques-noticias.md
+  prompt_sha256: 1327b29dca632cf09e6159f2418f4cc50aec293c2d1fe4208da1c938d9097b86
+  entrada_sha256: 30fdec9eb7d682b9756a061d70b649a321bc31a00adca4f2a6fdd5aa4ac1b6b9
+  gerado_em: 2026-12-04T19:04:57Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2500-2025
+titulo: 'PL 2500/2025: Endurece requisitos de progressão de regime e livramento condicional para reincidentes em crimes patrimoniais com violência'
+ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.
+resumo: O projeto altera o Código Penal e a Lei de Execução Penal para exigir mais tempo de pena cumprida antes da progressão de regime e do livramento condicional de reincidentes em crimes contra o patrimônio cometidos com violência ou grave ameaça, como roubo.
+argumentos_favor:
+- Mantém por mais tempo afastados da sociedade os condenados que voltaram a cometer crimes violentos.
+- Aumenta o custo de reincidir e pode desestimular novos roubos.
+argumentos_contra:
+- Aumenta a população carcerária em um sistema já superlotado, com custo para o Estado.
+- Há pouca evidência de que penas mais longas reduzam a reincidência; a ressocialização pode piorar.
+posicao:
+  economica: 0
+  social: 0.4
+efeitos:
+- indicador: seguranca
+  tipo: absoluto
+  valor: 0.1
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2500/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515664
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2916635
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'manual: Claude Code seguindo o mesmo prompt'
+  prompt: E:/Work/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: b8b45164b02b483d59cf1123e042d93bf1b9db80fa5a31121686917f4568438f
+  entrada_sha256: 3f174fb012bb2a54d88b2b5ea3ad053651cbe7f54517fe4a8b0b4afc4a84d42d
+  gerado_em: 2026-12-04T19:05:06Z
+  confianca: baixa
+  ajustes: []

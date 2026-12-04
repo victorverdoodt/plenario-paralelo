@@ -1,0 +1,19 @@
+{
+  "titulo": "Define medidas tributárias e aduaneiras para a Copa do Mundo Feminina da FIFA de 2027 no Brasil",
+  "resumo": "O projeto estabelece isenções de impostos federais e de contribuições na importação, além de regime aduaneiro especial de admissão temporária, para bens e serviços ligados à organização da Copa do Mundo Feminina de 2027 no Brasil.",
+  "argumentos_favor": [
+    "Cumpre compromissos assumidos para sediar o evento e reduz custos de organização.",
+    "O evento traz turismo, visibilidade e investimentos ao futebol feminino."
+  ],
+  "argumentos_contra": [
+    "As isenções reduzem a arrecadação em benefício de uma entidade privada internacional.",
+    "Benefícios fiscais a eventos esportivos já foram criticados por custos maiores que o retorno."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "social": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

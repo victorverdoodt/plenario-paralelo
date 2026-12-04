@@ -1,0 +1,27 @@
+{
+  "choques": [
+    {
+      "titulo": "México restringe importação de carnes com tarifa zero a partir de 2027",
+      "descricao": "O governo do México definiu cotas menores para a entrada de carnes importadas sem tarifa em 2027, incluindo frango, carne bovina e suína. Fora da cota, o frango brasileiro pode pagar tarifa de até 75%. O México é o 7º maior destino do frango brasileiro, o 6º da carne bovina e o 8º da suína em valor exportado.",
+      "noticias": [
+        "bf3e7bd09587"
+      ],
+      "locais": [
+        "PR",
+        "SC",
+        "RS"
+      ],
+      "efeitos": [
+        {
+          "indicador": "renda_media",
+          "tipo": "relativo",
+          "valor": -0.0003,
+          "defasagem_dias": 28,
+          "duracao_dias": 365,
+          "persistente": false
+        }
+      ],
+      "confianca": "baixa"
+    }
+  ]
+}

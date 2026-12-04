@@ -1,0 +1,19 @@
+{
+  "titulo": "Estabelece sanções para a discriminação contra profissionais de limpeza pública",
+  "resumo": "O projeto define punições para atos de discriminação contra garis e outros profissionais de limpeza urbana no exercício da função.",
+  "argumentos_favor": [
+    "Protege uma categoria que relata discriminação frequente no trabalho.",
+    "Reconhece a importância do serviço de limpeza pública."
+  ],
+  "argumentos_contra": [
+    "A legislação já pune ofensas e injúrias, e a nova norma pode ter pouco efeito prático.",
+    "Criar regras específicas para cada profissão fragmenta a legislação."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "social": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}
