@@ -81,7 +81,7 @@ public sealed class ColetorSeries
             }
             case "sidra":
             {
-                // codigo = caminho da consulta no SIDRA do IBGE, ex. /t/8888/n1/all/v/12606/p/all/c544/129314
+                // codigo = caminho da consulta no SIDRA do IBGE, ex. /t/8888/n1/all/v/12607/p/all/c544/129314
                 var url = "https://apisidra.ibge.gov.br/values" + s.Codigo;
                 return LerSidra(await _http.GetStringAsync(url, ct));
             }

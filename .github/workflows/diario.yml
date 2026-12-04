@@ -22,6 +22,7 @@ jobs:
     env:
       # só um sinal de que o segredo existe; a chave em si vai apenas para o passo da IA
       TEM_IA: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+      TEM_CF: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
@@ -105,14 +106,31 @@ jobs:
             npx --yes wrangler@4 r2 object put "$R2_BUCKET/resultados/${f#./}" --file "$f" --content-type application/json --remote
           done
 
+      - uses: actions/setup-node@v4
+        if: ${{ env.TEM_CF == 'true' }}
+        with:
+          node-version-file: web/.nvmrc
+
+      # O site é estático: sem DADOS_URL, os resultados vão dentro dele, em resultados/ (sem precisar de bucket).
+      # O projeto do Pages é criado na primeira vez; o nome padrão é plenario-paralelo.
       - name: Publica o site no Cloudflare Pages
-        if: ${{ vars.CF_PAGES_PROJECT != '' }}
+        if: ${{ env.TEM_CF == 'true' }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          VITE_DADOS_URL: ${{ vars.DADOS_URL }}
+          PROJETO: ${{ vars.CF_PAGES_PROJECT || 'plenario-paralelo' }}
+          DADOS_URL: ${{ vars.DADOS_URL }}
         run: |
+          if [ -z "$DADOS_URL" ]; then
+            mkdir -p web/public/resultados
+            cp -r out/. web/public/resultados/
+            export VITE_DADOS_URL=.
+          else
+            export VITE_DADOS_URL="$DADOS_URL"
+          fi
           cd web
           npm ci
           npm run build
-          npx --yes wrangler@4 pages deploy dist --project-name "${{ vars.CF_PAGES_PROJECT }}" --branch main
+          npx --yes wrangler@4 pages project list | grep -qw "$PROJETO" \
+            || npx --yes wrangler@4 pages project create "$PROJETO" --production-branch main
+          npx --yes wrangler@4 pages deploy dist --project-name "$PROJETO" --branch main

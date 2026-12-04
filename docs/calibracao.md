@@ -55,10 +55,12 @@ pelo bloco `exogenas` do cenário. Cada mês, a variação da série vira um cho
 | --- | --- | --- | --- |
 | Selic (meta) | Banco Central, SGS 432 | desemprego, inflação, dívida | juros altos esfriam a economia com ~6 meses de defasagem |
 | Dólar | Banco Central, SGS 1 | inflação | repasse cambial |
-| IC-Br | Banco Central, SGS 27574 | inflação, renda | commodities em reais: alimentos, energia e renda do agro e da mineração |
-| Produção industrial | IBGE, PIM (tabela 8888) | desemprego | atividade industrial |
+| IC-Br agropecuária | Banco Central, SGS 27575 | inflação, renda | preço da comida e renda do campo |
+| IC-Br energia | Banco Central, SGS 27577 | inflação | combustível e luz |
+| IC-Br metal | Banco Central, SGS 27576 | renda | renda da mineração |
+| Produção industrial | IBGE, PIM com ajuste sazonal (tabela 8888, variável 12607) | desemprego | atividade industrial, sem o sobe e desce do calendário |
 | Safra de grãos | IBGE, LSPA (tabela 6588) | renda, inflação | agro e preço dos alimentos |
 
 As elasticidades em `cenarios/base.yaml` são ordens de grandeza, marcadas como suposição. Para testar outra, use
-`--set` ou um cenário que herde do base. Ibovespa, cotações de soja, petróleo, café, milho e minério, endividamento
+`--set` ou um cenário que herde do base. O IC-Br geral fica só no site, porque somá-lo aos subíndices contaria o mesmo efeito duas vezes. Ibovespa, cotações de soja, petróleo, café, milho e minério, endividamento
 e inadimplência das famílias são acompanhados no site (aba "Brasil real") e podem virar exógenas do mesmo jeito.

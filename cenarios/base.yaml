@@ -194,11 +194,14 @@ exogenas:
   - { serie: selic_meta, indicador: divida_publica, variacao: diferenca, elasticidade: 0.35, tipo: absoluto, defasagem_dias: 30, duracao_dias: 365, persistente: true }
   # câmbio: repasse do dólar para os preços
   - { serie: dolar, indicador: inflacao, variacao: relativa, elasticidade: 6, tipo: absoluto, defasagem_dias: 30, duracao_dias: 180, limiar_evento: 0.05 }
-  # commodities em reais: inflação de alimentos e energia, e renda do agro e da mineração
-  - { serie: icbr, indicador: inflacao, variacao: relativa, elasticidade: 3, tipo: absoluto, defasagem_dias: 30, duracao_dias: 180, limiar_evento: 0.05 }
-  - { serie: icbr, indicador: renda_media, variacao: relativa, elasticidade: 0.05, tipo: relativo, defasagem_dias: 60, duracao_dias: 365 }
+  # commodities em reais, pelos subíndices do IC-Br (Banco Central), para não contar duas vezes:
+  # agro pesa na comida e na renda do campo; energia pesa no combustível e na luz; metal pesa na renda da mineração
+  - { serie: icbr_agro, indicador: inflacao, variacao: relativa, elasticidade: 2, tipo: absoluto, defasagem_dias: 30, duracao_dias: 180, limiar_evento: 0.04 }
+  - { serie: icbr_agro, indicador: renda_media, variacao: relativa, elasticidade: 0.04, tipo: relativo, defasagem_dias: 60, duracao_dias: 365 }
+  - { serie: icbr_energia, indicador: inflacao, variacao: relativa, elasticidade: 1.5, tipo: absoluto, defasagem_dias: 30, duracao_dias: 180, limiar_evento: 0.06 }
+  - { serie: icbr_metal, indicador: renda_media, variacao: relativa, elasticidade: 0.02, tipo: relativo, defasagem_dias: 60, duracao_dias: 365, limiar_evento: 0.06 }
   # produção: indústria e safra
-  - { serie: producao_industrial, indicador: desemprego, variacao: relativa, elasticidade: -4, tipo: absoluto, defasagem_dias: 30, duracao_dias: 120, limiar_evento: 0.03 }
+  - { serie: producao_industrial, indicador: desemprego, variacao: relativa, elasticidade: -4, tipo: absoluto, defasagem_dias: 30, duracao_dias: 120, limiar_evento: 0.02 }
   - { serie: safra_graos, indicador: renda_media, variacao: relativa, elasticidade: 0.03, tipo: relativo, defasagem_dias: 30, duracao_dias: 365, limiar_evento: 0.05 }
   - { serie: safra_graos, indicador: inflacao, variacao: relativa, elasticidade: -1, tipo: absoluto, defasagem_dias: 60, duracao_dias: 240 }
 

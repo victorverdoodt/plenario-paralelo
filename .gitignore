@@ -485,3 +485,4 @@ $RECYCLE.BIN/
 out/
 web/node_modules/
 web/dist/
+web/public/resultados/
