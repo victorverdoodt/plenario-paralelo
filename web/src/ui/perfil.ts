@@ -3,9 +3,11 @@
 // vota sem passar por todos. Só faixas saem do navegador, e só com o consentimento marcado. Dá para apagar tudo.
 import { EIXOS, faixa, NOME_FAIXA } from "../sim/eixos";
 import { NOME_FAIXA_RACIOCINIO } from "../sim/matrizes";
+import { VERSAO_CONHECIMENTO } from "../sim/conhecimento";
 import type { Participacao } from "./participacao";
 import { lerResultado, type Teste } from "./teste";
 import { lerFaixaRaciocinio, TesteMatrizes } from "./matrizes";
+import { lerFaixaConhecimento, TesteConhecimento } from "./conhecimento";
 
 const UFS = ["AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT", "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"];
 const CAMPOS: { id: string; rotulo: string; opcoes: [string, string][] }[] = [
@@ -18,10 +20,10 @@ const CAMPOS: { id: string; rotulo: string; opcoes: [string, string][] }[] = [
 const CHAVE_RASCUNHO = "plenario.perfil.rascunho";
 const CHAVE_PASSO = "plenario.wizard";
 
-const PASSOS = ["porque", "entrar", "aceite", "dados", "eixos", "matrizes", "pronto"] as const;
+const PASSOS = ["porque", "entrar", "aceite", "dados", "eixos", "matrizes", "conhecimento", "pronto"] as const;
 type Passo = (typeof PASSOS)[number];
 const NOME_PASSO: Record<Passo, string> = {
-  porque: "Por quê", entrar: "Entrar", aceite: "Aceite", dados: "Seus dados", eixos: "Teste de eixos", matrizes: "Teste de matrizes", pronto: "Pronto",
+  porque: "Por quê", entrar: "Entrar", aceite: "Aceite", dados: "Seus dados", eixos: "Eixos", matrizes: "Matrizes", conhecimento: "Conhecimento", pronto: "Pronto",
 };
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, texto?: string): HTMLElementTagNameMap[K] {
@@ -49,6 +51,7 @@ export class Perfil {
     catch { return { passo: "porque", aceite: false, aberto: false }; }
   })();
   private matrizes = new TesteMatrizes(() => this.desenhar());
+  private conhecimento = new TesteConhecimento(() => this.desenhar());
 
   constructor(private p: Participacao, private teste: Teste) {
     this.raiz.setAttribute("role", "dialog");
@@ -95,6 +98,7 @@ export class Perfil {
       case "dados": return ["uf", ...CAMPOS.map((c) => c.id)].every((k) => this.dados[k]);
       case "eixos": return !!r && EIXOS.every((x) => r[x.id] !== undefined);
       case "matrizes": return lerFaixaRaciocinio() !== null;
+      case "conhecimento": return lerFaixaConhecimento() !== null;
       case "pronto": return !!this.p.perfil?.completo;
     }
   }
@@ -155,7 +159,8 @@ export class Perfil {
       case "aceite": this.aceite(corpo, seguir); break;
       case "dados": this.formDados(corpo, seguir); break;
       case "eixos": this.eixos(corpo); break;
-      case "matrizes": corpo.append(this.matrizes.desenhar()); break;
+      case "matrizes": corpo.append(el("h4", "", "Teste de matrizes (raciocínio)"), this.matrizes.desenhar()); break;
+      case "conhecimento": corpo.append(el("h4", "", "Teste de conhecimento político"), this.conhecimento.desenhar()); break;
       case "pronto": this.pronto(corpo); seguir.hidden = true; break;
     }
     r.append(pe);
@@ -176,7 +181,7 @@ export class Perfil {
       li.append(el("b", "", t), el("span", "", d));
       lista.append(li);
     }
-    c.append(lista, el("p", "explica", "São 6 passos e uns 20 minutos no total. Dá para parar e continuar depois: o que você fez fica guardado neste navegador."));
+    c.append(lista, el("p", "explica", "São 7 passos e uns 25 minutos no total. Dá para parar e continuar depois: o que você fez fica guardado neste navegador."));
     seguir.textContent = "Começar";
   }
 
@@ -203,7 +208,7 @@ export class Perfil {
     const lista = el("ul", "porque-lista");
     for (const t of [
       "Guardar seus dados em faixas (estado, idade, escolaridade, renda).",
-      "Guardar a faixa de cada eixo do teste político e a faixa do teste de matrizes. Opinião política é dado sensível pela LGPD, por isso pedimos este aceite à parte.",
+      "Guardar a faixa de cada eixo do teste político e as faixas dos testes de matrizes e de conhecimento. Opinião política é dado sensível pela LGPD, por isso pedimos este aceite à parte.",
       "Usar isso só para ponderar e corrigir os votos. Nada aparece sem estar somado a pelo menos 10 pessoas.",
       "Você pode apagar o perfil, os votos ou a conta inteira a qualquer momento.",
     ]) lista.append(el("li", "", t));
@@ -285,6 +290,8 @@ export class Perfil {
     linha("Renda", nome("renda"));
     if (res) linha("Eixos", EIXOS.map((x) => `${x.nome}: ${NOME_FAIXA[faixa(res[x.id], x.faixas)] ?? "centro"}`).join(" · "));
     if (rac) linha("Raciocínio", `faixa ${NOME_FAIXA_RACIOCINIO[rac]}`);
+    const con = lerFaixaConhecimento();
+    if (con) linha("Conhecimento", `faixa ${NOME_FAIXA_RACIOCINIO[con]}`);
     c.append(resumo);
 
     const msg = el("p", "msg");
@@ -293,11 +300,11 @@ export class Perfil {
     const enviar = el("button", "entrar", this.p.perfil?.completo ? "Atualizar meu perfil" : "Enviar e liberar meu voto");
     enviar.disabled = !pronto;
     enviar.onclick = async () => {
-      if (!res || !rac) return;
+      if (!res || !rac || !con) return;
       enviar.disabled = true;
       const eixos = Object.fromEntries(EIXOS.map((x) => [x.id, faixa(res[x.id], x.faixas)]));
       const erro = await this.p.enviarPerfil({
-        consentimento: this.e.aceite, ...this.dados, eixos, raciocinio: rac,
+        consentimento: this.e.aceite, ...this.dados, eixos, raciocinio: rac, conhecimento: con, versao_conhecimento: this.p.perfil?.versaoConhecimento ?? VERSAO_CONHECIMENTO,
         versao_teste: this.p.perfil?.versaoTeste ?? 1, versao_matrizes: this.p.perfil?.versaoMatrizes ?? 1,
       });
       if (erro) { msg.textContent = erro; enviar.disabled = false; return; }

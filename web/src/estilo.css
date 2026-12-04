@@ -579,3 +579,19 @@ body.no-futuro .bem-estar .rotulo::after { content: " projetado"; text-transform
   #marca-hoje { font-size: 0; width: 4px; height: 14px; padding: 0; top: 4px; border-radius: 2px; }
   #marca-hoje::after { display: none; }
 }
+
+/* ---------------------------------------------------------------- teste de conhecimento */
+.teste-conhecimento { display: grid; gap: 10px; }
+.teste-conhecimento .progresso-teste { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--apagado); }
+.teste-conhecimento .progresso-teste .barra { flex: 1; height: 6px; border-radius: 3px; background: #eef0f5; overflow: hidden; }
+.teste-conhecimento .progresso-teste .barra i { display: block; height: 100%; background: var(--marca); }
+.pergunta-conhecimento { font-size: 16px; font-weight: 600; line-height: 1.4; }
+.opcoes-conhecimento { display: grid; gap: 8px; }
+.opcao-conhecimento { display: flex; align-items: center; gap: 10px; text-align: left; padding: 10px 12px; border: 2px solid var(--borda); border-radius: 10px; background: #fff; font: inherit; font-size: 14px; cursor: pointer; }
+.opcao-conhecimento span { flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #eef0f5; display: grid; place-items: center; font-size: 11px; color: var(--apagado); }
+.opcao-conhecimento:hover, .opcao-conhecimento:focus-visible { border-color: var(--marca); }
+.opcao-conhecimento.marcada { border-color: var(--marca); box-shadow: 0 0 0 3px var(--urna); }
+.gabarito { padding-left: 18px; display: grid; gap: 6px; font-size: 12px; }
+.gabarito .certa b { color: var(--bom); }
+.gabarito .errada b { color: var(--ruim); }
+.gabarito span { color: var(--apagado); }
