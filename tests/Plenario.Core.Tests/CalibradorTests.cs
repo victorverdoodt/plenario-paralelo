@@ -88,3 +88,55 @@ public class ExogenaNivelTests
         Assert.Equal(0.25, r[1].Efeitos[0].Valor, 6);               // (14 - 9) x 0,05
     }
 }
+
+public class SinespTests
+{
+    private static MemoryStream Planilha()
+    {
+        var ms = new MemoryStream();
+        using (var zip = new System.IO.Compression.ZipArchive(ms, System.IO.Compression.ZipArchiveMode.Create, true))
+        {
+            void Esc(string nome, string xml)
+            {
+                using var w = new StreamWriter(zip.CreateEntry(nome).Open());
+                w.Write(xml);
+            }
+            Esc("xl/sharedStrings.xml", """
+                <sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
+                <si><t>uf</t></si><si><t>evento</t></si><si><t>data_referencia</t></si><si><t>total_vitima</t></si>
+                <si><t>SP</t></si><si><t>Homicídio doloso</t></si><si><t>BA</t></si><si><t>Roubo de veículo</t></si></sst>
+                """);
+            // 46023 = 2026-01-01 no calendário do Excel
+            Esc("xl/worksheets/sheet1.xml", """
+                <worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>
+                <row r="1"><c r="A1" t="s"><v>0</v></c><c r="B1" t="s"><v>1</v></c><c r="C1" t="s"><v>2</v></c><c r="D1" t="s"><v>3</v></c></row>
+                <row r="2"><c r="A2" t="s"><v>4</v></c><c r="B2" t="s"><v>5</v></c><c r="C2"><v>46023</v></c><c r="D2"><v>10</v></c></row>
+                <row r="3"><c r="A3" t="s"><v>6</v></c><c r="B3" t="s"><v>5</v></c><c r="C3"><v>46023</v></c><c r="D3"><v>7</v></c></row>
+                <row r="4"><c r="A4" t="s"><v>4</v></c><c r="B4" t="s"><v>7</v></c><c r="C4"><v>46023</v></c><c r="D4"><v>99</v></c></row>
+                <row r="5"><c r="A5" t="s"><v>4</v></c><c r="B5" t="s"><v>5</v></c><c r="C5" t="inlineStr"><is><t>2026-02-01</t></is></c><c r="D5"><v>4</v></c></row>
+                </sheetData></worksheet>
+                """);
+        }
+        ms.Position = 0;
+        return ms;
+    }
+
+    [Fact]
+    public void SomaVitimasDoEventoPorMesEFiltraUf()
+    {
+        var br = Plenario.Ingest.ColetorSeries.LerSinesp(Planilha(), "homicidio doloso", null);
+        Assert.Equal(new[] { new PontoReal(new(2026, 1, 1), 17), new PontoReal(new(2026, 2, 1), 4) }, br);
+        var sp = Plenario.Ingest.ColetorSeries.LerSinesp(Planilha(), "Homicídio doloso", "SP");
+        Assert.Equal(10, sp[0].Valor);
+    }
+
+    [Fact]
+    public void JanelaDe12MesesComparaSomasMoveis()
+    {
+        var pts = Enumerable.Range(0, 14).Select(m => new PontoReal(new DateOnly(2025, 1, 1).AddMonths(m), m == 13 ? 112 : 100)).ToList();
+        var cfg = new[] { new ExogenaConfig { Serie = "h", Indicador = "seguranca", Elasticidade = 1, JanelaMeses = 12 } };
+        var r = Exogenas.Gerar(cfg, new Dictionary<string, List<PontoReal>> { ["h"] = pts }, new DateOnly(2025, 1, 1), new DateOnly(2026, 12, 31));
+        var c = Assert.Single(r);                       // só o último mês mudou a soma de 12 meses
+        Assert.Equal(0.01, c.Efeitos[0].Valor, 6);      // 1212 / 1200 - 1
+    }
+}

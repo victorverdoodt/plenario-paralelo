@@ -205,8 +205,9 @@ exogenas:
   # produção: indústria e safra
   - { serie: producao_industrial, indicador: desemprego, variacao: relativa, elasticidade: -4, tipo: absoluto, defasagem_dias: 30, duracao_dias: 120, limiar_evento: 0.02 }
   - { serie: safra_graos, indicador: renda_media, variacao: relativa, elasticidade: 0.03, tipo: relativo, defasagem_dias: 30, duracao_dias: 365, limiar_evento: 0.05 }
-  # violência: a taxa de homicídios do Atlas (anual) mexe no índice de segurança; +10% de homicídios = -3 pontos
-  - { serie: homicidios_taxa, indicador: seguranca, variacao: relativa, elasticidade: -30, tipo: absoluto, defasagem_dias: 0, duracao_dias: 90, persistente: true, limiar_evento: 0.03 }
+  # violência: vítimas de homicídio do Sinesp, soma de 12 meses (sem sazonalidade); +10% de homicídios = -3 pontos de segurança.
+  # O Atlas da Violência (anual, com ~1,5 ano de atraso) fica no site para conferir, sem entrar aqui, para não contar duas vezes.
+  - { serie: homicidios_sinesp, indicador: seguranca, variacao: relativa, janela_meses: 12, elasticidade: -30, tipo: absoluto, defasagem_dias: 0, duracao_dias: 90, persistente: true, limiar_evento: 0.03 }
   - { serie: safra_graos, indicador: inflacao, variacao: relativa, elasticidade: -1, tipo: absoluto, defasagem_dias: 60, duracao_dias: 240 }
 
 dados:

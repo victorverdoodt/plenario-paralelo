@@ -40,3 +40,6 @@ series:
   - { id: homicidios_taxa, nome: Taxa de homicídios por 100 mil habitantes, unidade: por 100 mil, fonte: ipea-atlas, codigo: "20", grupo: violencia,
       desde: "2010-01-01", verificada: true,
       nota: "Atlas da Violência (Ipea/FBSP), anual, Brasil. Série 20 da API do Atlas; 2024 = 20,0. Sai com cerca de 1 ano e meio de atraso." }
+  - { id: homicidios_sinesp, nome: "Vítimas de homicídio doloso por mês (Sinesp)", unidade: vítimas, fonte: sinesp-vde, codigo: "Homicídio doloso",
+      grupo: violencia, desde: "2019-01-01", verificada: false,
+      nota: "Ministério da Justiça, Sinesp VDE: soma dos municípios. Mensal e recente, mas com revisões; na simulação entra a soma de 12 meses." }

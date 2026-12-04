@@ -55,7 +55,8 @@ public sealed class ColetorSeries
             _http.DefaultRequestHeaders.Add("User-Agent", "plenario-paralelo/0.1 (pesquisa)");
     }
 
-    public async Task<List<PontoReal>> Baixar(SerieConfig s, DateOnly ate, CancellationToken ct = default)
+    /// <param name="ultimoConhecido">Último ponto já gravado: fontes pesadas (Sinesp) só baixam do ano dele em diante.</param>
+    public async Task<List<PontoReal>> Baixar(SerieConfig s, DateOnly ate, CancellationToken ct = default, DateOnly? ultimoConhecido = null)
     {
         var desde = DateOnly.Parse(s.Desde, CultureInfo.InvariantCulture);
         switch (s.Fonte)
@@ -90,6 +91,30 @@ public sealed class ColetorSeries
                 // API nova do Atlas (2026): abrangência 1 = Brasil, 3 = UF (filtro = código IBGE da UF, ex. 35 = SP).
                 var url = $"https://www.ipea.gov.br/dados-api/series-values/{s.Codigo}/{(s.Filtro is null ? 1 : 3)}";
                 return LerIpea(await _http.GetStringAsync(url, ct), s.Filtro);
+            }
+            case "sinesp-vde":
+            {
+                // Planilha anual do Sinesp (MJSP) com vítimas por município e mês, ~20 MB por ano.
+                // codigo = nome do evento (ex. "Homicídio doloso"); filtro = sigla da UF (vazio = Brasil).
+                int de = Math.Max(desde.Year, 2015);
+                if (ultimoConhecido is { } u && u.Year > de) de = u.Year - (u.Month <= 2 ? 1 : 0);
+                using var grande = new HttpClient(new HttpClientHandler { AutomaticDecompression = System.Net.DecompressionMethods.All })
+                    { Timeout = TimeSpan.FromMinutes(10) };
+                grande.DefaultRequestHeaders.Add("User-Agent", "plenario-paralelo/0.1 (pesquisa)");
+                var r = new List<PontoReal>();
+                for (int ano = de; ano <= ate.Year; ano++)
+                {
+                    var url = $"https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-{ano}.xlsx/@@download/file";
+                    using var resp = await grande.GetAsync(url, ct);
+                    if (resp.StatusCode == System.Net.HttpStatusCode.NotFound && ano == ate.Year) break; // planilha do ano ainda não saiu
+                    resp.EnsureSuccessStatusCode();
+                    await using var arq = await resp.Content.ReadAsStreamAsync(ct);
+                    using var mem = new MemoryStream();
+                    await arq.CopyToAsync(mem, ct);
+                    mem.Position = 0;
+                    r.AddRange(LerSinesp(mem, s.Codigo, s.Filtro));
+                }
+                return r;
             }
             default:
                 throw new ArgumentException($"fonte de série desconhecida: {s.Fonte}");
@@ -178,6 +203,90 @@ public sealed class ColetorSeries
             r.Add(new(data, x));
         }
         return r;
+    }
+
+    /// <summary>
+    /// Soma as vítimas de um evento por mês na planilha do Sinesp (colunas uf, evento, data_referencia, total_vitima).
+    /// Lê o xlsx direto (zip + XML), sem biblioteca, linha a linha.
+    /// </summary>
+    public static List<PontoReal> LerSinesp(Stream xlsx, string evento, string? uf)
+    {
+        using var zip = new System.IO.Compression.ZipArchive(xlsx, System.IO.Compression.ZipArchiveMode.Read);
+        var textos = new List<string>();
+        if (zip.GetEntry("xl/sharedStrings.xml") is { } ss)
+        {
+            using var rd = System.Xml.XmlReader.Create(ss.Open());
+            var atual = new System.Text.StringBuilder();
+            bool dentro = false;
+            // ReadElementContentAsString já avança para o nó seguinte: nesse caso não chama Read de novo.
+            rd.Read();
+            while (!rd.EOF)
+            {
+                if (dentro && rd.NodeType == System.Xml.XmlNodeType.Element && rd.LocalName == "t") { atual.Append(rd.ReadElementContentAsString()); continue; }
+                if (rd.NodeType == System.Xml.XmlNodeType.Element && rd.LocalName == "si") { atual.Clear(); dentro = true; if (rd.IsEmptyElement) { textos.Add(""); dentro = false; } }
+                else if (rd.NodeType == System.Xml.XmlNodeType.EndElement && rd.LocalName == "si") { textos.Add(atual.ToString()); dentro = false; }
+                rd.Read();
+            }
+        }
+        var folha = zip.GetEntry("xl/worksheets/sheet1.xml") ?? zip.Entries.First(e => e.FullName.StartsWith("xl/worksheets/sheet", StringComparison.Ordinal));
+        string alvo = Normalizar(evento);
+        var cab = new Dictionary<string, string>(); // nome → coluna (A, B...)
+        var soma = new SortedDictionary<DateOnly, double>();
+        using (var rd = System.Xml.XmlReader.Create(folha.Open()))
+        {
+            var linha = new Dictionary<string, string>();
+            bool primeira = true;
+            string? Campo(string nome) => cab.TryGetValue(nome, out var c) && linha.TryGetValue(c, out var v) ? v : null;
+            void Somar()
+            {
+                if (Normalizar(Campo("evento") ?? "") != alvo) return;
+                if (uf != null && !string.Equals(Campo("uf"), uf, StringComparison.OrdinalIgnoreCase)) return;
+                if (!double.TryParse(Campo("total_vitima"), NumberStyles.Float, CultureInfo.InvariantCulture, out var n)) return;
+                if (DataSinesp(Campo("data_referencia")) is not { } d) return;
+                var mes = new DateOnly(d.Year, d.Month, 1);
+                soma[mes] = soma.GetValueOrDefault(mes) + n;
+            }
+            string? col = null, tipo = null;
+            rd.Read();
+            while (!rd.EOF)
+            {
+                if (rd.NodeType == System.Xml.XmlNodeType.Element && (rd.LocalName == "v" || (rd.LocalName == "t" && tipo == "inlineStr")) && col != null)
+                {
+                    var v = rd.ReadElementContentAsString();
+                    linha[col] = tipo == "s" && int.TryParse(v, out var k) && k < textos.Count ? textos[k] : v;
+                    continue;
+                }
+                if (rd.NodeType == System.Xml.XmlNodeType.Element && rd.LocalName == "row") linha.Clear();
+                else if (rd.NodeType == System.Xml.XmlNodeType.Element && rd.LocalName == "c")
+                {
+                    col = new string((rd.GetAttribute("r") ?? "").TakeWhile(char.IsLetter).ToArray());
+                    tipo = rd.GetAttribute("t");
+                }
+                else if (rd.NodeType == System.Xml.XmlNodeType.EndElement && rd.LocalName == "row")
+                {
+                    if (primeira) { foreach (var (c, n) in linha) cab[Normalizar(n)] = c; primeira = false; }
+                    else Somar();
+                }
+                rd.Read();
+            }
+        }
+        return soma.Select(kv => new PontoReal(kv.Key, kv.Value)).ToList();
+    }
+
+    private static DateOnly? DataSinesp(string? v)
+    {
+        if (string.IsNullOrWhiteSpace(v)) return null;
+        if (double.TryParse(v, NumberStyles.Float, CultureInfo.InvariantCulture, out var serial) && serial > 20000 && serial < 80000)
+            return DateOnly.FromDateTime(DateTime.FromOADate(serial));
+        foreach (var f in new[] { "yyyy-MM-dd", "dd/MM/yyyy", "yyyy-MM-dd HH:mm:ss", "yyyy-MM-ddTHH:mm:ss" })
+            if (DateTime.TryParseExact(v, f, CultureInfo.InvariantCulture, DateTimeStyles.None, out var dt)) return DateOnly.FromDateTime(dt);
+        return null;
+    }
+
+    private static string Normalizar(string s)
+    {
+        var d = s.Trim().ToLowerInvariant().Normalize(System.Text.NormalizationForm.FormD);
+        return new string(d.Where(c => CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark).ToArray());
     }
 
     /// <summary>Junta com o que já está em disco (a fonte pode revisar valores; o novo vence).</summary>

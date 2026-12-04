@@ -60,7 +60,7 @@ pelo bloco `exogenas` do cenário. Cada mês, a variação da série vira um cho
 | IC-Br metal | Banco Central, SGS 27576 | renda | renda da mineração |
 | Produção industrial | IBGE, PIM com ajuste sazonal (tabela 8888, variável 12607) | desemprego | atividade industrial, sem o sobe e desce do calendário |
 | Safra de grãos | IBGE, LSPA (tabela 6588) | renda, inflação | agro e preço dos alimentos |
-| Taxa de homicídios | Atlas da Violência (Ipea/FBSP), série 20, anual | segurança | +10% de homicídios tira 3 pontos do índice, de forma persistente |
+| Homicídios dolosos | Sinesp VDE (MJSP), mensal, soma de 12 meses | segurança | +10% de homicídios tira 3 pontos do índice, de forma persistente. O Atlas da Violência (anual) fica no site para conferir. |
 
 As elasticidades em `cenarios/base.yaml` são ordens de grandeza, marcadas como suposição. Para testar outra, use
 `--set` ou um cenário que herde do base. O IC-Br geral fica só no site, porque somá-lo aos subíndices contaria o mesmo efeito duas vezes. Ibovespa, cotações de soja, petróleo, café, milho e minério, endividamento

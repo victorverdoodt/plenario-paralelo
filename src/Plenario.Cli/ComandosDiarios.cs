@@ -279,10 +279,10 @@ static class ComandosDiarios
             var arq = Path.Combine(dir, s.Id + ".json");
             try
             {
-                var novos = await coletor.Baixar(s, Hoje());
                 var antigos = File.Exists(arq)
                     ? JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new()
                     : new();
+                var novos = await coletor.Baixar(s, Hoje(), default, antigos.Count > 0 ? antigos.Max(p => p.Data) : null);
                 var tudo = ColetorSeries.Mesclar(antigos, novos);
                 File.WriteAllText(arq, JsonSerializer.Serialize(tudo, RepositorioDados.Json));
                 var ult = tudo.LastOrDefault();

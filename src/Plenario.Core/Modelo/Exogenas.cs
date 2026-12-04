@@ -21,6 +21,8 @@ public sealed class ExogenaConfig
     public string Variacao { get; set; } = "relativa";
     /// <summary>Quanto o indicador muda por unidade de variação da série.</summary>
     public double Elasticidade { get; set; }
+    /// <summary>Compara a soma dos últimos N meses com a dos N anteriores deslocados de um mês (12 tira a sazonalidade de contagens).</summary>
+    public int JanelaMeses { get; set; } = 1;
     /// <summary>Só para variacao nivel: o valor da série em que o efeito é zero.</summary>
     public double Referencia { get; set; }
     /// <summary>absoluto ou relativo, como num efeito comum.</summary>
@@ -54,12 +56,16 @@ public static class Exogenas
             {
                 var data = mensal[i].Mes.AddMonths(1);
                 if (data < inicio || data > fim) continue;
-                var (ant, atu) = (mensal[i - 1].Valor, mensal[i].Valor);
                 var efeitos = new List<Efeito>();
                 bool visivel = false;
                 var partes = new List<string>();
                 foreach (var e in grupo)
                 {
+                    int n = Math.Max(1, e.JanelaMeses);
+                    if (i < n) continue;
+                    double atu = 0, ant = 0;
+                    for (int k = 0; k < n; k++) { atu += mensal[i - k].Valor; ant += mensal[i - 1 - k].Valor; }
+                    if (n == 1 || e.Variacao == "nivel") (ant, atu) = (mensal[i - 1].Valor, mensal[i].Valor);
                     double v = e.Variacao switch
                     {
                         "diferenca" => atu - ant,
