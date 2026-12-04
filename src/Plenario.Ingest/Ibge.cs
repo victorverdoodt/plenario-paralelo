@@ -32,4 +32,56 @@ public sealed class IngestorIbge
         if (r.Count != 27) throw new InvalidOperationException($"SIDRA devolveu {r.Count} UFs, esperado 27");
         return r;
     }
+
+    /// <summary>Censo 2022 por município (tabela 4709, variável 93).</summary>
+    public const string UrlCensoMunicipios = "https://apisidra.ibge.gov.br/values/t/4709/n6/all/v/93/p/last";
+    /// <summary>Estimativas anuais de população por município, 2001 em diante (tabela 6579, variável 9324). Já contam
+    /// nascimentos, mortes e migração, então a tendência de cada cidade sai daqui.</summary>
+    public const string UrlEstimativasMunicipios = "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/all";
+
+    /// <summary>Municípios com ao menos `minimo` habitantes no Censo 2022, com as estimativas de cada ano.</summary>
+    public async Task<List<MunicipioIbge>> Municipios(long minimo, CancellationToken ct = default)
+    {
+        using var censo = await _http.GetJson(UrlCensoMunicipios, ct);
+        var porCodigo = new Dictionary<string, MunicipioIbge>(StringComparer.Ordinal);
+        foreach (var l in censo.RootElement.EnumerateArray().Skip(1))
+        {
+            var cod = l.Str("D1C");
+            if (cod is null || cod.Length != 7 || !long.TryParse(l.Str("V"), out var pop) || pop < minimo) continue;
+            var nome = l.Str("D1N") ?? cod;
+            porCodigo[cod] = new MunicipioIbge
+            {
+                Codigo = cod,
+                Nome = nome.Contains(" - ") ? nome[..nome.LastIndexOf(" - ", StringComparison.Ordinal)] : nome,
+                Uf = UfPorCodigo.GetValueOrDefault(cod[..2], "?"),
+                Censo2022 = pop,
+            };
+        }
+        using var est = await _http.GetJson(UrlEstimativasMunicipios, ct);
+        var cab = est.RootElement.EnumerateArray().First();
+        // a coluna do ano é a que o cabeçalho chama de "Ano"; a do município, "Município"
+        string? colAno = null, colMun = null;
+        foreach (var p in cab.EnumerateObject())
+        {
+            var t = p.Value.GetString() ?? "";
+            if (p.Name.EndsWith("C") && t.StartsWith("Ano", StringComparison.Ordinal)) colAno = p.Name;
+            if (p.Name.EndsWith("C") && t.StartsWith("Município", StringComparison.Ordinal)) colMun = p.Name;
+        }
+        if (colAno is null || colMun is null) throw new InvalidOperationException("cabeçalho inesperado na tabela 6579");
+        foreach (var l in est.RootElement.EnumerateArray().Skip(1))
+        {
+            if (l.Str(colMun) is not { } cod || !porCodigo.TryGetValue(cod, out var m)) continue;
+            if (int.TryParse(l.Str(colAno), out var ano) && long.TryParse(l.Str("V"), out var pop)) m.Estimativas[ano] = pop;
+        }
+        return porCodigo.Values.OrderByDescending(m => m.Censo2022).ToList();
+    }
+}
+
+public sealed class MunicipioIbge
+{
+    public string Codigo { get; set; } = "";
+    public string Nome { get; set; } = "";
+    public string Uf { get; set; } = "";
+    public long Censo2022 { get; set; }
+    public SortedDictionary<int, long> Estimativas { get; set; } = new();
 }

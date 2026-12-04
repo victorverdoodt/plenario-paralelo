@@ -74,6 +74,7 @@ static class Comandos
                       Carga do ano inteiro da Câmara pelos arquivos em lote (4 downloads).
             ingerir   mpv|decretos --ano AAAA [--saida data/atos]
             ingerir   ibge [--saida data/ibge/populacao-uf.yaml]
+            ingerir   municipios [--minimo 50000] [--forcar] [--saida data/ibge/municipios.json]
             ingerir   noticias [--dias 2] [--fontes data/fontes/noticias.yaml] [--saida data/noticias]
                       Baixa os feeds das fontes da lista e grava um arquivo por dia.
                       Offline: --arquivo feed.xml --fonte <id> lê um feed salvo.
@@ -156,6 +157,32 @@ static class Comandos
             return 0;
         }
 
+        if (a.Sub == "municipios")
+        {
+            // As estimativas saem uma vez por ano: sem --forcar, só baixa de novo se o arquivo tiver mais de 30 dias.
+            var destino = a.Get("saida", "data/ibge/municipios.json");
+            if (!a.Valores.ContainsKey("forcar") && File.Exists(destino))
+            {
+                using var velho = JsonDocument.Parse(File.ReadAllText(destino));
+                if (velho.RootElement.TryGetProperty("coletado_em", out var c) && DateTime.TryParse(c.GetString(), out var quando)
+                    && DateTime.UtcNow - quando < TimeSpan.FromDays(30))
+                { Console.WriteLine($"municípios coletados em {quando:yyyy-MM-dd}; nada a fazer"); return 0; }
+            }
+            var minimo = long.Parse(a.Get("minimo", "50000"));
+            var lista = await new IngestorIbge(http).Municipios(minimo);
+            var doc = new
+            {
+                fonte = $"IBGE: Censo 2022 (SIDRA 4709, {IngestorIbge.UrlCensoMunicipios}) e estimativas anuais (SIDRA 6579, {IngestorIbge.UrlEstimativasMunicipios})",
+                coletado_em = DateTime.UtcNow.ToString("yyyy-MM-dd"),
+                minimo_habitantes = minimo,
+                municipios = lista.Select(m => new { codigo = m.Codigo, nome = m.Nome, uf = m.Uf, censo_2022 = m.Censo2022, estimativas = m.Estimativas }),
+            };
+            Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(destino))!);
+            File.WriteAllText(destino, JsonSerializer.Serialize(doc, new JsonSerializerOptions { WriteIndented = false, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping }));
+            Console.WriteLine($"{lista.Count} municípios com {minimo:N0}+ habitantes → {destino}");
+            return 0;
+        }
+
         if (a.Sub is "mpv" or "decretos")
         {
             int anoAto = int.Parse(a.Exigir("ano"));
@@ -179,7 +206,7 @@ static class Comandos
             {
                 "camara" => await new IngestorCamara(http).Votacoes(de, ate),
                 "senado" => await new IngestorSenado(http).Votacoes(de, ate),
-                _ => throw new ArgumentException("use: ingerir camara|camara-ano|senado|mpv|decretos|ibge"),
+                _ => throw new ArgumentException("use: ingerir camara|camara-ano|senado|mpv|decretos|ibge|municipios"),
             };
         }
         var dir = a.Get("saida", "data/votacoes");
