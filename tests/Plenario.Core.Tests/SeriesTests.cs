@@ -64,6 +64,7 @@ public class CorrecoesDoTesteLocalTests
     [InlineData("Requerimento de urgência para o PL 10/2026", true)]
     [InlineData("Requerimento de adiamento da votação em primeiro turno", true)]
     [InlineData("Votação nominal do PL 10/2026", false)]
+    [InlineData("Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 5875/2013", true)]
     public void ClassificaTurnoDePecComoMerito(string descricao, bool procedimental) =>
         Assert.Equal(procedimental, Classificacao.EhProcedimental(descricao));
 

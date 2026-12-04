@@ -299,6 +299,8 @@ export class Gaveta {
     return this.meses.get(m)!;
   }
 
+  private soNominais = true;
+
   private desenharBusca(inicial: string) {
     this.corpo.replaceChildren();
     const campo = el("input", "busca") as HTMLInputElement;
@@ -306,8 +308,14 @@ export class Gaveta {
     campo.placeholder = "Nome do parlamentar, partido, UF ou proposição";
     campo.value = inicial;
     const resultado = el("div", "resultado");
+    // A maioria das votações é simbólica (sem voto registrado por parlamentar); por padrão só as nominais aparecem.
+    const soNominais = el("label", "filtro-nominais");
+    const caixa = el("input") as HTMLInputElement;
+    caixa.type = "checkbox"; caixa.checked = this.soNominais;
+    soNominais.append(caixa, document.createTextNode(" Só votações com o voto de cada parlamentar"));
+    caixa.onchange = () => { this.soNominais = caixa.checked; void atualizar(); };
     this.corpo.append(el("p", "explica",
-      "Votos nominais publicados pela Câmara e pelo Senado. Busque um parlamentar para ver como ele votou em tudo, ou abra uma votação."), campo, resultado);
+      "Votos nominais publicados pela Câmara e pelo Senado. Busque um parlamentar para ver como ele votou em tudo, ou abra uma votação."), campo, soNominais, resultado);
     let seq = 0;
     const atualizar = async () => {
       const meu = ++seq;
@@ -323,7 +331,7 @@ export class Gaveta {
   private async buscar(q: string): Promise<HTMLElement[]> {
     const saida: HTMLElement[] = [];
     // votações cujo texto bate com a busca (ou todas, se a busca estiver vazia)
-    const votacoes = this.indice.filter((v) => !q || semAcento([v.id, v.descricao, ...v.proposicoes, ...v.titulos].join(" ")).includes(q));
+    const votacoes = this.indice.filter((v) => (!this.soNominais || v.temNominais) && (!q || semAcento([v.id, v.descricao, ...v.proposicoes, ...v.titulos].join(" ")).includes(q)));
     if (q.length >= 3) {
       // parlamentares: varre os meses com voto nominal
       const meses = [...new Set(this.indice.filter((v) => v.temNominais).map((v) => v.mes))];
@@ -373,9 +381,13 @@ export class Gaveta {
       el("span", v.aprovada ? "bom" : "ruim", v.aprovada === null ? "?" : v.aprovada ? "aprovada" : "rejeitada"));
     a.append(cab, el("h4", "", v.titulos.find(Boolean) ?? v.proposicoes.join(", ") ?? v.id));
     if (v.descricao) a.append(el("p", "descricao", v.descricao));
-    a.append(el("p", "placar", `Sim ${v.placar.sim} · Não ${v.placar.nao} · Abst. ${v.placar.abstencao}${v.procedimental ? " · procedimento" : ""}`));
+    const total = v.placar.sim + v.placar.nao + v.placar.abstencao + v.placar.outros;
+    // Votação simbólica: o presidente anuncia o resultado sem registrar o voto de cada parlamentar.
+    a.append(el("p", "placar", total === 0 && !v.temNominais
+      ? `Votação simbólica: sem placar nem voto de cada parlamentar${v.procedimental ? " · procedimento" : ""}`
+      : `Sim ${v.placar.sim} · Não ${v.placar.nao} · Abst. ${v.placar.abstencao}${v.placar.outros ? ` · Outros ${v.placar.outros}` : ""}${v.procedimental ? " · procedimento" : ""}`));
     if (v.temNominais) {
-      const b = el("button", "ver-votos", "Ver votos");
+      const b = el("button", "ver-votos", "Ver o voto de cada parlamentar");
       b.onclick = () => this.abrirVotacao(v);
       a.append(b);
     }

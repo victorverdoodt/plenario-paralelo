@@ -29,11 +29,12 @@ public sealed class SerieConfig
 
     /// <summary>
     /// Página onde qualquer pessoa confere o número na fonte. No Banco Central, a página do conjunto no Portal de Dados
-    /// Abertos (o link antigo do SGS abre em branco sem uma sessão): a busca pelo nome, que começa pelo código da série.
+    /// Abertos quando ela existe (campo pagina no series.yaml); sem ela, os últimos 24 valores direto da API oficial
+    /// (o link antigo do SGS abre em branco sem uma sessão, e a busca do portal não acha pelo código).
     /// </summary>
     public string UrlPublica => Pagina ?? Fonte switch
     {
-        "bcb-sgs" => $"https://dadosabertos.bcb.gov.br/dataset?q=name:{Codigo}-*",
+        "bcb-sgs" => $"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{Codigo}/dados/ultimos/24?formato=json",
         "sinesp-vde" => "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/base-de-dados-e-notas-metodologicas-dos-gestores-estaduais-sinesp-vde-2015-a-2025",
         "yahoo" => $"https://finance.yahoo.com/quote/{Uri.EscapeDataString(Codigo)}/history",
         "ipea-atlas" => "https://www.ipea.gov.br/atlasviolencia/dados-series",
