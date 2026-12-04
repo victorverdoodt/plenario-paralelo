@@ -2,7 +2,7 @@
  * API de participação do Plenário Paralelo (Cloudflare Pages Functions + D1).
  *
  * Privacidade (ADR-4): o banco guarda só um HMAC do e-mail verificado, nunca o e-mail, o nome ou o id do Google.
- * Votos individuais não saem daqui: o placar público só aparece com 10 votos ou mais na proposição.
+ * Votos individuais não saem daqui: a divisão do placar só aparece com 10 votos ou mais na proposição.
  * Segurança: cookie de sessão HttpOnly/Secure/SameSite=Lax; POST só com JSON e Origin do próprio site;
  * Turnstile no pedido de link por e-mail; links de uso único que expiram em 15 minutos.
  */
@@ -239,14 +239,21 @@ async function votar(req: Request, url: URL, env: Ambiente, rede: Rede, agora: D
   return json({ ok: true, voto });
 }
 
-/** Totais por proposição, só onde há pelo menos MINIMO_PLACAR votos (abaixo disso, nada sai). */
+/**
+ * Placar público. Com MINIMO_PLACAR votos ou mais na proposição, sai a divisão sim/não/abstenção; abaixo disso,
+ * só a quantidade de votos (para o site dizer quantos faltam), nunca como votaram. "participantes" conta as
+ * pessoas que já votaram em alguma proposição, para o aviso de base pequena.
+ */
 async function placar(env: Ambiente) {
   const { results } = await env.DB.prepare(
     "SELECT proposicao, SUM(voto = 'sim') AS sim, SUM(voto = 'nao') AS nao, SUM(voto = 'abstencao') AS abstencao, COUNT(*) AS total " +
-    "FROM votos GROUP BY proposicao HAVING COUNT(*) >= ?").bind(MINIMO_PLACAR)
+    "FROM votos GROUP BY proposicao")
     .all<{ proposicao: string; sim: number; nao: number; abstencao: number; total: number }>();
-  return json(Object.fromEntries(results.map((r) => [r.proposicao, { sim: r.sim, nao: r.nao, abstencao: r.abstencao, total: r.total }])),
-    200, { "Cache-Control": "public, max-age=60" });
+  const pessoas = await env.DB.prepare("SELECT COUNT(DISTINCT usuario_id) AS n FROM votos").first<{ n: number }>();
+  const proposicoes = Object.fromEntries(results.map((r) => [r.proposicao, r.total >= MINIMO_PLACAR
+    ? { sim: r.sim, nao: r.nao, abstencao: r.abstencao, total: r.total }
+    : { total: r.total }]));
+  return json({ minimo: MINIMO_PLACAR, participantes: pessoas?.n ?? 0, proposicoes }, 200, { "Cache-Control": "public, max-age=60" });
 }
 
 // ---------- utilidades ----------

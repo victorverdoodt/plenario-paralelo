@@ -67,6 +67,31 @@ camada gratuita, até 5 pedidos por minuto e 20 por dia, e o que passar fica par
 Anthropic). Sem chave nenhuma, o modo `manual` grava os pedidos em `data/ia/pedidos/`. Cada resposta guarda o modelo, o
 hash do prompt e o hash da entrada, e o custo vai para `data/ia/custos.csv`.
 
+## Mapa vivo
+
+A faixa "ao vivo", os balões e as camadas do mapa traduzem os indicadores nacionais da sociedade escolhida, no dia simulado, em números por estado. A base de cada UF é oficial. A simulação só aplica a variação desde o início do cenário (`web/src/sim/impacto.ts`, com testes que conferem os totais nacionais).
+
+| Número | Base por UF | Como a simulação mexe |
+|---|---|---|
+| Mortes violentas | Anuário Brasileiro de Segurança Pública 2025 (FBSP), taxa por 100 mil em 2024 (20,8 no Brasil, 44.127 mortes) | proporcional a (100 − índice de segurança) / (100 − valor inicial) |
+| Pobreza e extrema pobreza | IBGE, Síntese de Indicadores Sociais 2025, PNAD Contínua 2024, linhas de US$ 8,30 e US$ 3,00 por dia (PPC 2021): 26,6% e 4,8% no Brasil | elasticidade −1,5 à renda e +2 ao Gini (extrema: −2 e +3) |
+| Renda por pessoa | IBGE, rendimento domiciliar per capita 2025 (R$ 2.316 no Brasil) | proporcional ao rendimento médio do trabalho |
+| Tempo agora | Open-Meteo (CC BY 4.0), consultada pelo navegador com as coordenadas fixas das 27 capitais | não entra na simulação, só no mapa |
+
+As elasticidades são **suposições** de visualização, na faixa da literatura de crescimento e pobreza (Bourguignon, 2003). Elas servem para mostrar a direção e a ordem de grandeza, não para prever o número exato. A população é a do Censo 2022.
+
+O contador "desde que você chegou" soma as mortes violentas no ritmo do cenário escolhido durante o tempo real em que a página está aberta. Os balões sorteiam um estado com chance proporcional ao número (mortes, pessoas na pobreza ou população) e comparam a sociedade escolhida com o Congresso (ou com a Direta, quando o Congresso é a escolhida).
+
+## Placar da plataforma
+
+Com 10 votos ou mais numa proposição, a API publica a divisão sim/não/abstenção. Abaixo disso, publica só a quantidade, para o site dizer quantos faltam. O aviso muda com o tamanho da amostra (`web/src/sim/amostra.ts`):
+
+- **Menos de 10 votos**: "faltam X votos", com uma barra de progresso.
+- **De 10 a 99**: "amostra muito pequena: não representa a opinião do país".
+- **100 ou mais**: margem de erro de 95% sobre sim × não, 1,96·√(p(1−p)/n). Quando a diferença é menor que duas margens, o site diz "empate técnico".
+
+Quem vota escolheu participar, e a amostra não é sorteada, então a margem é um piso. Enquanto menos de 5.000 pessoas tiverem votado, a gaveta mostra o selo "base ainda pequena".
+
 ## Limites que precisam estar claros
 
 - Os efeitos de cada lei são estimativas. Eles são públicos, têm fonte e podem ser contestados num pull request,

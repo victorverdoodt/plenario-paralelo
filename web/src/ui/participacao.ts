@@ -2,7 +2,8 @@
 // Sem a API (site rodando só com arquivos, ex. npm run dev), tudo fica desligado e os botões explicam por quê.
 
 export type Voto = "sim" | "nao" | "abstencao";
-export interface Placar { sim: number; nao: number; abstencao: number; total: number }
+/** Com o mínimo de votos vem a divisão; abaixo dele, só o total. */
+export interface Placar { sim?: number; nao?: number; abstencao?: number; total: number }
 
 interface Config { google: boolean; email: boolean; turnstile: string | null; minimoPlacar: number }
 
@@ -17,6 +18,8 @@ export class Participacao {
   logado = false;
   votos: Record<string, Voto> = {};
   placar: Record<string, Placar> = {};
+  /** Pessoas que já votaram em alguma proposição. */
+  participantes = 0;
   private aoMudar: () => void = () => {};
 
   get disponivel() { return Boolean(this.config && (this.config.google || this.config.email)); }
@@ -27,9 +30,10 @@ export class Participacao {
       const [c, e, p] = await Promise.all([
         fetch("/api/config").then((r) => (r.ok ? r.json() : null)),
         fetch("/api/eu", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : { logado: false, votos: {} })),
-        fetch("/api/placar").then((r) => (r.ok ? r.json() : {})),
+        fetch("/api/placar").then((r) => (r.ok ? r.json() : null)),
       ]);
-      this.config = c; this.logado = e.logado; this.votos = e.votos; this.placar = p;
+      this.config = c; this.logado = e.logado; this.votos = e.votos;
+      this.placar = p?.proposicoes ?? {}; this.participantes = p?.participantes ?? 0;
     } catch { this.config = null; }
     this.aoMudar();
   }

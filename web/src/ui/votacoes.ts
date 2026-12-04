@@ -1,4 +1,5 @@
 import { Participacao, type Voto } from "./participacao";
+import { avisoAmostra, LIMITE_BASE_PEQUENA } from "../sim/amostra";
 
 // Gaveta com o que está em votação (prazo igual ao da Câmara) e com o voto de cada parlamentar nas votações reais.
 
@@ -117,6 +118,13 @@ export class Gaveta {
     this.corpo.append(el("p", "explica",
       "Proposições na pauta do Plenário da Câmara. O voto aqui abre quando a proposição entra na pauta e fecha no dia em que os deputados votam."));
     const p = this.participacao;
+    if (p.disponivel && p.participantes < LIMITE_BASE_PEQUENA) {
+      const n = p.participantes;
+      const selo = el("p", "base-pequena",
+        n === 0 ? "Ninguém votou ainda. Seja a primeira pessoa." :
+        `${n.toLocaleString("pt-BR")} ${n === 1 ? "pessoa votou" : "pessoas votaram"} até agora. A base ainda é pequena: os placares mostram quem participa, não o Brasil.`);
+      this.corpo.append(selo);
+    }
     if (p.disponivel) {
       const conta = el("div", "conta");
       if (p.logado) {
@@ -184,10 +192,23 @@ export class Gaveta {
       if (meu) msg.textContent = "Seu voto pode ser trocado até a Câmara votar.";
       else if (!p.disponivel) msg.textContent = "O voto abre com o login (em breve).";
       const pl = p.placar[a.id];
-      const placar = el("p", "placar-popular", pl
-        ? `Na plataforma: ${pct(pl.sim, pl.total)} sim · ${pct(pl.nao, pl.total)} não · ${pct(pl.abstencao, pl.total)} abstenção (${pl.total} votos)`
-        : p.disponivel ? `O placar da plataforma aparece com ${p.config!.minimoPlacar} votos ou mais.` : "");
-      votar.append(msg);
+      const placar = el("div", "placar-popular");
+      if (p.disponivel) {
+        const av = avisoAmostra(pl, p.config!.minimoPlacar);
+        if (pl?.sim !== undefined) {
+          placar.append(el("p", "", `Na plataforma: ${pct(pl.sim, pl.total)} sim · ${pct(pl.nao ?? 0, pl.total)} não · ${pct(pl.abstencao ?? 0, pl.total)} abstenção (${pl.total} votos)`));
+        }
+        const aviso = el("p", "aviso-amostra nivel-" + av.nivel + (av.empate ? " empate" : ""), av.texto);
+        if (av.progresso !== undefined) {
+          const barra = el("span", "progresso");
+          const i = el("i");
+          i.style.width = `${Math.round(av.progresso * 100)}%`;
+          barra.append(i);
+          aviso.append(barra);
+        }
+        placar.append(aviso);
+        if (av.nivel !== "faltam") placar.append(el("p", "nota-amostra", "Quem vota aqui escolheu participar; não é uma amostra sorteada da população."));
+      }
       c.append(votar, placar);
     } else if (a.votacaoCamara) {
       const b = el("button", "ver-votos", "Ver como cada deputado votou");
