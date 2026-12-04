@@ -176,6 +176,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           PROJETO: ${{ vars.CF_PAGES_PROJECT || 'plenario-paralelo' }}
           DADOS_URL: ${{ vars.DADOS_URL }}
+          TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
         run: |
           if [ -z "$DADOS_URL" ]; then
             mkdir -p web/public/resultados
@@ -192,4 +193,12 @@ jobs:
           # Tabelas da participação (idempotente). Precisa do token com permissão D1 Edit; sem ela, só avisa.
           npx --yes wrangler@4 d1 migrations apply plenario-paralelo-votos --remote \
             || echo "::warning::não consegui aplicar as migrações do D1 (o token tem permissão D1 Edit?)"
+          # A chave pública do Turnstile vem da variável do repositório: o wrangler.toml manda nas variáveis do Pages
+          # e, vazia lá, o login por e-mail fica sem o desafio.
+          if [ -n "$TURNSTILE_SITE_KEY" ]; then
+            sed -i "s/^TURNSTILE_SITE_KEY = .*/TURNSTILE_SITE_KEY = \"$TURNSTILE_SITE_KEY\"/" wrangler.toml
+          fi
           npx --yes wrangler@4 pages deploy dist --project-name "$PROJETO" --branch main
+          # Confere o que ficou ligado em produção (só booleanos e a chave pública; nenhum segredo aparece aqui).
+          sleep 20
+          echo "API publicada: $(curl -s --max-time 20 "https://$PROJETO.pages.dev/api/config")"
