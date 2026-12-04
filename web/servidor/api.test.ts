@@ -7,16 +7,17 @@ import { DatabaseSync } from "node:sqlite";
 import { tratar, identidadeEmail, VERSAO_TESTE, type Ambiente, type Banco, type Stmt } from "./api.ts";
 import { EIXOS } from "../src/sim/eixos.ts";
 import { VERSAO_MATRIZES } from "../src/sim/matrizes.ts";
+import { VERSAO_CONHECIMENTO } from "../src/sim/conhecimento.ts";
 
 const PERFIL = {
   consentimento: true, uf: "BA", faixa_etaria: "30_44", escolaridade: "medio", renda: "1_a_2", versao_teste: VERSAO_TESTE,
-  raciocinio: "intermediaria", versao_matrizes: VERSAO_MATRIZES,
+  raciocinio: "intermediaria", versao_matrizes: VERSAO_MATRIZES, conhecimento: "avancada", versao_conhecimento: VERSAO_CONHECIMENTO,
   eixos: Object.fromEntries(EIXOS.map((e) => [e.id, e.faixas[1]])),
 };
 
 function banco(): Banco {
   const db = new DatabaseSync(":memory:");
-  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
+  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
   return {
     prepare(sql: string): Stmt {
       let args: unknown[] = [];
@@ -77,7 +78,7 @@ test("link por e-mail entra, vota, troca o voto e o banco não guarda o e-mail",
   // Sem perfil, o voto é recusado e a API diz o que falta.
   const semPerfil = await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "sim" }, c), env, rede);
   assert.equal(semPerfil.status, 403);
-  assert.deepEqual((await semPerfil.json()).falta, ["consentimento", "dados", "teste", "matrizes"]);
+  assert.deepEqual((await semPerfil.json()).falta, ["consentimento", "dados", "teste", "matrizes", "conhecimento"]);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, consentimento: false }, c), env, rede)).status, 400);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, uf: "XX" }, c), env, rede)).status, 400);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, eixos: { ...PERFIL.eixos, economica: "0.42" } }, c), env, rede)).status, 400);
@@ -90,7 +91,7 @@ test("link por e-mail entra, vota, troca o voto e o banco não guarda o e-mail",
   assert.equal((await tratar(post("/api/votar", { proposicao: "PL-2-2025", voto: "sim" }, c), env, rede)).status, 409);
   assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "talvez" }, c), env, rede)).status, 400);
   const eu = await (await tratar(get("/api/eu", c), env, rede)).json();
-  assert.deepEqual(eu, { logado: true, votos: { "PL-1-2026": "nao" }, perfil: { completo: true, falta: [], versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES } });
+  assert.deepEqual(eu, { logado: true, votos: { "PL-1-2026": "nao" }, perfil: { completo: true, falta: [], versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES, versaoConhecimento: VERSAO_CONHECIMENTO } });
   // O perfil guarda só faixas.
   const p = await env.DB.prepare("SELECT eixos FROM perfis").first<{ eixos: string }>();
   assert.ok(Object.values(JSON.parse(p!.eixos)).every((f) => typeof f === "string" && !/\d/.test(f as string)));

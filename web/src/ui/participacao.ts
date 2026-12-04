@@ -19,7 +19,7 @@ export class Participacao {
   votos: Record<string, Voto> = {};
   placar: Record<string, Placar> = {};
   /** Situação do perfil para votar (dados + teste, com consentimento). */
-  perfil: { completo: boolean; falta: string[]; versaoTeste: number; versaoMatrizes?: number } | null = null;
+  perfil: { completo: boolean; falta: string[]; versaoTeste: number; versaoMatrizes?: number; versaoConhecimento?: number } | null = null;
   /** Abre o passo a passo do perfil (definido em main.ts). */
   pedirPerfil: () => void = () => {};
   /** Pessoas que já votaram em alguma proposição. */
@@ -77,7 +77,7 @@ export class Participacao {
   /** Apaga perfil e votos; com conta=true, a conta inteira. */
   async apagar(conta: boolean) {
     await fetch("/api/apagar", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ conta }) });
-    this.votos = {}; this.perfil = { ...this.perfil, completo: false, falta: ["consentimento", "dados", "teste", "matrizes"], versaoTeste: this.perfil?.versaoTeste ?? 1 };
+    this.votos = {}; this.perfil = { ...this.perfil, completo: false, falta: ["consentimento", "dados", "teste", "matrizes", "conhecimento"], versaoTeste: this.perfil?.versaoTeste ?? 1 };
     if (conta) { this.logado = false; this.perfil = null; }
     this.aoMudar();
   }

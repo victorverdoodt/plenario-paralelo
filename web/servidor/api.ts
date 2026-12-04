@@ -8,6 +8,7 @@
  */
 import { EIXOS } from "../src/sim/eixos.ts";
 import { VERSAO_MATRIZES } from "../src/sim/matrizes.ts";
+import { VERSAO_CONHECIMENTO } from "../src/sim/conhecimento.ts";
 
 export interface Stmt {
   bind(...valores: unknown[]): Stmt;
@@ -260,13 +261,14 @@ async function votar(req: Request, url: URL, env: Ambiente, rede: Rede, agora: D
 
 /** O que falta para votar: "consentimento", "dados", "teste" (eixos) ou "matrizes" (ausente ou em versão antiga). */
 async function situacaoPerfil(env: Ambiente, id: string) {
-  const p = await env.DB.prepare("SELECT versao_teste, raciocinio, versao_matrizes FROM perfis WHERE usuario_id = ?").bind(id)
-    .first<{ versao_teste: number; raciocinio: string | null; versao_matrizes: number | null }>();
-  const falta = !p ? ["consentimento", "dados", "teste", "matrizes"] : [
+  const p = await env.DB.prepare("SELECT versao_teste, raciocinio, versao_matrizes, conhecimento, versao_conhecimento FROM perfis WHERE usuario_id = ?").bind(id)
+    .first<{ versao_teste: number; raciocinio: string | null; versao_matrizes: number | null; conhecimento: string | null; versao_conhecimento: number | null }>();
+  const falta = !p ? ["consentimento", "dados", "teste", "matrizes", "conhecimento"] : [
     ...(p.versao_teste < VERSAO_TESTE ? ["teste"] : []),
     ...(!p.raciocinio || (p.versao_matrizes ?? 0) < VERSAO_MATRIZES ? ["matrizes"] : []),
+    ...(!p.conhecimento || (p.versao_conhecimento ?? 0) < VERSAO_CONHECIMENTO ? ["conhecimento"] : []),
   ];
-  return { completo: falta.length === 0, falta, versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES };
+  return { completo: falta.length === 0, falta, versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES, versaoConhecimento: VERSAO_CONHECIMENTO };
 }
 
 async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
@@ -279,6 +281,8 @@ async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
   if (b.versao_teste !== VERSAO_TESTE) throw new ErroHttp(400, "teste em versão antiga: refaça o teste");
   if (b.versao_matrizes !== VERSAO_MATRIZES) throw new ErroHttp(400, "teste de matrizes em versão antiga: refaça o teste");
   if (!(FAIXAS_RACIOCINIO as readonly string[]).includes(String(b.raciocinio))) throw new ErroHttp(400, "faixa de raciocínio inválida");
+  if (b.versao_conhecimento !== VERSAO_CONHECIMENTO) throw new ErroHttp(400, "teste de conhecimento em versão antiga: refaça o teste");
+  if (!(FAIXAS_RACIOCINIO as readonly string[]).includes(String(b.conhecimento))) throw new ErroHttp(400, "faixa de conhecimento inválida");
   // Só a faixa de cada eixo (3 opções), nunca as respostas nem o score.
   const eixos = (b.eixos ?? {}) as Record<string, unknown>;
   const limpo: Record<string, string> = {};
@@ -289,12 +293,13 @@ async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
   }
   const t = agora.toISOString();
   await env.DB.prepare(
-    "INSERT INTO perfis (usuario_id, uf, faixa_etaria, escolaridade, renda, eixos, versao_teste, raciocinio, versao_matrizes, consentimento_em, atualizado_em) " +
-    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (usuario_id) DO UPDATE SET uf = excluded.uf, faixa_etaria = excluded.faixa_etaria, " +
+    "INSERT INTO perfis (usuario_id, uf, faixa_etaria, escolaridade, renda, eixos, versao_teste, raciocinio, versao_matrizes, conhecimento, versao_conhecimento, consentimento_em, atualizado_em) " +
+    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (usuario_id) DO UPDATE SET uf = excluded.uf, faixa_etaria = excluded.faixa_etaria, " +
     "escolaridade = excluded.escolaridade, renda = excluded.renda, eixos = excluded.eixos, versao_teste = excluded.versao_teste, " +
     "raciocinio = excluded.raciocinio, versao_matrizes = excluded.versao_matrizes, " +
+    "conhecimento = excluded.conhecimento, versao_conhecimento = excluded.versao_conhecimento, " +
     "consentimento_em = excluded.consentimento_em, atualizado_em = excluded.atualizado_em")
-    .bind(id, b.uf, b.faixa_etaria, b.escolaridade, b.renda, JSON.stringify(limpo), VERSAO_TESTE, b.raciocinio, VERSAO_MATRIZES, t, t).run();
+    .bind(id, b.uf, b.faixa_etaria, b.escolaridade, b.renda, JSON.stringify(limpo), VERSAO_TESTE, b.raciocinio, VERSAO_MATRIZES, b.conhecimento, VERSAO_CONHECIMENTO, t, t).run();
   return json({ ok: true, perfil: await situacaoPerfil(env, id) });
 }
 

@@ -14,6 +14,7 @@ export interface CelulaD1 {
   faixa_etaria: string | null;
   escolaridade: string | null;
   raciocinio: string | null;
+  conhecimento?: string | null;
   n: number;
 }
 
@@ -36,7 +37,7 @@ const QUINTIL: Record<string, string> = { ate_meio: "q1", meio_a_1: "q2", "1_a_2
 const SCORE_RACIOCINIO: Record<string, number> = { inicial: 0.21, intermediaria: 0.625, avancada: 0.917 };
 
 /** Ordem em que os atributos saem quando a célula é pequena: primeiro os que não entram na pós-estratificação. */
-const ORDEM_CORTE = ["faixa_etaria", "escolaridade", "score_raciocinio", "renda_quintil", "regiao"] as const;
+const ORDEM_CORTE = ["faixa_etaria", "escolaridade", "score_conhecimento_politico", "score_raciocinio", "renda_quintil", "regiao"] as const;
 
 interface Grupo { atributos: Record<string, string>; scores: Record<string, number>; n: number }
 
@@ -54,6 +55,8 @@ function deCelula(c: CelulaD1): Grupo {
   if (c.faixa_etaria) atributos.faixa_etaria = c.faixa_etaria;
   if (c.escolaridade) atributos.escolaridade = c.escolaridade;
   if (c.raciocinio && SCORE_RACIOCINIO[c.raciocinio] !== undefined) scores.score_raciocinio = SCORE_RACIOCINIO[c.raciocinio];
+  // conhecimento usa os mesmos cortes de acertos (12 perguntas), então o mesmo centro de faixa
+  if (c.conhecimento && SCORE_RACIOCINIO[c.conhecimento] !== undefined) scores.score_conhecimento_politico = SCORE_RACIOCINIO[c.conhecimento];
   return { atributos, scores, n: c.n };
 }
 
@@ -104,6 +107,6 @@ export function agregar(celulas: readonly CelulaD1[], k = K): Record<string, Vot
 
 /** Consulta que roda dentro do D1: só contagens por célula, nenhum id. */
 export const CONSULTA = `SELECT v.proposicao AS proposicao, v.voto AS voto, p.uf AS uf, p.renda AS renda,
-  p.faixa_etaria AS faixa_etaria, p.escolaridade AS escolaridade, p.raciocinio AS raciocinio, COUNT(*) AS n
+  p.faixa_etaria AS faixa_etaria, p.escolaridade AS escolaridade, p.raciocinio AS raciocinio, p.conhecimento AS conhecimento, COUNT(*) AS n
 FROM votos v LEFT JOIN perfis p ON p.usuario_id = v.usuario_id
-GROUP BY v.proposicao, v.voto, p.uf, p.renda, p.faixa_etaria, p.escolaridade, p.raciocinio`;
+GROUP BY v.proposicao, v.voto, p.uf, p.renda, p.faixa_etaria, p.escolaridade, p.raciocinio, p.conhecimento`;

@@ -38,7 +38,7 @@ test("sem identificador e sem faixas cruas", () => {
 
 test("a consulta roda no esquema das migrações e só devolve contagens", () => {
   const db = new DatabaseSync(":memory:");
-  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
+  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
   db.exec("INSERT INTO usuarios VALUES ('u1','h1','google','2026-01-01'), ('u2','h2','google','2026-01-01')");
   db.exec(`INSERT INTO perfis (usuario_id, uf, faixa_etaria, escolaridade, renda, eixos, versao_teste, raciocinio, versao_matrizes, consentimento_em, atualizado_em)
     VALUES ('u1','BA','30_44','medio','1_a_2','{}',1,'avancada',1,'x','x')`);
