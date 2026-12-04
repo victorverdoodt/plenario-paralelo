@@ -170,3 +170,26 @@ public class ExogenasTests
         Assert.All(c.Exogenas, e => Assert.Contains(c.Indicadores, i => i.Id == e.Indicador));
     }
 }
+
+public class ModoManualTests
+{
+    [Fact]
+    public async Task PedidoFicaPendenteEDepoisUsaARespostaGravada()
+    {
+        var pasta = Path.Combine(Path.GetTempPath(), "ia-" + Guid.NewGuid().ToString("N"));
+        var ia = new Plenario.Ingest.Ia.ArquivoIa(pasta, "manual");
+        var esquema = new Dictionary<string, System.Text.Json.JsonElement> { ["type"] = System.Text.Json.JsonSerializer.SerializeToElement("object") };
+        var pedido = new Plenario.Ingest.Ia.PedidoIa("PL-1-2026", "sistema", "usuario", esquema);
+
+        var r1 = await ia.Gerar(new[] { pedido });
+        Assert.Null(r1[0].Json);
+        Assert.StartsWith("pendente", r1[0].Erro);
+        Assert.True(File.Exists(Path.Combine(pasta, "pedidos", "PL-1-2026.json")));
+
+        File.WriteAllText(Path.Combine(pasta, "respostas", "PL-1-2026.json"), """{"ok":true}""");
+        var r2 = await ia.Gerar(new[] { pedido });
+        Assert.Equal("""{"ok":true}""", r2[0].Json);
+        Assert.False(File.Exists(Path.Combine(pasta, "pedidos", "PL-1-2026.json")));
+        Directory.Delete(pasta, true);
+    }
+}

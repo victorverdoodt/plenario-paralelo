@@ -178,10 +178,10 @@ public class CatalogadorTests
     {
         public string Nome => "ia-falsa";
         public string? UltimaEntrada { get; private set; }
-        public Task<string> GerarJson(string sistema, string usuario, IReadOnlyDictionary<string, JsonElement> esquema, CancellationToken ct = default)
+        public Task<IReadOnlyList<RespostaIa>> Gerar(IReadOnlyList<PedidoIa> pedidos, CancellationToken ct = default)
         {
-            UltimaEntrada = usuario;
-            return Task.FromResult(resposta);
+            UltimaEntrada = pedidos[^1].Usuario;
+            return Task.FromResult<IReadOnlyList<RespostaIa>>(pedidos.Select(p => new RespostaIa(p.Id, resposta, null, 1000, 200)).ToList());
         }
     }
 

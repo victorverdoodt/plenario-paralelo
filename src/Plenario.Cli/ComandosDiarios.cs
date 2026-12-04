@@ -116,10 +116,40 @@ static class ComandosDiarios
     {
         var cfg = ConfigIa.Carregar(Path.Combine(raiz, a.Get("config", "config/ia.yaml")));
         var cenario = CarregadorCenario.Carregar(Path.Combine(raiz, cfg.CenarioReferencia));
-        if (Environment.GetEnvironmentVariable("ANTHROPIC_API_KEY") is null or "")
-            throw new InvalidOperationException("defina ANTHROPIC_API_KEY (no GitHub: Settings > Secrets > Actions)");
-        var ia = new ClaudeIa(a.Get("modelo", cfg.Modelo), cfg.Esforco);
+        var modo = a.Get("ia", cfg.Modo);
+        IModeloIa ia;
+        if (modo == "manual")
+        {
+            ia = new ArquivoIa(Path.Combine(raiz, cfg.PastaManual), a.Get("modelo", "manual: Claude Code seguindo o mesmo prompt"));
+        }
+        else
+        {
+            if (Environment.GetEnvironmentVariable("ANTHROPIC_API_KEY") is null or "")
+                throw new InvalidOperationException("defina ANTHROPIC_API_KEY (no GitHub: Settings > Secrets > Actions), ou use --ia manual");
+            ia = new ClaudeIa(a.Get("modelo", cfg.Modelo), cfg.Esforco, batch: modo == "batch");
+        }
         return (new Catalogador(ia, cfg, cenario.Indicadores), cfg);
+    }
+
+    /// <summary>Anota em data/ia/custos.csv o que cada execução gastou: público, para qualquer um conferir o custo.</summary>
+    private static void RegistrarCusto(string raiz, ConfigIa cfg, Catalogador cat, string tarefa)
+    {
+        if (cat.Chamadas == 0 || cat.Modo == "manual") return;
+        var desconto = cat.Modo == "batch" ? cfg.Precos.DescontoBatch : 1.0;
+        var custo = (cat.TokensEntrada * cfg.Precos.EntradaPorMilhao + cat.TokensSaida * cfg.Precos.SaidaPorMilhao) / 1e6 * desconto;
+        var arq = Path.Combine(raiz, "data/ia/custos.csv");
+        Directory.CreateDirectory(Path.GetDirectoryName(arq)!);
+        if (!File.Exists(arq)) File.WriteAllText(arq, "data_utc,tarefa,modelo,modo,chamadas,tokens_entrada,tokens_saida,custo_usd\n");
+        var ci = System.Globalization.CultureInfo.InvariantCulture;
+        File.AppendAllText(arq, string.Join(",", DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ", ci), tarefa, cat.NomeModelo, cat.Modo,
+            cat.Chamadas, cat.TokensEntrada, cat.TokensSaida, custo.ToString("0.0000", ci)) + "\n");
+        Console.WriteLine($"custo: {cat.Chamadas} chamadas, {cat.TokensEntrada:N0} tokens de entrada, {cat.TokensSaida:N0} de saída ≈ US$ {custo.ToString("0.000", ci)} ({cat.Modo})");
+    }
+
+    private static void AvisarPendentes(Catalogador cat, ConfigIa cfg)
+    {
+        if (cat.Modo != "manual") return;
+        Console.WriteLine($"modo manual: pedidos sem resposta ficam em {cfg.PastaManual}/pedidos; responda em {cfg.PastaManual}/respostas/<id>.json e rode o comando de novo.");
     }
 
     public static async Task<int> CatalogarChoques(Argumentos a)
@@ -135,7 +165,7 @@ static class ComandosDiarios
         var urlsUsadas = dados.Choques.SelectMany(c => c.Fontes).Select(f => f.Url).OfType<string>().ToHashSet();
         var usadas = noticias.Where(n => urlsUsadas.Contains(n.Url)).Select(n => n.Id).ToHashSet();
 
-        var (cat, _) = MontarCatalogador(a, raiz);
+        var (cat, cfgIa) = MontarCatalogador(a, raiz);
         var prompt = PromptVersionado.Ler(Path.Combine(raiz, "prompts/choques-noticias.md"));
         var r = await cat.ChoquesDoDia(dia, noticias, prompt, usadas);
         bool seco = a.Valores.ContainsKey("seco");
@@ -150,6 +180,8 @@ static class ComandosDiarios
         }
         foreach (var x in r.Recusados) Console.WriteLine("recusado  " + x);
         Console.WriteLine($"{noticias.Count} notícias, {r.Aceitos.Count} choques aceitos, {r.Recusados.Count} recusados pela validação");
+        if (!seco) RegistrarCusto(raiz, cfgIa, cat, "choques");
+        AvisarPendentes(cat, cfgIa);
         return 0;
     }
 
@@ -168,24 +200,28 @@ static class ComandosDiarios
         var camara = new IngestorPautaCamara(new ClienteHttp());
         bool seco = a.Valores.ContainsKey("seco");
         var dir = Path.Combine(raiz, "data/proposicoes/auto");
+        // busca o texto de todas e manda num pedido só (num lote, se o batch estiver ligado)
+        var itens = new List<(TextoProposicao, string?)>();
+        var siglas = new Dictionary<string, string>();
         foreach (var p in fila)
         {
             if (!pauta.TryGetValue(p.Id, out var idCamara)) continue;
-            try
-            {
-                var texto = await camara.Texto(idCamara);
-                var prop = await cat.CatalogarProposicao(texto, prompt, p.Url);
-                var yaml = EscritorYaml.Proposicao(prop);
-                if (seco) { Console.WriteLine(yaml); continue; }
-                Directory.CreateDirectory(dir);
-                File.WriteAllText(Path.Combine(dir, prop.Id + ".yaml"), yaml);
-                Console.WriteLine($"catalogada  {p.Sigla}  ({prop.Efeitos.Count} efeitos, confiança {prop.Auditoria?.Confianca})");
-            }
-            catch (Exception ex) when (ex is ModeloIaRecusou or HttpRequestException or JsonException or KeyNotFoundException)
-            {
-                Console.WriteLine($"falhou      {p.Sigla}: {ex.Message}");
-            }
+            try { itens.Add((await camara.Texto(idCamara), p.Url)); siglas[p.Id] = p.Sigla; }
+            catch (Exception ex) when (ex is HttpRequestException or JsonException or KeyNotFoundException)
+            { Console.WriteLine($"falhou      {p.Sigla}: {ex.Message}"); }
         }
+        foreach (var r in await cat.CatalogarProposicoes(itens, prompt))
+        {
+            var sigla = siglas.GetValueOrDefault(r.Texto.Id, r.Texto.Sigla);
+            if (r.Modelo is null) { Console.WriteLine($"{(r.Erro?.StartsWith("pendente") == true ? "pendente " : "falhou   ")}   {sigla}: {r.Erro}"); continue; }
+            var yaml = EscritorYaml.Proposicao(r.Modelo);
+            if (seco) { Console.WriteLine(yaml); continue; }
+            Directory.CreateDirectory(dir);
+            File.WriteAllText(Path.Combine(dir, r.Modelo.Id + ".yaml"), yaml);
+            Console.WriteLine($"catalogada  {sigla}  ({r.Modelo.Efeitos.Count} efeitos, confiança {r.Modelo.Auditoria?.Confianca})");
+        }
+        if (!seco) RegistrarCusto(raiz, cfg, cat, "proposicoes");
+        AvisarPendentes(cat, cfg);
         Console.WriteLine($"{fila.Count} na fila, {abertas.Count(x => x.Estado == "aberta" && !x.Catalogada) - fila.Count} ficam para amanhã");
         return 0;
     }

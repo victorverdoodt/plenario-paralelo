@@ -14,6 +14,17 @@ public sealed class ConfigIa
 {
     public string Modelo { get; set; } = "claude-opus-5-5";
     public string Esforco { get; set; } = "medium";
+    /// <summary>direto (uma chamada por vez), batch (Message Batches API, metade do preço) ou manual (arquivos respondidos por uma sessão do Claude Code).</summary>
+    public string Modo { get; set; } = "batch";
+    public string PastaManual { get; set; } = "data/ia";
+    public PrecosIa Precos { get; set; } = new();
+
+    public sealed class PrecosIa
+    {
+        public double EntradaPorMilhao { get; set; } = 4;
+        public double SaidaPorMilhao { get; set; } = 20;
+        public double DescontoBatch { get; set; } = 0.5;
+    }
     public string CenarioReferencia { get; set; } = "cenarios/base.yaml";
     public LimitesNoticias Noticias { get; set; } = new();
     public LimitesProposicoes Proposicoes { get; set; } = new();
@@ -66,6 +77,22 @@ public sealed class Catalogador
     private readonly IReadOnlyList<IndicadorConfig> _indicadores;
     private readonly Func<DateTimeOffset> _agora;
 
+    /// <summary>Tokens gastos desde que o catalogador foi criado, para o relatório de custo.</summary>
+    public int Chamadas { get; private set; }
+    public long TokensEntrada { get; private set; }
+    public long TokensSaida { get; private set; }
+    public string NomeModelo => _ia.Nome;
+    public string Modo => _ia.Modo;
+
+    private async Task<IReadOnlyList<RespostaIa>> Gerar(IReadOnlyList<PedidoIa> pedidos, CancellationToken ct)
+    {
+        var r = await _ia.Gerar(pedidos, ct);
+        Chamadas += r.Count;
+        TokensEntrada += r.Sum(x => x.TokensEntrada);
+        TokensSaida += r.Sum(x => x.TokensSaida);
+        return r;
+    }
+
     public Catalogador(IModeloIa ia, ConfigIa cfg, IReadOnlyList<IndicadorConfig> indicadores, Func<DateTimeOffset>? agora = null)
     {
         _ia = ia;
@@ -98,8 +125,9 @@ public sealed class Catalogador
             entrada.AppendLine($"- {n.Id} | {n.Fonte} | {n.Titulo} | {n.Resumo}");
         var texto = entrada.ToString();
 
-        var json = await _ia.GerarJson(prompt.Texto, texto, EsquemaChoques(), ct);
-        using var doc = JsonDocument.Parse(json);
+        var resp = (await Gerar(new[] { new PedidoIa("noticias-" + dia.ToString("yyyy-MM-dd"), prompt.Texto, texto, EsquemaChoques()) }, ct))[0];
+        if (resp.Json is null) return new(new(), new() { "chamada falhou: " + resp.Erro });
+        using var doc = JsonDocument.Parse(resp.Json);
 
         var porId = candidatas.ToDictionary(n => n.Id);
         var aceitos = new List<Choque>();
@@ -140,7 +168,34 @@ public sealed class Catalogador
 
     // ---------- proposição → modelo de efeitos (às cegas) ----------
 
+    public sealed record ResultadoProposicao(TextoProposicao Texto, Proposicao? Modelo, string? Erro);
+
     public async Task<Proposicao> CatalogarProposicao(TextoProposicao t, PromptVersionado prompt, string? url, CancellationToken ct = default)
+    {
+        var r = (await CatalogarProposicoes(new[] { (t, url) }, prompt, ct))[0];
+        return r.Modelo ?? throw new ModeloIaRecusou(r.Erro ?? "falha");
+    }
+
+    /// <summary>Todas as proposições num pedido só ao modelo (num lote, se o batch estiver ligado).</summary>
+    public async Task<List<ResultadoProposicao>> CatalogarProposicoes(IReadOnlyList<(TextoProposicao Texto, string? Url)> itens,
+        PromptVersionado prompt, CancellationToken ct = default)
+    {
+        var textos = itens.Select(i => TextoDaProposicao(i.Texto)).ToList();
+        var pedidos = itens.Select((i, k) => new PedidoIa(i.Texto.Id, prompt.Texto, textos[k], EsquemaProposicao())).ToList();
+        var respostas = await Gerar(pedidos, ct);
+        var saida = new List<ResultadoProposicao>();
+        for (int k = 0; k < itens.Count; k++)
+        {
+            var resp = respostas[k];
+            if (resp.Json is null) { saida.Add(new(itens[k].Texto, null, resp.Erro)); continue; }
+            try { saida.Add(new(itens[k].Texto, Interpretar(itens[k].Texto, itens[k].Url, textos[k], resp.Json, prompt), null)); }
+            catch (Exception ex) when (ex is JsonException or KeyNotFoundException or InvalidOperationException)
+            { saida.Add(new(itens[k].Texto, null, "resposta inválida: " + ex.Message)); }
+        }
+        return saida;
+    }
+
+    private string TextoDaProposicao(TextoProposicao t)
     {
         var entrada = new StringBuilder();
         entrada.AppendLine(DescreverIndicadores());
@@ -148,9 +203,11 @@ public sealed class Catalogador
         entrada.AppendLine($"Ementa: {t.Ementa}");
         if (!string.IsNullOrWhiteSpace(t.EmentaDetalhada)) entrada.AppendLine($"Ementa detalhada: {t.EmentaDetalhada}");
         if (!string.IsNullOrWhiteSpace(t.Keywords)) entrada.AppendLine($"Palavras-chave: {t.Keywords}");
-        var texto = Anonimizar(entrada.ToString());
+        return Anonimizar(entrada.ToString());
+    }
 
-        var json = await _ia.GerarJson(prompt.Texto, texto, EsquemaProposicao(), ct);
+    private Proposicao Interpretar(TextoProposicao t, string? url, string texto, string json, PromptVersionado prompt)
+    {
         using var doc = JsonDocument.Parse(json);
         var r = doc.RootElement;
         var ajustes = new List<string>();

@@ -2,6 +2,17 @@
 # mudar um número muda o que a rotina diária aceita, e o histórico fica no git.
 modelo: claude-opus-5-5
 esforco: medium            # low | medium | high
+# direto: uma chamada por vez, na hora
+# batch:  Message Batches API, metade do preço, resposta em minutos a horas (padrão da rotina diária)
+# manual: grava os pedidos em data/ia/pedidos/ e lê as respostas de data/ia/respostas/ (uma sessão do Claude Code
+#         responde seguindo o mesmo prompt); útil sem saldo de API. A validação é a mesma.
+modo: batch
+pasta_manual: data/ia
+# Preço por milhão de tokens em US$ (Claude Opus 5.5, dezembro de 2026). Usado só para o relatório data/ia/custos.csv.
+precos:
+  entrada_por_milhao: 4
+  saida_por_milhao: 20
+  desconto_batch: 0.5
 cenario_referencia: cenarios/base.yaml   # indicadores e valores iniciais usados nos limites
 
 noticias:
