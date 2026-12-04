@@ -204,7 +204,10 @@ static class Comandos
             var ate = DateOnly.Parse(a.Exigir("ate"));
             votacoes = a.Sub switch
             {
-                "camara" => await new IngestorCamara(http).Votacoes(de, ate),
+                // Só detalha as votações novas e as dos últimos 2 dias (que a Câmara ainda pode corrigir);
+                // --forcar baixa tudo de novo, para refazer as já gravadas (ex. depois de mudar o formato).
+                "camara" => await new IngestorCamara(http).Votacoes(de, ate, default,
+                    a.Valores.ContainsKey("forcar") ? null : IdsGravados(a.Get("saida", "data/votacoes"), "camara", de, ate), ate.AddDays(-2)),
                 "senado" => await new IngestorSenado(http).Votacoes(de, ate),
                 _ => throw new ArgumentException("use: ingerir camara|camara-ano|senado|mpv|decretos|ibge|municipios"),
             };
@@ -215,6 +218,19 @@ static class Comandos
         foreach (var mes in votacoes.GroupBy(v => v.Data.ToString("yyyy-MM")))
             Gravar(Path.Combine(dir, $"{casa}-{mes.Key}.json"), mes.ToList(), x => x.Id, x => (x.Data, x.Id));
         return 0;
+    }
+
+    /// <summary>Ids das votações já gravadas da casa nos meses de <paramref name="de"/> a <paramref name="ate"/>.</summary>
+    static HashSet<string> IdsGravados(string dir, string casa, DateOnly de, DateOnly ate)
+    {
+        var ids = new HashSet<string>(StringComparer.Ordinal);
+        for (var m = new DateOnly(de.Year, de.Month, 1); m <= ate; m = m.AddMonths(1))
+        {
+            var arq = Path.Combine(dir, $"{casa}-{m:yyyy-MM}.json");
+            if (!File.Exists(arq)) continue;
+            foreach (var v in JsonSerializer.Deserialize<List<Votacao>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new()) ids.Add(v.Id);
+        }
+        return ids;
     }
 
     public static void Gravar<T>(string arquivo, List<T> novos, Func<T, string> id, Func<T, (DateOnly, string)> ordem)

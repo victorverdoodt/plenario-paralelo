@@ -33,36 +33,41 @@ jobs:
           dotnet-version: "8.0.x"
       - run: dotnet build src/Plenario.Cli --configuration Release
 
-      - name: Ingere votações novas
+      # As fontes não dependem umas das outras: roda todas ao mesmo tempo e espera.
+      # Cada uma grava o próprio log; se uma falhar, as outras seguem.
+      - name: Coleta votações, atos, notícias, pauta e proposições (em paralelo)
+        timeout-minutes: 40
         env:
           DE: ${{ inputs.de }}
         run: |
           de="${DE:-$(date -u -d '7 days ago' +%F)}"
           ate="$(date -u +%F)"
-          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir camara --de "$de" --ate "$ate" \
-            || echo "::warning::falhou a coleta de camara; seguindo com o resto"
-          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir senado --de "$de" --ate "$ate" \
-            || echo "::warning::falhou a coleta de senado; seguindo com o resto"
           ano="$(date -u +%Y)"
-          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir mpv --ano "$ano" \
-            || echo "::warning::falhou a coleta de mpv; seguindo com o resto"
-          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir decretos --ano "$ano" \
-            || echo "::warning::falhou a coleta de decretos; seguindo com o resto"
-
-      - name: Coleta notícias, pauta e proposições novas
-        run: |
-          cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
-          $cli ingerir noticias --dias 2 \
-            || echo "::warning::falhou a coleta de noticias; seguindo com o resto"
-          $cli ingerir series \
-            || echo "::warning::falhou a coleta de series; seguindo com o resto"
-          $cli ingerir pauta \
-            || echo "::warning::falhou a coleta de pauta; seguindo com o resto"
-          $cli ingerir proposicoes \
-            || echo "::warning::falhou a coleta de proposicoes; seguindo com o resto"
+          # numa recarga do passado (de= informado), baixa de novo o que já existe
+          forcar=""; [ -n "$DE" ] && forcar="--forcar"
+          cli="dotnet src/Plenario.Cli/bin/Release/net8.0/Plenario.Cli.dll"
+          mkdir -p /tmp/coleta
+          coleta() {
+            local nome="$1"; shift
+            ( $cli ingerir "$@" > "/tmp/coleta/$nome.log" 2>&1 \
+              || echo "::warning::falhou a coleta de $nome; seguindo com o resto" >> "/tmp/coleta/$nome.log" ) &
+          }
+          coleta camara camara --de "$de" --ate "$ate" $forcar
+          coleta senado senado --de "$de" --ate "$ate"
+          coleta mpv mpv --ano "$ano"
+          coleta decretos decretos --ano "$ano"
+          coleta noticias noticias --dias 2
+          coleta series series
+          coleta pauta pauta
+          coleta proposicoes proposicoes
           # população por município (Censo 2022 e estimativas anuais); só baixa de novo a cada 30 dias
-          $cli ingerir municipios \
-            || echo "::warning::falhou a coleta de municipios; seguindo com o resto"
+          coleta municipios municipios
+          inicio=$SECONDS
+          wait
+          for f in /tmp/coleta/*.log; do
+            echo "::group::$(basename "$f" .log)"; cat "$f"; echo "::endgroup::"
+          done
+          echo "coleta inteira em $((SECONDS - inicio)) s"
 
       # A IA só roda se o segredo existir. Sem ele, tudo o mais continua funcionando.
       - name: Cataloga com IA (notícias de ontem e proposições em pauta)

@@ -14,9 +14,17 @@ public sealed class IngestorCamara
 
     public IngestorCamara(ClienteHttp http) => _http = http;
 
-    public async Task<List<Votacao>> Votacoes(DateOnly de, DateOnly ate, CancellationToken ct = default)
+    /// <summary>Quantas votações detalhar ao mesmo tempo (3 pedidos cada): rápido sem pesar na API da Câmara.</summary>
+    public int Paralelo { get; init; } = 5;
+
+    /// <param name="conhecidas">Ids já gravados: não são detalhados de novo, a não ser que sejam de <paramref name="refazerDesde"/>
+    /// em diante (votações recentes ainda podem ser corrigidas pela Câmara). Nulo = detalha todas.</param>
+    public async Task<List<Votacao>> Votacoes(DateOnly de, DateOnly ate, CancellationToken ct = default,
+        IReadOnlySet<string>? conhecidas = null, DateOnly? refazerDesde = null)
     {
         var r = new List<Votacao>();
+        using var vagas = new SemaphoreSlim(Math.Max(1, Paralelo));
+        int puladas = 0;
         // A API limita o intervalo de datas por consulta; vamos mês a mês.
         for (var ini = de; ini <= ate; ini = ini.AddMonths(1))
         {
@@ -25,28 +33,47 @@ public sealed class IngestorCamara
             while (url != null)
             {
                 using var doc = await _http.GetJson(url, ct);
+                var ids = new List<string>();
                 foreach (var item in doc.RootElement.Arr("dados"))
                 {
                     var id = item.Str("id");
                     if (id is null) continue;
-                    try { r.Add(await Detalhar(id, ct)); }
+                    var data = DateOnly.TryParse(item.Str("data"), CultureInfo.InvariantCulture, out var d) ? d : (DateOnly?)null;
+                    if (conhecidas is not null && conhecidas.Contains("camara:" + id) && (refazerDesde is null || data is null || data < refazerDesde))
+                    { puladas++; continue; }
+                    ids.Add(id);
+                }
+                // detalha em paralelo, mas devolve na ordem da lista
+                var tarefas = ids.Select(async id =>
+                {
+                    await vagas.WaitAsync(ct);
+                    try { return await Detalhar(id, ct); }
                     catch (HttpRequestException ex) when (ex.Message.Contains(" 404 "))
                     {
                         // a lista às vezes traz votações cujo detalhe ainda não foi publicado: pula e segue
                         Console.Error.WriteLine($"aviso: votação {id} sem detalhe na API (404), pulada");
+                        return null;
                     }
-                }
+                    finally { vagas.Release(); }
+                }).ToList();
+                foreach (var v in await Task.WhenAll(tarefas)) if (v is not null) r.Add(v);
                 url = doc.RootElement.Arr("links").FirstOrDefault(l => l.Str("rel") == "next").Str("href");
             }
         }
+        if (puladas > 0) Console.WriteLine($"  {puladas} votações já gravadas não foram baixadas de novo");
         return r;
     }
 
     public async Task<Votacao> Detalhar(string id, CancellationToken ct = default)
     {
-        using var det = await _http.GetJson($"{Base}/votacoes/{id}", ct);
-        using var votos = await _http.GetJson($"{Base}/votacoes/{id}/votos", ct);
-        using var orient = await _http.GetJson($"{Base}/votacoes/{id}/orientacoes", ct);
+        // os três pedidos da mesma votação saem juntos
+        var tDet = _http.GetJson($"{Base}/votacoes/{id}", ct);
+        var tVotos = _http.GetJson($"{Base}/votacoes/{id}/votos", ct);
+        var tOrient = _http.GetJson($"{Base}/votacoes/{id}/orientacoes", ct);
+        await Task.WhenAll(tDet, tVotos, tOrient);
+        using var det = tDet.Result;
+        using var votos = tVotos.Result;
+        using var orient = tOrient.Result;
         var v = Mapear(det.RootElement.GetProperty("dados"), votos.RootElement);
         foreach (var o in orient.RootElement.Arr("dados"))
             if (o.Str("siglaBancada") is { } b) v.Orientacoes[b] = NormalizarVoto.De(o.Str("orientacaoVoto") ?? o.Str("orientacao"));
