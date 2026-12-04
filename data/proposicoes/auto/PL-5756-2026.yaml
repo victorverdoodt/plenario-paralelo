@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5756-2026
+titulo: 'PL 5756/2026: Prorroga o prazo para uso e devolucao de recursos federais destinados a internet na rede publica de ensino'
+ementa: >-
+  Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da
+
+  rede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19.
+resumo: A proposta altera a Lei n 14.172 de 2021 para ampliar o prazo de aplicacao dos recursos repassados pela Uniao aos estados e ao Distrito Federal voltados ao acesso a internet para fins educacionais. Esses valores destinam-se a estabelecimentos de ensino, alunos e professores das redes publicas estaduais, distrital e municipais em razao da calamidade da covid-19. O texto tambem estende o prazo para que os entes federados restituam a Uniao eventuais saldos nao utilizados.
+argumentos_favor:
+- Permite que estados e municipios concluam licitacoes e contratacoes que sofreram atrasos administrativos, garantindo que os recursos cheguem as escolas e aos estudantes.
+- Evita o retorno prematuro de verbas ja destinadas a inclusao digital, assegurando o uso efetivo do dinheiro publico na conectividade da educacao basica.
+- Contribui para reduzir desigualdades no acesso a tecnologia entre alunos e professores da rede publica apos o periodo mais agudo da pandemia.
+argumentos_contra:
+- Adia a devolucao de recursos publicos nao executados ao Tesouro Nacional, impedindo que a Uniao realoque esses valores para outras areas prioritarias.
+- Reduz a cobranca por eficiencia e agilidade na gestao orcamentaria dos estados e municipios ao prorrogar prazos que ja estavam definidos em lei.
+- Prolonga regras criadas especificamente para o contexto emergencial da covid-19 mesmo apos o encerramento oficial do estado de calamidade publica.
+posicao:
+  federacao: 0.25
+  orcamento: -0.2
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5756/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655695
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199597
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6cdc32120a92f3be498702a33de28518b1b990bc215260f98c04f439df2555aa
+  gerado_em: 2026-12-04T22:52:24Z
+  confianca: media
+  ajustes: []

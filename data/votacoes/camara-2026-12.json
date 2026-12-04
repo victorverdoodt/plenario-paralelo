@@ -3,7 +3,7 @@
     "id": "camara:1514259-25",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1514259-25",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514259",
     "proposicoes": [
       "PL-2031-2015"
     ],
@@ -51,7 +51,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -87,7 +87,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -195,7 +195,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -231,7 +231,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -267,7 +267,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -303,7 +303,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -329,7 +329,7 @@
     "id": "camara:2283910-42",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2283910-42",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2283910",
     "proposicoes": [
       "PL-3814-2020"
     ],
@@ -377,7 +377,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -413,7 +413,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -449,7 +449,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -485,7 +485,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -521,7 +521,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -557,7 +557,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -593,7 +593,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -647,7 +647,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -683,7 +683,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -709,7 +709,7 @@
     "id": "camara:2336566-74",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2336566-74",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2726-2022"
     ],
@@ -729,7 +729,7 @@
     "id": "camara:2336566-77",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2336566-77",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2726-2022"
     ],
@@ -749,7 +749,7 @@
     "id": "camara:2336566-79",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2336566-79",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2726-2022"
     ],
@@ -769,7 +769,7 @@
     "id": "camara:2341099-75",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2341099-75",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PLP-150-2022"
     ],
@@ -3856,7 +3856,7 @@
     "id": "camara:2341099-79",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2341099-79",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PLP-150-2022"
     ],
@@ -6803,7 +6803,7 @@
     "id": "camara:2341099-81",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2341099-81",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PLP-150-2022"
     ],
@@ -6851,7 +6851,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -6877,7 +6877,7 @@
     "id": "camara:2372725-22",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2372725-22",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372725",
     "proposicoes": [
       "PL-3409-2023"
     ],
@@ -6897,7 +6897,7 @@
     "id": "camara:2372725-23",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2372725-23",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372725",
     "proposicoes": [
       "PL-3409-2023"
     ],
@@ -6909,7 +6909,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -6945,7 +6945,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -6981,7 +6981,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -7017,7 +7017,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -7025,7 +7025,7 @@
     "id": "camara:2405324-63",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-63",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-5621-2023"
     ],
@@ -7045,7 +7045,7 @@
     "id": "camara:2405324-66",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2405324-66",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-5621-2023"
     ],
@@ -7093,7 +7093,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -7129,7 +7129,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -7137,7 +7137,7 @@
     "id": "camara:2552505-8",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2552505-8",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-5875-2013"
     ],
@@ -7185,7 +7185,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -7221,7 +7221,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -7257,7 +7257,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -7293,7 +7293,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -7301,7 +7301,7 @@
     "id": "camara:2607841-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2607841-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-6052-2025"
     ],
@@ -7321,7 +7321,7 @@
     "id": "camara:2628054-44",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2628054-44",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2632-2026"
     ],
@@ -7341,7 +7341,7 @@
     "id": "camara:2628054-47",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2628054-47",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2632-2026"
     ],
@@ -7361,7 +7361,7 @@
     "id": "camara:2633467-12",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2633467-12",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-4012-2021"
     ],
@@ -7381,7 +7381,7 @@
     "id": "camara:2636164-37",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2636164-37",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-3402-2026"
     ],
@@ -10279,7 +10279,7 @@
     "id": "camara:2636164-40",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2636164-40",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-3402-2026"
     ],
@@ -10327,7 +10327,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -10335,7 +10335,7 @@
     "id": "camara:2642095-29",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-29",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-4909-2026"
     ],
@@ -10355,7 +10355,7 @@
     "id": "camara:2642095-31",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-31",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-4909-2026"
     ],
@@ -10375,7 +10375,7 @@
     "id": "camara:2642095-33",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642095-33",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-4909-2026"
     ],
@@ -10395,7 +10395,7 @@
     "id": "camara:2643736-22",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2643736-22",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-5072-2026"
     ],
@@ -10415,7 +10415,7 @@
     "id": "camara:2643736-25",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2643736-25",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-5072-2026"
     ],
@@ -10435,7 +10435,7 @@
     "id": "camara:2652526-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652526-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2366-2026"
     ],
@@ -10455,7 +10455,7 @@
     "id": "camara:2652980-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652980-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-3024-2026"
     ],
@@ -10475,7 +10475,7 @@
     "id": "camara:2652982-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652982-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-3229-2026"
     ],
@@ -10495,7 +10495,7 @@
     "id": "camara:2654481-8",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2654481-8",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2263-2026"
     ],
@@ -10515,7 +10515,7 @@
     "id": "camara:2655431-8",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655431-8",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-562-2026"
     ],
@@ -10535,7 +10535,7 @@
     "id": "camara:2655695-11",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655695",
     "proposicoes": [
       "PL-5756-2026"
     ],
@@ -10555,7 +10555,7 @@
     "id": "camara:2655695-12",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655695-12",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655695",
     "proposicoes": [
       "PL-5756-2026"
     ],
@@ -10567,7 +10567,7 @@
       "abstencao": 0,
       "outros": 0
     },
-    "procedimental": false,
+    "procedimental": true,
     "orientacoes": {},
     "nominais": []
   },
@@ -10575,7 +10575,7 @@
     "id": "camara:2658903-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2658903-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-6136-2025"
     ],
@@ -10595,7 +10595,7 @@
     "id": "camara:2659058-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2659058-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PLP-317-2026"
     ],
@@ -10615,7 +10615,7 @@
     "id": "camara:2659669-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2659669-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-8132-2014"
     ],
@@ -13352,7 +13352,7 @@
     "id": "camara:2660013-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660013-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2493-2026"
     ],
@@ -13372,7 +13372,7 @@
     "id": "camara:2660246-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660246-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-2231-2019"
     ],
@@ -13392,7 +13392,7 @@
     "id": "camara:2661311-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661311-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-4309-2021"
     ],
@@ -16402,7 +16402,7 @@
     "id": "camara:2661313-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661313-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-3417-2026"
     ],
@@ -16422,7 +16422,7 @@
     "id": "camara:2661567-7",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661567-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85597",
     "proposicoes": [
       "PL-5756-2026"
     ],
@@ -16442,7 +16442,7 @@
     "id": "camara:381206-74",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/381206-74",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=381206",
     "proposicoes": [
       "PL-2634-2007"
     ],
@@ -16462,7 +16462,7 @@
     "id": "camara:388915-45",
     "casa": "camara",
     "data": "2026-12-02",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/388915-45",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=388915",
     "proposicoes": [
       "PL-3154-2008"
     ],
@@ -16518,7 +16518,7 @@
     "id": "camara:110593-119",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/110593-119",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-724-2003"
     ],
@@ -16538,7 +16538,7 @@
     "id": "camara:110593-121",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/110593-121",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-724-2003"
     ],
@@ -16558,7 +16558,7 @@
     "id": "camara:2448532-39",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2448532-39",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-2826-2024"
     ],
@@ -16578,7 +16578,7 @@
     "id": "camara:2462635-57",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-57",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-3965-2024"
     ],
@@ -16598,7 +16598,7 @@
     "id": "camara:2462635-59",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-59",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-3965-2024"
     ],
@@ -16618,7 +16618,7 @@
     "id": "camara:2462635-62",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-62",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-3965-2024"
     ],
@@ -16638,7 +16638,7 @@
     "id": "camara:2462635-65",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-65",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-3965-2024"
     ],
@@ -16658,7 +16658,7 @@
     "id": "camara:2462635-67",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-67",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-3965-2024"
     ],
@@ -16678,7 +16678,7 @@
     "id": "camara:2462635-70",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-70",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-3965-2024"
     ],
@@ -16698,7 +16698,7 @@
     "id": "camara:2562481-25",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-25",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -16718,7 +16718,7 @@
     "id": "camara:2562481-27",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-27",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -16738,7 +16738,7 @@
     "id": "camara:2562481-42",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-42",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -19881,7 +19881,7 @@
     "id": "camara:2562481-46",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-46",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -23220,7 +23220,7 @@
     "id": "camara:2562481-50",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-50",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -23240,7 +23240,7 @@
     "id": "camara:2562481-52",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-52",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -23260,7 +23260,7 @@
     "id": "camara:2562481-55",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-55",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -23280,7 +23280,7 @@
     "id": "camara:2562481-60",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-60",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -23300,7 +23300,7 @@
     "id": "camara:2562481-63",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-63",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -23320,7 +23320,7 @@
     "id": "camara:2562481-66",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-66",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -23340,7 +23340,7 @@
     "id": "camara:2562481-68",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-68",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4675-2025"
     ],
@@ -23360,7 +23360,7 @@
     "id": "camara:2629121-19",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-19",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-2653-2026"
     ],
@@ -23380,7 +23380,7 @@
     "id": "camara:2629121-21",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-21",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-2653-2026"
     ],
@@ -23400,7 +23400,7 @@
     "id": "camara:2629121-26",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-26",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-2653-2026"
     ],
@@ -23420,7 +23420,7 @@
     "id": "camara:2629121-27",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-27",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-2653-2026"
     ],
@@ -23440,7 +23440,7 @@
     "id": "camara:2652979-7",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652979-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-4754-2024"
     ],
@@ -23460,7 +23460,7 @@
     "id": "camara:2660334-7",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660334-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PL-2500-2025"
     ],
@@ -23480,7 +23480,7 @@
     "id": "camara:2661809-7",
     "casa": "camara",
     "data": "2026-12-03",
-    "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661809-7",
+    "url": "https://www.camara.leg.br/evento-legislativo/85631",
     "proposicoes": [
       "PLP-321-2026"
     ],

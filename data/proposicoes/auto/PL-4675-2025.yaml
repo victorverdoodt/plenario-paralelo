@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4675-2025
+titulo: 'PL 4675/2025: Altera a Lei de Defesa da Concorrência para regular agentes econômicos de relevância sistêmica em mercados digitais e cria a Superintendência de Mercados Digitais no Cade'
+ementa: Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica
+resumo: A proposta altera a Lei nº 12.529 de 2011 para estabelecer procedimentos administrativos voltados à identificação de agentes econômicos com relevância sistêmica em mercados digitais. O texto permite a imposição de obrigações especiais a esses agentes dentro do Sistema Brasileiro de Defesa da Concorrência. Além disso, cria a Superintendência de Mercados Digitais na estrutura do Conselho Administrativo de Defesa Econômica (Cade), definindo suas finalidades, competências e organização administrativa.
+argumentos_favor:
+- Os mercados digitais tendem à rápida concentração devido aos efeitos de rede, exigindo atuação regulatória preventiva para preservar a livre concorrência.
+- A criação de uma superintendência especializada dota o Cade de estrutura técnica dedicada para analisar modelos de negócios baseados em dados e plataformas digitais.
+- A imposição de obrigações especiais a agentes sistêmicos pode reduzir barreiras de entrada para concorrentes menores e ampliar as opções disponíveis aos consumidores.
+argumentos_contra:
+- A criação de obrigações prévias e específicas pode gerar insegurança jurídica e desestimular investimentos e inovação no setor de tecnologia no país.
+- A legislação concorrencial vigente já dispõe de mecanismos para investigar e punir abusos de posição dominante sem necessidade de novas camadas regulatórias.
+- A ampliação da estrutura administrativa do Cade e o aumento das exigências regulatórias elevam os gastos públicos e os custos de conformidade das empresas.
+posicao:
+  economica: -0.4
+  decisao: 0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4675/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003060
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 775e36e674972b5a7a4a5cc0fb0ab74e1f84fcf5e01adf79c124e66911f44fa7
+  gerado_em: 2026-12-04T22:54:38Z
+  confianca: baixa
+  ajustes: []

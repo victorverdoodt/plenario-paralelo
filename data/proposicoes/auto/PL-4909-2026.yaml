@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4909-2026
+titulo: 'PL 4909/2026: Altera o Código Civil e a Lei de Registros Públicos para extinguir filiação e direito a alimentos por abandono ou violência'
+ementa: Dispõe sobre a extinção do vínculo de filiação e a perda do direito a alimentos, no âmbito das relações entre ascendentes e descendentes, em razão da prática de abandono afetivo grave, violência doméstica ou familiar, ou abuso sexual, exploração sexual ou submissão a tratamento cruel ou degradante; altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), e dá outras providências.
+resumo: O projeto altera o Código Civil e a Lei de Registros Públicos para permitir a extinção judicial do vínculo de filiação entre ascendentes e descendentes em casos de abandono afetivo grave, violência doméstica ou familiar, abuso ou exploração sexual e tratamento cruel ou degradante. A proposta também determina a perda do direito a receber pensão alimentícia por parte de quem praticar essas condutas. Além disso, autoriza as alterações correspondentes no registro civil de nascimento para formalizar o desligamento do vínculo de parentesco.
+argumentos_favor:
+- Defensores apontam que a medida protege vítimas de violência, abuso e abandono ao impedir que sejam obrigadas por lei a pagar pensão ou manter vínculo jurídico com seus agressores.
+- Apoiadores argumentam que o projeto reforça a dignidade humana e a proteção integral, evitando que responsáveis por maus-tratos se beneficiem financeiramente da relação familiar que violaram.
+- Argumenta-se ainda que a alteração traz alívio psicológico e segurança jurídica às vítimas ao permitir a retirada formal do nome do agressor dos documentos de registro civil.
+argumentos_contra:
+- Críticos alertam que a extinção definitiva do vínculo de filiação apaga a identidade biológica e jurídica do indivíduo, podendo gerar impactos irreversíveis em direitos sucessórios e previdenciários.
+- Opositores ressaltam que conceitos como abandono afetivo grave envolvem alta subjetividade, o que pode estimular litígios familiares complexos e aumentar a insegurança jurídica nos tribunais.
+- Aponta-se também que a legislação atual já prevê a destituição do poder familiar e a exclusão por indignidade na herança, tornando o rompimento completo do registro uma medida excessiva que pode afetar outros parentes.
+posicao:
+  social: -0.3
+  liberdades: -0.2
+  seguranca: 0.2
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4909/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642095
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168933
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 86f08ed74766a361b8aeb41bcd70e3afa104daf33945bc55ae05ce5772adfcfb
+  gerado_em: 2026-12-04T22:54:38Z
+  confianca: media
+  ajustes: []

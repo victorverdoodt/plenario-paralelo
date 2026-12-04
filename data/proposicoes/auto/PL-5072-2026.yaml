@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5072-2026
+titulo: 'PL 5072/2026: Institui gratuidade no transporte público para participantes do Enem'
+ementa: Institui o Passe Enem, benefício tarifário destinado a assegurar gratuidade no transporte público coletivo aos participantes do Exame Nacional do Ensino Médio nos dias de aplicação das provas, e dispõe sobre seu custeio pela União.
+resumo: A proposta cria o Passe Enem para assegurar gratuidade no transporte público coletivo, metropolitano, ferroviário e aquático aos inscritos no Exame Nacional do Ensino Médio nos dias de realização das provas. O texto também determina que os custos desse benefício tarifário sejam financiados pela União.
+argumentos_favor:
+- Defensores da proposta afirmam que a gratuidade reduz a abstenção no exame ao eliminar a barreira financeira do deslocamento para estudantes de baixa renda.
+- Apoiadores destacam que o custeio pela União evita sobrecarga nos orçamentos municipais e nas tarifas pagas pelos demais usuários do sistema.
+- Proponentes argumentam que a abrangência dos modais ferroviário, aquático e metropolitano amplia a igualdade de condições de acesso ao ensino superior.
+argumentos_contra:
+- Críticos apontam que a medida cria uma despesa obrigatória recorrente para o orçamento federal em um cenário de restrição fiscal.
+- Opositores argumentam que o benefício universal a todos os inscritos inclui candidatos que poderiam arcar com a passagem, reduzindo a focalização do gasto público.
+- Especialistas contrários observam que o ressarcimento às operadoras locais pela União pode gerar burocracia operacional e divergências sobre o cálculo dos valores.
+posicao:
+  distribuicao: -0.4
+  federacao: -0.2
+  orcamento: -0.3
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5072/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643736
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172248
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 095b496e263241f496ff3da13637a2f4b24d8f129bc6c0785df386f045e9405f
+  gerado_em: 2026-12-04T22:54:38Z
+  confianca: media
+  ajustes: []
