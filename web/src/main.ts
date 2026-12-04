@@ -8,7 +8,7 @@ import { Montador } from "./ui/montar";
 import { Teste } from "./ui/teste";
 import { AoVivo } from "./ui/aovivo";
 import { Projecoes } from "./ui/projecoes";
-import { Perfil } from "./ui/perfil";
+import { Perfil, wizardEmAndamento } from "./ui/perfil";
 import type { EstadoDia, Resultado } from "./tipos";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
@@ -92,7 +92,8 @@ async function iniciar() {
   const entrou = new URLSearchParams(location.search).get("entrou");
   if (entrou) {
     history.replaceState(null, "", location.pathname);
-    gaveta.carregar().then(() => gaveta.abrir("abertas"));
+    // Se saiu do passo a passo para entrar, volta para ele; se não, abre a pauta.
+    gaveta.carregar().then(() => (wizardEmAndamento() ? gaveta.participacao.pedirPerfil() : gaveta.abrir("abertas")));
     if (entrou === "expirado") alertaSuave("O link expirou ou já foi usado. Peça outro.");
   }
 
@@ -160,9 +161,10 @@ async function iniciar() {
   });
   if (location.hash === "#projecoes") projecoes.abrir();
   const teste = new Teste((alvo) => montador.comoVoce(alvo));
-  $("#abrir-teste").onclick = () => teste.abrir();
   const perfil = new Perfil(gaveta.participacao, teste);
   gaveta.participacao.pedirPerfil = () => perfil.abrir();
+  $("#abrir-teste").onclick = () => perfil.abrir();
+  if (location.hash === "#participar") perfil.abrir();
   if (location.hash === "#teste") teste.abrir();
 
   const slider = $("#linha-do-tempo") as HTMLInputElement;

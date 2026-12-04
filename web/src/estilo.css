@@ -528,6 +528,52 @@ body.no-futuro .bem-estar .rotulo::after { content: " projetado"; text-transform
 .perfil .link.perigo { color: var(--ruim); }
 .perfil .apagar { display: flex; gap: 16px; margin-top: 14px; }
 .acoes-conta { display: inline-flex; gap: 10px; }
+
+/* ---------------------------------------------------------------- passo a passo para participar */
+.modal.wizard { width: min(620px, calc(100vw - 32px)); }
+.wizard .trilha { display: flex; list-style: none; padding: 0; margin: 12px 0 16px; counter-reset: p; }
+.wizard .trilha li { flex: 1; display: grid; justify-items: center; gap: 4px; position: relative; font-size: 11px; color: var(--apagado); text-align: center; }
+.wizard .trilha li + li::before { content: ""; position: absolute; top: 14px; right: 50%; width: 100%; height: 2px; background: var(--borda); z-index: 0; }
+.wizard .trilha li.feito + li::before, .wizard .trilha li.feito::before { background: var(--marca); }
+.wizard .trilha button { position: relative; z-index: 1; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--borda); background: #fff; font: inherit; font-weight: 700; color: var(--apagado); cursor: pointer; }
+.wizard .trilha button:disabled { cursor: default; opacity: 0.7; }
+.wizard .trilha li.feito button { background: var(--marca); border-color: var(--marca); color: #fff; }
+.wizard .trilha li.atual button { border-color: var(--marca); color: var(--marca); box-shadow: 0 0 0 4px var(--urna); }
+.wizard .trilha li.atual span { color: var(--texto); font-weight: 700; }
+.wizard .corpo-passo { min-height: 220px; display: grid; gap: 10px; align-content: start; }
+.wizard .corpo-passo h4 { margin: 0; font-family: "Nunito Variable", "Inter", system-ui, sans-serif; font-weight: 800; font-size: 17px; color: var(--marca); }
+.wizard .corpo-passo p { margin: 0; }
+.wizard .porque-lista { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 13px; line-height: 1.45; }
+.wizard .porque-lista b { display: block; color: var(--marca); }
+.wizard .aceite { padding: 10px 12px; border-radius: 10px; background: #fdf6e3; border: 1px solid #f0dfa8; }
+.wizard .faixas { color: var(--apagado); font-size: 12px; }
+.wizard .aviso { color: #9a6a00; font-size: 13px; }
+.wizard .pe-wizard { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--borda); }
+.wizard .pe-wizard .entrar { margin-left: auto; }
+.resumo-perfil { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0; font-size: 13px; }
+.resumo-perfil dt { color: var(--apagado); }
+.resumo-perfil dd { margin: 0; }
+.teste-matrizes { display: grid; gap: 10px; }
+.teste-matrizes .progresso-teste { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--apagado); }
+.teste-matrizes .progresso-teste .barra { flex: 1; height: 6px; border-radius: 3px; background: #eef0f5; overflow: hidden; }
+.teste-matrizes .progresso-teste .barra i { display: block; height: 100%; background: var(--marca); }
+.matriz { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; width: min(300px, 100%); margin: 0 auto; padding: 6px; border-radius: 12px; background: #eef0f5; }
+.matriz.exemplo { width: min(180px, 60%); }
+.matriz .celula { aspect-ratio: 1; background: #fff; border-radius: 8px; display: grid; place-items: center; }
+.matriz .celula svg { width: 100%; height: 100%; }
+.matriz .celula.falta { background: #fdf6e3; border: 2px dashed var(--urna); font-family: "Nunito Variable", system-ui, sans-serif; font-weight: 800; font-size: 28px; color: #b08600; }
+.opcoes-matriz { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; width: min(420px, 100%); margin: 0 auto; }
+.opcao-matriz { position: relative; aspect-ratio: 1; padding: 0; border: 2px solid var(--borda); border-radius: 10px; background: #fff; cursor: pointer; }
+.opcao-matriz:hover, .opcao-matriz:focus-visible { border-color: var(--marca); }
+.opcao-matriz.marcada { border-color: var(--marca); box-shadow: 0 0 0 3px var(--urna); }
+.opcao-matriz svg { width: 100%; height: 100%; display: block; }
+.opcao-matriz span { position: absolute; top: 3px; left: 6px; font-size: 10px; color: var(--apagado); }
+@media (max-width: 760px) {
+  .modal.wizard { width: auto; }
+  .wizard .trilha span { display: none; }
+  .wizard .trilha li.atual span { display: block; position: absolute; top: 34px; white-space: nowrap; }
+  .wizard .trilha { margin-bottom: 26px; }
+}
 @media (max-width: 760px) {
   /* No celular a data fica em cima do trilho: a marca de hoje vira só um traço. */
   #marca-hoje { font-size: 0; width: 4px; height: 14px; padding: 0; top: 4px; border-radius: 2px; }

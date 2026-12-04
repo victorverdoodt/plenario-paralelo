@@ -19,12 +19,15 @@ export class Participacao {
   votos: Record<string, Voto> = {};
   placar: Record<string, Placar> = {};
   /** Situação do perfil para votar (dados + teste, com consentimento). */
-  perfil: { completo: boolean; falta: string[]; versaoTeste: number } | null = null;
+  perfil: { completo: boolean; falta: string[]; versaoTeste: number; versaoMatrizes?: number } | null = null;
   /** Abre o passo a passo do perfil (definido em main.ts). */
   pedirPerfil: () => void = () => {};
   /** Pessoas que já votaram em alguma proposição. */
   participantes = 0;
   private aoMudar: () => void = () => {};
+  private marcarPronto: () => void = () => {};
+  /** Resolve quando config, sessão e perfil já foram lidos da API (ou a API não respondeu). */
+  pronto = new Promise<void>((ok) => { this.marcarPronto = ok; });
 
   get disponivel() { return Boolean(this.config && (this.config.google || this.config.email)); }
 
@@ -39,6 +42,7 @@ export class Participacao {
       this.config = c; this.logado = e.logado; this.votos = e.votos; this.perfil = e.perfil ?? null;
       this.placar = p?.proposicoes ?? {}; this.participantes = p?.participantes ?? 0;
     } catch { this.config = null; }
+    this.marcarPronto();
     this.aoMudar();
   }
 
@@ -50,7 +54,7 @@ export class Participacao {
     if (r.status === 401) { this.logado = false; this.entrar(); return null; }
     if (r.status === 403) {
       const j = (await r.json().catch(() => ({}))) as { falta?: string[]; erro?: string };
-      if (j.falta) { this.perfil = { completo: false, falta: j.falta, versaoTeste: this.perfil?.versaoTeste ?? 1 }; this.pedirPerfil(); return null; }
+      if (j.falta) { this.perfil = { ...this.perfil, completo: false, falta: j.falta, versaoTeste: this.perfil?.versaoTeste ?? 1 }; this.pedirPerfil(); return null; }
       return j.erro ?? "não foi possível votar agora";
     }
     if (!r.ok) return ((await r.json().catch(() => ({}))) as { erro?: string }).erro ?? "não foi possível votar agora";
@@ -73,7 +77,7 @@ export class Participacao {
   /** Apaga perfil e votos; com conta=true, a conta inteira. */
   async apagar(conta: boolean) {
     await fetch("/api/apagar", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ conta }) });
-    this.votos = {}; this.perfil = { completo: false, falta: ["consentimento", "dados", "teste"], versaoTeste: this.perfil?.versaoTeste ?? 1 };
+    this.votos = {}; this.perfil = { ...this.perfil, completo: false, falta: ["consentimento", "dados", "teste", "matrizes"], versaoTeste: this.perfil?.versaoTeste ?? 1 };
     if (conta) { this.logado = false; this.perfil = null; }
     this.aoMudar();
   }
