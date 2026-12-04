@@ -23,6 +23,8 @@ public sealed class Cenario
     /// <summary>Séries reais que viram choques mensais (Selic, dólar, commodities, produção).</summary>
     public List<Plenario.Core.Modelo.ExogenaConfig> Exogenas { get; set; } = new();
     public SaidaConfig Saida { get; set; } = new();
+    /// <summary>Arquivo gerado pelo comando calibrar (relativo ao cenário). Se existir, ajusta tendências e exógenas.</summary>
+    public string? Calibracao { get; set; }
 }
 
 public sealed class PopulacaoConfig

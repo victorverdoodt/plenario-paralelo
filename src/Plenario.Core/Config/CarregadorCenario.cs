@@ -21,7 +21,7 @@ public static class CarregadorCenario
 
     private static readonly IDeserializer YamlBruto = new DeserializerBuilder().Build();
 
-    public static Cenario Carregar(string caminho, IEnumerable<string>? sobrescritas = null)
+    public static Cenario Carregar(string caminho, IEnumerable<string>? sobrescritas = null, bool calibrado = true)
     {
         var arvore = CarregarArvore(Path.GetFullPath(caminho), new HashSet<string>());
         arvore.Remove("extends");
@@ -29,18 +29,34 @@ public static class CarregadorCenario
             AplicarSobrescrita(arvore, s);
         var texto = YamlOut.Serialize(arvore);
         var cenario = Yaml.Deserialize<Cenario>(texto);
+        if (calibrado && ArquivoCalibracao(caminho, cenario.Calibracao) is { } cal)
+            Plenario.Core.Simulacao.Calibrador.Aplicar(cenario,
+                Yaml.Deserialize<Plenario.Core.Simulacao.CalibracaoArquivo>(File.ReadAllText(cal)));
         Validar(cenario);
         return cenario;
     }
 
+    /// <summary>Caminho do arquivo de calibração do cenário, se ele existir.</summary>
+    public static string? ArquivoCalibracao(string caminhoCenario, string? calibracao)
+    {
+        if (string.IsNullOrWhiteSpace(calibracao)) return null;
+        var p = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(caminhoCenario))!, calibracao));
+        return File.Exists(p) ? p : null;
+    }
+
     /// <summary>Versão mesclada do cenário em YAML, útil para conferir o que vai rodar.</summary>
-    public static string Resolver(string caminho, IEnumerable<string>? sobrescritas = null)
+    public static string Resolver(string caminho, IEnumerable<string>? sobrescritas = null, bool calibrado = true)
     {
         var arvore = CarregarArvore(Path.GetFullPath(caminho), new HashSet<string>());
         arvore.Remove("extends");
         foreach (var s in sobrescritas ?? Array.Empty<string>())
             AplicarSobrescrita(arvore, s);
-        return YamlOut.Serialize(arvore);
+        var texto = YamlOut.Serialize(arvore);
+        // A calibração entra no texto resolvido (e portanto no hash da entrada), como um anexo comentado.
+        if (calibrado && ArquivoCalibracao(caminho, arvore.TryGetValue("calibracao", out var c) ? c?.ToString() : null) is { } cal)
+            texto += "\n# --- calibracao: " + Path.GetFileName(cal) + "\n" +
+                     string.Join("\n", File.ReadAllText(cal).ReplaceLineEndings("\n").Split('\n').Select(l => "# " + l)) + "\n";
+        return texto;
     }
 
     private static Dictionary<object, object?> CarregarArvore(string caminho, HashSet<string> visitados)

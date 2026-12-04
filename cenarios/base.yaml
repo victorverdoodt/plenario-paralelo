@@ -213,3 +213,6 @@ dados:
 
 saida:
   intervalo_dias: 7
+
+# Ajuste contra o Brasil real, gerado por `calibrar` (docs/calibracao.md). Se o arquivo não existir, nada muda.
+calibracao: ../data/calibracao/base.yaml

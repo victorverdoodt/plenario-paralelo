@@ -23,6 +23,7 @@ try
         "catalogar" when opcoes.Sub == "choques" => await ComandosDiarios.CatalogarChoques(opcoes),
         "catalogar" when opcoes.Sub == "proposicoes" => await ComandosDiarios.CatalogarProposicoes(opcoes),
         "abertas" => ComandosDiarios.Abertas(opcoes),
+        "calibrar" => ComandosDiarios.Calibrar(opcoes),
         "exportar-votacoes" => ComandosDiarios.ExportarVotacoes(opcoes),
         "candidatas" => Comandos.Candidatas(opcoes),
         "alinhamento" => Comandos.Alinhamento(opcoes),

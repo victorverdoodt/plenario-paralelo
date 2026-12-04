@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Plenario.Core.Config;
 using Plenario.Core.Modelo;
+using Plenario.Core.Simulacao;
 using Plenario.Ingest;
 using Plenario.Ingest.Ia;
 
@@ -321,6 +322,51 @@ static class ComandosDiarios
         Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(destino))!);
         File.WriteAllText(destino, JsonSerializer.Serialize(saida, RepositorioDados.Json));
         Console.WriteLine($"{saida.Count} séries → {destino}");
+        return 0;
+    }
+
+    /// <summary>
+    /// Calibra o cenário contra as séries reais que medem os indicadores (campo indicador em data/fontes/series.yaml)
+    /// e grava o resultado no arquivo de calibração do cenário, que o carregador aplica em toda rodada.
+    /// </summary>
+    public static int Calibrar(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var arquivo = a.Get("cenario", "cenarios/base.yaml");
+        var cenario = CarregadorCenario.Carregar(arquivo, a.Sets, calibrado: false);
+        var dados = RepositorioDados.Carregar(cenario, raiz);
+        var lista = ListaSeries.Carregar(Path.Combine(raiz, a.Get("fontes", "data/fontes/series.yaml")));
+        var alvos = new Dictionary<string, (string, List<PontoReal>)>();
+        foreach (var s in lista.Series.Where(s => s.Ativa && !string.IsNullOrEmpty(s.Indicador)))
+        {
+            var arq = Path.Combine(raiz, cenario.Dados.Series, s.Id + ".json");
+            if (!File.Exists(arq)) { Console.WriteLine($"  sem dados de {s.Id} (rode ingerir series)"); continue; }
+            alvos[s.Indicador!] = (s.Id, JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new());
+        }
+        if (alvos.Count == 0) { Console.Error.WriteLine("erro: nenhuma série real para calibrar"); return 1; }
+
+        var cal = Calibrador.Calibrar(cenario, dados, alvos);
+        Console.WriteLine($"calibração de {cenario.Id} ({cal.Inicio} a {cal.Fim}), validação a partir de {cal.CorteValidacao ?? "-"}:");
+        foreach (var (id, c) in cal.Indicadores)
+            Console.WriteLine($"  {id,-16} erro {c.ErroAntes,8:0.###} → {c.ErroDepois,8:0.###}  validação {c.ErroValidacao?.ToString("0.###") ?? "-",8}" +
+                              $"  tendência {c.Tendencia:0.###}  reversão {c.Reversao}  escala {c.EscalaExogenas:0.##}" +
+                              $"  final {c.FinalSimulado:0.##} (real {c.FinalReal:0.##} em {c.DataFinal})");
+        if (a.Valores.ContainsKey("seco")) return 0;
+
+        var destinoRel = cenario.Calibracao ?? throw new ArgumentException("o cenário não define 'calibracao' (caminho do arquivo)");
+        var destino = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(arquivo))!, destinoRel));
+        Directory.CreateDirectory(Path.GetDirectoryName(destino)!);
+        var yaml = new YamlDotNet.Serialization.SerializerBuilder()
+            .WithNamingConvention(YamlDotNet.Serialization.NamingConventions.UnderscoredNamingConvention.Instance)
+            .ConfigureDefaultValuesHandling(YamlDotNet.Serialization.DefaultValuesHandling.OmitNull)
+            .Build().Serialize(cal);
+        File.WriteAllText(destino,
+            "# Gerado por `calibrar`. Não edite à mão: rode o comando de novo.\n" +
+            "# tendencia: para onde o indicador anda sem empurrão (o que o modelo ainda não explica).\n" +
+            "# escala_exogenas: multiplica as elasticidades das exógenas desse indicador no cenário.\n" +
+            "# erro_*: raiz do erro quadrático médio, na unidade do indicador. erro_validacao: últimos meses, calibrando sem eles.\n" +
+            yaml);
+        Console.WriteLine($"gravado em {Path.GetRelativePath(raiz, destino)}");
         return 0;
     }
 

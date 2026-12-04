@@ -64,3 +64,28 @@ pelo bloco `exogenas` do cenário. Cada mês, a variação da série vira um cho
 As elasticidades em `cenarios/base.yaml` são ordens de grandeza, marcadas como suposição. Para testar outra, use
 `--set` ou um cenário que herde do base. O IC-Br geral fica só no site, porque somá-lo aos subíndices contaria o mesmo efeito duas vezes. Ibovespa, cotações de soja, petróleo, café, milho e minério, endividamento
 e inadimplência das famílias são acompanhados no site (aba "Brasil real") e podem virar exógenas do mesmo jeito.
+
+## Calibração automática contra o Brasil real
+
+O comando `calibrar --cenario cenarios/base.yaml` compara a trajetória da sociedade indireta (o Brasil real: mesmos
+choques e as leis que o Congresso de fato aprovou) com as séries oficiais que medem cada indicador. Hoje são três:
+desocupação da PNAD (desemprego), IPCA em 12 meses (inflação) e dívida bruta (dívida pública). Para cada um, ajusta:
+
+| Parâmetro | O que é |
+| --- | --- |
+| `tendencia` | para onde o indicador anda quando nada o empurra. É a parte do caminho real que o modelo ainda não explica. |
+| `reversao` | quão rápido ele anda até a tendência (fração por dia), escolhida numa grade de 0 a 0,03. |
+| `escala_exogenas` | multiplica as elasticidades das exógenas desse indicador, de 0 a 3. 1 = as suposições do cenário. |
+
+A busca é determinística: grade para escala e reversão, mínimos quadrados para a tendência. Uma penalidade leve puxa
+a escala para 1 e a tendência para o valor inicial, para o ajuste não decorar ruído. O resultado vai para
+`data/calibracao/base.yaml`, com o erro de cada indicador antes e depois. O `erro_validacao` mede o erro nos últimos
+6 meses quando a calibração usa só os meses anteriores. Se ele for muito maior que `erro_depois`, o ajuste decorou
+em vez de explicar.
+
+O cenário aplica esse arquivo em toda rodada (`calibracao:` no base.yaml), e ele entra no hash da entrada. O workflow
+diário recalibra todo dia e grava o arquivo no commit, então cada mudança fica no histórico. Para rodar sem a
+calibração, use `--set calibracao=`.
+
+A calibração é igual para as quatro sociedades e não mexe nos efeitos das leis. Então ela não favorece nenhum modo
+de decidir: só faz o ponto de partida comum seguir o Brasil que de fato aconteceu.
