@@ -12,8 +12,8 @@
     "id": "57420780f89b",
     "fonte": "g1-politica",
     "qualidade": "imprensa",
-    "titulo": "Julgamento do TSE tem placar de 6 a 0 pela aprovação das contas de Lula e Alckmin; Nunes Marques ainda não votou",
-    "resumo": "Lula e Geraldo Alckmin em caminhão em ato da vitória na Avenida Paulista Abraão Cruz/TV Globo O Tribunal Superior Eleitoral (TSE) julga nesta sexta-feira (4) as contas da campanha do presidente Luiz Inácio Lula da Silva (PT) e do vice-presidente Geraldo Alckmin, reeleitos neste ano. O relator, ministro Dias Toffoli, votou pela aprovação das contas, sem ressalvas, nesta manhã. Os ministros Sebastião Reis, Estela Aranha, Floriano Peixoto, Ricardo Villas Boas Cuêva e André Mendonça acompanharam o relator. O placar está em 6 a 0 pela aprovação das contas sem ressalvas. Resta apenas o voto do minis…",
+    "titulo": "Por unanimidade, TSE aprova contas de Lula e Alckmin",
+    "resumo": "Lula e Geraldo Alckmin em caminhão em ato da vitória na Avenida Paulista Abraão Cruz/TV Globo O Tribunal Superior Eleitoral (TSE) aprovou nesta sexta-feira (4) por unanimidade as contas da campanha do presidente Luiz Inácio Lula da Silva (PT) e do vice-presidente Geraldo Alckmin, reeleitos neste ano. O relator, ministro Dias Toffoli, votou pela aprovação das contas, sem ressalvas, nesta manhã. Os ministros Sebastião Reis, Estela Aranha, Floriano Peixoto, Ricardo Villas Boas Cuêva, André Mendonça e Kassio Nunes Marques acompanharam o relator. Essa análise é necessária para destravar a diplomaçã…",
     "url": "https://g1.globo.com/politica/noticia/2026/12/04/tse-julga-nesta-sexta-contas-de-lula-e-alckmin-para-destravar-diplomacao.ghtml",
     "publicada": "2026-12-04T03:00:00+00:00"
   },
@@ -345,8 +345,8 @@
     "id": "26d9b476fb82",
     "fonte": "folha-mercado",
     "qualidade": "imprensa",
-    "titulo": "Ações da Nvidia despencam mais de 8% em dia de queda das empresas de IA",
-    "resumo": "As ações da Nvidia despencaram mais de 8% nesta sexta-feira (4), um dia após o depoimento do CEO da empresa, Jensen Huang, no comitê bancário do Senado dos EUA . Leia mais (12/04/2026 - 08h37)",
+    "titulo": "Ações da Nvidia despencam em dia de queda das empresas de IA",
+    "resumo": "As ações da Nvidia chegaram a despencar mais de 8% nesta sexta-feira (4), um dia após o depoimento do CEO da empresa, Jensen Huang, no comitê bancário do Senado dos EUA . Leia mais (12/04/2026 - 08h37)",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/futuros-da-nasdaq-e-bolsas-da-asia-tem-forte-queda-europa-opera-em-alta.shtml",
     "publicada": "2026-12-04T08:37:00-03:00"
   },
@@ -742,7 +742,7 @@
     "fonte": "folha-poder",
     "qualidade": "imprensa",
     "titulo": "STF tem quatro votos para validar dosimetria e abrir caminho para pena menor a Bolsonaro",
-    "resumo": "O ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), votou para validar a Lei da Dosimetria , que permite reduzir a pena de condenados pelos ataques de 8 de janeiro de 2023 e pela trama golpista, abrindo caminho para redução do tempo de prisão do ex-presidente Jair Bolsonaro ( PL ). Leia mais (12/04/2026 - 11h12)",
+    "resumo": "O ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), votou nesta sexta-feira (4) para validar a Lei da Dosimetria , que permite reduzir a pena de condenados pelos ataques de 8 de janeiro de 2023 e pela trama golpista, abrindo caminho para redução do tempo de prisão do ex-presidente Jair Bolsonaro ( PL ). Leia mais (12/04/2026 - 11h12)",
     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-vota-para-validar-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro.shtml",
     "publicada": "2026-12-04T11:12:00-03:00"
   },
@@ -1750,8 +1750,44 @@
     "fonte": "folha-mercado",
     "qualidade": "imprensa",
     "titulo": "Nvidia identifica 'deficiência relevante' em controles sobre relatórios financeiros",
-    "resumo": "A Nvidia adiou a apresentação de seu relatório trimestral ao órgão regulador de Wall Street, citando investigações que surgiram em torno do grupo de chips nos últimos dois meses. Leia mais (12/04/2026 - 19h20)",
+    "resumo": "A Nvidia adiou a entrega de seu relatório trimestral à SEC (Comissão de Valores Mobiliários dos Estados Unidos), encerrando uma semana turbulenta para a empresa no centro da revolução da inteligência artificial , que incluiu um duro interrogatório de seu CEO no Congresso dos Estados Unidos. Leia mais (12/04/2026 - 19h20)",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/nvidia-identifica-deficiencia-relevante-em-controles-sobre-relatorios-financeiros.shtml",
     "publicada": "2026-12-04T19:20:00-03:00"
+  },
+  {
+    "id": "9eaedb793862",
+    "fonte": "agencia-brasil",
+    "qualidade": "agencia",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro (SES-RJ) confirmou nesta sexta-feira (4) um segundo óbito pelo vírus mpox no estado. É também a segunda morte registrada pela doença no país em 2026. Segundo a secretaria, a segunda vítima era um homem, na faixa etária de 20 a 39 anos. Ele estava internado em estado grave e tinha doença imunossupressora pré-existente. Notícias relacionadas: Ministério informa ter adquirido 25 mil doses de vacina contra mpox. Vacinação focada em grupos mais vulneráveis é eficaz contra mpox . A primeira morte do ano no Brasil ocorreu na capital fluminense , no mês…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "publicada": "2026-12-04T19:27:00-03:00"
+  },
+  {
+    "id": "4e2a4f20c602",
+    "fonte": "agencia-brasil",
+    "qualidade": "agencia",
+    "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+    "resumo": "O mercado financeiro brasileiro encerrou esta sexta-feira (4) com dólar acima de R$ 5,70 e bolsa em queda pelo quarto pregão consecutivo. A moeda estadunidense avançou cerca de 0,5% no dia e acumulou valorização de 3,5% na semana. O Ibovespa recuou 0,25%, fechando próximo dos 170,3 mil pontos. Notícias relacionadas: Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal. Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas. Mercado eleva projeções de inflação e dólar para 2026. No exterior, dados mais fracos do mercado de trabalho dos Estados Unidos influenciaram os negócios. O…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+    "publicada": "2026-12-04T19:43:00-03:00"
+  },
+  {
+    "id": "5d6df17a54e0",
+    "fonte": "agencia-brasil",
+    "qualidade": "agencia",
+    "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+    "resumo": "A Pesquisa Nacional sobre Apostas On-line no Brasil, feita pela Federação Brasileira das Redes Associativistas e Independentes de Farmácias (Febrafar), mostra que 97% dos apostadores brasileiros pararam de jogar ou diminuíram após a proibição das bets no país. O levantamento nacional foi realizado no período de 20 de outubro a 20 de novembro com 1.489 apostadores de todas as regiões do país. Também foram ouvidos 1.500 familiares de apostadores. A Febrafar contou com a parceria do Núcleo de Economia Industrial e da Tecnologia da Universidade Estadual de Campinas (NEIT/Unicamp) e do Instituto Ax…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+    "publicada": "2026-12-04T19:56:00-03:00"
+  },
+  {
+    "id": "7886ab8d93f2",
+    "fonte": "folha-mercado",
+    "qualidade": "imprensa",
+    "titulo": "Falsas expectativas respingam em Trabuco",
+    "resumo": "O Ministério da Fazenda conduziu mal a comunicação em torno da PEC (proposta de emenda à Constituição) de medidas fiscais ao alimentar a expectativa de que o texto conteria uma trava para a correção dos pisos de saúde e educação sempre que houvesse aumento da dívida. Leia mais (12/04/2026 - 20h00)",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/falsas-expectativas-respingam-em-trabuco.shtml",
+    "publicada": "2026-12-04T20:00:00-03:00"
   }
 ]

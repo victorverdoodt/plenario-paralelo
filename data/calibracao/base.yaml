@@ -2,7 +2,7 @@
 # tendencia: para onde o indicador anda sem empurrão (o que o modelo ainda não explica).
 # escala_exogenas: multiplica as elasticidades das exógenas desse indicador no cenário.
 # erro_*: raiz do erro quadrático médio, na unidade do indicador. erro_validacao: últimos meses, calibrando sem eles.
-gerado_em: 2026-12-04T22:55:05Z
+gerado_em: 2026-12-04T23:44:31Z
 motor: 0.1.0
 metodo: grade de escala (0 a 3) e reversão, tendência por mínimos quadrados; penalidade leve para escala 1 e tendência inicial
 inicio: 2025-02-01
@@ -47,4 +47,17 @@ indicadores:
     pontos_validacao: 6
     final_simulado: 4.96
     final_real: 4.63
+    data_final: 2026-10-31
+  seguranca:
+    serie: homicidios_sinesp
+    tendencia: 59.916
+    reversao: 0.0075
+    escala_exogenas: 1.2
+    pontos: 21
+    erro_antes: 1.1055
+    erro_depois: 0.1956
+    erro_validacao: 0.3574
+    pontos_validacao: 6
+    final_simulado: 67.0603
+    final_real: 66.7055
     data_final: 2026-10-31
