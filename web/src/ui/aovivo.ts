@@ -236,7 +236,7 @@ export class AoVivo {
         this.mundo.definirCamadaDesmatamento({ de: new THREE.Color(DESM.de), ate: new THREE.Color(DESM.ate), max: DESM.max });
         this.legendaCamada.innerHTML = `<span>0%</span><i style="background:linear-gradient(90deg,${DESM.de},${DESM.ate})"></i><span>${DESM.max * 100}%+ da área perdeu árvores</span>`;
         this.legendaCamada.title = "Perda de cobertura arbórea medida por satélite de 2001 a 2024 (Hansen/UMD, Global Forest Change, CC BY 4.0), "
-          + "mais a projetada até o dia simulado no ritmo recente de cada lugar, acelerado ou freado pelo meio ambiente do cenário. "
+          + "mais a projetada até o dia simulado: o ritmo de cada lugar, corrigido pela queda medida pelo PRODES/INPE na Amazônia e no Cerrado, e acelerado ou freado pelo meio ambiente do cenário. "
           + "Inclui corte de silvicultura e perda por fogo.";
       }
       return;

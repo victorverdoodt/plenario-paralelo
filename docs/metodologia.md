@@ -130,7 +130,10 @@ v1.12, CC BY 4.0), em fração da área do hex. O dado é de perda de árvores, 
 corte de silvicultura (eucalipto e pinus no Sul e Sudeste) e perda por fogo. O script lê a camada `lossyear` em
 amostragem (uma linha a cada 40 e uma coluna a cada 4, ~1 km), por isso hexes pequenos têm imprecisão de alguns pontos.
 
-Depois de 2024 o site projeta: cada hex segue perdendo no seu ritmo médio de 2020 a 2024. Até o início da simulação o
+Depois de 2024 o site projeta: cada hex segue perdendo no seu ritmo médio de 2020 a 2024, corrigido pelo PRODES/INPE
+(a taxa oficial de corte raso): na Amazônia e no Cerrado o ritmo é multiplicado pela razão entre a taxa mais recente
+(estimativa 2026: 3.335 km² e 5.517 km²) e a média de 2020 a 2024 (10.213 km² e 9.149 km²), cerca de 0,33 e 0,60.
+Nos outros biomas, sem série PRODES recente, fica o ritmo do satélite. Até o início da simulação o
 ritmo é o real; dali em diante ele é multiplicado por (100 − meio ambiente) ÷ (100 − meio ambiente inicial), entre 0 e 3:
 com o índice parado o ritmo é o de hoje, se ele cai a perda acelera, e a 100 ela para. A projeção não faz rebrota. As
 árvores do hex somem na fração da floresta que a perda projetada leva, e a camada "Desmatamento" pinta cada hex pela
