@@ -71,3 +71,20 @@ public class AtlasTests
         Assert.Equal(3, Plenario.Ingest.ColetorSeries.LerIpea(json, null).Count);
     }
 }
+
+public class ExogenaNivelTests
+{
+    [Fact]
+    public void NivelGeraEfeitoTodoMesMesmoSemVariacao()
+    {
+        var series = new Dictionary<string, List<PontoReal>>
+        {
+            ["selic_meta"] = new() { new(new(2026, 1, 31), 15), new(new(2026, 2, 28), 15), new(new(2026, 3, 31), 14) },
+        };
+        var cfg = new[] { new ExogenaConfig { Serie = "selic_meta", Indicador = "divida_publica", Variacao = "nivel", Referencia = 9, Elasticidade = 0.05 } };
+        var r = Exogenas.Gerar(cfg, series, new DateOnly(2026, 1, 1), new DateOnly(2026, 12, 31));
+        Assert.Equal(2, r.Count);                                   // março e abril
+        Assert.Equal(0.30, r[0].Efeitos[0].Valor, 6);               // (15 - 9) x 0,05
+        Assert.Equal(0.25, r[1].Efeitos[0].Valor, 6);               // (14 - 9) x 0,05
+    }
+}

@@ -191,7 +191,9 @@ exogenas:
   # juros: Selic mais alta esfria a economia com defasagem de ~6 meses
   - { serie: selic_meta, indicador: desemprego, variacao: diferenca, elasticidade: 0.12, tipo: absoluto, defasagem_dias: 180, duracao_dias: 365, limiar_evento: 0.5 }
   - { serie: selic_meta, indicador: inflacao, variacao: diferenca, elasticidade: -0.25, tipo: absoluto, defasagem_dias: 180, duracao_dias: 365 }
-  - { serie: selic_meta, indicador: divida_publica, variacao: diferenca, elasticidade: 0.35, tipo: absoluto, defasagem_dias: 30, duracao_dias: 365, persistente: true }
+  # dívida: juros acima do nível que o resultado primário e o crescimento compensam fazem a dívida crescer todo mês
+  # (referência 9% e 0,05 ponto do PIB por mês por ponto de juros acima dela: suposição, a calibrar)
+  - { serie: selic_meta, indicador: divida_publica, variacao: nivel, referencia: 9, elasticidade: 0.05, tipo: absoluto, defasagem_dias: 0, duracao_dias: 30, persistente: true }
   # câmbio: repasse do dólar para os preços
   - { serie: dolar, indicador: inflacao, variacao: relativa, elasticidade: 6, tipo: absoluto, defasagem_dias: 30, duracao_dias: 180, limiar_evento: 0.05 }
   # commodities em reais, pelos subíndices do IC-Br (Banco Central), para não contar duas vezes:

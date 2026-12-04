@@ -14,10 +14,15 @@ public sealed class ExogenaConfig
     /// <summary>Id da série em data/fontes/series.yaml (arquivo data/series/&lt;id&gt;.json).</summary>
     public string Serie { get; set; } = "";
     public string Indicador { get; set; } = "";
-    /// <summary>relativa: variação percentual da série (0.10 = +10%); diferenca: variação em pontos (ex. Selic +1 ponto).</summary>
+    /// <summary>
+    /// relativa: variação percentual da série (0.10 = +10%); diferenca: variação em pontos (ex. Selic +1 ponto);
+    /// nivel: distância do valor do mês até a referência (ex. juros acima do neutro fazem a dívida crescer todo mês).
+    /// </summary>
     public string Variacao { get; set; } = "relativa";
     /// <summary>Quanto o indicador muda por unidade de variação da série.</summary>
     public double Elasticidade { get; set; }
+    /// <summary>Só para variacao nivel: o valor da série em que o efeito é zero.</summary>
+    public double Referencia { get; set; }
     /// <summary>absoluto ou relativo, como num efeito comum.</summary>
     public string Tipo { get; set; } = "absoluto";
     public int DefasagemDias { get; set; }
@@ -55,7 +60,12 @@ public static class Exogenas
                 var partes = new List<string>();
                 foreach (var e in grupo)
                 {
-                    double v = e.Variacao == "diferenca" ? atu - ant : (ant == 0 ? 0 : atu / ant - 1);
+                    double v = e.Variacao switch
+                    {
+                        "diferenca" => atu - ant,
+                        "nivel" => atu - e.Referencia,
+                        _ => ant == 0 ? 0 : atu / ant - 1,
+                    };
                     if (v == 0) continue;
                     efeitos.Add(new Efeito
                     {
@@ -63,7 +73,7 @@ public static class Exogenas
                         DefasagemDias = e.DefasagemDias, DuracaoDias = e.DuracaoDias, Persistente = e.Persistente,
                     });
                     if (Math.Abs(v) >= e.LimiarEvento) visivel = true;
-                    partes.Add(e.Variacao == "diferenca"
+                    partes.Add(e.Variacao is "diferenca" or "nivel"
                         ? $"{(v >= 0 ? "+" : "")}{v.ToString("0.##", CultureInfo.GetCultureInfo("pt-BR"))} ponto(s)"
                         : $"{(v >= 0 ? "+" : "")}{(v * 100).ToString("0.#", CultureInfo.GetCultureInfo("pt-BR"))}%");
                 }

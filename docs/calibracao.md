@@ -53,7 +53,7 @@ pelo bloco `exogenas` do cenário. Cada mês, a variação da série vira um cho
 
 | Série | Fonte | Afeta | Ideia |
 | --- | --- | --- | --- |
-| Selic (meta) | Banco Central, SGS 432 | desemprego, inflação, dívida | juros altos esfriam a economia com ~6 meses de defasagem |
+| Selic (meta) | Banco Central, SGS 432 | desemprego, inflação, dívida | juros altos esfriam a economia com ~6 meses de defasagem; na dívida entra o nível (juros acima de 9% fazem a dívida crescer todo mês) |
 | Dólar | Banco Central, SGS 1 | inflação | repasse cambial |
 | IC-Br agropecuária | Banco Central, SGS 27575 | inflação, renda | preço da comida e renda do campo |
 | IC-Br energia | Banco Central, SGS 27577 | inflação | combustível e luz |
