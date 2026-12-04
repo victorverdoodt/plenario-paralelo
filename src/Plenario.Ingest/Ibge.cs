@@ -35,9 +35,10 @@ public sealed class IngestorIbge
 
     /// <summary>Censo 2022 por município (tabela 4709, variável 93).</summary>
     public const string UrlCensoMunicipios = "https://apisidra.ibge.gov.br/values/t/4709/n6/all/v/93/p/last";
-    /// <summary>Estimativas anuais de população por município, 2001 em diante (tabela 6579, variável 9324). Já contam
-    /// nascimentos, mortes e migração, então a tendência de cada cidade sai daqui.</summary>
-    public const string UrlEstimativasMunicipios = "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/all";
+    /// <summary>Estimativas anuais de população por município, as 10 mais recentes (tabela 6579, variável 9324). Já contam
+    /// nascimentos, mortes e migração, então a tendência de cada cidade sai daqui. Todas as datas de uma vez passam do
+    /// limite de valores por consulta do SIDRA (400 Bad Request): 10 anos de 5.570 municípios cabem.</summary>
+    public const string UrlEstimativasMunicipios = "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/last%2010";
 
     /// <summary>Municípios com ao menos `minimo` habitantes no Censo 2022, com as estimativas de cada ano.</summary>
     public async Task<List<MunicipioIbge>> Municipios(long minimo, CancellationToken ct = default)
