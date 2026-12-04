@@ -16,7 +16,8 @@ O projeto é pessoal, sem financiamento, e precisa aguentar picos de acesso.
   estático no Cloudflare R2.
 - **API (TypeScript)** em Cloudflare Workers com banco D1: login com Google (OAuth direto no Worker, sessão no D1),
   testes e votos.
-- **Front (Vite + React)** no Cloudflare Pages. Lê o JSON pronto e chama a API.
+- **Site da simulação (Vite + TypeScript + Three.js)** no Cloudflare Pages. Lê o JSON pronto do R2 e desenha o
+  "tiny Brasil". As telas de login, testes e votação (etapa 2) podem usar React no mesmo projeto Vite.
 
 Workers não rodam .NET, e os Containers da Cloudflare exigem o plano pago; por isso a API é em TypeScript e o motor,
 a parte complexa, fica em C# fora da Cloudflare.

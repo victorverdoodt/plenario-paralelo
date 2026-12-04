@@ -22,6 +22,21 @@ dotnet run --project src/Plenario.Cli -- ingerir camara --de 2025-02-01 --ate 20
 dotnet run --project src/Plenario.Cli -- candidatas
 ```
 
+## Site
+
+O site em `web/` desenha um Brasil em miniatura com Three.js: pessoas, prédios, veículos, florestas e queimadas
+reagem aos indicadores da sociedade escolhida, e a linha do tempo mostra cada lei, ato e notícia com as fontes.
+
+```bash
+dotnet run --project src/Plenario.Cli -- simular --cenario exemplos/cenario-exemplo.yaml
+cd web && npm install && npm run exemplo && npm run dev
+```
+
+Para ver um resultado publicado: `?dados=<url do JSON>`. Para chegar perto de uma cidade: `?foco=RJ`.
+
+![O Brasil em miniatura](docs/assets/site-brasil.png)
+![De perto: Rio de Janeiro com prédios, veículos e pessoas](docs/assets/site-cidade.png)
+
 ## Estrutura
 
 | Pasta | O que tem |
@@ -35,6 +50,7 @@ dotnet run --project src/Plenario.Cli -- candidatas
 | `src/Plenario.Core` | Motor determinístico. |
 | `src/Plenario.Ingest` | Clientes das APIs da Câmara, do Senado e do IBGE. |
 | `src/Plenario.Cli` | Linha de comando. |
+| `web/` | Site da simulação (Vite, TypeScript, Three.js). |
 | `docs/` | Documentação no [VVPost](https://github.com/victorverdoodt/vvpost-community): metodologia, ADRs, requisitos e propostas. |
 
 ## Como contribuir com um modelo de lei
