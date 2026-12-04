@@ -31,9 +31,14 @@ export function formatar(ind: IndicadorInfo, v: number): string {
 
 /** Cartões dos indicadores: valor na sociedade escolhida, variação desde o início e as outras sociedades ao lado. */
 export function desenharIndicadores(alvo: HTMLElement, r: Resultado, socId: string, estados: Record<string, EstadoDia>) {
-  alvo.replaceChildren();
   const atual = estados[socId];
   const pontos = Math.round((atual.bemEstar["brasil"] ?? 0) * 10000) / 100;
+  // Redesenha só quando algum número visível muda (antes era a cada dia simulado, e o painel piscava).
+  const chave = socId + "|" + pontos + "|" + r.sociedades.map((s) => r.indicadores.map((i) => formatar(i, estados[s.id].indicadores[i.id])).join(",")).join("|");
+  if (alvo.dataset.chave === chave) return;
+  alvo.dataset.chave = chave;
+  const rolagem = alvo.scrollTop;
+  alvo.replaceChildren();
   const topo = el("div", "bem-estar");
   const classe = pontos >= 0.05 ? "bom" : pontos <= -0.05 ? "ruim" : "";
   topo.append(el("span", "rotulo", "Bem-estar"), el("strong", classe, (pontos > 0 ? "+" : pontos < 0 ? "−" : "") + fmtNum(Math.abs(pontos), 2)));
@@ -66,11 +71,19 @@ export function desenharIndicadores(alvo: HTMLElement, r: Resultado, socId: stri
     card.append(cab, var_, comp);
     alvo.append(card);
   }
+  alvo.scrollTop = rolagem;
 }
 
 /** Feed no estilo dos mapas de acompanhamento: o mais recente em cima, com as fontes e o efeito em cada sociedade. */
 export function desenharFeed(alvo: HTMLElement, r: Resultado, eventos: Evento[], socId: string,
   aoFocar: (uf: string | null) => void, aoVerVotos?: (proposicao: string) => void, series: InfoSeries = new Map()) {
+  // Só redesenha quando muda algo: antes o feed era refeito a cada dia simulado e piscava.
+  const chave = `${socId}|${eventos.length}|${eventos[eventos.length - 1]?.id ?? ""}|${series.size}`;
+  const memo = MEMO_FEED.get(alvo);
+  if (memo?.chave === chave) return;
+  const vistos = memo?.vistos ?? new Set<string>();
+  MEMO_FEED.set(alvo, { chave, vistos });
+  const rolagem = alvo.scrollTop;
   alvo.replaceChildren();
   if (eventos.length === 0) {
     alvo.append(el("p", "vazio", "Nenhum evento até esta data."));
@@ -79,7 +92,9 @@ export function desenharFeed(alvo: HTMLElement, r: Resultado, eventos: Evento[],
   const porId = new Map(r.indicadores.map((i) => [i.id, i]));
   for (const ev of [...eventos].reverse()) {
     const e = comoDado(ev, series);
-    const item = el("article", "evento tipo-" + e.tipo);
+    const idEv = e.id + e.data;
+    const item = el("article", "evento tipo-" + e.tipo + (vistos.has(idEv) ? "" : " novo"));
+    vistos.add(idEv);
     const cab = el("header");
     cab.append(el("span", "selo", NOME_TIPO[e.tipo] ?? e.tipo), el("time", "", fmtData.format(data(e.data))));
     item.append(cab, el("h3", "", e.titulo));
@@ -130,7 +145,10 @@ export function desenharFeed(alvo: HTMLElement, r: Resultado, eventos: Evento[],
     });
     alvo.append(item);
   }
+  alvo.scrollTop = rolagem;
 }
+
+const MEMO_FEED = new WeakMap<HTMLElement, { chave: string; vistos: Set<string> }>();
 
 /**
  * Variações das séries oficiais (choques "exogena-<série>-<mês>") aparecem como "dado oficial",

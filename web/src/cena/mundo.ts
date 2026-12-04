@@ -38,7 +38,7 @@ const PELES = ["#f9d7b9", "#e8b48f", "#c68b5e", "#8d5a3b", "#6b4029", "#f3c9a5"]
 const CARROS = ["#ff6b6b", "#ffd166", "#4ecdc4", "#5e9cff", "#b388ff", "#ff9f68", "#ffffff"];
 
 interface Hex { lat: number; lon: number; x: number; z: number; h: number; uf: Uf; bioma: Bioma; praia: boolean; cor: THREE.Color }
-interface Planta { malha: number; hex: number; limiar: number; matriz: THREE.Matrix4 }
+interface Planta { malha: number; hex: number; limiar: number; matriz: THREE.Matrix4; j?: number; cor?: THREE.Color }
 interface Pessoa { cidade: InfoUf; raio: number; angulo: number; vel: number; fase: number; parada: number; humorRuido: number }
 interface Veiculo { estrada: number; t: number; vel: number; limiar: number; caminhao: number }
 interface Nuvem { malha: THREE.Mesh; vel: number }
@@ -88,6 +88,13 @@ export class Mundo {
   private pinos: Pino[] = [];
   private grupoPinos = new THREE.Group();
   private geoMarcador = P.marcador();
+  private camada: Map<string, THREE.Color> | null = null;
+  private chuvaPos: { cx: number; cz: number; y0: number; dx: number; dz: number; fase: number; vel: number; uf: string }[] = [];
+  private gotas!: THREE.InstancedMesh;
+  private nuvensChuva = new Map<string, THREE.Mesh>();
+  private chovendo = new Set<string>();
+  private geoNuvem = P.nuvem(rng(53));
+  private matNuvemChuva = new THREE.MeshStandardMaterial({ color: "#8a93a6", roughness: 1, flatShading: true, transparent: true, opacity: 0.92 });
 
   private densidadeFloresta = 0.85;
   private atividade = 1;
@@ -147,6 +154,7 @@ export class Mundo {
     this.criarSirenes();
     this.criarNuvens();
     this.criarBarcos();
+    this.criarChuva();
     this.cena.add(this.grupoPinos);
 
     new ResizeObserver(() => this.redimensionar()).observe(container);
@@ -262,7 +270,9 @@ export class Mundo {
       malha.castShadow = true;
       malha.count = doTipo.length;
       doTipo.forEach((p, j) => {
-        malha.setColorAt(j, this.tmpC.setHSL(0.25 + (p.limiar - 0.5) * 0.12, 0.4, 0.86 + p.limiar * 0.14));
+        p.j = j;
+        p.cor = new THREE.Color().setHSL(0.25 + (p.limiar - 0.5) * 0.12, 0.4, 0.86 + p.limiar * 0.14);
+        malha.setColorAt(j, p.cor);
       });
       this.cena.add(malha);
       return malha;
@@ -282,9 +292,21 @@ export class Mundo {
       if (!visivel) perdidas.set(p.hex, (perdidas.get(p.hex) ?? 0) + 1);
     }
     this.malhasPlantas.forEach((m) => (m.instanceMatrix.needsUpdate = true));
+    this.perdidas = perdidas;
+    this.pintarGrama();
+  }
+
+  private perdidas = new Map<number, number>();
+
+  /** Cor do chão: a do bioma, mais seca onde houve desmatamento, ou a da camada escolhida. */
+  private pintarGrama() {
     this.hexes.forEach((h, i) => {
-      const k = Math.min(1, (perdidas.get(i) ?? 0) / 3);
-      this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(DESMATADO, h.praia ? 0 : k * 0.75));
+      const c = this.camada?.get(h.uf);
+      if (c && !h.praia) this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(c, 0.85));
+      else {
+        const k = Math.min(1, (this.perdidas.get(i) ?? 0) / 3);
+        this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(DESMATADO, h.praia ? 0 : k * 0.75));
+      }
     });
     this.grama.instanceColor!.needsUpdate = true;
   }
@@ -463,6 +485,70 @@ export class Mundo {
     this.cena.add(malha);
   }
 
+  /** Gotas para as capitais onde está chovendo agora (o tempo real vem de ui/clima.ts). */
+  private criarChuva() {
+    const r = rng(41);
+    for (const u of UFS) {
+      const [cx, cz] = projetar(u.capitalPos[0], u.capitalPos[1]);
+      const y0 = this.alturaEm(u.capitalPos[0], u.capitalPos[1]);
+      for (let k = 0; k < 36; k++) {
+        const ang = r() * Math.PI * 2, d = Math.sqrt(r()) * 0.75;
+        this.chuvaPos.push({ cx, cz, y0, dx: Math.cos(ang) * d, dz: Math.sin(ang) * d, fase: r(), vel: 0.9 + r() * 0.4, uf: u.uf });
+      }
+    }
+    const geo = new THREE.CylinderGeometry(0.006, 0.006, 0.12, 4);
+    this.gotas = new THREE.InstancedMesh(geo, new THREE.MeshBasicMaterial({ color: "#5d8fd6", transparent: true, opacity: 0.75 }), this.chuvaPos.length);
+    this.gotas.frustumCulled = false;
+    this.cena.add(this.gotas);
+  }
+
+  /** Liga a chuva e a nuvem escura nas capitais com chuva agora (mm na última hora). */
+  definirClima(chuva: Map<string, number>) {
+    this.chovendo = new Set([...chuva].filter(([, mm]) => mm >= 0.1).map(([uf]) => uf));
+    for (const [uf, m] of this.nuvensChuva) if (!this.chovendo.has(uf)) { this.cena.remove(m); this.nuvensChuva.delete(uf); }
+    for (const uf of this.chovendo) {
+      if (this.nuvensChuva.has(uf)) continue;
+      const u = POR_UF.get(uf as Uf);
+      if (!u) continue;
+      const [x, z] = projetar(u.capitalPos[0], u.capitalPos[1]);
+      const m = new THREE.Mesh(this.geoNuvem, this.matNuvemChuva);
+      m.position.set(x, this.alturaEm(u.capitalPos[0], u.capitalPos[1]) + 1.9, z);
+      m.scale.setScalar(0.32);
+      m.castShadow = true;
+      this.cena.add(m);
+      this.nuvensChuva.set(uf, m);
+    }
+  }
+
+  /** Pinta o chão de cada UF (camadas de violência, pobreza, renda, temperatura). null volta ao normal. */
+  definirCamada(cores: Map<string, THREE.Color> | null) {
+    this.camada = cores;
+    this.pintarGrama();
+    // As árvores cobrem quase todo o chão: elas também pegam a cor da camada, senão o mapa não muda.
+    for (const p of this.plantas) {
+      const c = cores?.get(this.hexes[p.hex].uf);
+      this.malhasPlantas[p.malha].setColorAt(p.j!, c ? this.tmpC.copy(c).multiplyScalar(1.15) : p.cor!);
+    }
+    for (const m of this.malhasPlantas) if (m.instanceColor) m.instanceColor.needsUpdate = true;
+  }
+
+  get temCamada() { return this.camada !== null; }
+
+  /** Ponto no alto da capital da UF, onde os balões se prendem. */
+  posicaoUf(uf: string, alto = 0.45): THREE.Vector3 | null {
+    const u = POR_UF.get(uf as Uf);
+    if (!u) return null;
+    const [x, z] = projetar(u.capitalPos[0], u.capitalPos[1]);
+    return new THREE.Vector3(x, this.alturaEm(u.capitalPos[0], u.capitalPos[1]) + alto, z);
+  }
+
+  /** Coordenadas na tela (px, relativas ao container) de um ponto da cena; visivel=false se atrás da câmera. */
+  paraTela(p: THREE.Vector3): { x: number; y: number; visivel: boolean } {
+    const v = this.tmpV.copy(p).project(this.camera);
+    const { clientWidth: w, clientHeight: h } = this.container;
+    return { x: (v.x + 1) / 2 * w, y: (1 - v.y) / 2 * h, visivel: v.z < 1 && Math.abs(v.x) < 1.1 && Math.abs(v.y) < 1.1 };
+  }
+
   // ---------------------------------------------------------------- estado
 
   /** Traduz os indicadores em coisas visíveis. As escalas são de visualização; o que vale é a direção. */
@@ -627,6 +713,18 @@ export class Mundo {
       b.malha.setMatrixAt(b.i, this.tmp);
     }
     if (this.barcos.length) this.barcos[0].malha.instanceMatrix.needsUpdate = true;
+
+    // Chuva de verdade nas capitais (Open-Meteo): gotas caem da nuvem escura até o chão.
+    if (this.quadroN % 2 === 0) {
+      this.chuvaPos.forEach((g, i) => {
+        if (!this.chovendo.has(g.uf)) { this.gotas.setMatrixAt(i, this.tmp.makeScale(0, 0, 0)); return; }
+        const k = (t * g.vel + g.fase) % 1;
+        this.tmp.compose(this.tmpV.set(g.cx + g.dx, g.y0 + 1.75 * (1 - k), g.cz + g.dz), this.tmpQ.identity(), this.tmpS.setScalar(1));
+        this.gotas.setMatrixAt(i, this.tmp);
+      });
+      this.gotas.instanceMatrix.needsUpdate = true;
+    }
+    for (const m of this.nuvensChuva.values()) m.rotation.y = t * 0.05;
 
     // Marcadores de eventos: flutuam e soltam um anel.
     for (const p of this.pinos) {

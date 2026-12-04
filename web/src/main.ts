@@ -5,6 +5,7 @@ import { desenharFeed, desenharIndicadores, rotulo } from "./ui/painel";
 import { Gaveta } from "./ui/votacoes";
 import { Montador } from "./ui/montar";
 import { Teste } from "./ui/teste";
+import { AoVivo } from "./ui/aovivo";
 import type { EstadoDia, Resultado } from "./tipos";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
@@ -112,6 +113,7 @@ async function iniciar() {
   let velocidade = 6; // dias por segundo
   let socId = r.sociedades[0].id;
   const inicial = Object.fromEntries(r.indicadores.map((i) => [i.id, i.inicial]));
+  const aoVivo = new AoVivo(mundo, r, inicial);
 
   $("#cenario").textContent = r.nomeCenario;
   const hash = $("#hash");
@@ -166,6 +168,7 @@ async function iniciar() {
     const estados: Record<string, EstadoDia> = Object.fromEntries(r.sociedades.map((s) => [s.id, estadoEm(s, quando)]));
     mundo.definirEstado(estados[socId], inicial);
     desenharIndicadores($("#indicadores"), r, socId, estados);
+    aoVivo.atualizar(estados, socId);
     desenharFeed($("#feed"), r, eventosAte(r, quando), socId, (uf) => mundo.focar(uf), (id) => gaveta.verProposicao(id), gaveta.infoSeries());
   }
 
@@ -183,8 +186,11 @@ async function iniciar() {
       slider.value = String(diaInteiro);
       $("#data").textContent = fmt.format(quando);
       desenharPainel(quando);
-      mundo.definirEventos(eventosRecentes(r, quando), agora / 1000);
+      const recentes = eventosRecentes(r, quando);
+      mundo.definirEventos(recentes, agora / 1000);
+      aoVivo.novosEventos(recentes.filter((e) => quando.getTime() - data(e.data).getTime() <= 3 * DIA), socId);
     }
+    aoVivo.quadro(agora / 1000);
     mundo.quadro(agora / 1000);
     requestAnimationFrame(quadro);
   }

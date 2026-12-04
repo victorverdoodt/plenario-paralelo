@@ -97,17 +97,20 @@ test("voto exige sessão e POST de outra origem é recusado", async () => {
   assert.equal((await tratar(r, env, rede)).status, 403);
 });
 
-test("placar só aparece com 10 votos ou mais", async () => {
+test("a divisão do placar só aparece com 10 votos ou mais", async () => {
   const env = ambiente();
   const agora = new Date().toISOString();
   for (let i = 0; i < 9; i++) {
     await env.DB.prepare("INSERT INTO usuarios VALUES (?, ?, 'email', ?)").bind("u" + i, "h" + i, agora).run();
     await env.DB.prepare("INSERT INTO votos VALUES (?, 'PL-1-2026', ?, ?)").bind("u" + i, i % 3 ? "sim" : "nao", agora).run();
   }
-  assert.deepEqual(await (await tratar(get("/api/placar"), env, rede)).json(), {});
+  // Abaixo do mínimo, só a quantidade: nada de como votaram.
+  assert.deepEqual(await (await tratar(get("/api/placar"), env, rede)).json(),
+    { minimo: 10, participantes: 9, proposicoes: { "PL-1-2026": { total: 9 } } });
   await env.DB.prepare("INSERT INTO usuarios VALUES ('u9', 'h9', 'email', ?)").bind(agora).run();
   await env.DB.prepare("INSERT INTO votos VALUES ('u9', 'PL-1-2026', 'abstencao', ?)").bind(agora).run();
-  assert.deepEqual(await (await tratar(get("/api/placar"), env, rede)).json(), { "PL-1-2026": { sim: 6, nao: 3, abstencao: 1, total: 10 } });
+  assert.deepEqual(await (await tratar(get("/api/placar"), env, rede)).json(),
+    { minimo: 10, participantes: 10, proposicoes: { "PL-1-2026": { sim: 6, nao: 3, abstencao: 1, total: 10 } } });
 });
 
 test("sem segredos configurados, o login avisa e o config mostra o que está ligado", async () => {
