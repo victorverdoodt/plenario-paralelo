@@ -47,6 +47,24 @@ public sealed class ModeloBemEstar
         return s;
     }
 
+    /// <summary>
+    /// Pesos médios de um grupo (pelo peso populacional), já com sentido e escala: o bem-estar do grupo é
+    /// a soma de peso[i] × (valor[i] − inicial[i]). Serve para o site recalcular sem os agentes.
+    /// </summary>
+    public double[] PesosMedios(IEnumerable<Agente> grupo)
+    {
+        var r = new double[_indicadores.Count];
+        double total = 0;
+        foreach (var a in grupo)
+        {
+            var p = _pesosPorAgente[a.Id];
+            for (int i = 0; i < r.Length; i++) r[i] += a.Peso * p[i] / _escala[i];
+            total += a.Peso;
+        }
+        for (int i = 0; i < r.Length; i++) r[i] = total == 0 ? 0 : r[i] / total;
+        return r;
+    }
+
     /// <summary>Quanto o bem-estar do agente mudaria se todos os efeitos acontecessem por inteiro.</summary>
     public double ImpactoEsperado(Agente a, IEnumerable<Efeito> efeitos)
     {
