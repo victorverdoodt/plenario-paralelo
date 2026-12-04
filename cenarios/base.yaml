@@ -163,7 +163,7 @@ indicadores:
   - id: carga_tributaria
     nome: Carga tributária bruta
     unidade: "% do PIB"
-    inicial: 32.32     # Tesouro Nacional, carga tributária bruta do governo geral em 2024 (2025: 32,4%)
+    inicial: 32.22     # Tesouro Nacional, carga tributária bruta do governo geral em 2024, revista no boletim 2025 (2025: 32,40%, preliminar)
     min: 0
     max: 60
     reversao: 0.0
