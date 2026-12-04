@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
-import { agregar, CONSULTA, type CelulaD1 } from "./agregar.ts";
+import { agregar, aplicarTeto, consulta, CONSULTA, CONTAS, type CelulaD1 } from "./agregar.ts";
 
 const c = (voto: string, n: number, extra: Partial<CelulaD1> = {}): CelulaD1 => ({
   proposicao: "PL-1-2026", voto, uf: "BA", renda: "1_a_2", faixa_etaria: "30_44", escolaridade: "medio", raciocinio: "intermediaria", n, ...extra,
@@ -46,4 +46,31 @@ test("a consulta roda no esquema das migrações e só devolve contagens", () =>
   const linhas = db.prepare(CONSULTA).all() as unknown as CelulaD1[];
   assert.equal(linhas.reduce((s, l) => s + l.n, 0), 2);
   assert.ok(linhas.every((l) => !("usuario_id" in l)));
+});
+
+test("teto das contas novas: no máximo 20% do peso", () => {
+  const r = aplicarTeto([c("sim", 10, { nova: 0, peso: 8 }), c("nao", 30, { nova: 1, peso: 30 })]);
+  const novas = r.filter((x) => x.nova).reduce((s, x) => s + (x.peso ?? 0), 0);
+  assert.ok(Math.abs(novas / (novas + 8) - CONTAS.TETO_NOVAS) < 1e-9);
+  // abaixo do teto, nada muda
+  assert.deepEqual(aplicarTeto([c("sim", 10, { nova: 0, peso: 10 }), c("nao", 1, { nova: 1, peso: 1 })]).map((x) => x.peso), [10, 1]);
+});
+
+test("peso por conta (ADR-8): idade, verificação e conta criada depois da abertura", () => {
+  const db = new DatabaseSync(":memory:");
+  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
+  db.exec(`INSERT INTO usuarios VALUES
+    ('velha','h1','google','2026-12-05T00:00:00Z'),
+    ('email','h2','email','2026-12-05T00:00:00Z'),
+    ('recente','h3','google','2026-12-10T00:00:00Z'),
+    ('depois','h4','google','2026-12-21T00:00:00Z')`);
+  db.exec(`INSERT INTO votos VALUES
+    ('velha','PL-9-2026','sim','2027-01-05T00:00:00Z'),
+    ('email','PL-9-2026','sim','2027-01-05T00:00:00Z'),
+    ('recente','PL-9-2026','nao','2026-12-10T00:00:00Z'),
+    ('depois','PL-9-2026','nao','2027-01-05T00:00:00Z')`);
+  const linhas = db.prepare(consulta([{ id: "PL-9-2026", abertaDesde: "2026-12-20" }])).all() as unknown as CelulaD1[];
+  const peso = (voto: string) => linhas.filter((l) => l.voto === voto).reduce((s, l) => s + (l.peso ?? 0), 0);
+  assert.ok(Math.abs(peso("sim") - 1.8) < 1e-9);   // 31 dias de conta: 1 (google) + 0,8 (e-mail)
+  assert.ok(Math.abs(peso("nao") - CONTAS.PISO) < 1e-9); // conta do dia do voto vale o piso; a criada depois da abertura, zero
 });

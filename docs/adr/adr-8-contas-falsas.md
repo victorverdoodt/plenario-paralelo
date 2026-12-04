@@ -1,7 +1,7 @@
 ---
 type: adr
 id: adr-8
-status: proposed
+status: accepted
 date: 2026-12-04
 ---
 # Peso por conta contra contas falsas
@@ -45,6 +45,14 @@ o efeito da correção sobre grupos inflados.
   votos, para mostrar quanto a fórmula mudou.
 - Não guardamos IP. O limite de criação de contas usa um hash do IP com sal diário, apagado em 24 horas, e esse
   hash nunca é ligado ao voto.
+
+## Como ficou implementado
+
+- Na exportação diária (`web/servidor/agregar.ts`, constantes em `CONTAS`): o peso de cada voto é somado dentro do D1, por célula, e sai como `peso` em `data/votos-cidadaos/`. O motor usa esse peso no lugar da contagem (o número de pessoas continua em `quantidade`).
+- Dois desvios, para o lançamento não zerar todos os votos: a regra "conta criada depois da abertura não conta" só vale para proposições abertas depois de `LANCAMENTO` (2026-12-04), e a idade da conta tem um piso de 0,1 em vez de começar em zero.
+- Domínios descartáveis são recusados já no pedido do link por e-mail (`web/servidor/descartaveis.ts`), em vez de entrarem com peso zero.
+- O teto de 20% para contas com menos de 30 dias vale por proposição.
+- Ainda não implementado: a marca de "pico em análise" e o resultado publicado com e sem o dia do pico.
 
 ## Em aberto
 

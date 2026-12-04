@@ -100,7 +100,7 @@ jobs:
           # as tabelas precisam estar na versão do código antes da consulta (idempotente)
           npx --yes wrangler@4 d1 migrations apply plenario-paralelo-votos --remote \
             || echo "::warning::não consegui aplicar as migrações do D1"
-          node --experimental-strip-types --no-warnings scripts/exportar-votos.ts ../data/votos-cidadaos \
+          node --experimental-strip-types --no-warnings scripts/exportar-votos.ts ../data/votos-cidadaos ../out/abertas.json \
             || echo "::warning::não consegui exportar os votos da plataforma; seguindo com o eleitorado sintético"
 
       # Reajusta tendências e escalas contra as séries reais; o arquivo vai no commit, com o erro de cada indicador.

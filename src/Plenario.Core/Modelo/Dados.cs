@@ -152,6 +152,8 @@ public sealed class VotoCidadao
 {
     public string Voto { get; set; } = "";
     public int Quantidade { get; set; } = 1;
+    /// <summary>Soma dos pesos por conta (ADR-8) das pessoas do grupo; sem ele, vale a quantidade.</summary>
+    public double? Peso { get; set; }
     public Dictionary<string, string> Atributos { get; set; } = new();
     /// <summary>Centro da faixa de cada score (ex.: 0.65 para a faixa 0.6-0.7).</summary>
     public Dictionary<string, double> Scores { get; set; } = new();

@@ -7,6 +7,7 @@
  * Turnstile no pedido de link por e-mail; links de uso único que expiram em 15 minutos.
  */
 import { EIXOS } from "../src/sim/eixos.ts";
+import { descartavel } from "./descartaveis.ts";
 import { VERSAO_MATRIZES } from "../src/sim/matrizes.ts";
 import { VERSAO_CONHECIMENTO } from "../src/sim/conhecimento.ts";
 
@@ -183,6 +184,7 @@ async function emailPedir(req: Request, url: URL, env: Ambiente, rede: Rede, ago
   const corpo = await lerJson<{ email?: string; turnstile?: string }>(req);
   const email = (corpo.email ?? "").trim().toLowerCase();
   if (!/^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,}$/.test(email)) throw new ErroHttp(400, "e-mail inválido");
+  if (descartavel(email)) throw new ErroHttp(400, "e-mail temporário não vale aqui: use um endereço seu (ADR-8)");
 
   const ts = await rede("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
     method: "POST",

@@ -3,13 +3,16 @@
 // Rodar: node --experimental-strip-types scripts/exportar-votos.ts [pasta]   (precisa do wrangler logado ou do token)
 // Não imprime contagens: só quantas proposições saíram.
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { agregar, CONSULTA, type CelulaD1 } from "../servidor/agregar.ts";
+import { agregar, consulta, type CelulaD1 } from "../servidor/agregar.ts";
 
 const pasta = process.argv[2] ?? "../data/votos-cidadaos";
+// Datas de abertura de cada proposição (gravadas antes pelo comando "abertas"), para o peso por conta (ADR-8).
+const arqAbertas = process.argv[3] ?? "../out/abertas.json";
+const abertas = existsSync(arqAbertas) ? (JSON.parse(readFileSync(arqAbertas, "utf8")) as { id: string; abertaDesde: string }[]) : [];
 const banco = process.env.D1_BANCO ?? "plenario-paralelo-votos";
-const bruto = execFileSync("npx", ["--yes", "wrangler@4", "d1", "execute", banco, "--remote", "--json", "--command", CONSULTA.replace(/\s+/g, " ")],
+const bruto = execFileSync("npx", ["--yes", "wrangler@4", "d1", "execute", banco, "--remote", "--json", "--command", consulta(abertas).replace(/\s+/g, " ")],
   { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], maxBuffer: 64 * 1024 * 1024 });
 const resposta = JSON.parse(bruto) as { results: CelulaD1[]; success: boolean }[];
 if (!resposta[0]?.success) throw new Error("a consulta ao D1 falhou");
