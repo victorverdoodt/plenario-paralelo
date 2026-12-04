@@ -7,8 +7,9 @@ namespace Plenario.Ingest;
 
 /// <summary>
 /// Atos do Executivo. Medidas provisórias vêm da API da Câmara (proposições do tipo MPV).
-/// Decretos vêm do índice anual do Planalto (planalto.gov.br/ccivil_03/.../decreto/_decretosAAAA.htm),
-/// porque o DOU completo (INLABS) exige cadastro; a troca para o INLABS é o próximo passo.
+/// Decretos vêm da base de legislação do Senado (dados abertos, legis.senado.leg.br/dadosabertos/legislacao/lista),
+/// que registra cada decreto federal com número, data de assinatura e ementa. O índice anual do Planalto fica de
+/// reserva: ele recusa conexões de quem não é navegador, então costuma falhar fora de um navegador.
 /// </summary>
 public sealed partial class IngestorExecutivo
 {
@@ -60,7 +61,61 @@ public sealed partial class IngestorExecutivo
         return $"https://www.planalto.gov.br/ccivil_03/_ato{inicioMandato}-{inicioMandato + 3}/{ano}/decreto/_decretos{ano}.htm";
     }
 
+    public static string UrlListaSenado(int ano) =>
+        $"https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=DEC&ano={ano}";
+
     public async Task<List<AtoExecutivo>> Decretos(int ano, CancellationToken ct = default)
+    {
+        try
+        {
+            using var req = new HttpRequestMessage(HttpMethod.Get, UrlListaSenado(ano));
+            req.Headers.Add("Accept", "application/xml");
+            using var resp = await _html.SendAsync(req, ct);
+            resp.EnsureSuccessStatusCode();
+            var lista = ParseListaSenado(await resp.Content.ReadAsStringAsync(ct), ano);
+            if (lista.Count > 0) return lista;
+        }
+        catch (Exception e) when (e is HttpRequestException or TaskCanceledException or System.Xml.XmlException)
+        {
+            Console.Error.WriteLine($"aviso: legislação do Senado indisponível ({e.Message}); tentando o índice do Planalto");
+        }
+        return await DecretosPlanalto(ano, ct);
+    }
+
+    /// <summary>
+    /// Lista do Senado: &lt;documento id="..."&gt; com numero ("13.196"), dataassinatura e ementa.
+    /// O link aponta para a página da norma no Senado, que traz o texto e a publicação no DOU.
+    /// </summary>
+    public static List<AtoExecutivo> ParseListaSenado(string xml, int ano, DateOnly? hoje = null)
+    {
+        // A base do Senado tem registros com data no futuro (ex. decreto 13.162 como 13/12/2026): ficam de fora.
+        var limite = hoje ?? DateOnly.FromDateTime(DateTime.UtcNow).AddDays(1);
+        var doc = System.Xml.Linq.XDocument.Parse(xml);
+        var r = new List<AtoExecutivo>();
+        foreach (var d in doc.Descendants().Where(e => e.Name.LocalName == "documento"))
+        {
+            string? Campo(string nome) => d.Elements().FirstOrDefault(e => e.Name.LocalName.Equals(nome, StringComparison.OrdinalIgnoreCase))?.Value.Trim();
+            var numero = (Campo("numero") ?? "").Replace(".", "").Trim();
+            if (numero.Length == 0 || !numero.All(char.IsDigit)) continue;
+            var bruta = Campo("dataassinatura") ?? "";
+            if (!DateOnly.TryParseExact(bruta.Length >= 10 ? bruta[..10] : bruta, new[] { "yyyy-MM-dd", "dd/MM/yyyy" },
+                    CultureInfo.InvariantCulture, DateTimeStyles.None, out var data)) continue;
+            if (data.Year != ano || data > limite) continue;
+            var id = d.Attribute("id")?.Value;
+            r.Add(new AtoExecutivo
+            {
+                Id = $"decreto:{numero}-{data.Year}",
+                Tipo = "decreto",
+                Numero = numero,
+                Data = data,
+                Ementa = string.IsNullOrWhiteSpace(Campo("ementa")) ? null : Campo("ementa"),
+                Url = id is null ? null : $"https://legis.senado.leg.br/norma/{id}",
+            });
+        }
+        return r.GroupBy(a => a.Id).Select(g => g.First()).OrderBy(a => a.Data).ThenBy(a => a.Id, StringComparer.Ordinal).ToList();
+    }
+
+    private async Task<List<AtoExecutivo>> DecretosPlanalto(int ano, CancellationToken ct)
     {
         var url = UrlIndiceDecretos(ano);
         var bytes = await _html.GetByteArrayAsync(url, ct);
