@@ -6,6 +6,7 @@
  * Segurança: cookie de sessão HttpOnly/Secure/SameSite=Lax; POST só com JSON e Origin do próprio site;
  * Turnstile no pedido de link por e-mail; links de uso único que expiram em 15 minutos.
  */
+import { EIXOS } from "../src/sim/eixos.ts";
 
 export interface Stmt {
   bind(...valores: unknown[]): Stmt;
@@ -37,6 +38,15 @@ const DIAS_SESSAO = 30;
 const MINUTOS_LINK = 15;
 const LINKS_POR_HORA = 3;
 const VOTOS = ["sim", "nao", "abstencao"] as const;
+/** Versão do teste de eixos; se as afirmações mudarem, sobe e quem tem perfil antigo refaz. */
+export const VERSAO_TESTE = 1;
+export const OPCOES_PERFIL = {
+  uf: ["AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT", "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"],
+  faixa_etaria: ["16_29", "30_44", "45_59", "60_mais"],
+  escolaridade: ["ate_fundamental", "medio", "superior"],
+  renda: ["ate_meio", "meio_a_1", "1_a_2", "2_a_5", "mais_5", "nao_sei"],
+} as const;
+type CampoPerfil = keyof typeof OPCOES_PERFIL;
 
 type Rede = typeof fetch;
 
@@ -54,6 +64,8 @@ export async function tratar(req: Request, env: Ambiente, rede: Rede = fetch, ag
       case "GET /entrar/email/volta": return await emailVolta(url, env, agora);
       case "POST /sair": return await sair(req, env);
       case "POST /votar": return await votar(req, url, env, rede, agora);
+      case "POST /perfil": return await gravarPerfil(req, env, agora);
+      case "POST /apagar": return await apagar(req, env, agora);
       case "GET /placar": return await placar(env);
       default: return json({ erro: "rota não encontrada" }, 404);
     }
@@ -91,10 +103,10 @@ async function usuarioDaSessao(req: Request, env: Ambiente, agora: Date): Promis
 
 async function eu(req: Request, env: Ambiente, agora: Date) {
   const id = await usuarioDaSessao(req, env, agora);
-  if (!id) return json({ logado: false, votos: {} });
+  if (!id) return json({ logado: false, votos: {}, perfil: null });
   const { results } = await env.DB.prepare("SELECT proposicao, voto FROM votos WHERE usuario_id = ?").bind(id)
     .all<{ proposicao: string; voto: string }>();
-  return json({ logado: true, votos: Object.fromEntries(results.map((v) => [v.proposicao, v.voto])) });
+  return json({ logado: true, votos: Object.fromEntries(results.map((v) => [v.proposicao, v.voto])), perfil: await situacaoPerfil(env, id) });
 }
 
 async function entrar(env: Ambiente, identidade: string, metodo: string, agora: Date, destino: string): Promise<Response> {
@@ -229,6 +241,9 @@ async function votar(req: Request, url: URL, env: Ambiente, rede: Rede, agora: D
   const id = await usuarioDaSessao(req, env, agora);
   if (!id) throw new ErroHttp(401, "entre para votar");
   const { proposicao, voto } = await lerJson<{ proposicao?: string; voto?: string }>(req);
+  // A trava fica aqui, não só no botão: sem perfil completo (dados e teste na versão atual), o voto não entra.
+  const situacao = await situacaoPerfil(env, id);
+  if (situacao.falta.length) return json({ erro: "complete seu perfil para votar", falta: situacao.falta }, 403);
   if (!proposicao || !VOTOS.includes(voto as (typeof VOTOS)[number])) throw new ErroHttp(400, "voto inválido");
   const a = (await abertas(req, url, env, rede)).find((x) => x.id === proposicao);
   if (!a || a.estado !== "aberta") throw new ErroHttp(409, "esta proposição não está em votação");
@@ -237,6 +252,56 @@ async function votar(req: Request, url: URL, env: Ambiente, rede: Rede, agora: D
     "ON CONFLICT (usuario_id, proposicao) DO UPDATE SET voto = excluded.voto, atualizado_em = excluded.atualizado_em")
     .bind(id, proposicao, voto, agora.toISOString()).run();
   return json({ ok: true, voto });
+}
+
+// ---------- perfil (ADR-9) ----------
+
+/** O que falta para votar: "consentimento", "dados" ou "teste" (teste ausente ou em versão antiga). */
+async function situacaoPerfil(env: Ambiente, id: string) {
+  const p = await env.DB.prepare("SELECT versao_teste FROM perfis WHERE usuario_id = ?").bind(id).first<{ versao_teste: number }>();
+  const falta = !p ? ["consentimento", "dados", "teste"] : p.versao_teste < VERSAO_TESTE ? ["teste"] : [];
+  return { completo: falta.length === 0, falta, versaoTeste: VERSAO_TESTE };
+}
+
+async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
+  const id = await usuarioDaSessao(req, env, agora);
+  if (!id) throw new ErroHttp(401, "entre para continuar");
+  const b = await lerJson<Record<string, unknown>>(req);
+  if (b.consentimento !== true) throw new ErroHttp(400, "sem o seu consentimento o perfil não é guardado");
+  for (const campo of Object.keys(OPCOES_PERFIL) as CampoPerfil[])
+    if (!(OPCOES_PERFIL[campo] as readonly string[]).includes(String(b[campo]))) throw new ErroHttp(400, `campo inválido: ${campo}`);
+  if (b.versao_teste !== VERSAO_TESTE) throw new ErroHttp(400, "teste em versão antiga: refaça o teste");
+  // Só a faixa de cada eixo (3 opções), nunca as respostas nem o score.
+  const eixos = (b.eixos ?? {}) as Record<string, unknown>;
+  const limpo: Record<string, string> = {};
+  for (const e of EIXOS) {
+    const f = String(eixos[e.id] ?? "");
+    if (!(e.faixas as readonly string[]).includes(f)) throw new ErroHttp(400, `faixa inválida no eixo ${e.id}`);
+    limpo[e.id] = f;
+  }
+  const t = agora.toISOString();
+  await env.DB.prepare(
+    "INSERT INTO perfis (usuario_id, uf, faixa_etaria, escolaridade, renda, eixos, versao_teste, consentimento_em, atualizado_em) " +
+    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (usuario_id) DO UPDATE SET uf = excluded.uf, faixa_etaria = excluded.faixa_etaria, " +
+    "escolaridade = excluded.escolaridade, renda = excluded.renda, eixos = excluded.eixos, versao_teste = excluded.versao_teste, " +
+    "consentimento_em = excluded.consentimento_em, atualizado_em = excluded.atualizado_em")
+    .bind(id, b.uf, b.faixa_etaria, b.escolaridade, b.renda, JSON.stringify(limpo), VERSAO_TESTE, t, t).run();
+  return json({ ok: true, perfil: await situacaoPerfil(env, id) });
+}
+
+/** Apaga o perfil e os votos (e, com conta=true, a conta e as sessões). Não tem volta. */
+async function apagar(req: Request, env: Ambiente, agora: Date) {
+  const id = await usuarioDaSessao(req, env, agora);
+  if (!id) throw new ErroHttp(401, "entre para continuar");
+  const { conta } = await lerJson<{ conta?: boolean }>(req);
+  await env.DB.prepare("DELETE FROM perfis WHERE usuario_id = ?").bind(id).run();
+  await env.DB.prepare("DELETE FROM votos WHERE usuario_id = ?").bind(id).run();
+  if (conta) {
+    await env.DB.prepare("DELETE FROM sessoes WHERE usuario_id = ?").bind(id).run();
+    await env.DB.prepare("DELETE FROM usuarios WHERE id = ?").bind(id).run();
+    return json({ ok: true, conta: true }, 200, { "Set-Cookie": cookie(COOKIE, "", 0) });
+  }
+  return json({ ok: true, conta: false });
 }
 
 /**

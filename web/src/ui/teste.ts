@@ -1,4 +1,5 @@
-// Teste de 12 eixos no site. As respostas ficam só neste navegador (localStorage): nada vai para o servidor.
+// Teste de 12 eixos no site. As respostas ficam só neste navegador (localStorage). Para votar, só a faixa de cada
+// eixo (ex. "centro") vai para o servidor, e só com o consentimento da pessoa (ui/perfil.ts, ADR-9).
 
 import { AFIRMACOES, EIXOS, ORDEM, pontuar, type Resposta } from "../sim/eixos";
 
@@ -36,6 +37,8 @@ export class Teste {
   private raiz = el("div", "modal teste");
   private fundo = el("div", "fundo");
   private s: Salvo = ler() ?? { respostas: AFIRMACOES.map(() => null), atual: 0 };
+  /** Chamado quando a pessoa termina o teste (o perfil para votar continua daí). */
+  aoConcluir: (() => void) | null = null;
 
   constructor(private comoVoce: (alvo: Record<string, number>) => void) {
     this.raiz.setAttribute("role", "dialog");
@@ -127,6 +130,7 @@ export class Teste {
     this.s.concluido = new Date().toISOString().slice(0, 10);
     gravar(this.s);
     this.resultado();
+    if (this.aoConcluir) { const f = this.aoConcluir; this.aoConcluir = null; this.fechar(); f(); }
   }
 
   private resultado() {

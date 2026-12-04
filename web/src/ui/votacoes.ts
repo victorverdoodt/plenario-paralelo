@@ -131,10 +131,22 @@ export class Gaveta {
     if (p.disponivel) {
       const conta = el("div", "conta");
       if (p.logado) {
-        conta.append(el("span", "", "Você está participando."));
+        if (p.perfil?.completo) conta.append(el("span", "", "Você está participando."));
+        else {
+          const passo = el("button", "entrar", "Para votar: complete seu perfil (2 passos)");
+          passo.onclick = () => p.pedirPerfil();
+          conta.append(passo);
+        }
+        const acoesConta = el("span", "acoes-conta");
+        if (p.perfil?.completo) {
+          const editar = el("button", "link", "Meu perfil");
+          editar.onclick = () => p.pedirPerfil();
+          acoesConta.append(editar);
+        }
         const sair = el("button", "link", "Sair");
         sair.onclick = () => p.sair();
-        conta.append(sair);
+        acoesConta.append(sair);
+        conta.append(acoesConta);
       } else {
         const entrar = el("button", "entrar", "Entrar para votar");
         entrar.onclick = () => p.entrar();
@@ -186,6 +198,7 @@ export class Gaveta {
         } else {
           b.onclick = async () => {
             if (!p.logado) return p.entrar();
+            if (!p.perfil?.completo) return p.pedirPerfil();
             const erro = await p.votar(a.id, v);
             if (erro) msg.textContent = erro;
           };

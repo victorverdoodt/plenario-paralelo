@@ -1,3 +1,4 @@
+import "@fontsource-variable/nunito";
 import "./estilo.css";
 import { Mundo } from "./cena/mundo";
 import { DIA, data, estadoEm, eventosAte, eventosRecentes } from "./estado";
@@ -7,6 +8,7 @@ import { Montador } from "./ui/montar";
 import { Teste } from "./ui/teste";
 import { AoVivo } from "./ui/aovivo";
 import { Projecoes } from "./ui/projecoes";
+import { Perfil } from "./ui/perfil";
 import type { EstadoDia, Resultado } from "./tipos";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
@@ -159,6 +161,8 @@ async function iniciar() {
   if (location.hash === "#projecoes") projecoes.abrir();
   const teste = new Teste((alvo) => montador.comoVoce(alvo));
   $("#abrir-teste").onclick = () => teste.abrir();
+  const perfil = new Perfil(gaveta.participacao, teste);
+  gaveta.participacao.pedirPerfil = () => perfil.abrir();
   if (location.hash === "#teste") teste.abrir();
 
   const slider = $("#linha-do-tempo") as HTMLInputElement;
