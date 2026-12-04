@@ -29,6 +29,8 @@ public static class CarregadorCenario
             AplicarSobrescrita(arvore, s);
         var texto = YamlOut.Serialize(arvore);
         var cenario = Yaml.Deserialize<Cenario>(texto);
+        if (cenario.Hoje is { } hoje && cenario.HorizonteMeses > 0)
+            cenario.Fim = hoje.AddMonths(cenario.HorizonteMeses);
         if (calibrado && ArquivoCalibracao(caminho, cenario.Calibracao) is { } cal)
             Plenario.Core.Simulacao.Calibrador.Aplicar(cenario,
                 Yaml.Deserialize<Plenario.Core.Simulacao.CalibracaoArquivo>(File.ReadAllText(cal)));
@@ -157,6 +159,8 @@ public static class CarregadorCenario
         var erros = new List<string>();
         if (string.IsNullOrWhiteSpace(c.Id)) erros.Add("id é obrigatório");
         if (c.Fim < c.Inicio) erros.Add("fim antes do inicio");
+        if (c.Hoje is { } h && (h < c.Inicio || h > c.Fim)) erros.Add("hoje fora do período do cenário");
+        if (c.HorizonteMeses < 0 || c.HorizonteMeses > 120) erros.Add("horizonte_meses deve estar entre 0 e 120");
         var ids = c.Indicadores.Select(i => i.Id).ToHashSet();
         foreach (var k in c.BemEstar.Pesos.Keys.Where(k => !ids.Contains(k)))
             erros.Add($"bem_estar.pesos cita indicador inexistente: {k}");

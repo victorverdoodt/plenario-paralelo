@@ -14,6 +14,19 @@ public class CenarioTests
     }
 
     [Fact]
+    public void Hoje_estende_o_fim_pelo_horizonte_e_traz_a_incerteza_da_calibracao()
+    {
+        var sem = CarregadorCenario.Carregar(Ajuda.Em("cenarios/base.yaml"));
+        Assert.Null(sem.Hoje);
+        var c = CarregadorCenario.Carregar(Ajuda.Em("cenarios/base.yaml"), new[] { "hoje=2026-12-04" });
+        Assert.Equal(new DateOnly(2026, 12, 4), c.Hoje);
+        Assert.Equal(new DateOnly(2028, 12, 4), c.Fim);
+        Assert.Equal(sem.Inicio, c.Inicio);
+        Assert.True(c.Incerteza.Count > 0 && c.Incerteza.Values.All(v => v > 0));
+        Assert.Throws<InvalidOperationException>(() => CarregadorCenario.Carregar(Ajuda.Em("cenarios/base.yaml"), new[] { "hoje=2024-01-01" }));
+    }
+
+    [Fact]
     public void Heranca_mescla_listas_pelo_id_e_remove_itens()
     {
         var c = CarregadorCenario.Carregar(Ajuda.Em("cenarios/epistocracia-forte.yaml"));

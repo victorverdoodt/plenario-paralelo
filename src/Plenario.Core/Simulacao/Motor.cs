@@ -45,6 +45,8 @@ public sealed class Motor
             HashEntrada = CalcularHash(),
             Inicio = _cenario.Inicio,
             Fim = _cenario.Fim,
+            Hoje = _cenario.Hoje,
+            Incerteza = new Dictionary<string, double>(_cenario.Incerteza.Select(kv => KeyValuePair.Create(kv.Key, Math.Round(kv.Value, 4)))),
             Agentes = agentes.Count,
             Indicadores = _cenario.Indicadores.Select(i => new IndicadorInfo(i.Id, i.Nome, i.Unidade, i.Inicial, i.Sentido)).ToList(),
             Sociedades = sociedades.Select(s => new SerieSociedade { Id = s.Id, Nome = s.Nome, Metodo = s.Metodo.ToString().ToLowerInvariant() }).ToList(),

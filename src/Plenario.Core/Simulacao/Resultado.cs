@@ -9,6 +9,14 @@ public sealed class ResultadoSimulacao
     public string VersaoMotor { get; set; } = Motor.Versao;
     public DateOnly Inicio { get; set; }
     public DateOnly Fim { get; set; }
+    /// <summary>Até aqui, dado real; depois, projeção. Null quando o cenário não tem "hoje".</summary>
+    public DateOnly? Hoje { get; set; }
+    /// <summary>
+    /// Erro típico da projeção por indicador depois de <see cref="MesesIncerteza"/> meses (raiz do erro quadrático
+    /// na validação da calibração). A faixa no site cresce com a raiz do tempo desde hoje.
+    /// </summary>
+    public Dictionary<string, double> Incerteza { get; set; } = new();
+    public int MesesIncerteza { get; set; } = Calibrador.MesesValidacao;
     public int Agentes { get; set; }
     public List<IndicadorInfo> Indicadores { get; set; } = new();
     public List<SerieSociedade> Sociedades { get; set; } = new();

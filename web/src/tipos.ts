@@ -7,6 +7,11 @@ export interface Resultado {
   versaoMotor: string;
   inicio: string;
   fim: string;
+  /** Até aqui, dado real; depois, projeção. */
+  hoje?: string | null;
+  /** Erro típico da projeção por indicador depois de mesesIncerteza meses. */
+  incerteza?: Record<string, number>;
+  mesesIncerteza?: number;
   agentes: number;
   indicadores: IndicadorInfo[];
   sociedades: SerieSociedade[];

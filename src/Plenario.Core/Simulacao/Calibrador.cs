@@ -50,6 +50,7 @@ public static class Calibrador
     public const double PenalidadeEscala = 0.02;
     public const double PenalidadeTendencia = 0.02;
     public const int MesesValidacao = 6;
+    /// <summary>O erro de validação mede a distância depois de MesesValidacao meses sem olhar o dado: é a base da faixa de incerteza.</summary>
 
     public static CalibracaoArquivo Calibrar(Cenario cenario, RepositorioDados dados,
         IReadOnlyDictionary<string, (string Serie, List<PontoReal> Pontos)> alvos)
@@ -110,6 +111,9 @@ public static class Calibrador
             if (ind is null) continue;
             ind.Tendencia = c.Tendencia;
             ind.Reversao = c.Reversao;
+            // Erro fora da amostra (últimos meses) quando existe; senão, o erro do ajuste.
+            var erro = c.ErroValidacao ?? c.ErroDepois;
+            if (erro > 0) cenario.Incerteza[id] = erro;
             foreach (var e in cenario.Exogenas.Where(e => e.Indicador == id))
                 e.Elasticidade = Math.Round(e.Elasticidade * c.EscalaExogenas, 6);
         }

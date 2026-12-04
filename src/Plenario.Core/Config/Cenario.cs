@@ -14,6 +14,16 @@ public sealed class Cenario
     public ulong Semente { get; set; } = 1;
     public DateOnly Inicio { get; set; }
     public DateOnly Fim { get; set; }
+    /// <summary>
+    /// Data de "hoje" da rodada (a rodada diária passa com --set hoje=AAAA-MM-DD). Daqui em diante não há dado
+    /// real: o motor projeta com a tendência calibrada e as expectativas oficiais. Sem ela, vale o fim do arquivo.
+    /// </summary>
+    public DateOnly? Hoje { get; set; }
+    /// <summary>Com hoje definido, o fim passa a ser hoje + este número de meses (0 = usa o fim do arquivo).</summary>
+    public int HorizonteMeses { get; set; }
+    /// <summary>Erro de validação da calibração por indicador (preenchido pela calibração; vai para a faixa de incerteza).</summary>
+    [YamlDotNet.Serialization.YamlIgnore]
+    public Dictionary<string, double> Incerteza { get; set; } = new();
     public PopulacaoConfig Populacao { get; set; } = new();
     public List<IndicadorConfig> Indicadores { get; set; } = new();
     public BemEstarConfig BemEstar { get; set; } = new();

@@ -105,13 +105,16 @@ public sealed class ColetorSeries
                 for (int ano = de; ano <= ate.Year; ano++)
                 {
                     var url = $"https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-{ano}.xlsx/@@download/file";
-                    using var resp = await grande.GetAsync(url, ct);
-                    if (resp.StatusCode == System.Net.HttpStatusCode.NotFound && ano == ate.Year) break; // planilha do ano ainda não saiu
-                    resp.EnsureSuccessStatusCode();
-                    await using var arq = await resp.Content.ReadAsStreamAsync(ct);
-                    using var mem = new MemoryStream();
-                    await arq.CopyToAsync(mem, ct);
-                    mem.Position = 0;
+                    // Várias séries saem da mesma planilha: baixa cada ano uma vez por execução.
+                    if (!PlanilhasSinesp.TryGetValue(ano, out var bytes))
+                    {
+                        using var resp = await grande.GetAsync(url, ct);
+                        if (resp.StatusCode == System.Net.HttpStatusCode.NotFound && ano == ate.Year) break; // planilha do ano ainda não saiu
+                        resp.EnsureSuccessStatusCode();
+                        bytes = await resp.Content.ReadAsByteArrayAsync(ct);
+                        PlanilhasSinesp[ano] = bytes;
+                    }
+                    using var mem = new MemoryStream(bytes, writable: false);
                     r.AddRange(LerSinesp(mem, s.Codigo, s.Filtro));
                 }
                 return r;
@@ -205,6 +208,8 @@ public sealed class ColetorSeries
         return r;
     }
 
+    private static readonly Dictionary<int, byte[]> PlanilhasSinesp = new();
+
     /// <summary>
     /// Soma as vítimas de um evento por mês na planilha do Sinesp (colunas uf, evento, data_referencia, total_vitima).
     /// Lê o xlsx direto (zip + XML), sem biblioteca, linha a linha.
@@ -241,7 +246,10 @@ public sealed class ColetorSeries
             {
                 if (Normalizar(Campo("evento") ?? "") != alvo) return;
                 if (uf != null && !string.Equals(Campo("uf"), uf, StringComparison.OrdinalIgnoreCase)) return;
-                if (!double.TryParse(Campo("total_vitima"), NumberStyles.Float, CultureInfo.InvariantCulture, out var n)) return;
+                // Eventos com vítima (homicídio, latrocínio, estupro) vêm em total_vitima; os sem vítima (roubo de
+                // veículo, apreensões, desaparecidos) só têm o número de ocorrências, em "total".
+                bool temVitima = double.TryParse(Campo("total_vitima"), NumberStyles.Float, CultureInfo.InvariantCulture, out var n) && n > 0;
+                if (!temVitima && !double.TryParse(Campo("total"), NumberStyles.Float, CultureInfo.InvariantCulture, out n)) return;
                 if (DataSinesp(Campo("data_referencia")) is not { } d) return;
                 var mes = new DateOnly(d.Year, d.Month, 1);
                 soma[mes] = soma.GetValueOrDefault(mes) + n;
