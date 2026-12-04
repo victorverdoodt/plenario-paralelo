@@ -73,6 +73,11 @@ export class AoVivo {
   private socNome = "";
   private refNome = "";
   private desdeChegada = 0;
+  /** Outros crimes (Sinesp, ritmo real dos últimos 12 meses) desde que a pessoa abriu a página. */
+  private outrosDesde = 0;
+  /** Casos por minuto desses outros crimes (sem armas apreendidas nem desaparecidos, que não são crimes). */
+  private outrosPorMinuto = 0;
+  private contadorDetalhe!: HTMLElement;
   private ultimoT = 0;
   private proximoBalao = 1.2;
   private rodada = 0;
@@ -104,6 +109,7 @@ export class AoVivo {
    */
   definirCrimes(series: readonly { id: string; nome: string; valores: [string, number][] }[]) {
     this.crimesPais = [];
+    this.outrosPorMinuto = 0;
     for (const c of CRIMES_PAIS) {
       const s = series.find((x) => x.id === c.id);
       if (!s || s.valores.length < 12) continue;
@@ -112,7 +118,9 @@ export class AoVivo {
       if (!(soma > 0)) continue;
       this.crimesPais.push({ icone: c.icone, um: c.um, minutos: (365 * 24 * 60) / soma, nome: s.nome,
         ate: fmtMesAno.format(new Date(ult[ult.length - 1][0] + "T12:00:00Z")) });
+      if (c.id !== "armas_apreendidas" && c.id !== "desaparecidos") this.outrosPorMinuto += soma / (365 * 24 * 60);
     }
+    this.atualizarContador();
   }
 
   private async carregarTempo() {
@@ -187,8 +195,8 @@ export class AoVivo {
         <span class="selo-vivo" title="Números no ritmo do dia simulado, para a sociedade escolhida"><i></i><span>AO VIVO<small>${esc(this.socNome)}</small></span></span>
         <span class="item" title="${esc(FONTES_IMPACTO.mvi.titulo)}"><i>🚨</i><span><b>${ritmo(a.minutosPorMorte)}</b> uma morte violenta
           <small>${Math.round(mortesDia).toLocaleString("pt-BR")} por dia ${dif(mortesDia, ref ? ref.mortesAno / 365 : undefined, true, (n) => n.toLocaleString("pt-BR", { maximumFractionDigits: 1 }))}</small></span></span>
-        <span class="item contador" title="Mortes violentas no ritmo deste cenário desde que você abriu a página"><i>⏱</i><span><b></b> desde que você chegou
-          <small>no ritmo deste cenário</small></span></span>
+        <span class="item contador" title="Desde que você abriu a página: mortes violentas no ritmo deste cenário e roubos, furtos de veículo, estupros e outros crimes no ritmo real dos últimos 12 meses (Sinesp)"><i>⏱</i><span><b></b> crimes desde que você chegou
+          <small></small></span></span>
         <span class="item" title="${esc(FONTES_IMPACTO.pobreza.titulo)}"><i>🍽️</i><span><b>${pessoas(a.pobres)}</b> na pobreza
           <small>${pessoas(a.extremos)} na extrema ${dif(a.pobres, ref?.pobres)}</small></span></span>
         <span class="item" title="${esc(FONTES_IMPACTO.renda.titulo)}"><i>💰</i><span><b>${reais(a.renda)}</b> por pessoa
@@ -196,7 +204,17 @@ export class AoVivo {
       </div>`;
     this.faixa.append(this.camadas);
     this.contador = this.faixa.querySelector(".contador b")!;
-    this.contador.textContent = Math.floor(this.desdeChegada).toLocaleString("pt-BR");
+    this.contadorDetalhe = this.faixa.querySelector(".contador small")!;
+    this.atualizarContador();
+  }
+
+  private atualizarContador() {
+    if (!this.contador) return;
+    const mortes = Math.floor(this.desdeChegada), outros = Math.floor(this.outrosDesde);
+    this.contador.textContent = (mortes + outros).toLocaleString("pt-BR");
+    this.contadorDetalhe.textContent = this.outrosPorMinuto > 0
+      ? `${mortes.toLocaleString("pt-BR")} ${mortes === 1 ? "morte violenta" : "mortes violentas"} · ${outros.toLocaleString("pt-BR")} roubos, furtos e outros`
+      : "mortes violentas, no ritmo deste cenário";
   }
 
   /** Cores por UF da camada escolhida; só repinta quando o valor arredondado muda. */
@@ -229,13 +247,17 @@ export class AoVivo {
 
   /** Chamado a cada quadro: conta o tempo real, cria balões de tempos em tempos e os mantém presos ao mapa. */
   quadro(t: number) {
-    const dt = this.ultimoT ? Math.min(0.25, t - this.ultimoT) : 0;
+    // O contador usa o tempo de relógio inteiro (com a aba em segundo plano o navegador pausa os quadros, e esse
+    // tempo também conta); balões e animações usam o passo limitado.
+    const real = this.ultimoT ? Math.max(0, t - this.ultimoT) : 0;
+    const dt = Math.min(0.25, real);
     this.ultimoT = t;
     if (this.atual && isFinite(this.atual.minutosPorMorte)) {
-      const antes = Math.floor(this.desdeChegada);
-      this.desdeChegada += dt / 60 / this.atual.minutosPorMorte;
-      if (Math.floor(this.desdeChegada) > antes && this.contador) {
-        this.contador.textContent = Math.floor(this.desdeChegada).toLocaleString("pt-BR");
+      const antes = Math.floor(this.desdeChegada) + Math.floor(this.outrosDesde);
+      this.desdeChegada += real / 60 / this.atual.minutosPorMorte;
+      this.outrosDesde += (real / 60) * this.outrosPorMinuto;
+      if (Math.floor(this.desdeChegada) + Math.floor(this.outrosDesde) > antes && this.contador) {
+        this.atualizarContador();
         this.contador.parentElement!.classList.remove("pulso");
         void this.contador.offsetWidth;
         this.contador.parentElement!.classList.add("pulso");
