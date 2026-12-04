@@ -102,6 +102,15 @@ Os balões "no país" (roubo e furto de veículo, roubo de carga, latrocínio, e
 
 O contador "desde que você chegou" soma as mortes violentas no ritmo do cenário escolhido durante o tempo real em que a página está aberta. Os balões sorteiam um estado com chance proporcional ao número (mortes, pessoas na pobreza ou população) e comparam a sociedade escolhida com o Congresso (ou com a Direta, quando o Congresso é a escolhida).
 
+
+### Terreno real
+
+Cada hexágono do diorama (raio de 0,3 grau) vem de `web/src/dados/hexes.json`, gerado por `scripts/geo/gerar_hexes.py`:
+estado pelo contorno do Natural Earth 1:10m (domínio público), altitude média do Copernicus DEM GLO-90 (© DLR e Airbus,
+fornecido pela ESA) em degraus de 200 m, e a cobertura do solo do ESA WorldCover 2021 (CC BY 4.0): a fração de
+floresta define quantas árvores o hex tem, e agro, área urbana e água tingem o chão. Rios principais e rodovias são
+os traçados do Natural Earth 1:10m. As capitais continuam desenhadas em volta da posição real.
+
 ## Placar da plataforma
 
 Com 10 votos ou mais numa proposição, a API publica a divisão sim/não/abstenção. Abaixo disso, publica só a quantidade, para o site dizer quantos faltam. O aviso muda com o tamanho da amostra (`web/src/sim/amostra.ts`):

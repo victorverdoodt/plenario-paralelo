@@ -1,9 +1,11 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import {
   UFS, POR_UF, ESTRADAS, projetar, dentroDoBrasil, ufDoPonto, biomaDoPonto, type Bioma, type Uf, type InfoUf,
 } from "../dados/geografia";
 import { rng, ruido } from "./aleatorio";
+import { hexReal, RIOS, RODOVIAS, type HexReal } from "../dados/malha";
 import * as P from "./pecas";
 import type { EstadoDia, Evento } from "../tipos";
 
@@ -37,7 +39,13 @@ const TETOS = ["#ff8c69", "#e9765b", "#5bbfb5", "#f2b84b", "#b48ee0", "#6aa7e8",
 const PELES = ["#f9d7b9", "#e8b48f", "#c68b5e", "#8d5a3b", "#6b4029", "#f3c9a5"];
 const CARROS = ["#ff6b6b", "#ffd166", "#4ecdc4", "#5e9cff", "#b388ff", "#ff9f68", "#ffffff"];
 
-interface Hex { lat: number; lon: number; x: number; z: number; h: number; uf: Uf; bioma: Bioma; praia: boolean; cor: THREE.Color }
+interface Hex { lat: number; lon: number; x: number; z: number; h: number; uf: Uf; bioma: Bioma; praia: boolean; cor: THREE.Color; real: HexReal | null }
+const AGRO = new THREE.Color("#e6d98a"), URBANO = new THREE.Color("#c9c3bb"), AGUA_DOCE = new THREE.Color("#8fcfe0");
+
+/** Altitude real (m) em degraus: até ~1.400 m vira de 2 a 9 degraus. */
+function alturaReal(m: number): number {
+  return DEGRAU * 2 + Math.round(Math.min(1400, Math.max(0, m)) / 200) * DEGRAU;
+}
 interface Planta { malha: number; hex: number; limiar: number; matriz: THREE.Matrix4; j?: number; cor?: THREE.Color }
 interface Pessoa { cidade: InfoUf; raio: number; angulo: number; vel: number; fase: number; parada: number; humorRuido: number }
 interface Veiculo { estrada: number; t: number; vel: number; limiar: number; caminhao: number }
@@ -148,6 +156,7 @@ export class Mundo {
     this.criarPlantas();
     this.criarFocos();
     this.criarCidades();
+    this.criarRios();
     this.criarEstradas();
     this.criarVeiculos();
     this.criarPessoas();
@@ -206,9 +215,16 @@ export class Mundo {
         const praia = vizinhos.some(([a, b]) => !dentroDoBrasil(lat + a, lon + b));
         const [x, z] = projetar(lat, lon);
         const bioma = biomaDoPonto(lat, lon);
-        const h = praia ? DEGRAU * 1.5 : Math.max(DEGRAU * 2, altura(lat, lon));
+        // Com o dado real (relevo, cobertura do solo e estado), o hex usa ele; sem, o desenho aproximado de antes.
+        const real = hexReal(lat, lon);
+        const h = praia ? DEGRAU * 1.5 : real ? alturaReal(real.altitude) : Math.max(DEGRAU * 2, altura(lat, lon));
         const cor = praia ? AREIA.clone() : new THREE.Color(GRAMA[bioma]).offsetHSL((r() - 0.5) * 0.015, (r() - 0.5) * 0.06, (r() - 0.5) * 0.05);
-        this.hexes.push({ lat, lon, x, z, h, uf: ufDoPonto(lat, lon), bioma, praia, cor });
+        if (real && !praia) {
+          cor.lerp(AGRO, Math.min(0.8, real.agro / 100));
+          cor.lerp(URBANO, Math.min(0.7, (real.urbano / 100) * 1.5));
+          cor.lerp(AGUA_DOCE, Math.min(0.6, (real.agua + real.alagado) / 100));
+        }
+        this.hexes.push({ lat, lon, x, z, h, uf: real?.uf ?? ufDoPonto(lat, lon), bioma, praia, cor, real });
         this.alturaPorChave.set(`${Math.round(lat / passoLat)}:${Math.round(lon / larg)}`, h);
       }
     }
@@ -249,7 +265,8 @@ export class Mundo {
     };
     const porBioma: Record<Bioma, number> = { amazonia: 3, mata_atlantica: 2, cerrado: 1.2, caatinga: 1, pantanal: 1, pampa: 0.4 };
     this.hexes.forEach((h, i) => {
-      const n = h.praia ? 1 : porBioma[h.bioma];
+      // Com a cobertura real, a quantidade de árvores segue a fração de floresta (e um pouco a de arbustos).
+      const n = h.praia ? 1 : h.real ? (h.real.floresta / 100) * 3.2 + (h.real.arbusto / 100) * 1.2 : porBioma[h.bioma];
       const qtd = Math.floor(n) + (r() < n % 1 ? 1 : 0);
       for (let k = 0; k < qtd; k++) {
         const t = escolher(h);
@@ -374,29 +391,64 @@ export class Mundo {
 
   private criarEstradas() {
     const mat = new THREE.MeshStandardMaterial({ color: "#a59c94", roughness: 0.95 });
-    for (const [a, b] of ESTRADAS) {
+    // Rodovias reais (Natural Earth); sem elas, ligações desenhadas entre as capitais.
+    const tracados: [number, number][][] = RODOVIAS.length ? RODOVIAS.filter((l) => l.length >= 2) : ESTRADAS.map(([a, b]) => {
       const ua = POR_UF.get(a)!, ub = POR_UF.get(b)!;
-      const pontos: THREE.Vector3[] = [];
-      const n = 30;
       const sinal = ruido(ua.capitalPos[1], ub.capitalPos[0]) > 0 ? 1 : -1;
-      for (let i = 0; i <= n; i++) {
-        const t = i / n;
-        const dLat = ub.capitalPos[0] - ua.capitalPos[0], dLon = ub.capitalPos[1] - ua.capitalPos[1];
-        const curva = Math.sin(t * Math.PI) * 0.08 * Math.hypot(dLat, dLon) * sinal;
-        const len = Math.hypot(dLat, dLon) || 1;
-        const lat = ua.capitalPos[0] + dLat * t + (-dLon / len) * curva;
-        const lon = ua.capitalPos[1] + dLon * t + (dLat / len) * curva;
-        const [x, z] = projetar(lat, lon);
-        pontos.push(new THREE.Vector3(x, this.alturaEm(lat, lon) + 0.012, z));
-      }
+      const dLat = ub.capitalPos[0] - ua.capitalPos[0], dLon = ub.capitalPos[1] - ua.capitalPos[1];
+      const len = Math.hypot(dLat, dLon) || 1;
+      return Array.from({ length: 31 }, (_, i) => {
+        const t = i / 30, curva = Math.sin(t * Math.PI) * 0.08 * len * sinal;
+        return [ua.capitalPos[0] + dLat * t + (-dLon / len) * curva, ua.capitalPos[1] + dLon * t + (dLat / len) * curva] as [number, number];
+      });
+    });
+    // Tudo numa malha só: centenas de traçados viram uma chamada de desenho.
+    const geos: THREE.BufferGeometry[] = [];
+    for (const linha of tracados) {
+      const pontos = this.pontosSobreTerreno(linha, 0.014);
+      if (pontos.length < 2) continue;
       const curva = new THREE.CatmullRomCurve3(pontos);
-      this.estradas.push(curva);
-      const fita = new THREE.Mesh(new THREE.TubeGeometry(curva, 120, 0.03, 3, false), mat);
-      fita.scale.y = 0.35;
-      fita.position.y = pontos[0].y * 0.65 * 0 + 0.0;
-      fita.receiveShadow = true;
-      this.cena.add(fita);
+      if (curva.getLength() > 1.2) this.estradas.push(curva); // os carros só andam nas mais longas
+      geos.push(new THREE.TubeGeometry(curva, Math.max(4, pontos.length * 2), 0.022, 3, false));
     }
+    if (!geos.length) return;
+    const fita = new THREE.Mesh(mergeGeometries(geos), mat);
+    fita.receiveShadow = true;
+    this.cena.add(fita);
+  }
+
+  /** Pontos de um traçado [lat, lon] pousados no terreno, com pontos extras para acompanhar os degraus. */
+  private pontosSobreTerreno(linha: [number, number][], acima: number): THREE.Vector3[] {
+    const pts: THREE.Vector3[] = [];
+    for (let i = 0; i < linha.length; i++) {
+      const [lat, lon] = linha[i];
+      const prox = linha[i + 1];
+      const passos = prox ? Math.max(1, Math.ceil(Math.hypot(prox[0] - lat, prox[1] - lon) / (RAIO_HEX * 0.5))) : 1;
+      for (let k = 0; k < passos; k++) {
+        const t = k / passos;
+        const la = prox ? lat + (prox[0] - lat) * t : lat, lo = prox ? lon + (prox[1] - lon) * t : lon;
+        if (!dentroDoBrasil(la, lo)) continue;
+        const [x, z] = projetar(la, lo);
+        pts.push(new THREE.Vector3(x, this.alturaEm(la, lo) + acima, z));
+      }
+    }
+    return pts;
+  }
+
+  /** Rios principais (Natural Earth): fitas azuis rasas sobre o terreno. */
+  private criarRios() {
+    if (!RIOS.length) return;
+    const mat = new THREE.MeshStandardMaterial({ color: "#5fb8e8", roughness: 0.35, metalness: 0.05 });
+    const geos: THREE.BufferGeometry[] = [];
+    for (const linha of RIOS) {
+      const pontos = this.pontosSobreTerreno(linha, 0.01);
+      if (pontos.length < 2) continue;
+      geos.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pontos), Math.max(4, pontos.length * 2), 0.034, 4, false));
+    }
+    if (!geos.length) return;
+    const fita = new THREE.Mesh(mergeGeometries(geos), mat);
+    fita.receiveShadow = true;
+    this.cena.add(fita);
   }
 
   private criarVeiculos() {
