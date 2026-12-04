@@ -1,4 +1,4 @@
-name: Teste da chave do Gemini
+name: Teste da chave do Gemini (esquema JSON)
 on:
   push:
     branches: [teste-gemini]
