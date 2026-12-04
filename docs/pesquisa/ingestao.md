@@ -28,8 +28,8 @@ Levantamento feito em dezembro de 2026.
 3. **Orientações de bancada**, incluindo a do Governo, gravadas em cada votação. Servem para o índice de governismo
    (`plenario alinhamento`) e, adiante, para estimar a posição ideológica de cada proposição sem chute manual.
 4. **Votações simbólicas e secretas** entram com o resultado, mas sem votos individuais.
-5. **Atos do Executivo:** medidas provisórias pela API da Câmara (`ingerir mpv`) e decretos pelo índice anual do
-   Planalto (`ingerir decretos`). O Diário Oficial completo em XML (INLABS, da Imprensa Nacional) exige cadastro
+5. **Atos do Executivo:** medidas provisórias pela API da Câmara (`ingerir mpv`) e decretos pela lista anual da
+   base de legislação do Senado (`ingerir decretos`), com o índice do Planalto como plano B. O Diário Oficial completo em XML (INLABS, da Imprensa Nacional) exige cadastro
    gratuito; dá para trocar a fonte dos decretos por ele guardando o login nos secrets do GitHub.
 6. **Fonte em tudo:** cada votação guarda o link oficial, e cada proposição, ato e choque leva a lista de fontes. A
    saída do motor tem uma linha do tempo de eventos com as fontes e o que mudou em cada sociedade, para o site

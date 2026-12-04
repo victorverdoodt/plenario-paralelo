@@ -2,6 +2,7 @@
 // Usa o arquivo <cenario>-sociedades.json que o motor publica (Simulacao/Urna.cs) e reproduz as mesmas contas
 // de Decisor.Direta e EstadoSociedade.Avancar. O teste sociedade.test.ts confere contra o resultado do motor.
 
+import { EIXOS, faixa } from "./eixos.ts";
 import type { Evento, PontoSerie, Resultado, ResultadoSociedade, SerieSociedade } from "../tipos";
 
 export interface PesoConfig { base: number; termos: Record<string, number>; min: number; max: number }
@@ -23,11 +24,34 @@ export interface Urna {
   regras: RegraUrna[];
 }
 
-/** Recortes derivados das ideologias, com limites simétricos (±1/3) para não favorecer lado nenhum. */
-export const ESPECTROS = {
-  espectro_economico: { continuo: "ideologia_economica", valores: ["esquerda", "centro", "direita"] },
-  espectro_social: { continuo: "ideologia_social", valores: ["progressista", "centro", "conservador"] },
-} as const;
+/**
+ * Recortes derivados das ideologias, um por eixo do teste (espectro_<eixo>), com limites simétricos (±1/3)
+ * para não favorecer lado nenhum. Os dois primeiros mantêm os nomes antigos.
+ */
+const nomeEspectro = (id: string) => id === "economica" ? "espectro_economico" : "espectro_" + id;
+export const ESPECTROS: Record<string, { continuo: string; valores: readonly string[] }> = Object.fromEntries(
+  EIXOS.map((e) => [nomeEspectro(e.id), { continuo: "ideologia_" + e.id, valores: e.faixas }]));
+
+/** "Como você": o voto pesa mais para quem está perto de um ponto nos 12 eixos. */
+export interface Afinidade {
+  /** Ponto de referência: eixo → valor de −1 a +1. Eixos ausentes não contam. */
+  alvo: Record<string, number>;
+  /** Distância (média quadrática por eixo) em que o peso cai para 61%. */
+  largura: number;
+}
+
+/** Peso por afinidade: exp(−d² / 2·largura²), com d = raiz da média dos quadrados das diferenças. */
+export function pesoAfinidade(af: Afinidade, valor: (continuo: string) => number | undefined): number {
+  let soma = 0, n = 0;
+  for (const [eixo, alvo] of Object.entries(af.alvo)) {
+    const v = valor("ideologia_" + eixo);
+    if (v === undefined) continue;
+    soma += (v - alvo) ** 2; n++;
+  }
+  if (n === 0) return 1;
+  const d2 = soma / n;
+  return Math.exp(-d2 / (2 * af.largura * af.largura));
+}
 
 export interface Regra {
   id: string;
@@ -42,21 +66,22 @@ export interface Regra {
   quorum: number;
   /** Federativo: cada região decide pelo quórum e a proposição passa se a maioria das regiões aprovar. */
   porRegiao?: boolean;
+  /** Peso extra por afinidade com um ponto nos eixos ("como você"). */
+  afinidade?: Afinidade;
 }
 
 export function regraDe(r: RegraUrna): Regra {
   return { id: r.id, nome: r.nome, filtro: {}, peso: r.metodo === "ponderada" ? r.peso : null, posEstratificacao: r.posEstratificacao, quorum: r.quorum };
 }
 
-function espectro(v: number, valores: readonly string[]) {
-  return v < -1 / 3 ? valores[0] : v > 1 / 3 ? valores[2] : valores[1];
-}
+const espectro = faixa;
 
 /** Valor de um atributo para um agente sintético. */
 function atributoAgente(u: Urna, a: number, attr: string): string {
   if (attr in ESPECTROS) {
-    const e = ESPECTROS[attr as keyof typeof ESPECTROS];
-    return espectro(u.continuos[e.continuo]?.[a] ?? 0, e.valores);
+    const e = ESPECTROS[attr];
+    const v = u.continuos[e.continuo]?.[a];
+    return v === undefined ? "?" : espectro(v, e.valores);
   }
   const c = u.codigos[attr];
   return c ? u.valores[attr][c[a]] : "?";
@@ -64,7 +89,7 @@ function atributoAgente(u: Urna, a: number, attr: string): string {
 
 function atributoGrupo(g: GrupoUrna, attr: string): string {
   if (attr in ESPECTROS) {
-    const e = ESPECTROS[attr as keyof typeof ESPECTROS];
+    const e = ESPECTROS[attr];
     const v = g.scores[e.continuo];
     return v === undefined ? "?" : espectro(v, e.valores);
   }
@@ -128,14 +153,16 @@ export function decidir(u: Urna, p: PropUrna, regra: Regra, comp?: Map<string, n
       if (!passa(regra.filtro, val)) continue;
       ced.push({
         voto, rep: u.representacao[a], estrato: estrato(val), grupo: false,
-        peso: regra.peso ? pesoDoVoto(regra.peso, (n) => u.continuos[n]?.[a] ?? 0) : 1,
+        peso: (regra.peso ? pesoDoVoto(regra.peso, (n) => u.continuos[n]?.[a] ?? 0) : 1)
+          * (regra.afinidade ? pesoAfinidade(regra.afinidade, (n) => u.continuos[n]?.[a]) : 1),
       });
     }
   for (const g of p.grupos) {
     if (g.voto !== "sim" && g.voto !== "nao") continue;
     const val = (x: string) => atributoGrupo(g, x);
     if (!passa(regra.filtro, val)) continue;
-    ced.push({ voto: g.voto, rep: g.quantidade, estrato: estrato(val), grupo: true, peso: regra.peso ? pesoDoVoto(regra.peso, (n) => g.scores[n] ?? 0) : 1 });
+    ced.push({ voto: g.voto, rep: g.quantidade, estrato: estrato(val), grupo: true, peso: (regra.peso ? pesoDoVoto(regra.peso, (n) => g.scores[n] ?? 0) : 1)
+      * (regra.afinidade ? pesoAfinidade(regra.afinidade, (n) => g.scores[n]) : 1) });
   }
 
   let fatores: Map<string, number> | null = null;
@@ -254,6 +281,10 @@ export const ATALHOS: Atalho[] = [
     descricao: "Decidem só os eleitores perto do centro nos dois eixos." },
   { id: "extremos", grupo: "Teste de eixos", nome: "Só as pontas da economia", regra: { ...todos, filtro: { espectro_economico: ["esquerda", "direita"] } },
     descricao: "Decidem só os eleitores longe do centro no eixo econômico, dos dois lados." },
+  { id: "dir-direta", grupo: "Teste de eixos", nome: "Só quem prefere participação direta", regra: { ...todos, filtro: { espectro_decisao: ["direta"] } },
+    descricao: "Decidem só os eleitores do polo participação direta no eixo Quem decide." },
+  { id: "dir-repr", grupo: "Teste de eixos", nome: "Só quem prefere representação e especialistas", regra: { ...todos, filtro: { espectro_decisao: ["representacao"] } },
+    descricao: "Decidem só os eleitores do polo representação e especialistas no eixo Quem decide." },
   { id: "tecnocracia", grupo: "Regimes", nome: "Tecnocracia", regra: { ...todos, peso: pesoConhecimento },
     descricao: "Todos votam, mas o voto pesa mais para quem tem mais conhecimento político (de 0,1 a 3 votos)." },
   { id: "epistocracia", grupo: "Regimes", nome: "Epistocracia", regra: { ...todos, peso: pesoRaciocinio },

@@ -54,7 +54,7 @@ export interface DecisaoComparada {
 
 export interface Evento {
   data: string;
-  tipo: "lei" | "ato" | "choque";
+  tipo: "lei" | "ato" | "choque" | "dado";
   id: string;
   titulo: string;
   descricao: string | null;

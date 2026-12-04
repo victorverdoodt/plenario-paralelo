@@ -12,6 +12,9 @@ namespace Plenario.Ingest.Ia;
 /// <summary>config/ia.yaml</summary>
 public sealed class ConfigIa
 {
+    /// <summary>claude ou gemini.</summary>
+    public string Provedor { get; set; } = "claude";
+    public ConfigGemini Gemini { get; set; } = new();
     public string Modelo { get; set; } = "claude-opus-5-5";
     public string Esforco { get; set; } = "medium";
     /// <summary>direto (uma chamada por vez), batch (Message Batches API, metade do preço) ou manual (arquivos respondidos por uma sessão do Claude Code).</summary>
@@ -45,6 +48,18 @@ public sealed class ConfigIa
         public int MaxPorDia { get; set; } = 15;
         public double LimiteAbsolutoFracao { get; set; } = 0.15;
         public double LimiteRelativo { get; set; } = 0.15;
+    }
+
+    public sealed class ConfigGemini
+    {
+        public string Modelo { get; set; } = "gemini-4-hydrogen";
+        /// <summary>low | medium | high | xhigh</summary>
+        public string Raciocinio { get; set; } = "high";
+        public int MaxPorMinuto { get; set; } = 5;
+        public int MaxPorDia { get; set; } = 20;
+        /// <summary>Zero na camada gratuita. Só para o relatório de custo.</summary>
+        public double EntradaPorMilhao { get; set; }
+        public double SaidaPorMilhao { get; set; }
     }
 
     public static ConfigIa Carregar(string arquivo) =>
@@ -213,12 +228,14 @@ public sealed class Catalogador
         var ajustes = new List<string>();
 
         var posicao = new Dictionary<string, double>();
-        foreach (var eixo in new[] { "economica", "social" })
+        foreach (var eixo in Eixos.Ids)
         {
-            var v = r.GetProperty("posicao").GetProperty(eixo).GetDouble();
+            // Respostas antigas só têm economica e social: os outros eixos ficam de fora (= não se aplica).
+            if (!r.GetProperty("posicao").TryGetProperty(eixo, out var pv)) continue;
+            var v = pv.GetDouble();
             var c = Math.Clamp(v, -1, 1);
             if (c != v) ajustes.Add($"posicao.{eixo} {v} cortada para {c}");
-            posicao[eixo] = Math.Round(c, 3);
+            if (Math.Round(c, 3) != 0) posicao[eixo] = Math.Round(c, 3);
         }
 
         var fontes = new List<Fonte>();
@@ -382,8 +399,8 @@ public sealed class Catalogador
             {
                 type = "object",
                 additionalProperties = false,
-                required = new[] { "economica", "social" },
-                properties = new { economica = new { type = "number" }, social = new { type = "number" } },
+                required = Eixos.Ids.ToArray(),
+                properties = Eixos.Ids.ToDictionary(x => x, _ => (object)new { type = "number" }),
             },
             ["efeitos"] = new { type = "array", items = EsquemaEfeito() },
             ["locais"] = new { type = "array", items = new { type = "string" } },

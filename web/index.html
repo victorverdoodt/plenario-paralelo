@@ -13,11 +13,19 @@
         <h1>Plenário Paralelo</h1>
         <span id="cenario"></span>
       </div>
-      <nav id="sociedades" aria-label="Sociedade"></nav>
-      <button id="abrir-abertas" class="botao-gaveta">Em votação <b id="n-abertas">0</b></button>
-      <button id="abrir-votos" class="botao-gaveta">Como votaram</button>
-      <button id="abrir-real" class="botao-gaveta">Brasil real</button>
-      <a id="hash" href="https://github.com/victorverdoodt/plenario-paralelo" target="_blank" rel="noopener"></a>
+      <div class="abas">
+        <nav id="sociedades" aria-label="Sociedade"></nav>
+        <button id="montar" class="montar-botao" title="Escolha quem decide e como os votos contam">+ Monte a sua</button>
+      </div>
+      <nav id="acoes" aria-label="Menu">
+        <button id="abrir-abertas" class="botao-gaveta">Em votação <b id="n-abertas">0</b></button>
+        <button id="abrir-votos" class="botao-gaveta">Como votaram</button>
+        <button id="abrir-real" class="botao-gaveta">Brasil real</button>
+        <button id="abrir-teste" class="botao-gaveta destaque">Teste de eixos</button>
+        <button id="abrir-legenda" class="botao-gaveta so-menu">Como ler o mapa</button>
+        <a class="atualizacao" target="_blank" rel="noopener" hidden></a>
+      </nav>
+      <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="acoes">☰</button>
     </header>
     <aside id="indicadores" aria-label="Indicadores"></aside>
     <aside id="lado-feed" aria-label="Linha do tempo">
@@ -26,14 +34,17 @@
     </aside>
     <footer id="controles">
       <button id="tocar" aria-label="Tocar ou pausar"></button>
-      <input id="linha-do-tempo" type="range" min="0" value="0" aria-label="Data" />
-      <span id="data"></span>
+      <div class="tempo">
+        <input id="linha-do-tempo" type="range" min="0" value="0" aria-label="Data" />
+        <span id="data" aria-live="off"></span>
+      </div>
       <select id="velocidade" aria-label="Velocidade">
         <option value="2">2 dias/s</option>
         <option value="6" selected>6 dias/s</option>
         <option value="15">15 dias/s</option>
         <option value="40">40 dias/s</option>
       </select>
+      <a class="atualizacao" target="_blank" rel="noopener" hidden></a>
     </footer>
     <details id="legenda">
       <summary>Como ler o mapa</summary>
@@ -45,6 +56,7 @@
         <li><b>Sirenes</b> piscam mais quando a segurança cai.</li>
         <li><b>Feixes</b> marcam os eventos dos últimos 45 dias: azul lei, roxo ato do Executivo, laranja notícia.</li>
       </ul>
+      <p class="auditar">Para auditar: <a id="hash" href="https://github.com/victorverdoodt/plenario-paralelo" target="_blank" rel="noopener"></a></p>
     </details>
     <aside id="gaveta" aria-label="Votações">
       <header>

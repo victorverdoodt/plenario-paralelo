@@ -1,0 +1,54 @@
+---
+type: adr
+id: adr-8
+status: proposed
+date: 2026-12-04
+---
+# Peso por conta contra contas falsas
+
+## Contexto
+
+Com voto aberto a qualquer pessoa com e-mail, um grupo pode criar contas em massa para mudar o resultado de uma
+proposição. As barreiras de entrada (Turnstile, limite de links por hora, link de uso único) encarecem o ataque, mas
+não o impedem. Para a defesa ser auditável, ela precisa ser uma fórmula pública, aplicada sem olhar o conteúdo do voto.
+
+## Decisão proposta
+
+Cada voto entra no resultado com um peso `w` entre 0 e 1, calculado no servidor:
+
+```latex
+w_i = \mathbb{1}[c_i < a_p] \cdot \min\!\left(1, \frac{t - c_i}{T}\right) \cdot v_i
+```
+
+- `c_i`: quando a conta foi criada. `a_p`: quando a proposição entrou em votação. **Conta criada depois da abertura
+  não conta** para aquela proposição, porque é o sinal mais claro de conta criada para uma votação.
+- `t − c_i`: idade da conta no momento do voto. Com `T = 14 dias`, o peso cresce linearmente até 1. Criar contas
+  agora para usar daqui a semanas fica caro.
+- `v_i`: verificação. Google = 1, link por e-mail = 0,8, domínio de e-mail descartável (lista pública no repositório) = 0.
+
+Em cima disso entram dois limites sobre o agregado da proposição:
+
+1. **Teto para contas novas**: contas com menos de 30 dias somam no máximo 20% do peso total. Se passarem disso, os
+   pesos delas são multiplicados por `0,2 · W_antigas ÷ (0,8 · W_novas)`.
+2. **Pico anômalo**: com `μ` = média móvel de 14 dias de votos novos por dia na plataforma (+1), um dia com
+   `z = (N − μ) ÷ √μ > 6` marca a proposição como "pico em análise". O site publica o resultado com e sem os votos
+   daquele dia.
+
+O resultado publicado é `Σ w·sim ÷ Σ w`, com a pós-estratificação da sociedade corrigida por cima. As pesquisas mostram
+o efeito da correção sobre grupos inflados.
+
+## Transparência e privacidade
+
+- A fórmula e os parâmetros (`T`, os valores de `v`, o teto de 20% e o limiar de 6) ficam em `config/` e entram no
+  hash do resultado.
+- O peso de cada conta nunca é publicado. Só os agregados por grupo de 10 ou mais (ADR-4), com `Σ w` e o número de
+  votos, para mostrar quanto a fórmula mudou.
+- Não guardamos IP. O limite de criação de contas usa um hash do IP com sal diário, apagado em 24 horas, e esse
+  hash nunca é ligado ao voto.
+
+## Em aberto
+
+- Se o peso deve cair para contas que só votam em lote, sempre no mesmo sentido e em poucos segundos. Esse sinal
+  olha o comportamento, não o conteúdo, mas é mais difícil de explicar.
+- Se vale exigir, para a sociedade "ponderada", que o teste de raciocínio tenha sido feito num dia diferente da
+  criação da conta.

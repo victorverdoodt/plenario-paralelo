@@ -47,3 +47,32 @@ test("filtro por grupo muda quem decide e é simétrico", () => {
   const ne = decidir(u, p, { ...base, filtro: { regiao: ["NE"] } });
   assert.ok(ne.participantes > 0 && ne.participantes < todos.participantes);
 });
+
+test("teste de 12 eixos: 5 afirmações por eixo, dos dois lados, e ordem que cobre todas", async () => {
+  const { AFIRMACOES, EIXOS, ORDEM, pontuar } = await import("./eixos.ts");
+  assert.equal(EIXOS.length, 12);
+  for (const e of EIXOS) {
+    const doEixo = AFIRMACOES.filter((a) => a.eixo === e.id);
+    assert.equal(doEixo.length, 5, e.id);
+    assert.ok(doEixo.some((a) => a.sinal === 1) && doEixo.some((a) => a.sinal === -1), `${e.id} precisa de afirmações dos dois lados`);
+  }
+  assert.deepEqual([...ORDEM].sort((a, b) => a - b), AFIRMACOES.map((_, k) => k));
+  // Concordar com tudo não empurra para um polo só: cada eixo fica na soma dos sinais / 5.
+  const tudoSim = pontuar(AFIRMACOES.map(() => 2));
+  for (const e of EIXOS) {
+    const esperado = AFIRMACOES.filter((a) => a.eixo === e.id).reduce((s, a) => s + a.sinal, 0) / 5;
+    assert.ok(Math.abs(tudoSim[e.id]! - esperado) < 1e-9);
+    assert.ok(Math.abs(tudoSim[e.id]!) <= 0.2 + 1e-9, `${e.id}: aquiescência vira no máximo ±20`);
+  }
+  // Menos de 3 respostas no eixo: indefinido.
+  assert.equal(pontuar(AFIRMACOES.map(() => null)).economica, null);
+});
+
+test("como você: peso 1 no próprio ponto e menor longe dele", async () => {
+  const { pesoAfinidade } = await import("./sociedade.ts");
+  const af = { alvo: { economica: 0.5, social: -0.5 }, largura: 0.35 };
+  assert.equal(pesoAfinidade(af, (n) => ({ ideologia_economica: 0.5, ideologia_social: -0.5 } as Record<string, number>)[n]), 1);
+  const longe = pesoAfinidade(af, (n) => ({ ideologia_economica: -0.5, ideologia_social: 0.5 } as Record<string, number>)[n]);
+  assert.ok(longe < 0.02);
+  assert.equal(pesoAfinidade(af, () => undefined), 1);
+});

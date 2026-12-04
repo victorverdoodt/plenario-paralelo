@@ -42,3 +42,29 @@ jobs:
       - run: npm run build
       - run: npm run test:api
       - run: npm run test:sim
+
+  # A documentação (docs/, vvpost.docs.json) é conferida pelo VVPost: referência quebrada ou página fora do padrão
+  # quebra o build. O CLI é compilado do repositório público, numa versão fixa.
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - uses: actions/checkout@v4
+        with:
+          repository: victorverdoodt/vvpost-community
+          ref: 432bed10331f7429b03d907ef1bef374538f1fea
+          path: vvpost
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Compila o CLI do VVPost
+        working-directory: vvpost
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: "1"
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx electron-vite build
+      - name: vvpost validate --lint
+        run: node vvpost/out/main/cli.js validate --lint --workspace repo

@@ -41,9 +41,31 @@ Os pesos podem mudar por grupo (a inflação pesa mais para o quintil mais pobre
 ## Eleitorado
 
 Enquanto a plataforma não tem votos, os agentes votam por conta própria: misturam a afinidade ideológica com a
-proposição e o efeito esperado no próprio bem-estar, mais um ruído. A participação pode ter viés por grupo, para
+proposição nos 12 eixos do teste (ADR-7) e o efeito esperado no próprio bem-estar, mais um ruído. A participação pode ter viés por grupo, para
 imitar quem de fato vota em plataformas online. Quando há votos reais para a proposição, eles substituem os
 sintéticos (`eleitorado.fonte: misto`).
+
+## Monte a sua sociedade
+
+O motor publica, ao lado de cada resultado, o arquivo `<cenario>-sociedades.json`. Ele contém os votos de cada
+agente sintético, os atributos e as respostas de cada lei. Com ele, o site refaz no navegador qualquer regra de
+decisão: quem decide (região, renda, idade, escolaridade, posição nos eixos), como os votos contam (1 pessoa, 1 voto
+ou peso pelo score), o quórum, a correção pela população, a contagem por região e o atalho "como você", que usa o
+resultado do teste. O teste `npm run test:sim` confere que o navegador chega aos mesmos números do motor.
+
+## Fontes do Executivo
+
+Os decretos vêm da base de legislação do Senado (`legis.senado.leg.br/dadosabertos/legislacao/lista`), que é aberta
+e estável. O site do Planalto fica só como plano B, porque recusa conexões de robôs. Medidas provisórias vêm da API
+do Congresso.
+
+## Catalogação por IA
+
+A IA transforma notícias em choques e proposições em modelos de efeito, sempre às cegas (sem autor nem partido), com
+saída JSON validada contra limites públicos (`config/ia.yaml`). O provedor é configurável: `gemini` (Gemini 4 Hydrogen,
+camada gratuita, até 5 pedidos por minuto e 20 por dia, e o que passar fica para a rodada seguinte) ou `claude` (API da
+Anthropic). Sem chave nenhuma, o modo `manual` grava os pedidos em `data/ia/pedidos/`. Cada resposta guarda o modelo, o
+hash do prompt e o hash da entrada, e o custo vai para `data/ia/custos.csv`.
 
 ## Limites que precisam estar claros
 
