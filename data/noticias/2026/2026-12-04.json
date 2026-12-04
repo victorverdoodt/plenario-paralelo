@@ -417,8 +417,8 @@
     "id": "867e51689033",
     "fonte": "g1-economia",
     "qualidade": "imprensa",
-    "titulo": "Dólar sobe a R$ 5,70 com atenção a emprego nos EUA e pacote fiscal no Brasil; Ibovespa avança",
-    "resumo": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar oscilou ao longo do pregão desta sexta-feira (4) e fechou em alta de 0,40%, cotado a R$ 5,7084. Já o Ibovespa, principal índice da bolsa brasileira, subia 0,32%, aos 171.256 pontos, perto das 17h. A segunda etapa do pacote de ajuste fiscal do governo, com med…",
+    "titulo": "Dólar sobe a R$ 5,70 com atenção a emprego nos EUA e pacote fiscal no Brasil; Ibovespa recua",
+    "resumo": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar oscilou ao longo do pregão desta sexta-feira (4) e fechou em alta de 0,40%, cotado a R$ 5,7084. Já o Ibovespa, principal índice da bolsa brasileira, recuava 0,21%, aos 170.496, perto das 17h30. A segunda etapa do pacote de ajuste fiscal do governo, que prevê…",
     "url": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
     "publicada": "2026-12-04T12:00:20+00:00"
   },
@@ -1543,7 +1543,7 @@
     "fonte": "agencia-senado",
     "qualidade": "agencia",
     "titulo": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
-    "resumo": "O Senado promove na terça-feira (8), às 13h, uma sessão de debates, com a participação de prefeitos, para discutir pautas consideradas prioritárias para os municípios. A sessão foi proposta pelo presidente do Senado, Davi Alcolumbre, por meio de um requerimento: o RQS 826/2026. Ele destaca que a ideia surgiu após uma reunião com representantes da Frente Nacional de Prefeitas e Prefeitos (FNP) que aconteceu em 26 de novembro. A FNP reúne os prefeitos das capitais e dos municípios com mais de 80 mil habitantes. Em seu requerimento, Davi ressalta que, entre as pautas consideradas prioritárias pel…",
+    "resumo": "O Senado promove na terça-feira (8), às 13h, uma sessão de debates — com a participação de prefeitos — para discutir pautas consideradas prioritárias para os municípios. A sessão foi proposta pelo presidente do Senado, Davi Alcolumbre, por meio de um requerimento (RQS 826/2026). Ele destaca que a ideia surgiu após reunião com representantes da Frente Nacional de Prefeitas e Prefeitos (FNP) no dia 26 de novembro. A FNP reúne os prefeitos das capitais e dos municípios com mais de 80 mil habitantes. No requerimento, Davi ressalta que, entre as pautas consideradas prioritárias pela FNP, estão o fi…",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senadores-e-prefeitos-discutem-pautas-prioritarias-para-os-municipios-na-terca",
     "publicada": "2026-12-04T20:05:20+00:00"
   },
@@ -1555,5 +1555,32 @@
     "resumo": "Projeto já foi aprovado pela Câmara e agora será analisado pelo Senado",
     "url": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
     "publicada": "2026-12-04T20:21:00+00:00"
+  },
+  {
+    "id": "44a300e986fb",
+    "fonte": "agencia-camara",
+    "qualidade": "agencia",
+    "titulo": "Comissão aprova oferta de tecnologias pelo SUS para diagnóstico precoce do autismo",
+    "resumo": "Proposta segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1326243-comissao-aprova-oferta-de-tecnologias-pelo-sus-para-diagnostico-precoce-do-autismo",
+    "publicada": "2026-12-04T20:33:00+00:00"
+  },
+  {
+    "id": "59d3f0cddeb7",
+    "fonte": "agencia-senado",
+    "qualidade": "agencia",
+    "titulo": "Áudio: Mês de abril pode ser dedicado à prevenção da cegueira, segundo projeto",
+    "resumo": "Chegou ao Senado uma proposta que cria o Abril Marrom, campanha que prevê a realização de um mês de atividades de conscientização sobre a importância do cuidado com a visão pelo Poder Legislativo, pelo Sistema Único de Saúde (SUS) e pelas associações de profissionais de saúde. O PL 5.626/2026 é da deputada Renata Abreu (Podemos-SP). Proposição semelhante (PL 1.873/2025) foi apresentada pelo senador Flávio Arns (PSB-PR), aprovada pela Comissão de Assuntos Sociais (CAS) em março, e enviada para análise da Câmara dos Deputados.",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/mes-de-abril-pode-ser-dedicado-a-prevencao-da-cegueira-segundo-projeto",
+    "publicada": "2026-12-04T20:34:32+00:00"
+  },
+  {
+    "id": "954e59e9b12d",
+    "fonte": "agencia-senado",
+    "qualidade": "agencia",
+    "titulo": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
+    "resumo": "Brasília ganhará nos próximos dias um novo espaço dedicado à arte, à cultura e à história do país. O Senado Cultural - Senador Eunício Oliveira será inaugurado na quarta-feira (9) e aberto à visitação pública na quinta-feira (10), com entrada gratuita. Localizado às margens do Lago Paranoá, o centro cultural ocupa a área do antigo Clube dos Servidores Públicos, que volta a receber a população após quase três décadas de abandono. A programação de estreia contará com a exposição inédita Senado em Movimento: 200 Anos de História, que apresenta a trajetória da instituição desde o Império até os di…",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
+    "publicada": "2026-12-04T20:46:15+00:00"
   }
 ]

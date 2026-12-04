@@ -832,6 +832,14 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662288"
   },
   {
+    "id": "PEC-1-2025",
+    "idCamara": "2662393",
+    "sigla": "PEC 1/2025",
+    "ementa": "Altera o art. 21 da Constituição Federal para dispor sobre o custeio, pela União, das forças de segurança do Distrito Federal; e revoga o § 4º do art. 32 da Constituição Federal.",
+    "apresentada": "2026-12-04",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662393"
+  },
+  {
     "id": "PL-1087-2024",
     "idCamara": "2662371",
     "sigla": "PL 1087/2024",
@@ -1022,6 +1030,30 @@
     "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
     "apresentada": "2026-12-04",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662268"
+  },
+  {
+    "id": "PL-6125-2026",
+    "idCamara": "2662395",
+    "sigla": "PL 6125/2026",
+    "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
+    "apresentada": "2026-12-04",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662395"
+  },
+  {
+    "id": "PL-6126-2026",
+    "idCamara": "2662396",
+    "sigla": "PL 6126/2026",
+    "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
+    "apresentada": "2026-12-04",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662396"
+  },
+  {
+    "id": "PL-6128-2026",
+    "idCamara": "2662397",
+    "sigla": "PL 6128/2026",
+    "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
+    "apresentada": "2026-12-04",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662397"
   },
   {
     "id": "PLP-333-2026",
