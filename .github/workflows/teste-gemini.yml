@@ -21,7 +21,7 @@ jobs:
             | jq -r '[.models[]?.name | select(test("hydrogen"))] | sort | .[0] // empty')
           echo "modelo escolhido: ${MODELO:-nenhum}"
           [ -n "$MODELO" ] || exit 1
-          corpo='{"contents":[{"parts":[{"text":"Responda em JSON: qual a capital do Brasil?"}]}],"generationConfig":{"responseMimeType":"application/json","responseSchema":{"type":"OBJECT","properties":{"capital":{"type":"STRING"}},"required":["capital"]}}}'
+          corpo='{"contents":[{"parts":[{"text":"Responda em JSON: qual a capital do Brasil?"}]}],"generationConfig":{"responseMimeType":"application/json","responseJsonSchema":{"type":"object","additionalProperties":false,"required":["capital","posicao"],"properties":{"capital":{"type":"string"},"posicao":{"type":"object","additionalProperties":false,"required":["economica","social"],"properties":{"economica":{"type":"number"},"social":{"type":"number"}}}}},"thinkingConfig":{"thinkingLevel":"high"}},"systemInstruction":{"parts":[{"text":"Responda curto."}]}}'
           curl -sS -H "x-goog-api-key: $GEMINI_API_KEY" -H "Content-Type: application/json" -d "$corpo" \
             "https://generativelanguage.googleapis.com/v1beta/$MODELO:generateContent" \
             | jq '{erro: .error.message, texto: .candidates[0].content.parts[-1].text, uso: .usageMetadata, versao: .modelVersion}'
