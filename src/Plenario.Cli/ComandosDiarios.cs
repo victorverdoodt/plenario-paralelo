@@ -377,6 +377,14 @@ static class ComandosDiarios
             if (!File.Exists(arq)) { Console.WriteLine($"  sem dados de {s.Id} (rode ingerir series)"); continue; }
             alvos[s.Indicador!] = (s.Id, JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new());
         }
+        // séries que calibram um indicador de outra unidade, pela conversão do series.yaml (ex. homicídios → segurança)
+        foreach (var s in lista.Series.Where(s => s.Ativa && s.Calibra is not null && !alvos.ContainsKey(s.Calibra.Indicador)))
+        {
+            var arq = Path.Combine(raiz, cenario.Dados.Series, s.Id + ".json");
+            if (!File.Exists(arq)) { Console.WriteLine($"  sem dados de {s.Id} (rode ingerir series)"); continue; }
+            var pontos = JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new();
+            alvos[s.Calibra!.Indicador] = (s.Id, s.Calibra.Aplicar(pontos));
+        }
         if (alvos.Count == 0) { Console.Error.WriteLine("erro: nenhuma série real para calibrar"); return 1; }
 
         var cal = Calibrador.Calibrar(cenario, dados, alvos);

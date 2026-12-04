@@ -45,6 +45,11 @@ FGV IBRE e Mapa de Empresas): os números de cada publicação ficam escritos em
 trimestres com número no texto (o resto dos boletins está em gráfico), e a do Mapa de Empresas junta boletins
 quadrimestrais e notas do governo; por isso ela fica como não verificada.
 
+O índice de segurança (0 a 100) é calibrado pelos homicídios dolosos do Sinesp: a soma dos últimos 12 meses vira taxa
+por 100 mil habitantes (213,4 milhões, estimativa do IBGE para 2025) e o índice é `100 − 2,5 × taxa`, ou seja, 0 com
+40 homicídios por 100 mil e 100 com nenhum. O valor inicial do cenário (59,4) é essa conta em fevereiro de 2025. A
+escala é uma convenção do projeto, escrita no `series.yaml`; o que a calibração usa é a direção e o tamanho das mudanças.
+
 ## Bem-estar
 
 O bem-estar de um agente é a soma, em cada indicador, de peso × sentido × variação relativa ao valor inicial.

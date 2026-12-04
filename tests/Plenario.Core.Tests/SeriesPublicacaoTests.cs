@@ -1,3 +1,4 @@
+using Plenario.Core.Modelo;
 using Plenario.Ingest;
 using Xunit;
 
@@ -31,6 +32,20 @@ public class SeriesPublicacaoTests
             Assert.NotEmpty(s.Valores!);
             Assert.StartsWith("https://", s.UrlPublica);
         }
+    }
+
+    [Fact]
+    public void Homicidios_viram_indice_de_seguranca_pela_soma_de_12_meses()
+    {
+        var alvo = new AlvoCalibracao { Indicador = "seguranca", JanelaMeses = 12, Populacao = 200_000_000, Por = 100_000, Base = 100, Fator = -2.5 };
+        // 2.500 por mês = 30 mil em 12 meses = 15 por 100 mil → 100 − 37,5 = 62,5
+        var meses = Enumerable.Range(0, 14).Select(m => new PontoReal(new DateOnly(2024, 1, 1).AddMonths(m), 2500)).ToList();
+        var r = alvo.Aplicar(meses);
+        Assert.Equal(3, r.Count);                       // só a partir do 12º mês
+        Assert.All(r, p => Assert.Equal(62.5, p.Valor));
+        // um mês faltando no meio não vira taxa menor: a janela que o contém é pulada
+        meses.RemoveAt(12);
+        Assert.Equal(new DateOnly(2024, 12, 1), Assert.Single(alvo.Aplicar(meses)).Data);
     }
 
     private sealed class Proibido : HttpMessageHandler
