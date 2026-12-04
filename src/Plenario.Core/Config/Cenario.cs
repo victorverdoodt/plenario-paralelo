@@ -20,6 +20,8 @@ public sealed class Cenario
     public List<SociedadeConfig> Sociedades { get; set; } = new();
     public EleitoradoConfig Eleitorado { get; set; } = new();
     public DadosConfig Dados { get; set; } = new();
+    /// <summary>Séries reais que viram choques mensais (Selic, dólar, commodities, produção).</summary>
+    public List<Plenario.Core.Modelo.ExogenaConfig> Exogenas { get; set; } = new();
     public SaidaConfig Saida { get; set; } = new();
 }
 
@@ -127,6 +129,7 @@ public sealed class DadosConfig
     public string Atos { get; set; } = "data/atos";
     /// <summary>Pauta do Plenário, para saber o que está aberto ao voto do cidadão.</summary>
     public string Pauta { get; set; } = "data/pauta";
+    public string Series { get; set; } = "data/series";
 }
 
 public sealed class SaidaConfig

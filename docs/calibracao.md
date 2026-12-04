@@ -45,3 +45,20 @@ para voltar à tendência depois de um choque).
 1. Trocar os quatro índices de referência por séries oficiais (Atlas da Violência, PRODES, V-Dem).
 2. Calibrar renda e escolaridade por região a partir das tabelas do SIDRA, gerando o YAML por script.
 3. Estimar a ideologia por região e renda a partir do ESEB.
+
+## Séries reais como parâmetros (exógenas)
+
+Desde dezembro de 2026, séries reais coletadas todo dia (lista em `data/fontes/series.yaml`) entram na simulação
+pelo bloco `exogenas` do cenário. Cada mês, a variação da série vira um choque igual nas três sociedades:
+
+| Série | Fonte | Afeta | Ideia |
+| --- | --- | --- | --- |
+| Selic (meta) | Banco Central, SGS 432 | desemprego, inflação, dívida | juros altos esfriam a economia com ~6 meses de defasagem |
+| Dólar | Banco Central, SGS 1 | inflação | repasse cambial |
+| IC-Br | Banco Central, SGS 27574 | inflação, renda | commodities em reais: alimentos, energia e renda do agro e da mineração |
+| Produção industrial | IBGE, PIM (tabela 8888) | desemprego | atividade industrial |
+| Safra de grãos | IBGE, LSPA (tabela 6588) | renda, inflação | agro e preço dos alimentos |
+
+As elasticidades em `cenarios/base.yaml` são ordens de grandeza, marcadas como suposição. Para testar outra, use
+`--set` ou um cenário que herde do base. Ibovespa, cotações de soja, petróleo, café, milho e minério, endividamento
+e inadimplência das famílias são acompanhados no site (aba "Brasil real") e podem virar exógenas do mesmo jeito.

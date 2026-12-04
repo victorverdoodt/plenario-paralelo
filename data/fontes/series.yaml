@@ -13,6 +13,24 @@ series:
   - { id: desocupacao, nome: "Taxa de desocupação (PNAD Contínua)", unidade: "%", fonte: bcb-sgs, codigo: "24369", grupo: economia, indicador: desemprego, verificada: true }
   - { id: divida_bruta, nome: Dívida bruta do governo geral, unidade: "% do PIB", fonte: bcb-sgs, codigo: "13762", grupo: economia, indicador: divida_publica, verificada: true }
   - { id: ibc_br, nome: "IBC-Br (prévia do PIB, dessazonalizado)", unidade: índice, fonte: bcb-sgs, codigo: "24364", grupo: economia, verificada: false }
+  # --- commodities ---
+  - { id: icbr, nome: "Índice de Commodities Brasil (IC-Br, em reais)", unidade: índice, fonte: bcb-sgs, codigo: "27574", grupo: commodities, verificada: true,
+      nota: "Preço em reais das commodities que o Brasil exporta, calculado pelo Banco Central." }
+  - { id: icbr_agro, nome: IC-Br agropecuária, unidade: índice, fonte: bcb-sgs, codigo: "27575", grupo: commodities, verificada: false }
+  - { id: icbr_metal, nome: IC-Br metal, unidade: índice, fonte: bcb-sgs, codigo: "27576", grupo: commodities, verificada: false }
+  - { id: icbr_energia, nome: IC-Br energia, unidade: índice, fonte: bcb-sgs, codigo: "27577", grupo: commodities, verificada: false }
+  - { id: soja_chicago, nome: Soja (bolsa de Chicago), unidade: US¢/bushel, fonte: yahoo, codigo: "ZS=F", grupo: commodities, verificada: false }
+  - { id: petroleo_brent, nome: Petróleo Brent, unidade: US$/barril, fonte: yahoo, codigo: "BZ=F", grupo: commodities, verificada: false }
+  - { id: cafe_arabica, nome: Café arábica (bolsa de Nova York), unidade: US¢/libra, fonte: yahoo, codigo: "KC=F", grupo: commodities, verificada: false }
+  - { id: milho_chicago, nome: Milho (bolsa de Chicago), unidade: US¢/bushel, fonte: yahoo, codigo: "ZC=F", grupo: commodities, verificada: false }
+  - { id: minerio_ferro, nome: Minério de ferro (62% Fe), unidade: US$/tonelada, fonte: yahoo, codigo: "TIO=F", grupo: commodities, verificada: false }
+  # --- produção ---
+  - { id: producao_industrial, nome: "Produção industrial (PIM, 2022=100)", unidade: índice, fonte: sidra, codigo: "/t/8888/n1/all/v/12606/p/all/c544/129314",
+      grupo: producao, desde: "2022-01-01", verificada: true }
+  - { id: safra_graos, nome: "Safra de grãos estimada (LSPA)", unidade: toneladas, fonte: sidra, codigo: "/t/6588/n1/all/v/35/p/all/c48/39428",
+      grupo: producao, verificada: true, nota: "Estimativa do IBGE para a safra do ano de cereais, leguminosas e oleaginosas, revista todo mês." }
+  - { id: safra_soja, nome: "Safra de soja estimada (LSPA)", unidade: toneladas, fonte: sidra, codigo: "/t/6588/n1/all/v/35/p/all/c48/39443",
+      grupo: producao, verificada: true }
   # --- famílias ---
   - { id: endividamento_familias, nome: Endividamento das famílias com o sistema financeiro, unidade: "% da renda", fonte: bcb-sgs, codigo: "29037", grupo: familias, verificada: true }
   - { id: comprometimento_renda, nome: Comprometimento da renda das famílias com dívidas, unidade: "% da renda", fonte: bcb-sgs, codigo: "29265", grupo: familias, verificada: true }

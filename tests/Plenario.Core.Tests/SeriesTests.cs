@@ -1,3 +1,4 @@
+using Plenario.Core.Modelo;
 using Plenario.Ingest;
 using Xunit;
 
@@ -112,5 +113,60 @@ public class GravarDiaTests
         var tudo = ColetorNoticias.GravarDia(arq, new() { new Noticia { Id = "a", Titulo = "Ex-ministro será presidente", Url = "u", Publicada = quando } });
         Assert.Equal("Ex-ministro será presidente", Assert.Single(tudo).Titulo);
         File.Delete(arq);
+    }
+}
+
+public class SidraTests
+{
+    [Fact]
+    public void LeSidraAchandoADimensaoDePeriodo()
+    {
+        // cabeçalho real da tabela 6588 (conferido em 2026-12-04); valores sem dado vêm como "..."
+        const string json = """
+            [{"NC":"Nível Territorial (Código)","V":"Valor","D1C":"Brasil (Código)","D2C":"Variável (Código)","D3C":"Mês (Código)","D4C":"Produto das lavouras (Código)"},
+             {"NC":"1","V":"355811361","D1C":"1","D2C":"35","D3C":"202610","D4C":"39428"},
+             {"NC":"1","V":"...","D1C":"1","D2C":"35","D3C":"202611","D4C":"39428"}]
+            """;
+        var r = ColetorSeries.LerSidra(json);
+        var p = Assert.Single(r);
+        Assert.Equal(new DateOnly(2026, 10, 1), p.Data);
+        Assert.Equal(355811361, p.Valor);
+    }
+}
+
+public class ExogenasTests
+{
+    [Fact]
+    public void VariacaoMensalViraChoqueNoMesSeguinte()
+    {
+        var series = new Dictionary<string, List<PontoReal>>
+        {
+            ["selic_meta"] = new() { new(new(2026, 1, 15), 10), new(new(2026, 1, 31), 10.5), new(new(2026, 2, 28), 11.5), new(new(2026, 3, 31), 11.5) },
+            ["dolar"] = new() { new(new(2026, 1, 30), 5), new(new(2026, 2, 27), 5.1) },
+        };
+        var cfg = new[]
+        {
+            new ExogenaConfig { Serie = "selic_meta", Indicador = "desemprego", Variacao = "diferenca", Elasticidade = 0.1, LimiarEvento = 0.5 },
+            new ExogenaConfig { Serie = "dolar", Indicador = "inflacao", Variacao = "relativa", Elasticidade = 6 },
+        };
+        var r = Exogenas.Gerar(cfg, series, new DateOnly(2026, 1, 1), new DateOnly(2026, 12, 31));
+
+        var selic = Assert.Single(r, c => c.Id.StartsWith("exogena-selic"));   // março não variou
+        Assert.Equal(new DateOnly(2026, 3, 1), selic.Data);
+        Assert.Equal(0.1, selic.Efeitos[0].Valor, 6);
+        Assert.False(selic.Oculto);                                           // +1 ponto passa do limiar
+        var dolar = Assert.Single(r, c => c.Id.StartsWith("exogena-dolar"));
+        Assert.Equal(0.12, dolar.Efeitos[0].Valor, 6);                        // +2% x 6
+        Assert.True(dolar.Oculto);                                            // sem limiar: não vai para a linha do tempo
+    }
+
+    [Fact]
+    public void CenarioBaseCarregaComExogenas()
+    {
+        var d = new DirectoryInfo(AppContext.BaseDirectory);
+        while (!File.Exists(Path.Combine(d!.FullName, "PlenarioParalelo.sln"))) d = d.Parent;
+        var c = Plenario.Core.Config.CarregadorCenario.Carregar(Path.Combine(d.FullName, "cenarios/base.yaml"));
+        Assert.Contains(c.Exogenas, e => e.Serie == "selic_meta" && e.Variacao == "diferenca");
+        Assert.All(c.Exogenas, e => Assert.Contains(c.Indicadores, i => i.Id == e.Indicador));
     }
 }

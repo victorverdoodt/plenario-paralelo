@@ -184,6 +184,24 @@ eleitorado:
   ruido: 0.25
   peso_interesse: 0.5
 
+# Séries reais que entram como parâmetros: a variação de cada mês vira um choque igual nas três sociedades.
+# Elasticidades são suposições de ordem de grandeza, a calibrar (docs/calibracao.md). Mude aqui ou com --set.
+# variacao: relativa (0.10 = a série subiu 10%) ou diferenca (pontos, para taxas como a Selic).
+exogenas:
+  # juros: Selic mais alta esfria a economia com defasagem de ~6 meses
+  - { serie: selic_meta, indicador: desemprego, variacao: diferenca, elasticidade: 0.12, tipo: absoluto, defasagem_dias: 180, duracao_dias: 365, limiar_evento: 0.5 }
+  - { serie: selic_meta, indicador: inflacao, variacao: diferenca, elasticidade: -0.25, tipo: absoluto, defasagem_dias: 180, duracao_dias: 365 }
+  - { serie: selic_meta, indicador: divida_publica, variacao: diferenca, elasticidade: 0.35, tipo: absoluto, defasagem_dias: 30, duracao_dias: 365, persistente: true }
+  # câmbio: repasse do dólar para os preços
+  - { serie: dolar, indicador: inflacao, variacao: relativa, elasticidade: 6, tipo: absoluto, defasagem_dias: 30, duracao_dias: 180, limiar_evento: 0.05 }
+  # commodities em reais: inflação de alimentos e energia, e renda do agro e da mineração
+  - { serie: icbr, indicador: inflacao, variacao: relativa, elasticidade: 3, tipo: absoluto, defasagem_dias: 30, duracao_dias: 180, limiar_evento: 0.05 }
+  - { serie: icbr, indicador: renda_media, variacao: relativa, elasticidade: 0.05, tipo: relativo, defasagem_dias: 60, duracao_dias: 365 }
+  # produção: indústria e safra
+  - { serie: producao_industrial, indicador: desemprego, variacao: relativa, elasticidade: -4, tipo: absoluto, defasagem_dias: 30, duracao_dias: 120, limiar_evento: 0.03 }
+  - { serie: safra_graos, indicador: renda_media, variacao: relativa, elasticidade: 0.03, tipo: relativo, defasagem_dias: 30, duracao_dias: 365, limiar_evento: 0.05 }
+  - { serie: safra_graos, indicador: inflacao, variacao: relativa, elasticidade: -1, tipo: absoluto, defasagem_dias: 60, duracao_dias: 240 }
+
 dados:
   proposicoes: data/proposicoes
   votacoes: data/votacoes

@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Text.Json;
 using Plenario.Core.Config;
+using Plenario.Core.Modelo;
 
 namespace Plenario.Ingest;
 
@@ -10,7 +11,7 @@ public sealed class SerieConfig
     public string Id { get; set; } = "";
     public string Nome { get; set; } = "";
     public string? Unidade { get; set; }
-    /// <summary>bcb-sgs (Banco Central), yahoo (cotações de bolsa) ou ipea-atlas (Atlas da Violência).</summary>
+    /// <summary>bcb-sgs (Banco Central), sidra (IBGE), yahoo (cotações de bolsa e commodities) ou ipea-atlas (Atlas da Violência).</summary>
     public string Fonte { get; set; } = "bcb-sgs";
     public string Codigo { get; set; } = "";
     /// <summary>Filtro opcional dentro da série (ex. sigla da UF no Atlas da Violência).</summary>
@@ -29,6 +30,7 @@ public sealed class SerieConfig
         "bcb-sgs" => $"https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie={Codigo}",
         "yahoo" => $"https://finance.yahoo.com/quote/{Uri.EscapeDataString(Codigo)}/history",
         "ipea-atlas" => "https://www.ipea.gov.br/atlasviolencia/dados-series",
+        "sidra" => "https://sidra.ibge.gov.br/tabela/" + Codigo.Split('/', StringSplitOptions.RemoveEmptyEntries).ElementAtOrDefault(1),
         _ => "",
     };
 }
@@ -40,7 +42,7 @@ public sealed class ListaSeries
         CarregadorCenario.Yaml.Deserialize<ListaSeries>(File.ReadAllText(arquivo)) ?? new();
 }
 
-public sealed record PontoReal(DateOnly Data, double Valor);
+
 
 public sealed class ColetorSeries
 {
@@ -76,6 +78,12 @@ public sealed class ColetorSeries
                 var p2 = new DateTimeOffset(ate.ToDateTime(TimeOnly.MaxValue), TimeSpan.Zero).ToUnixTimeSeconds();
                 var url = $"https://query1.finance.yahoo.com/v8/finance/chart/{Uri.EscapeDataString(s.Codigo)}?period1={p1}&period2={p2}&interval=1d";
                 return LerYahoo(await _http.GetStringAsync(url, ct));
+            }
+            case "sidra":
+            {
+                // codigo = caminho da consulta no SIDRA do IBGE, ex. /t/8888/n1/all/v/12606/p/all/c544/129314
+                var url = "https://apisidra.ibge.gov.br/values" + s.Codigo;
+                return LerSidra(await _http.GetStringAsync(url, ct));
             }
             case "ipea-atlas":
             {
@@ -113,6 +121,42 @@ public sealed class ColetorSeries
             // data no fuso de Brasília (o pregão fecha às 17h/18h)
             var dia = DateOnly.FromDateTime(DateTimeOffset.FromUnixTimeSeconds(ts[i]).ToOffset(TimeSpan.FromHours(-3)).DateTime);
             r.Add(new(dia, Math.Round(close[i].GetDouble(), 2)));
+        }
+        return r;
+    }
+
+    /// <summary>
+    /// Resposta do SIDRA: a primeira linha é o cabeçalho; a dimensão de período é a que se chama Mês, Trimestre ou Ano.
+    /// Valores sem dado vêm como "..", "..." ou "-" e são ignorados.
+    /// </summary>
+    public static List<PontoReal> LerSidra(string json)
+    {
+        using var doc = JsonDocument.Parse(json);
+        var linhas = doc.RootElement.EnumerateArray().ToList();
+        if (linhas.Count < 2) return new();
+        var cab = linhas[0];
+        string? chave = null, tipo = null;
+        foreach (var p in cab.EnumerateObject())
+        {
+            var rot = p.Value.GetString() ?? "";
+            foreach (var t in new[] { "Mês", "Trimestre Móvel", "Trimestre", "Ano" })
+                if (rot == $"{t} (Código)") { chave = p.Name; tipo = t; break; }
+            if (chave != null) break;
+        }
+        if (chave is null) throw new InvalidOperationException("resposta do SIDRA sem dimensão de período");
+        var r = new List<PontoReal>();
+        foreach (var l in linhas.Skip(1))
+        {
+            var cod = l.Str(chave);
+            if (cod is null || !double.TryParse(l.Str("V"), NumberStyles.Float, CultureInfo.InvariantCulture, out var v)) continue;
+            int ano = int.Parse(cod[..4]);
+            var data = tipo switch
+            {
+                "Ano" => new DateOnly(ano, 12, 31),
+                "Trimestre" => new DateOnly(ano, int.Parse(cod[4..]) * 3, 1),
+                _ => new DateOnly(ano, int.Parse(cod[4..6]), 1),
+            };
+            r.Add(new(data, v));
         }
         return r;
     }

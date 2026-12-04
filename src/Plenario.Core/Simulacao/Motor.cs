@@ -62,6 +62,7 @@ public sealed class Motor
                 {
                     foreach (var est in estados.Values)
                         est.Agendar(ch.Efeitos, dia, bemEstar.Indice, "choque:" + ch.Id);
+                    if (ch.Oculto) continue;
                     var ev = new Evento
                     {
                         Data = data, Tipo = "choque", Id = ch.Id, Titulo = ch.Titulo, Descricao = ch.Descricao,

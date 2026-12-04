@@ -88,6 +88,8 @@ public sealed class Choque
     public List<string> Locais { get; set; } = new();
     public List<Efeito> Efeitos { get; set; } = new();
     public Auditoria? Auditoria { get; set; }
+    /// <summary>Aplicado na simulação mas fora da linha do tempo (ex. variação mensal pequena de uma série real).</summary>
+    public bool Oculto { get; set; }
 }
 
 public sealed class Placar

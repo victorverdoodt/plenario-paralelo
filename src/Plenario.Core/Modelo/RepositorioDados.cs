@@ -61,6 +61,16 @@ public sealed class RepositorioDados
         foreach (var f in Arquivos(cenario.Dados.Choques, "*.yaml", "*.yml"))
             choques.Add(CarregadorCenario.Yaml.Deserialize<Choque>(File.ReadAllText(f)));
 
+        var series = new Dictionary<string, List<PontoReal>>();
+        foreach (var id in cenario.Exogenas.Select(e => e.Serie).Distinct().OrderBy(x => x, StringComparer.Ordinal))
+        {
+            var arq = Abs(Path.Combine(cenario.Dados.Series, id + ".json"));
+            if (!File.Exists(arq)) continue;
+            lidos.Add(arq);
+            series[id] = JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), Json) ?? new();
+        }
+        choques.AddRange(Exogenas.Gerar(cenario.Exogenas, series, cenario.Inicio, cenario.Fim));
+
         var votosCid = new Dictionary<string, List<VotoCidadao>>();
         foreach (var f in Arquivos(cenario.Dados.VotosCidadaos, "*.json"))
             votosCid[Path.GetFileNameWithoutExtension(f)] =
