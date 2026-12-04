@@ -19,9 +19,13 @@ public sealed class GeminiIa : IModeloIa
     private readonly Func<TimeSpan, CancellationToken, Task> _esperar;
     private readonly Queue<DateTimeOffset> _recentes = new();
     private int _feitos;
+    private readonly string? _arquivoUso;
+    private readonly string _dia;
 
+    /// <param name="arquivoUso">Arquivo com os pedidos já feitos hoje (o dia do Google, no horário do Pacífico). Cada comando
+    /// da rodada é um processo; sem ele, cada um gastaria a cota do dia inteira. Padrão: variável GEMINI_USO.</param>
     public GeminiIa(string modelo, string raciocinio, int porMinuto, int porDia, string? chave = null, HttpClient? http = null,
-        Func<TimeSpan, CancellationToken, Task>? esperar = null)
+        Func<TimeSpan, CancellationToken, Task>? esperar = null, string? arquivoUso = null, DateTimeOffset? agora = null)
     {
         _modelo = modelo;
         _raciocinio = raciocinio;
@@ -30,6 +34,36 @@ public sealed class GeminiIa : IModeloIa
         _chave = chave ?? Environment.GetEnvironmentVariable("GEMINI_API_KEY") ?? "";
         _http = http ?? new HttpClient { Timeout = TimeSpan.FromMinutes(10) };
         _esperar = esperar ?? ((t, ct) => Task.Delay(t, ct));
+        _arquivoUso = arquivoUso ?? Environment.GetEnvironmentVariable("GEMINI_USO");
+        _dia = DiaDoGoogle(agora ?? DateTimeOffset.UtcNow);
+        _feitos = LerUso(_arquivoUso, _dia, _modelo);
+    }
+
+    /// <summary>A cota diária do Gemini zera à meia-noite do Pacífico.</summary>
+    public static string DiaDoGoogle(DateTimeOffset agora)
+    {
+        var pacifico = TimeZoneInfo.FindSystemTimeZoneById("America/Los_Angeles");
+        return TimeZoneInfo.ConvertTime(agora, pacifico).ToString("yyyy-MM-dd");
+    }
+
+    private static int LerUso(string? arquivo, string dia, string modelo)
+    {
+        if (string.IsNullOrEmpty(arquivo) || !File.Exists(arquivo)) return 0;
+        try
+        {
+            var n = JsonNode.Parse(File.ReadAllText(arquivo));
+            return n?["dia"]?.GetValue<string>() == dia && n?["modelo"]?.GetValue<string>() == modelo ? n?["pedidos"]?.GetValue<int>() ?? 0 : 0;
+        }
+        catch (JsonException) { return 0; }
+    }
+
+    private void GravarUso()
+    {
+        if (string.IsNullOrEmpty(_arquivoUso)) return;
+        var pasta = Path.GetDirectoryName(_arquivoUso);
+        if (!string.IsNullOrEmpty(pasta)) Directory.CreateDirectory(pasta);
+        File.WriteAllText(_arquivoUso, new JsonObject { ["dia"] = _dia, ["modelo"] = _modelo, ["pedidos"] = _feitos, ["limite"] = _porDia }
+            .ToJsonString(new JsonSerializerOptions { WriteIndented = true }) + "\n");
     }
 
     public string Nome => _modelo;
@@ -119,6 +153,7 @@ public sealed class GeminiIa : IModeloIa
         {
             await Ritmo(ct);
             _feitos++;
+            GravarUso();
             using var req = new HttpRequestMessage(HttpMethod.Post, $"{Base}{_modelo}:generateContent")
             {
                 Content = new StringContent(corpo, System.Text.Encoding.UTF8, "application/json"),
@@ -127,7 +162,14 @@ public sealed class GeminiIa : IModeloIa
             using var resp = await _http.SendAsync(req, ct);
             var texto = await resp.Content.ReadAsStringAsync(ct);
             // 429 por minuto: espera e tenta de novo (no máximo 3 vezes). 429 por dia vira erro e fica para amanhã.
-            if (resp.StatusCode == HttpStatusCode.TooManyRequests && tentativa < 3 && !texto.Contains("PerDay", StringComparison.Ordinal))
+            // A cota do dia acabou (talvez gasta fora daqui): não adianta pedir mais nada hoje.
+            if (resp.StatusCode == HttpStatusCode.TooManyRequests && texto.Contains("PerDay", StringComparison.Ordinal))
+            {
+                _feitos = Math.Max(_feitos, _porDia);
+                GravarUso();
+                return new RespostaIa(p.Id, null, $"cota do dia do {_modelo} esgotada; fica para a próxima rodada", 0, 0);
+            }
+            if (resp.StatusCode == HttpStatusCode.TooManyRequests && tentativa < 3)
             {
                 await _esperar(TimeSpan.FromSeconds(30 * tentativa), ct);
                 continue;

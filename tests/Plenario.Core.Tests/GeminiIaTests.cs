@@ -46,6 +46,32 @@ public class GeminiIaTests
         Assert.Contains("fica para a próxima rodada", r[0].Erro);
     }
 
+    [Fact]
+    public async Task Cota_do_dia_vale_para_a_rodada_toda_e_a_esgotada_para_de_pedir()
+    {
+        var arq = Path.Combine(Path.GetTempPath(), $"uso-{Guid.NewGuid():N}.json");
+        var hoje = new DateTimeOffset(2026, 12, 4, 23, 0, 0, TimeSpan.Zero);
+        var pedido = new[] { new PedidoIa("p1", "s", "u", new Dictionary<string, JsonElement>()) };
+        // o primeiro comando da rodada recebe 429 de cota diária: grava o dia como esgotado
+        var esgotado = new GeminiIa("m", "high", 5, 20, "k", new HttpClient(new Responde(429, "{\"error\":{\"message\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"}}")),
+            (_, _) => Task.CompletedTask, arq, hoje);
+        Assert.Contains("esgotada", (await esgotado.Gerar(pedido))[0].Erro);
+        // o comando seguinte, no mesmo dia do Pacífico, nem chama a API
+        var depois = new GeminiIa("m", "high", 5, 20, "k", new HttpClient(new Proibido()), null, arq, hoje.AddHours(1));
+        Assert.Contains("fica para a próxima rodada", (await depois.Gerar(pedido))[0].Erro);
+        // no dia seguinte (meia-noite do Pacífico = 08:00 UTC), a cota volta
+        var amanha = new GeminiIa("m", "high", 5, 20, "k", new HttpClient(new Responde(200, "{\"candidates\":[{\"finishReason\":\"STOP\",\"content\":{\"parts\":[{\"text\":\"{}\"}]}}]}")),
+            null, arq, hoje.AddHours(10));
+        Assert.Null((await amanha.Gerar(pedido))[0].Erro);
+        File.Delete(arq);
+    }
+
+    private sealed class Responde(int codigo, string corpo) : HttpMessageHandler
+    {
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken ct) =>
+            Task.FromResult(new HttpResponseMessage((System.Net.HttpStatusCode)codigo) { Content = new StringContent(corpo) });
+    }
+
     private sealed class Proibido : HttpMessageHandler
     {
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken ct) =>
