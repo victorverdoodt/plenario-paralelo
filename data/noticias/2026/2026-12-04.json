@@ -418,7 +418,7 @@
     "fonte": "g1-economia",
     "qualidade": "imprensa",
     "titulo": "Dólar sobe a R$ 5,70 com atenção a emprego nos EUA e pacote fiscal no Brasil; Ibovespa recua",
-    "resumo": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar oscilou ao longo do pregão desta sexta-feira (4) e fechou em alta de 0,40%, cotado a R$ 5,7084. Já o Ibovespa, principal índice da bolsa brasileira, recuava 0,21%, aos 170.496, perto das 17h30. A segunda etapa do pacote de ajuste fiscal do governo, que prevê…",
+    "resumo": "Entenda o que faz o preço do dólar subir ou cair %a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar oscilou ao longo do pregão desta sexta-feira (4) e fechou em alta de 0,40%, cotado a R$ 5,7084. Já o Ibovespa, principal índice da bolsa brasileira, recuou 0,25%, aos 170.274 pontos. A segunda etapa do pacote de ajuste fiscal do governo, que prevê medidas par…",
     "url": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
     "publicada": "2026-12-04T12:00:20+00:00"
   },
@@ -507,7 +507,7 @@
     "id": "ba7bea343fc8",
     "fonte": "folha-mercado",
     "qualidade": "imprensa",
-    "titulo": "Dólar fecha semana a R$ 5,70 após dados de emprego nos EUA; Bolsa oscila",
+    "titulo": "Dólar fecha semana a R$ 5,70 após dados de emprego nos EUA; Bolsa cai",
     "resumo": "O dólar fechou em alta de 0,42%, cotado a R$ 5,705, nesta sexta-feira (4), com investidores repercutindo os dados do payroll, relatório mensal que mede a criação e a perda de empregos nos Estados Unidos . Na máxima do dia, a moeda bateu os R$ 5,711. Leia mais (12/04/2026 - 09h52)",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-com-investidores-a-espera-de-dados-do-mercado-de-trabalho-dos-eua.shtml",
     "publicada": "2026-12-04T09:52:00-03:00"
@@ -1092,7 +1092,7 @@
     "id": "0734aefd38c8",
     "fonte": "folha-mercado",
     "qualidade": "imprensa",
-    "titulo": "Leilões de baterias contratam 2,9 GW com investimentos de R$ 20,4 bilhões",
+    "titulo": "Leilões de baterias contratam quase 3 GW com investimentos de R$ 20,4 bilhões",
     "resumo": "O segundo leilão de baterias , realizado nesta sexta-feira (4), contratou 824 MW (megawatts) por R$ 10 bilhões. O certame selecionou 24 projetos de 13 empresas, entre elas Alupar e Neoenergia, com investimentos de R$ 5,5 bilhões. Leia mais (12/04/2026 - 14h07)",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/leilao-de-baterias-contrata-investimentos-de-r-204-bilhoes-no-2o-dia.shtml",
     "publicada": "2026-12-04T14:07:00-03:00"
@@ -1611,6 +1611,15 @@
     "publicada": "2026-12-04T20:46:15+00:00"
   },
   {
+    "id": "08e1a6196766",
+    "fonte": "agencia-brasil",
+    "qualidade": "agencia",
+    "titulo": "Governo do Rio compra mil fuzis israelenses para PM",
+    "resumo": "A Polícia Militar do Rio de Janeiro publicou nesta sexta-feira (4) a compra de mil novos fuzis calibre 7,62, no valor de R$ 10,1 milhões. Os armamentos, fabricados pela empresa israelense Israel Weapon Industries (IWI), devem ser entregues no primeiro semestre de 2027. A aquisição faz parte do processo de modernização do material bélico da corporação e tem como objetivo substituir os fuzis mais antigos, que serão retirados de uso após a chegada dos novos equipamentos, segundo a PM. Os recursos para aquisição são da própria Polícia Militar. Em julho deste ano, a Secretaria de Estado de Seguranç…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-do-rio-compra-mil-fuzis-israelenses-para-pm",
+    "publicada": "2026-12-04T17:47:00-03:00"
+  },
+  {
     "id": "6f4214bc8f19",
     "fonte": "folha-mercado",
     "qualidade": "imprensa",
@@ -1618,6 +1627,15 @@
     "resumo": "A Receita Federal liberou nesta semana o sistema que permite a criação gratuita de CNPJ para pessoas físicas que executam atividade econômica, chamado informalmente de \"CNPJ técnico\". Leia mais (12/04/2026 - 17h55)",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-libera-cnpj-tecnico-para-autonomos-e-profissionais-liberais.shtml",
     "publicada": "2026-12-04T17:55:00-03:00"
+  },
+  {
+    "id": "d3ae93c5462a",
+    "fonte": "agencia-brasil",
+    "qualidade": "agencia",
+    "titulo": "Planalto confirma Roger Waters na cerimônia de posse de Lula",
+    "resumo": "O governo brasileiro confirmou a participação do músico e cantor Roger Waters como uma das atrações culturais da cerimônia de posse do quarto mandato do presidente Luiz Inácio Lula da Silva , que ocorrerá em 5 de janeiro de 2027, em Brasília. Roger Waters é cofundador da banda de rock inglesa Pink Floyd, que começou a fazer sucesso nos anos 1970. Notícias relacionadas: Roger Waters recebe Medalha Pedro Ernesto na Câmara do Rio. Em entrevista à TV Brasil, Roger Waters defende diálogo pela paz. Lula e Roger Waters conversam sobre política e música em Brasília. Em nota à imprensa, a coordenação d…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula",
+    "publicada": "2026-12-04T17:56:00-03:00"
   },
   {
     "id": "4835f778b9d0",
@@ -1636,5 +1654,23 @@
     "resumo": "Em uma carta enviada ao presidente do PT , Edinho Silva, o núcleo do partido dedicado a temas de segurança criticou a transferência da Abin (Agência Brasileira de Inteligência) para o Ministério da Justiça . Leia mais (12/04/2026 - 18h00)",
     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/setorial-de-seguranca-do-pt-critica-transferencia-da-abin-para-pasta-da-justica.shtml",
     "publicada": "2026-12-04T18:00:00-03:00"
+  },
+  {
+    "id": "c3c3f1efd697",
+    "fonte": "folha-poder",
+    "qualidade": "imprensa",
+    "titulo": "Vocês não podem ter pressa, diz Lula no Uruguai sobre ministra negra no STF",
+    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) pediu paciência a um apoiador que pedia a indicação de uma ministra negra no STF (Supremo Tribunal Federal) em uma praça em Montevidéu nesta sexta-feira (4), durante a homenagem que o presidente brasileiro recebeu no país vizinho. Leia mais (12/04/2026 - 18h18)",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/voces-nao-podem-ter-pressa-diz-lula-no-uruguai-sobre-ministra-negra-no-stf.shtml",
+    "publicada": "2026-12-04T18:18:00-03:00"
+  },
+  {
+    "id": "d87396bdd0a1",
+    "fonte": "agencia-camara",
+    "qualidade": "agencia",
+    "titulo": "Comissão aprova política permanente de combate ao feminicídio",
+    "resumo": "Proposta segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1326190-comissao-aprova-politica-permanente-de-combate-ao-feminicidio",
+    "publicada": "2026-12-04T21:22:00+00:00"
   }
 ]
