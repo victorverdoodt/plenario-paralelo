@@ -18,6 +18,10 @@ export class Participacao {
   logado = false;
   votos: Record<string, Voto> = {};
   placar: Record<string, Placar> = {};
+  /** Situação do perfil para votar (dados + teste, com consentimento). */
+  perfil: { completo: boolean; falta: string[]; versaoTeste: number } | null = null;
+  /** Abre o passo a passo do perfil (definido em main.ts). */
+  pedirPerfil: () => void = () => {};
   /** Pessoas que já votaram em alguma proposição. */
   participantes = 0;
   private aoMudar: () => void = () => {};
@@ -32,7 +36,7 @@ export class Participacao {
         fetch("/api/eu", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : { logado: false, votos: {} })),
         fetch("/api/placar").then((r) => (r.ok ? r.json() : null)),
       ]);
-      this.config = c; this.logado = e.logado; this.votos = e.votos;
+      this.config = c; this.logado = e.logado; this.votos = e.votos; this.perfil = e.perfil ?? null;
       this.placar = p?.proposicoes ?? {}; this.participantes = p?.participantes ?? 0;
     } catch { this.config = null; }
     this.aoMudar();
@@ -44,10 +48,34 @@ export class Participacao {
       headers: { "Content-Type": "application/json" }, body: JSON.stringify({ proposicao, voto }),
     });
     if (r.status === 401) { this.logado = false; this.entrar(); return null; }
+    if (r.status === 403) {
+      const j = (await r.json().catch(() => ({}))) as { falta?: string[]; erro?: string };
+      if (j.falta) { this.perfil = { completo: false, falta: j.falta, versaoTeste: this.perfil?.versaoTeste ?? 1 }; this.pedirPerfil(); return null; }
+      return j.erro ?? "não foi possível votar agora";
+    }
     if (!r.ok) return ((await r.json().catch(() => ({}))) as { erro?: string }).erro ?? "não foi possível votar agora";
     this.votos[proposicao] = voto;
     this.aoMudar();
     return null;
+  }
+
+  async enviarPerfil(dados: Record<string, unknown>): Promise<string | null> {
+    const r = await fetch("/api/perfil", {
+      method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(dados),
+    });
+    const j = (await r.json().catch(() => ({}))) as { erro?: string; perfil?: Participacao["perfil"] };
+    if (!r.ok) return j.erro ?? "não foi possível guardar agora";
+    this.perfil = j.perfil ?? null;
+    this.aoMudar();
+    return null;
+  }
+
+  /** Apaga perfil e votos; com conta=true, a conta inteira. */
+  async apagar(conta: boolean) {
+    await fetch("/api/apagar", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ conta }) });
+    this.votos = {}; this.perfil = { completo: false, falta: ["consentimento", "dados", "teste"], versaoTeste: this.perfil?.versaoTeste ?? 1 };
+    if (conta) { this.logado = false; this.perfil = null; }
+    this.aoMudar();
   }
 
   async sair() {

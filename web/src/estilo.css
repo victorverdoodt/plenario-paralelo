@@ -1,7 +1,10 @@
 :root {
   --vidro: rgba(255, 255, 255, 0.72);
   --borda: rgba(60, 70, 90, 0.1);
-  --texto: #2b2d42;
+  /* Identidade: azul-petróleo do plenário real, amarelo-urna do paralelo (public/logo.svg). */
+  --marca: #1f3a5f;
+  --urna: #ffcf4a;
+  --texto: #1f2a3d;
   --apagado: #6b7385;
   --bom: #1f9d5a;
   --ruim: #e0483c;
@@ -28,9 +31,13 @@ body { background: linear-gradient(180deg, var(--ceu-topo, #bfe9ff) 0%, var(--ce
 }
 
 #topo { top: 14px; left: 14px; right: 14px; display: flex; align-items: center; gap: 14px; padding: 10px 14px 10px 18px; z-index: 10; }
-.marca { min-width: 0; flex-shrink: 1; }
-.marca h1 { margin: 0; font-size: 17px; letter-spacing: 0.02em; white-space: nowrap; }
-.marca span { display: block; font-size: 12px; color: var(--apagado); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.marca { min-width: 0; flex-shrink: 1; display: flex; align-items: center; gap: 10px; }
+.marca .logo { width: 46px; height: auto; flex-shrink: 0; }
+.marca .nome { min-width: 0; }
+.marca h1 { margin: 0; font-family: "Nunito Variable", "Inter", system-ui, sans-serif; font-size: 19px; font-weight: 850; letter-spacing: -0.01em; white-space: nowrap; color: var(--marca); line-height: 1.1; }
+.marca h1 b { font-weight: 850; box-shadow: inset 0 -0.32em 0 var(--urna); }
+h2, h3, .modal > header h3, .projecoes > header h2 { font-family: "Nunito Variable", "Inter", system-ui, sans-serif; font-weight: 800; }
+.marca .nome span { display: block; font-size: 12px; color: var(--apagado); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .abas { display: flex; align-items: center; gap: 6px; margin: 0 auto; min-width: 0; }
 #sociedades { position: relative; display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; min-width: 0; padding: 2px 2px 5px; }
 #sociedades::-webkit-scrollbar { display: none; }
@@ -119,7 +126,7 @@ body { background: linear-gradient(180deg, var(--ceu-topo, #bfe9ff) 0%, var(--ce
 @keyframes entrar { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 
 @media (max-width: 1180px) {
-  .marca span { display: none; }
+  .marca .nome span { display: none; }
   #indicadores { width: 236px; }
   #lado-feed { width: 300px; }
   #legenda { left: 264px; }
@@ -135,7 +142,8 @@ body { background: linear-gradient(180deg, var(--ceu-topo, #bfe9ff) 0%, var(--ce
 }
 @media (max-width: 760px) {
   #topo { top: 8px; left: 8px; right: 8px; flex-wrap: wrap; gap: 6px 10px; padding: 8px 10px 6px 14px; border-radius: 16px; }
-  .marca h1 { font-size: 16px; }
+  .marca h1 { font-size: 17px; }
+  .marca .logo { width: 38px; }
   .abas { order: 3; flex-basis: 100%; margin: 0 -4px; }
   #sociedades button, .montar-botao { padding: 5px 12px; }
   #legenda { display: none; }
@@ -303,7 +311,7 @@ table.nominais td { padding: 3px 4px; border-bottom: 1px solid rgba(60, 70, 90, 
 .montar .msg { font-size: 13px; color: var(--apagado); text-align: center; min-height: 1em; }
 
 /* Teste de eixos */
-.botao-gaveta.destaque { background: #2b2d42; color: #fff; border-color: #2b2d42; }
+.botao-gaveta.destaque { background: var(--marca); color: #fff; border-color: var(--marca); }
 .botao-gaveta.destaque:hover { background: #3b3e5a; }
 .teste .progresso { height: 6px; border-radius: 3px; background: #eef0f4; overflow: hidden; margin-top: 10px; }
 .teste .progresso i { display: block; height: 100%; background: #ffcf4a; transition: width 0.2s; }
@@ -322,7 +330,7 @@ table.nominais td { padding: 3px 4px; border-bottom: 1px solid rgba(60, 70, 90, 
 .teste .trilho { position: relative; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #cfe3ff, #eef0f4 50%, #ffe3c2); }
 .teste .trilho::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: rgba(60, 70, 90, 0.25); }
 .teste .trilho.vazio { background: repeating-linear-gradient(90deg, #eef0f4 0 6px, transparent 6px 10px); }
-.teste .trilho i { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: #2b2d42; border: 3px solid #ffcf4a; transform: translate(-50%, -50%); z-index: 1; }
+.teste .trilho i { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: var(--marca); border: 3px solid #ffcf4a; transform: translate(-50%, -50%); z-index: 1; }
 
 button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline: 2px solid #2a5db0; outline-offset: 2px; }
 
@@ -392,7 +400,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-v
 .camadas .rotulo { color: var(--apagado); margin-right: 4px; }
 .camadas button { border: 1px solid transparent; background: none; border-radius: 999px; padding: 3px 10px; font: inherit; color: var(--texto); cursor: pointer; }
 .camadas button:hover { background: rgba(60, 70, 90, 0.06); }
-.camadas button.ativa { background: #2b2d42; color: #fff; }
+.camadas button.ativa { background: var(--marca); color: #fff; }
 .escala { display: flex; align-items: center; gap: 6px; color: var(--apagado); font-size: 11px; padding: 0 6px; }
 .escala:empty { display: none; }
 .escala i { width: 70px; height: 8px; border-radius: 4px; }
@@ -445,9 +453,9 @@ button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-v
 /* ---------------------------------------------------------------- futuro: linha do tempo e projeções */
 .trilho-tempo { position: relative; flex: 1; min-width: 0; display: flex; }
 .trilho-tempo #linha-do-tempo { flex: 1; }
-#marca-hoje { position: absolute; top: -17px; transform: translateX(-50%); border: 0; background: #2b2d42; color: #fff; font: inherit; font-size: 10px;
+#marca-hoje { position: absolute; top: -17px; transform: translateX(-50%); border: 0; background: var(--marca); color: #fff; font: inherit; font-size: 10px;
   padding: 1px 6px; border-radius: 6px; cursor: pointer; line-height: 1.4; }
-#marca-hoje::after { content: ""; position: absolute; left: 50%; bottom: -4px; margin-left: -4px; border: 4px solid transparent; border-bottom: 0; border-top-color: #2b2d42; }
+#marca-hoje::after { content: ""; position: absolute; left: 50%; bottom: -4px; margin-left: -4px; border: 4px solid transparent; border-bottom: 0; border-top-color: var(--marca); }
 #linha-do-tempo.com-hoje { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 3px; margin: 8px 0;
   background: linear-gradient(90deg, rgba(43, 45, 66, 0.22) 0 var(--hoje), rgba(255, 207, 74, 0.55) var(--hoje) 100%); }
 #linha-do-tempo.com-hoje::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: #ffcf4a; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
@@ -463,13 +471,13 @@ body.no-futuro .bem-estar .rotulo::after { content: " projetado"; text-transform
 .projecoes .filtros { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 10px 0 12px; font-size: 12px; }
 .projecoes .filtros .rotulo { color: var(--apagado); }
 .projecoes .filtros button { border: 1px solid var(--borda); background: #fff; border-radius: 999px; padding: 3px 10px; font: inherit; cursor: pointer; color: var(--texto); }
-.projecoes .filtros button.ativa { background: #2b2d42; color: #fff; border-color: #2b2d42; }
+.projecoes .filtros button.ativa { background: var(--marca); color: #fff; border-color: var(--marca); }
 .legenda-series { display: flex; gap: 12px; margin-left: auto; color: var(--texto); }
 .legenda-series span, .dica span { display: inline-flex; align-items: center; gap: 5px; }
 .legenda-series i, .dica i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
 .grade-projecoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
 .grafico { border: 1px solid var(--borda); border-radius: 12px; padding: 10px 10px 6px; background: #fff; }
-.grafico.foco { border-color: #2b2d42; box-shadow: 0 0 0 2px rgba(43, 45, 66, 0.15); }
+.grafico.foco { border-color: var(--marca); box-shadow: 0 0 0 2px rgba(43, 45, 66, 0.15); }
 .grafico header h3 { margin: 0; font-size: 13px; }
 .grafico .diferenca, .grafico .sem-faixa { margin: 2px 0 0; font-size: 11px; color: var(--apagado); }
 .grafico .plot { position: relative; }
@@ -478,7 +486,7 @@ body.no-futuro .bem-estar .rotulo::after { content: " projetado"; text-transform
 .grafico .eixo { font-size: 10px; fill: var(--apagado); }
 .grafico .hoje-rotulo { fill: var(--texto); font-weight: 600; }
 .grafico .futuro { fill: rgba(255, 207, 74, 0.08); }
-.grafico .hoje { stroke: #2b2d42; stroke-width: 1; stroke-dasharray: 2 2; }
+.grafico .hoje { stroke: var(--marca); stroke-width: 1; stroke-dasharray: 2 2; }
 .grafico .faixa { opacity: 0.18; }
 .grafico .linha { fill: none; stroke-linejoin: round; stroke-linecap: round; }
 .grafico .linha.projetada { stroke-dasharray: 5 3; }
@@ -494,4 +502,34 @@ body.no-futuro .bem-estar .rotulo::after { content: " projetado"; text-transform
   .modal.projecoes { width: 100vw; }
   .grade-projecoes { grid-template-columns: 1fr; }
   .legenda-series { margin-left: 0; flex-basis: 100%; }
+}
+
+/* ---------------------------------------------------------------- perfil para votar */
+.modal.perfil { width: min(560px, calc(100vw - 32px)); }
+.perfil .passos { display: flex; gap: 8px; list-style: none; padding: 0; margin: 10px 0 14px; font-size: 12px; }
+.perfil .passos li { flex: 1; text-align: center; padding: 6px; border-radius: 8px; background: #f1f3f8; color: var(--apagado); }
+.perfil .passos li.feito { background: #e6f6ec; color: var(--bom); font-weight: 600; }
+.dados-perfil { display: grid; gap: 10px; }
+.dados-perfil > label { display: grid; gap: 4px; font-size: 13px; color: var(--apagado); }
+.dados-perfil select { padding: 7px; border-radius: 8px; border: 1px solid var(--borda); font: inherit; color: var(--texto); }
+.dados-perfil fieldset { border: 1px solid var(--borda); border-radius: 10px; padding: 8px 10px; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.dados-perfil legend { font-size: 13px; color: var(--apagado); padding: 0 4px; }
+.perfil .opcao { display: flex; align-items: flex-start; gap: 6px; font-size: 13px; line-height: 1.4; cursor: pointer; }
+.perfil .opcao input { margin-top: 3px; }
+.passo-teste { margin: 14px 0; padding: 10px 12px; border-radius: 10px; background: #f7f8fb; font-size: 13px; }
+.passo-teste p { margin: 0 0 6px; }
+.passo-teste .faixas { color: var(--apagado); font-size: 12px; }
+.consentimento { display: grid; gap: 10px; padding-top: 10px; border-top: 1px solid var(--borda); }
+.consentimento .opcao { font-size: 12px; color: var(--apagado); }
+.perfil .entrar { padding: 8px 14px; border-radius: 8px; border: 0; background: var(--lei); color: #fff; font: inherit; font-weight: 600; cursor: pointer; justify-self: start; }
+.perfil .entrar:disabled { background: #b9c0cf; cursor: not-allowed; }
+.perfil .msg { margin: 0; font-size: 12px; color: var(--apagado); }
+.perfil .link { background: none; border: 0; padding: 0; color: var(--apagado); text-decoration: underline; cursor: pointer; font: inherit; font-size: 12px; }
+.perfil .link.perigo { color: var(--ruim); }
+.perfil .apagar { display: flex; gap: 16px; margin-top: 14px; }
+.acoes-conta { display: inline-flex; gap: 10px; }
+@media (max-width: 760px) {
+  /* No celular a data fica em cima do trilho: a marca de hoje vira só um traço. */
+  #marca-hoje { font-size: 0; width: 4px; height: 14px; padding: 0; top: 4px; border-radius: 2px; }
+  #marca-hoje::after { display: none; }
 }
