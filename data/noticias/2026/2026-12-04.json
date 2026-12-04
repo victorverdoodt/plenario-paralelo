@@ -1548,6 +1548,24 @@
     "publicada": "2026-12-04T20:05:20+00:00"
   },
   {
+    "id": "dd5d3664f9fe",
+    "fonte": "agencia-brasil",
+    "qualidade": "agencia",
+    "titulo": "Resolução prevê etapas para criar Plano Nacional de Minerais Críticos",
+    "resumo": "O governo federal publicou nesta sexta-feira (4) no Diário Oficial da União (DOU) as três primeiras resoluções do Conselho Nacional para a Industrialização de Minerais Críticos e Estratégicos (CIMCE), responsável por coordenar a implementação da Política Nacional de Minerais Críticos e Estratégicos (PNMCE). As normas aprovam o regimento interno do colegiado, estabelecem as etapas para elaboração do Plano Nacional de Minerais Críticos e Estratégicos e formalizam a lista de minerais críticos e estratégicos aprovada pelo conselho em novembro . Regimento e Plano Notícias relacionadas: Brasil cria…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-plano-nacional-de-minerais-criticos",
+    "publicada": "2026-12-04T17:17:00-03:00"
+  },
+  {
+    "id": "20d133a2145d",
+    "fonte": "agencia-brasil",
+    "qualidade": "agencia",
+    "titulo": "Balança comercial tem segundo maior superávit para meses de novembro",
+    "resumo": "A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro, 33% a mais do que o verificado no mesmo mês de 2025 (US$ 5,76 bilhões). O valor é o segundo melhor para o mês desde o início da série histórica, em 1989. Só perde para novembro de 2023, quando o saldo comercial ficou positivo em US$ 8,79 bilhões. Os preços do petróleo, dos combustíveis, de cereais e do milho contribuíram para o resultado. Além disso, o desempenho foi impulsionado pelo crescimento das exportações, que avançaram 24,4% no período, segundo dados divulgados nesta sexta-feira (4) pelo Ministério do D…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro",
+    "publicada": "2026-12-04T17:20:00-03:00"
+  },
+  {
     "id": "bdaff57b9c02",
     "fonte": "agencia-camara",
     "qualidade": "agencia",
@@ -1555,6 +1573,15 @@
     "resumo": "Projeto já foi aprovado pela Câmara e agora será analisado pelo Senado",
     "url": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
     "publicada": "2026-12-04T20:21:00+00:00"
+  },
+  {
+    "id": "ba28685d670d",
+    "fonte": "agencia-brasil",
+    "qualidade": "agencia",
+    "titulo": "Ministério das Mulheres lança guia contra misoginia nas redes sociais",
+    "resumo": "O Ministério das Mulheres lançou nesta sexta-feira (4) um guia para orientar a imprensa sobre o enfrentamento da misoginia nas redes sociais. O objetivo é orientar jornalistas, comunicadores populares, produtores de conteúdo e profissionais que atuam nas questões de gênero para que não amplifiquem discursos de ódio. As recomendações incluem formas de contextualização sobre discursos misóginos, uso de fontes confiáveis, cuidado com exposição das vítimas e orientações para evitar abordagens sensacionalistas. O guia também mostra por que conteúdos que ridicularizam a machosfera não ajudam a comba…",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ministerio-das-mulheres-lanca-guia-contra-misoginia-nas-redes-sociais",
+    "publicada": "2026-12-04T17:28:00-03:00"
   },
   {
     "id": "44a300e986fb",
@@ -1582,5 +1609,32 @@
     "resumo": "Brasília ganhará nos próximos dias um novo espaço dedicado à arte, à cultura e à história do país. O Senado Cultural - Senador Eunício Oliveira será inaugurado na quarta-feira (9) e aberto à visitação pública na quinta-feira (10), com entrada gratuita. Localizado às margens do Lago Paranoá, o centro cultural ocupa a área do antigo Clube dos Servidores Públicos, que volta a receber a população após quase três décadas de abandono. A programação de estreia contará com a exposição inédita Senado em Movimento: 200 Anos de História, que apresenta a trajetória da instituição desde o Império até os di…",
     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
     "publicada": "2026-12-04T20:46:15+00:00"
+  },
+  {
+    "id": "6f4214bc8f19",
+    "fonte": "folha-mercado",
+    "qualidade": "imprensa",
+    "titulo": "Receita Federal libera CNPJ técnico para autônomos e profissionais liberais",
+    "resumo": "A Receita Federal liberou nesta semana o sistema que permite a criação gratuita de CNPJ para pessoas físicas que executam atividade econômica, chamado informalmente de \"CNPJ técnico\". Leia mais (12/04/2026 - 17h55)",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-libera-cnpj-tecnico-para-autonomos-e-profissionais-liberais.shtml",
+    "publicada": "2026-12-04T17:55:00-03:00"
+  },
+  {
+    "id": "4835f778b9d0",
+    "fonte": "folha-mercado",
+    "qualidade": "imprensa",
+    "titulo": "Por que você pode estar fazendo a pergunta errada ao escolher sua previdência privada?",
+    "resumo": "Uma das perguntas que frequentemente recebo dos investidores é: qual é o melhor fundo de previdência privada? A pergunta parece fazer sentido, mas parte de uma premissa equivocada. Antes de escolher um fundo de previdência, você deveria definir como deseja distribuir seu patrimônio entre as diferentes classes de ativos. Leia mais (12/04/2026 - 18h00)",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/por-que-voce-pode-estar-fazendo-a-pergunta-errada-ao-escolher-sua-previdencia-privada.shtml",
+    "publicada": "2026-12-04T18:00:00-03:00"
+  },
+  {
+    "id": "4fad1fc7dda3",
+    "fonte": "folha-poder",
+    "qualidade": "imprensa",
+    "titulo": "Setorial de segurança do PT critica transferência da Abin para pasta da Justiça",
+    "resumo": "Em uma carta enviada ao presidente do PT , Edinho Silva, o núcleo do partido dedicado a temas de segurança criticou a transferência da Abin (Agência Brasileira de Inteligência) para o Ministério da Justiça . Leia mais (12/04/2026 - 18h00)",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/setorial-de-seguranca-do-pt-critica-transferencia-da-abin-para-pasta-da-justica.shtml",
+    "publicada": "2026-12-04T18:00:00-03:00"
   }
 ]
