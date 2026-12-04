@@ -7,6 +7,7 @@ import {
 import { rng, ruido } from "./aleatorio";
 import { hexReal, perdaReal, RIOS, RODOVIAS, ANOS_PERDA, type HexReal, type PerdaReal } from "../dados/malha";
 import * as P from "./pecas";
+import { PrediosReais, type Nivel } from "./predios";
 import type { EstadoDia, Evento } from "../tipos";
 
 const RAIO_HEX = 0.3;
@@ -77,10 +78,17 @@ export class Mundo {
   private malhasPlantas: THREE.InstancedMesh[] = [];
   private focos!: THREE.InstancedMesh;
   private focosPos: THREE.Vector3[] = [];
-  private casas: { x: number; z: number; y: number; esc: number; rot: number }[] = [];
+  private casas: { x: number; z: number; y: number; esc: number; rot: number; uf: Uf }[] = [];
   private paredes!: THREE.InstancedMesh;
   private telhados!: THREE.InstancedMesh;
-  private torresBase: { x: number; z: number; y: number; larg: number; alt: number }[] = [];
+  private torresBase: { x: number; z: number; y: number; larg: number; alt: number; uf: Uf }[] = [];
+  /** Peças em escala de maquete (árvores, gente, carros, rodovias): somem quando a câmera desce ao nível da rua. */
+  private miudezas: THREE.Object3D[] = [];
+  /** Gente, carros e marcadores: somem já no nível da cidade, onde ficariam do tamanho de quarteirões. */
+  private gente: THREE.Object3D[] = [];
+  private predios!: PrediosReais;
+  private nivelVisto: Nivel = "longe";
+  private ufVista: Uf | null = null;
   private torres!: THREE.InstancedMesh;
   private materialJanelas!: THREE.MeshStandardMaterial;
   private estradas: THREE.CatmullRomCurve3[] = [];
@@ -170,6 +178,9 @@ export class Mundo {
     this.criarBarcos();
     this.criarChuva();
     this.cena.add(this.grupoPinos);
+    this.gente.push(this.grupoPinos);
+    this.predios = new PrediosReais(import.meta.env.BASE_URL, (lat, lon) => this.alturaEm(lat, lon));
+    this.cena.add(this.predios.grupo);
 
     new ResizeObserver(() => this.redimensionar()).observe(container);
     this.redimensionar();
@@ -297,6 +308,7 @@ export class Mundo {
         malha.setColorAt(j, p.cor);
       });
       this.cena.add(malha);
+      this.miudezas.push(malha);
       return malha;
     });
     this.atualizarPlantas();
@@ -346,6 +358,7 @@ export class Mundo {
     }
     this.focos = new THREE.InstancedMesh(P.fogo(), P.material({ emissive: new THREE.Color("#ff6a00"), emissiveIntensity: 0.6 }), this.focosPos.length);
     this.cena.add(this.focos);
+    this.miudezas.push(this.focos);
   }
 
   private criarCidades() {
@@ -358,7 +371,7 @@ export class Mundo {
       for (let i = 0; i < nTorres; i++) {
         const a = i * 2.4, d = Math.sqrt(i) * 0.09;
         const [lat, lon] = [u.capitalPos[0] - Math.sin(a) * d, u.capitalPos[1] + Math.cos(a) * d];
-        this.torresBase.push({ x: cx + Math.cos(a) * d, z: cz + Math.sin(a) * d, y: this.alturaEm(lat, lon), larg: 0.075 + r() * 0.03, alt: (0.18 + r() * 0.2) * (0.7 + Math.sqrt(milhoes) * 0.25) });
+        this.torresBase.push({ x: cx + Math.cos(a) * d, z: cz + Math.sin(a) * d, y: this.alturaEm(lat, lon), larg: 0.075 + r() * 0.03, alt: (0.18 + r() * 0.2) * (0.7 + Math.sqrt(milhoes) * 0.25), uf: u.uf });
       }
       const nCasas = Math.round(8 + Math.sqrt(milhoes) * 10);
       const raioCentro = 0.12 + Math.sqrt(nTorres) * 0.07;
@@ -366,18 +379,14 @@ export class Mundo {
         const a = i * 2.39996 + r() * 0.3, d = raioCentro + Math.sqrt(i) * 0.07;
         const [lat, lon] = [u.capitalPos[0] - Math.sin(a) * d, u.capitalPos[1] + Math.cos(a) * d];
         if (!dentroDoBrasil(lat, lon)) continue;
-        this.casas.push({ x: cx + Math.cos(a) * d, z: cz + Math.sin(a) * d, y: this.alturaEm(lat, lon), esc: 0.06 + r() * 0.02, rot: Math.round(r() * 4) * (Math.PI / 2) + (r() - 0.5) * 0.3 });
+        this.casas.push({ x: cx + Math.cos(a) * d, z: cz + Math.sin(a) * d, y: this.alturaEm(lat, lon), esc: 0.06 + r() * 0.02, rot: Math.round(r() * 4) * (Math.PI / 2) + (r() - 0.5) * 0.3, uf: u.uf });
       }
     }
     this.materialJanelas = P.material({ emissive: new THREE.Color("#ffd27a"), emissiveIntensity: 0 });
     this.paredes = new THREE.InstancedMesh(P.casaParedes(), this.materialJanelas, this.casas.length);
     this.telhados = new THREE.InstancedMesh(P.casaTelhado(), P.material(), this.casas.length);
-    this.casas.forEach((c, i) => {
-      this.tmp.compose(this.tmpV.set(c.x, c.y, c.z), this.tmpQ.setFromAxisAngle(new THREE.Vector3(0, 1, 0), c.rot), this.tmpS.setScalar(c.esc));
-      this.paredes.setMatrixAt(i, this.tmp);
-      this.telhados.setMatrixAt(i, this.tmp);
-      this.telhados.setColorAt(i, this.tmpC.set(TETOS[i % TETOS.length]));
-    });
+    this.casas.forEach((_, i) => this.telhados.setColorAt(i, this.tmpC.set(TETOS[i % TETOS.length])));
+    this.atualizarCasas();
     for (const m of [this.paredes, this.telhados]) { m.castShadow = true; m.receiveShadow = true; this.cena.add(m); }
 
     this.torres = new THREE.InstancedMesh(P.torre(), this.materialJanelas, this.torresBase.length);
@@ -389,10 +398,22 @@ export class Mundo {
     this.cena.add(this.torres);
   }
 
+  /** Casas de maquete; as da capital com prédios reais na tela somem para dar lugar a eles. */
+  private atualizarCasas() {
+    this.casas.forEach((c, i) => {
+      const esc = c.uf === this.ufVista ? 0 : c.esc;
+      this.tmp.compose(this.tmpV.set(c.x, c.y, c.z), this.tmpQ.setFromAxisAngle(new THREE.Vector3(0, 1, 0), c.rot), this.tmpS.setScalar(esc));
+      this.paredes.setMatrixAt(i, this.tmp);
+      this.telhados.setMatrixAt(i, this.tmp);
+    });
+    this.paredes.instanceMatrix.needsUpdate = true;
+    this.telhados.instanceMatrix.needsUpdate = true;
+  }
+
   private atualizarTorres() {
     this.torresBase.forEach((p, i) => {
-      const alt = p.alt * Math.pow(this.fatorRenda, 2.2);
-      this.tmp.compose(this.tmpV.set(p.x, p.y, p.z), this.tmpQ.identity(), this.tmpS.set(p.larg, alt, p.larg));
+      const alt = p.uf === this.ufVista ? 0 : p.alt * Math.pow(this.fatorRenda, 2.2);
+      this.tmp.compose(this.tmpV.set(p.x, p.y, p.z), this.tmpQ.identity(), this.tmpS.set(p.uf === this.ufVista ? 0 : p.larg, alt, p.larg));
       this.torres.setMatrixAt(i, this.tmp);
     });
     this.torres.instanceMatrix.needsUpdate = true;
@@ -424,6 +445,7 @@ export class Mundo {
     const fita = new THREE.Mesh(mergeGeometries(geos), mat);
     fita.receiveShadow = true;
     this.cena.add(fita);
+    this.miudezas.push(fita);
   }
 
   /** Pontos de um traçado [lat, lon] pousados no terreno, com pontos extras para acompanhar os degraus. */
@@ -458,6 +480,7 @@ export class Mundo {
     const fita = new THREE.Mesh(mergeGeometries(geos), mat);
     fita.receiveShadow = true;
     this.cena.add(fita);
+    this.miudezas.push(fita);
   }
 
   private criarVeiculos() {
@@ -477,6 +500,7 @@ export class Mundo {
       let j = 0;
       this.veiculos.forEach((v, i) => { if (v.caminhao === tipo) m.setColorAt(j++, this.tmpC.set(CARROS[i % CARROS.length])); });
       this.cena.add(m);
+      this.gente.push(m);
       return m;
     });
   }
@@ -495,6 +519,7 @@ export class Mundo {
     this.pessoas.forEach((_, i) => this.cabecas.setColorAt(i, this.tmpC.set(PELES[i % PELES.length])));
     this.corpos.castShadow = true;
     this.cena.add(this.corpos, this.cabecas);
+    this.gente.push(this.corpos, this.cabecas);
   }
 
   private criarSirenes() {
@@ -510,6 +535,7 @@ export class Mundo {
     }
     this.sirenes = new THREE.InstancedMesh(new THREE.SphereGeometry(0.03, 8, 6), new THREE.MeshBasicMaterial(), this.sirenesPos.length);
     this.cena.add(this.sirenes);
+    this.gente.push(this.sirenes);
   }
 
   private criarNuvens() {
@@ -705,11 +731,42 @@ export class Mundo {
     }
   }
 
+  /** Nível de detalhe pela distância: perto de uma capital, os prédios reais entram e as peças de maquete saem. */
+  private detalhePorZoom() {
+    const alvo = this.controles.target;
+    const dist = this.camera.position.distanceTo(alvo);
+    this.predios.atualizar(dist, alvo.x, alvo.z);
+    const uf = this.predios.ufAtiva, nivel = this.predios.nivel;
+    // Perto de uma capital dá para descer até a rua; longe delas, o zoom para na maquete.
+    this.controles.minDistance = uf ? 0.04 : 4;
+    const near = THREE.MathUtils.clamp(dist * 0.02, 0.002, 1);
+    if (Math.abs(near - this.camera.near) / this.camera.near > 0.2) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
+    if (uf) {
+      const u = POR_UF.get(uf)!;
+      alvo.y += (this.alturaEm(u.capitalPos[0], u.capitalPos[1]) - alvo.y) * 0.2;
+    }
+    if (uf !== this.ufVista) {
+      this.ufVista = uf;
+      this.atualizarCasas();
+      this.atualizarTorres();
+    }
+    if (nivel !== this.nivelVisto) {
+      this.nivelVisto = nivel;
+      const miudo = nivel === "bairro" || nivel === "rua";
+      for (const o of this.miudezas) o.visible = !miudo;
+      for (const o of this.gente) o.visible = nivel === "longe";
+    }
+  }
+
+  /** Nome do nível de detalhe e da cidade, para a legenda. */
+  get detalhe() { return { nivel: this.predios.nivel, uf: this.predios.ufAtiva, fonte: this.predios.fonte }; }
+
   // ---------------------------------------------------------------- animação
 
   quadro(t: number) {
     const dt = 0.016;
     this.quadroN++;
+    if (this.quadroN % 4 === 0) this.detalhePorZoom();
 
     // Dia e noite em 90 s, começando de manhã. A noite é lilás, não preta.
     const fase = (t / 90 + 0.06) % 1;

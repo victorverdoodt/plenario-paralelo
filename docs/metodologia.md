@@ -111,6 +111,17 @@ fornecido pela ESA) em degraus de 200 m, e a cobertura do solo do ESA WorldCover
 floresta define quantas árvores o hex tem, e agro, área urbana e água tingem o chão. Rios principais e rodovias são
 os traçados do Natural Earth 1:10m. As capitais continuam desenhadas em volta da posição real.
 
+### Prédios reais
+
+As 27 capitais têm os prédios do Overture Maps (release 2026-11-18, ODbL; reúne OpenStreetMap e os mapeamentos por
+satélite da Microsoft e do Google), extraídos por `scripts/geo/predios/` num raio de 0,3 grau em volta de cada capital e
+publicados em `web/public/predios/UF.json`. O arquivo de uma cidade só é baixado quando a câmera chega perto dela, e o
+desenho muda com o zoom: de longe, células de ~1 km com a fração do chão coberta por prédios e a altura média; mais
+perto, células de ~280 m no centro; bem perto, os 12 mil maiores prédios do centro, um a um. A altura é a registrada
+(metros ou andares × 3 m) quando ao menos 30% dos prédios da célula a têm, o que acontece sobretudo em São Paulo,
+Brasília, Fortaleza e parte do Rio; nos demais, dois andares (6 m). Ela é exagerada para a maquete: até 600 vezes de
+longe e cerca de 2 vezes na rua.
+
 ### Desmatamento
 
 `web/src/dados/desmatamento.json`, gerado por `scripts/geo/gerar_desmatamento.py`, traz para cada hexágono a perda de
