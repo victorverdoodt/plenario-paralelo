@@ -6,6 +6,7 @@
  * Segurança: cookie de sessão HttpOnly/Secure/SameSite=Lax; POST só com JSON e Origin do próprio site;
  * Turnstile no pedido de link por e-mail; links de uso único que expiram em 15 minutos.
  */
+import { CONSULTA_DIAS, detectarPicos, semODia, type VotosDia } from "./pico.ts";
 import { EIXOS } from "../src/sim/eixos.ts";
 import { descartavel } from "./descartaveis.ts";
 import { VERSAO_MATRIZES } from "../src/sim/matrizes.ts";
@@ -331,9 +332,20 @@ async function placar(env: Ambiente) {
     "FROM votos GROUP BY proposicao")
     .all<{ proposicao: string; sim: number; nao: number; abstencao: number; total: number }>();
   const pessoas = await env.DB.prepare("SELECT COUNT(DISTINCT usuario_id) AS n FROM votos").first<{ n: number }>();
-  const proposicoes = Object.fromEntries(results.map((r) => [r.proposicao, r.total >= MINIMO_PLACAR
-    ? { sim: r.sim, nao: r.nao, abstencao: r.abstencao, total: r.total }
-    : { total: r.total }]));
+  // Pico anômalo (ADR-8): o placar sai também sem os votos do dia do pico.
+  const hoje = new Date().toISOString().slice(0, 10);
+  const desde = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  const { results: dias } = await env.DB.prepare(CONSULTA_DIAS).bind(desde).all<VotosDia>();
+  const picos = detectarPicos(dias, hoje);
+  const proposicoes = Object.fromEntries(results.map((r) => {
+    if (r.total < MINIMO_PLACAR) return [r.proposicao, { total: r.total }];
+    const base = { sim: r.sim, nao: r.nao, abstencao: r.abstencao, total: r.total };
+    const pico = picos.get(r.proposicao);
+    if (!pico) return [r.proposicao, base];
+    const fora = semODia(dias, r.proposicao, pico.dia);
+    const sem = { sim: r.sim - fora.sim, nao: r.nao - fora.nao, abstencao: r.abstencao - fora.abstencao };
+    return [r.proposicao, { ...base, pico: { ...pico, semPico: { ...sem, total: sem.sim + sem.nao + sem.abstencao } } }];
+  }));
   return json({ minimo: MINIMO_PLACAR, participantes: pessoas?.n ?? 0, proposicoes }, 200, { "Cache-Control": "public, max-age=60" });
 }
 

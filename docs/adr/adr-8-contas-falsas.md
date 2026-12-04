@@ -52,7 +52,10 @@ o efeito da correção sobre grupos inflados.
 - Dois desvios, para o lançamento não zerar todos os votos: a regra "conta criada depois da abertura não conta" só vale para proposições abertas depois de `LANCAMENTO` (2026-12-04), e a idade da conta tem um piso de 0,1 em vez de começar em zero.
 - Domínios descartáveis são recusados já no pedido do link por e-mail (`web/servidor/descartaveis.ts`), em vez de entrarem com peso zero.
 - O teto de 20% para contas com menos de 30 dias vale por proposição.
-- Ainda não implementado: a marca de "pico em análise" e o resultado publicado com e sem o dia do pico.
+- Pico anômalo implementado em `web/servidor/pico.ts`, por proposição (a média de 14 dias é a da própria proposição,
+  não a da plataforma, para um mutirão numa proposição não se diluir no total). Dois desvios da regra acima: o dia de
+  estreia de uma proposição não conta (sem histórico, todo começo seria pico) e um dia precisa de ao menos 30 votos.
+  O `/api/placar` devolve `pico` com o dia, os votos, o esperado e o placar sem aquele dia; a gaveta mostra os dois.
 
 ## Em aberto
 

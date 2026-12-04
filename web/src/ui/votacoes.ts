@@ -212,6 +212,12 @@ export class Gaveta {
         const av = avisoAmostra(pl, p.config!.minimoPlacar);
         if (pl?.sim !== undefined) {
           placar.append(el("p", "", `Na plataforma: ${pct(pl.sim, pl.total)} sim · ${pct(pl.nao ?? 0, pl.total)} não · ${pct(pl.abstencao ?? 0, pl.total)} abstenção (${pl.total} votos)`));
+          if (pl.pico) {
+            const sp = pl.pico.semPico, dia = new Date(pl.pico.dia + "T12:00:00Z").toLocaleDateString("pt-BR", { timeZone: "UTC" });
+            placar.append(el("p", "aviso-amostra pico",
+              `Pico em análise: ${pl.pico.votos} votos em ${dia}, quando o normal seria cerca de ${Math.round(pl.pico.esperado)}. `
+              + `Sem os votos desse dia: ${pct(sp.sim, sp.total)} sim · ${pct(sp.nao, sp.total)} não · ${pct(sp.abstencao, sp.total)} abstenção (${sp.total} votos).`));
+          }
         }
         const aviso = el("p", "aviso-amostra nivel-" + av.nivel + (av.empate ? " empate" : ""), av.texto);
         if (av.progresso !== undefined) {
