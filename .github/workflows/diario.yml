@@ -153,4 +153,7 @@ jobs:
           npm run build
           npx --yes wrangler@4 pages project list | grep -qw "$PROJETO" \
             || npx --yes wrangler@4 pages project create "$PROJETO" --production-branch main
+          # Tabelas da participação (idempotente). Precisa do token com permissão D1 Edit; sem ela, só avisa.
+          npx --yes wrangler@4 d1 migrations apply plenario-paralelo-votos --remote \
+            || echo "::warning::não consegui aplicar as migrações do D1 (o token tem permissão D1 Edit?)"
           npx --yes wrangler@4 pages deploy dist --project-name "$PROJETO" --branch main

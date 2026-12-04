@@ -1,0 +1,113 @@
+// Login (Google ou link por e-mail) e voto do cidadão, falando com a API em /api (Cloudflare Pages Functions).
+// Sem a API (site rodando só com arquivos, ex. npm run dev), tudo fica desligado e os botões explicam por quê.
+
+export type Voto = "sim" | "nao" | "abstencao";
+export interface Placar { sim: number; nao: number; abstencao: number; total: number }
+
+interface Config { google: boolean; email: boolean; turnstile: string | null; minimoPlacar: number }
+
+declare global {
+  interface Window {
+    turnstile?: { render(el: HTMLElement, o: { sitekey: string; callback(t: string): void }): string; reset(id?: string): void };
+  }
+}
+
+export class Participacao {
+  config: Config | null = null;
+  logado = false;
+  votos: Record<string, Voto> = {};
+  placar: Record<string, Placar> = {};
+  private aoMudar: () => void = () => {};
+
+  get disponivel() { return Boolean(this.config && (this.config.google || this.config.email)); }
+
+  async iniciar(aoMudar: () => void) {
+    this.aoMudar = aoMudar;
+    try {
+      const [c, e, p] = await Promise.all([
+        fetch("/api/config").then((r) => (r.ok ? r.json() : null)),
+        fetch("/api/eu", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : { logado: false, votos: {} })),
+        fetch("/api/placar").then((r) => (r.ok ? r.json() : {})),
+      ]);
+      this.config = c; this.logado = e.logado; this.votos = e.votos; this.placar = p;
+    } catch { this.config = null; }
+    this.aoMudar();
+  }
+
+  async votar(proposicao: string, voto: Voto): Promise<string | null> {
+    const r = await fetch("/api/votar", {
+      method: "POST", credentials: "same-origin",
+      headers: { "Content-Type": "application/json" }, body: JSON.stringify({ proposicao, voto }),
+    });
+    if (r.status === 401) { this.logado = false; this.entrar(); return null; }
+    if (!r.ok) return ((await r.json().catch(() => ({}))) as { erro?: string }).erro ?? "não foi possível votar agora";
+    this.votos[proposicao] = voto;
+    this.aoMudar();
+    return null;
+  }
+
+  async sair() {
+    await fetch("/api/sair", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: "{}" });
+    this.logado = false; this.votos = {};
+    this.aoMudar();
+  }
+
+  /** Janela de login: Google e/ou link por e-mail com o anti-robô do Cloudflare (Turnstile). */
+  entrar() {
+    if (!this.config) return;
+    const fundo = document.createElement("div");
+    fundo.className = "login-fundo";
+    const caixa = document.createElement("div");
+    caixa.className = "login";
+    caixa.setAttribute("role", "dialog");
+    caixa.innerHTML = `<button class="fechar" aria-label="Fechar">×</button>
+      <h3>Entrar para votar</h3>
+      <p class="explica">Seu voto conta uma vez por proposição e pode ser trocado até a Câmara votar.
+      Não guardamos seu e-mail nem seu nome: só um código que não dá para reverter.
+      O placar só aparece com ${this.config.minimoPlacar} votos ou mais.</p>`;
+    if (this.config.google) {
+      const g = document.createElement("a");
+      g.className = "botao google"; g.href = "/api/entrar/google"; g.textContent = "Entrar com Google";
+      caixa.append(g);
+    }
+    if (this.config.email && this.config.turnstile) {
+      const f = document.createElement("form");
+      f.className = "email";
+      f.innerHTML = `<label>Ou receba um link no seu e-mail<input type="email" name="email" required autocomplete="email" placeholder="voce@exemplo.com"></label>
+        <div class="turnstile"></div><button type="submit" disabled>Enviar link</button><p class="msg" aria-live="polite"></p>`;
+      const botao = f.querySelector("button")!;
+      const msg = f.querySelector(".msg")!;
+      let token = "";
+      carregarTurnstile().then(() => window.turnstile!.render(f.querySelector(".turnstile")!, {
+        sitekey: this.config!.turnstile!, callback: (t) => { token = t; botao.disabled = false; },
+      })).catch(() => { msg.textContent = "A verificação anti-robô não carregou. Recarregue a página ou use o Google."; });
+      f.onsubmit = async (ev) => {
+        ev.preventDefault();
+        botao.disabled = true;
+        const email = (f.elements.namedItem("email") as HTMLInputElement).value;
+        const r = await fetch("/api/entrar/email", {
+          method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, turnstile: token }),
+        });
+        msg.textContent = r.ok ? "Pronto! Abra o link que mandamos para o seu e-mail (vale 15 minutos)."
+          : ((await r.json().catch(() => ({}))) as { erro?: string }).erro ?? "Não deu certo, tente de novo.";
+        window.turnstile?.reset();
+      };
+      caixa.append(f);
+    }
+    const fechar = () => fundo.remove();
+    caixa.querySelector(".fechar")!.addEventListener("click", fechar);
+    fundo.addEventListener("click", (e) => { if (e.target === fundo) fechar(); });
+    fundo.append(caixa);
+    document.body.append(fundo);
+  }
+}
+
+let turnstile: Promise<void> | null = null;
+function carregarTurnstile() {
+  return (turnstile ??= new Promise((ok, erro) => {
+    const s = document.createElement("script");
+    s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    s.async = true; s.onload = () => ok(); s.onerror = erro;
+    document.head.append(s);
+  }));
+}
