@@ -53,3 +53,21 @@ public class CalibradorTests
             CarregadorCenario.Carregar(Path.Combine(Raiz(), "cenarios/base.yaml"), calibrado: false).Exogenas.First(e => e.Indicador == "inflacao").Elasticidade);
     }
 }
+
+public class AtlasTests
+{
+    [Fact]
+    public void LeAApiNovaDoAtlasPorAnoEFiltraUf()
+    {
+        var json = """
+        [{"id":1,"valor":"20.03","periodo":"2024-01-15T00:00:00.000Z","serie_id":20,"tipo_regiao":3,"regiao_id":35},
+         {"id":2,"valor":31.5,"periodo":"2024-01-15T00:00:00.000Z","serie_id":20,"tipo_regiao":3,"regiao_id":29},
+         {"id":3,"valor":"21.1","periodo":"2023-01-15T00:00:00.000Z","serie_id":20,"tipo_regiao":3,"regiao_id":35}]
+        """;
+        var sp = Plenario.Ingest.ColetorSeries.LerIpea(json, "35").OrderBy(p => p.Data).ToList();
+        Assert.Equal(2, sp.Count);
+        Assert.Equal(new DateOnly(2024, 12, 31), sp[1].Data);
+        Assert.Equal(20.03, sp[1].Valor, 6);
+        Assert.Equal(3, Plenario.Ingest.ColetorSeries.LerIpea(json, null).Count);
+    }
+}

@@ -87,7 +87,8 @@ public sealed class ColetorSeries
             }
             case "ipea-atlas":
             {
-                var url = $"https://www.ipea.gov.br/atlasviolencia/api/v1/valores-series/{s.Codigo}/{(s.Filtro is null ? 1 : 3)}";
+                // API nova do Atlas (2026): abrangência 1 = Brasil, 3 = UF (filtro = código IBGE da UF, ex. 35 = SP).
+                var url = $"https://www.ipea.gov.br/dados-api/series-values/{s.Codigo}/{(s.Filtro is null ? 1 : 3)}";
                 return LerIpea(await _http.GetStringAsync(url, ct), s.Filtro);
             }
             default:
@@ -167,12 +168,13 @@ public sealed class ColetorSeries
         var r = new List<PontoReal>();
         foreach (var e in doc.RootElement.EnumerateArray())
         {
-            if (filtro != null && !string.Equals(e.Str("sigla") ?? e.Str("cod"), filtro, StringComparison.OrdinalIgnoreCase)) continue;
+            if (filtro != null && !string.Equals(e.Str("regiao_id") ?? e.Str("sigla") ?? e.Str("cod"), filtro, StringComparison.OrdinalIgnoreCase)) continue;
             var p = e.Str("periodo");
             var v = e.Str("valor");
             if (p is null || v is null || p.Length < 4) continue;
             if (!double.TryParse(v.Replace(',', '.'), NumberStyles.Float, CultureInfo.InvariantCulture, out var x)) continue;
-            var data = p.Length >= 10 ? DateOnly.Parse(p[..10], CultureInfo.InvariantCulture) : new DateOnly(int.Parse(p[..4]), 12, 31);
+            // Os dados do Atlas são anuais ("2024-01-15T00:00:00.000Z" = ano de 2024): o valor fica no fim do ano.
+            var data = new DateOnly(int.Parse(p[..4], CultureInfo.InvariantCulture), 12, 31);
             r.Add(new(data, x));
         }
         return r;
