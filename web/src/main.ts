@@ -108,7 +108,18 @@ async function iniciar() {
   for (const e of r.eventos) for (const k of Object.keys(e.porSociedade)) if (!fixas.has(k)) delete e.porSociedade[k];
 
   gaveta.definirIndicadores(r.indicadores);
-  const mundo = new Mundo($("#cena"));
+  // Se o aparelho não consegue criar o 3D, o resto do site (indicadores, linha do tempo, votações,
+  // participação) continua funcionando sem o mapa.
+  let mundo: Mundo;
+  try {
+    mundo = new Mundo($("#cena"));
+    mundo.aoPerderContexto = () => alertaSuave("O mapa 3D pausou: o aparelho ficou sem memória de vídeo. Na próxima vez ele abre no modo leve.");
+  } catch (e) {
+    console.error(e);
+    mundo = semMapa();
+    document.body.classList.add("sem-mapa");
+    alertaSuave("Este aparelho não conseguiu abrir o mapa 3D. O resto do site funciona normalmente.");
+  }
   // ?depurar expõe o mundo no console (para testes de câmera e nível de detalhe).
   if (new URLSearchParams(location.search).has("depurar")) (window as unknown as { mundo: Mundo }).mundo = mundo;
   const foco = new URLSearchParams(location.search).get("foco");
@@ -193,6 +204,7 @@ async function iniciar() {
   const fmt = { format: (d: Date) => (estreito.matches ? fmtCurto : fmtLongo).format(d) };
   let ultimoDiaDesenhado = -1;
   let ultimoTempo = performance.now();
+  let erroNoMapa = false;
 
   function desenharPainel(quando: Date) {
     const estados: Record<string, EstadoDia> = Object.fromEntries(r.sociedades.map((s) => [s.id, estadoEm(s, quando)]));
@@ -224,8 +236,13 @@ async function iniciar() {
       mundo.definirEventos(recentes, agora / 1000);
       aoVivo.novosEventos(recentes.filter((e) => quando.getTime() - data(e.data).getTime() <= 3 * DIA), socId);
     }
-    aoVivo.quadro(agora / 1000);
-    mundo.quadro(agora / 1000);
+    // Um erro no 3D não pode travar o resto: a linha do tempo e os painéis seguem andando.
+    try {
+      aoVivo.quadro(agora / 1000);
+      mundo.quadro(agora / 1000);
+    } catch (e) {
+      if (!erroNoMapa) { erroNoMapa = true; console.error(e); }
+    }
     requestAnimationFrame(quadro);
   }
   requestAnimationFrame(quadro);
@@ -244,4 +261,18 @@ function alertaSuave(texto: string) {
   d.textContent = texto;
   document.body.append(d);
   setTimeout(() => d.remove(), 6000);
+}
+
+/** Um "mundo" sem 3D, para quando o aparelho não cria o contexto WebGL: tudo vira nada. */
+function semMapa(): Mundo {
+  const nada = () => undefined;
+  return new Proxy({} as Mundo, {
+    get(_, prop) {
+      if (prop === "paraTela") return () => ({ x: 0, y: 0, visivel: false });
+      if (prop === "posicaoUf") return () => null;
+      if (prop === "temCamada" || prop === "leve") return false;
+      return nada;
+    },
+    set() { return true; },
+  });
 }

@@ -63,7 +63,26 @@ function altura(lat: number, lon: number): number {
   return Math.round(bruto / DEGRAU) * DEGRAU;
 }
 
+/**
+ * Modo leve: celulares e aparelhos com pouca memória. A memória de vídeo de um celular é pequena e,
+ * quando acaba, o navegador derruba o 3D (e às vezes a página). Menos resolução, sem antisserrilhado
+ * e sem sombras cabem com folga. ?leve força; um 3D que já caiu neste aparelho também.
+ */
+export function modoLeve(): boolean {
+  const q = new URLSearchParams(location.search);
+  if (q.has("pesado")) return false;
+  if (q.has("leve")) return true;
+  try { if (localStorage.getItem("mapa-leve") === "1") return true; } catch { /* modo privado */ }
+  const mem = (navigator as Navigator & { deviceMemory?: number }).deviceMemory;
+  return matchMedia("(pointer: coarse)").matches || (mem !== undefined && mem <= 4);
+}
+
 export class Mundo {
+  readonly leve = modoLeve();
+  /** O navegador tirou o contexto WebGL (falta de memória de vídeo): para de desenhar até ele voltar. */
+  private perdido = false;
+  /** Avisado quando o 3D cai, para a interface mostrar um aviso em vez de ficar branca. */
+  aoPerderContexto: (() => void) | null = null;
   readonly renderer: THREE.WebGLRenderer;
   readonly cena = new THREE.Scene();
   readonly camera: THREE.PerspectiveCamera;
@@ -135,14 +154,23 @@ export class Mundo {
   private quadroN = 0;
 
   constructor(private container: HTMLElement) {
-    this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    this.renderer = new THREE.WebGLRenderer({ antialias: !this.leve, alpha: true, powerPreference: this.leve ? "low-power" : "default" });
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, this.leve ? 1.25 : 2));
     this.renderer.setClearColor(0x000000, 0);
-    this.renderer.shadowMap.enabled = true;
+    this.renderer.shadowMap.enabled = !this.leve;
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.05;
     container.appendChild(this.renderer.domElement);
+    const tela = this.renderer.domElement;
+    tela.addEventListener("webglcontextlost", (e) => {
+      // preventDefault pede ao navegador para devolver o contexto quando puder (o three.js recarrega tudo)
+      e.preventDefault();
+      this.perdido = true;
+      try { localStorage.setItem("mapa-leve", "1"); } catch { /* modo privado */ }
+      this.aoPerderContexto?.();
+    });
+    tela.addEventListener("webglcontextrestored", () => { this.perdido = false; });
 
     // Lente fechada e câmera longe: o efeito de maquete.
     this.camera = new THREE.PerspectiveCamera(24, 1, 1, 500);
@@ -158,7 +186,7 @@ export class Mundo {
 
     this.cena.add(this.ceu);
     this.sol.castShadow = true;
-    this.sol.shadow.mapSize.set(2048, 2048);
+    this.sol.shadow.mapSize.set(this.leve ? 1024 : 2048, this.leve ? 1024 : 2048);
     this.sol.shadow.radius = 4;
     this.sol.shadow.bias = -0.0004;
     const cam = this.sol.shadow.camera;
@@ -766,6 +794,7 @@ export class Mundo {
   // ---------------------------------------------------------------- animação
 
   quadro(t: number) {
+    if (this.perdido) return;
     const dt = 0.016;
     this.quadroN++;
     if (this.quadroN % 4 === 0) this.detalhePorZoom();
