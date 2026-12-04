@@ -13,7 +13,7 @@ public static class Classificacao
     {
         "requerimento", "retirada de pauta", "adiamento", "encerramento da discussao", "encerramento da votacao",
         "quebra de intersticio", "urgencia", "votacao por partes", "inversao de pauta", "preferencia",
-        "dispensa de", "prorrogacao da sessao",
+        "dispensa de", "prorrogacao da sessao", "alteracao do regime de tramitacao",
     };
 
     // Termos que acompanham a votação da própria matéria num turno (comum em PEC no Senado:
