@@ -111,6 +111,20 @@ fornecido pela ESA) em degraus de 200 m, e a cobertura do solo do ESA WorldCover
 floresta define quantas árvores o hex tem, e agro, área urbana e água tingem o chão. Rios principais e rodovias são
 os traçados do Natural Earth 1:10m. As capitais continuam desenhadas em volta da posição real.
 
+### Desmatamento
+
+`web/src/dados/desmatamento.json`, gerado por `scripts/geo/gerar_desmatamento.py`, traz para cada hexágono a perda de
+cobertura arbórea de cada ano de 2001 a 2024, medida por satélite (Hansen/UMD/Google/USGS/NASA, Global Forest Change
+v1.12, CC BY 4.0), em fração da área do hex. O dado é de perda de árvores, não só de desmatamento legal ou ilegal: inclui
+corte de silvicultura (eucalipto e pinus no Sul e Sudeste) e perda por fogo. O script lê a camada `lossyear` em
+amostragem (uma linha a cada 40 e uma coluna a cada 4, ~1 km), por isso hexes pequenos têm imprecisão de alguns pontos.
+
+Depois de 2024 o site projeta: cada hex segue perdendo no seu ritmo médio de 2020 a 2024. Até o início da simulação o
+ritmo é o real; dali em diante ele é multiplicado por (100 − meio ambiente) ÷ (100 − meio ambiente inicial), entre 0 e 3:
+com o índice parado o ritmo é o de hoje, se ele cai a perda acelera, e a 100 ela para. A projeção não faz rebrota. As
+árvores do hex somem na fração da floresta que a perda projetada leva, e a camada "Desmatamento" pinta cada hex pela
+perda medida mais a projetada, de 0 a 30% ou mais da área.
+
 ## Placar da plataforma
 
 Com 10 votos ou mais numa proposição, a API publica a divisão sim/não/abstenção. Abaixo disso, publica só a quantidade, para o site dizer quantos faltam. O aviso muda com o tamanho da amostra (`web/src/sim/amostra.ts`):

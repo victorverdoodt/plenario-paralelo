@@ -194,7 +194,7 @@ async function iniciar() {
 
   function desenharPainel(quando: Date) {
     const estados: Record<string, EstadoDia> = Object.fromEntries(r.sociedades.map((s) => [s.id, estadoEm(s, quando)]));
-    mundo.definirEstado(estados[socId], inicial);
+    mundo.definirEstado(estados[socId], inicial, data(r.inicio));
     desenharIndicadores($("#indicadores"), r, socId, estados);
     aoVivo.atualizar(estados, socId);
     desenharFeed($("#feed"), r, eventosAte(r, quando), socId, (uf) => mundo.focar(uf), (id) => gaveta.verProposicao(id), gaveta.infoSeries());

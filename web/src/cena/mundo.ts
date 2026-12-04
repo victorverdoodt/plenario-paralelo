@@ -5,7 +5,7 @@ import {
   UFS, POR_UF, ESTRADAS, projetar, dentroDoBrasil, ufDoPonto, biomaDoPonto, type Bioma, type Uf, type InfoUf,
 } from "../dados/geografia";
 import { rng, ruido } from "./aleatorio";
-import { hexReal, RIOS, RODOVIAS, type HexReal } from "../dados/malha";
+import { hexReal, perdaReal, RIOS, RODOVIAS, ANOS_PERDA, type HexReal, type PerdaReal } from "../dados/malha";
 import * as P from "./pecas";
 import type { EstadoDia, Evento } from "../tipos";
 
@@ -39,7 +39,7 @@ const TETOS = ["#ff8c69", "#e9765b", "#5bbfb5", "#f2b84b", "#b48ee0", "#6aa7e8",
 const PELES = ["#f9d7b9", "#e8b48f", "#c68b5e", "#8d5a3b", "#6b4029", "#f3c9a5"];
 const CARROS = ["#ff6b6b", "#ffd166", "#4ecdc4", "#5e9cff", "#b388ff", "#ff9f68", "#ffffff"];
 
-interface Hex { lat: number; lon: number; x: number; z: number; h: number; uf: Uf; bioma: Bioma; praia: boolean; cor: THREE.Color; real: HexReal | null }
+interface Hex { lat: number; lon: number; x: number; z: number; h: number; uf: Uf; bioma: Bioma; praia: boolean; cor: THREE.Color; real: HexReal | null; perda: PerdaReal | null }
 const AGRO = new THREE.Color("#e6d98a"), URBANO = new THREE.Color("#c9c3bb"), AGUA_DOCE = new THREE.Color("#8fcfe0");
 
 /** Altitude real (m) em degraus: até ~1.400 m vira de 2 a 9 degraus. */
@@ -97,6 +97,11 @@ export class Mundo {
   private grupoPinos = new THREE.Group();
   private geoMarcador = P.marcador();
   private camada: Map<string, THREE.Color> | null = null;
+  /** Camada pintada hex a hex (desmatamento), no lugar da camada por UF. */
+  private camadaHex: (THREE.Color | null)[] | null = null;
+  /** Perda projetada depois do último ano medido, por hex (fração da área), conforme o meio ambiente simulado. */
+  private perdaFutura: number[] = [];
+  private escalaDesmatamento: { de: THREE.Color; ate: THREE.Color; max: number } | null = null;
   private chuvaPos: { cx: number; cz: number; y0: number; dx: number; dz: number; fase: number; vel: number; uf: string }[] = [];
   private gotas!: THREE.InstancedMesh;
   private nuvensChuva = new Map<string, THREE.Mesh>();
@@ -224,7 +229,7 @@ export class Mundo {
           cor.lerp(URBANO, Math.min(0.7, (real.urbano / 100) * 1.5));
           cor.lerp(AGUA_DOCE, Math.min(0.6, (real.agua + real.alagado) / 100));
         }
-        this.hexes.push({ lat, lon, x, z, h, uf: real?.uf ?? ufDoPonto(lat, lon), bioma, praia, cor, real });
+        this.hexes.push({ lat, lon, x, z, h, uf: real?.uf ?? ufDoPonto(lat, lon), bioma, praia, cor, real, perda: praia ? null : perdaReal(lat, lon) });
         this.alturaPorChave.set(`${Math.round(lat / passoLat)}:${Math.round(lon / larg)}`, h);
       }
     }
@@ -303,8 +308,12 @@ export class Mundo {
     for (const p of this.plantas) {
       const j = indices[p.malha]++;
       const malha = this.malhasPlantas[p.malha];
-      // Só a vegetação nativa some com o desmatamento; palmeiras de praia ficam.
-      const visivel = p.malha === 3 || p.limiar < this.densidadeFloresta;
+      // Só a vegetação nativa some com o desmatamento; palmeiras de praia ficam. Onde há o dado real, some a fração
+      // da floresta do hex que a perda projetada leva; sem ele, vale a densidade geral do meio ambiente.
+      const h = this.hexes[p.hex];
+      const visivel = p.malha === 3 || (h.real && h.perda
+        ? p.limiar >= Math.min(1, (this.perdaFutura[p.hex] ?? 0) / Math.max(0.02, h.real.floresta / 100))
+        : p.limiar < this.densidadeFloresta);
       malha.setMatrixAt(j, visivel ? p.matriz : this.tmp.makeScale(0, 0, 0));
       if (!visivel) perdidas.set(p.hex, (perdidas.get(p.hex) ?? 0) + 1);
     }
@@ -318,7 +327,7 @@ export class Mundo {
   /** Cor do chão: a do bioma, mais seca onde houve desmatamento, ou a da camada escolhida. */
   private pintarGrama() {
     this.hexes.forEach((h, i) => {
-      const c = this.camada?.get(h.uf);
+      const c = this.camadaHex ? this.camadaHex[i] : this.camada?.get(h.uf);
       if (c && !h.praia) this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(c, 0.85));
       else {
         const k = Math.min(1, (this.perdidas.get(i) ?? 0) / 3);
@@ -575,16 +584,35 @@ export class Mundo {
   /** Pinta o chão de cada UF (camadas de violência, pobreza, renda, temperatura). null volta ao normal. */
   definirCamada(cores: Map<string, THREE.Color> | null) {
     this.camada = cores;
+    this.camadaHex = null;
+    this.escalaDesmatamento = null;
+    this.pintarCamada();
+  }
+
+  /** Pinta cada hex pela área que perdeu árvores: medida (2001 até o último ano do dado) mais a projetada até o dia
+   *  simulado. A escala vai de 0 a `max` (fração da área). null volta ao normal. */
+  definirCamadaDesmatamento(escala: { de: THREE.Color; ate: THREE.Color; max: number } | null) {
+    this.camada = null;
+    this.escalaDesmatamento = escala;
+    this.camadaHex = escala ? this.hexes.map((h, i) => {
+      if (!h.perda) return null;
+      const f = (h.perda.acumulada + (this.perdaFutura[i] ?? 0)) / escala.max;
+      return escala.de.clone().lerp(escala.ate, Math.min(1, Math.sqrt(f)));
+    }) : null;
+    this.pintarCamada();
+  }
+
+  private pintarCamada() {
     this.pintarGrama();
     // As árvores cobrem quase todo o chão: elas também pegam a cor da camada, senão o mapa não muda.
     for (const p of this.plantas) {
-      const c = cores?.get(this.hexes[p.hex].uf);
+      const c = this.camadaHex ? this.camadaHex[p.hex] : this.camada?.get(this.hexes[p.hex].uf);
       this.malhasPlantas[p.malha].setColorAt(p.j!, c ? this.tmpC.copy(c).multiplyScalar(1.15) : p.cor!);
     }
     for (const m of this.malhasPlantas) if (m.instanceColor) m.instanceColor.needsUpdate = true;
   }
 
-  get temCamada() { return this.camada !== null; }
+  get temCamada() { return this.camada !== null || this.camadaHex !== null; }
 
   /** Ponto no alto da capital da UF, onde os balões se prendem. */
   posicaoUf(uf: string, alto = 0.45): THREE.Vector3 | null {
@@ -604,11 +632,21 @@ export class Mundo {
   // ---------------------------------------------------------------- estado
 
   /** Traduz os indicadores em coisas visíveis. As escalas são de visualização; o que vale é a direção. */
-  definirEstado(estado: EstadoDia, inicial: Record<string, number>) {
+  definirEstado(estado: EstadoDia, inicial: Record<string, number>, inicio?: Date) {
     const ind = estado.indicadores;
     this.fatorRenda = inicial["renda_media"] ? (ind["renda_media"] ?? inicial["renda_media"]) / inicial["renda_media"] : 1;
     const amb = ind["meio_ambiente"] ?? 50;
     this.densidadeFloresta = THREE.MathUtils.clamp(0.1 + (amb / 50) * 0.8, 0.05, 1);
+    // Depois do último ano medido, cada hex segue perdendo no seu ritmo recente (média 2020-2024), acelerado ou
+    // freado pelo meio ambiente simulado: com o índice igual ao do início o ritmo é o real; a 100 a perda para.
+    const amb0 = inicial["meio_ambiente"] ?? 50;
+    const fator = THREE.MathUtils.clamp((100 - amb) / Math.max(1, 100 - amb0), 0, 3);
+    // Do fim do dado até o início da simulação o ritmo é o real; dali em diante, o do cenário.
+    const ANO = 365.25 * 864e5, fimDado = Date.UTC(ANOS_PERDA[ANOS_PERDA.length - 1] + 1, 0, 1);
+    const t0 = Math.max(fimDado, inicio?.getTime() ?? fimDado), t = estado.data.getTime();
+    const anos = Math.max(0, Math.min(t, t0) - fimDado) / ANO + Math.max(0, t - t0) / ANO * fator;
+    this.perdaFutura = this.hexes.map((h) => (h.perda ? h.perda.recente * anos : 0));
+    if (this.escalaDesmatamento) this.definirCamadaDesmatamento(this.escalaDesmatamento);
     this.queimadas = THREE.MathUtils.clamp(((inicial["meio_ambiente"] ?? 50) - amb) / 10, 0, 1) * 0.8 + 0.06;
     const desemprego = ind["desemprego"] ?? 6.5;
     this.fracaoParada = THREE.MathUtils.clamp(desemprego / 30, 0, 0.9);

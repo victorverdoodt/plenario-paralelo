@@ -17,22 +17,25 @@ const reais = (v: number) => v.toLocaleString("pt-BR", { style: "currency", curr
 const pct = (v: number) => v.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + "%";
 const nomeUf = (uf: string) => POR_UF.get(uf as Uf)?.capital ?? uf;
 
-type Camada = "normal" | "violencia" | "pobreza" | "renda" | "clima";
+type Camada = "normal" | "violencia" | "pobreza" | "renda" | "desmatamento" | "clima";
 const CAMADAS: { id: Camada; nome: string }[] = [
   { id: "normal", nome: "Normal" },
   { id: "violencia", nome: "Violência" },
   { id: "pobreza", nome: "Pobreza" },
   { id: "renda", nome: "Renda" },
+  { id: "desmatamento", nome: "Desmatamento" },
   { id: "clima", nome: "Temperatura agora" },
 ];
 
 /** Escalas fixas (não mudam com o dia), para que a cor mude quando a simulação muda. */
-const ESCALAS: Record<Exclude<Camada, "normal">, { min: number; max: number; de: string; ate: string; fmt: (v: number) => string }> = {
+const ESCALAS: Record<Exclude<Camada, "normal" | "desmatamento">, { min: number; max: number; de: string; ate: string; fmt: (v: number) => string }> = {
   violencia: { min: 5, max: 45, de: "#fff3c4", ate: "#d7263d", fmt: (v) => v.toFixed(0) + " por 100 mil" },
   pobreza: { min: 8, max: 52, de: "#e8f6ee", ate: "#7a3db8", fmt: (v) => v.toFixed(0) + "%" },
   renda: { min: 1200, max: 3200, de: "#fde2c8", ate: "#178f5a", fmt: (v) => reais(v) },
   clima: { min: 14, max: 36, de: "#5aa9ff", ate: "#ff5a36", fmt: (v) => v.toFixed(0) + " °C" },
 };
+
+const DESM = { de: "#e7f2dc", ate: "#8a3b12", max: 0.3 };
 
 type TipoBalao = "crime" | "pobreza" | "renda" | "clima" | "lei" | "pais";
 
@@ -222,9 +225,23 @@ export class AoVivo {
     if (this.camadaAtual === "normal") {
       if (this.mundo.temCamada) this.mundo.definirCamada(null);
       this.legendaCamada.replaceChildren();
+      this.legendaCamada.title = "";
       this.camadaVersao = "";
       return;
     }
+    if (this.camadaAtual === "desmatamento") {
+      // Pintada hex a hex dentro do mundo (o dado é por hex, não por UF) e refeita a cada dia simulado.
+      if (forcar) {
+        this.camadaVersao = "desmatamento";
+        this.mundo.definirCamadaDesmatamento({ de: new THREE.Color(DESM.de), ate: new THREE.Color(DESM.ate), max: DESM.max });
+        this.legendaCamada.innerHTML = `<span>0%</span><i style="background:linear-gradient(90deg,${DESM.de},${DESM.ate})"></i><span>${DESM.max * 100}%+ da área perdeu árvores</span>`;
+        this.legendaCamada.title = "Perda de cobertura arbórea medida por satélite de 2001 a 2024 (Hansen/UMD, Global Forest Change, CC BY 4.0), "
+          + "mais a projetada até o dia simulado no ritmo recente de cada lugar, acelerado ou freado pelo meio ambiente do cenário. "
+          + "Inclui corte de silvicultura e perda por fogo.";
+      }
+      return;
+    }
+    this.legendaCamada.title = "";
     const esc_ = ESCALAS[this.camadaAtual];
     const valores = new Map<string, number>();
     if (this.camadaAtual === "clima") for (const t of this.tempo) valores.set(t.uf, t.temperatura);
