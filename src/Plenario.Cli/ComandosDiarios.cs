@@ -1,0 +1,175 @@
+using System.Text.Json;
+using Plenario.Core.Config;
+using Plenario.Core.Modelo;
+using Plenario.Ingest;
+using Plenario.Ingest.Ia;
+
+/// <summary>Coleta e catalogação diárias: notícias, pauta da Câmara, proposições novas e o que o cidadão pode votar.</summary>
+static class ComandosDiarios
+{
+    /// <summary>Datas das notícias no fuso de Brasília, para "o dia" ser o dia do leitor brasileiro.</summary>
+    private static readonly TimeSpan Brasilia = TimeSpan.FromHours(-3);
+    private static DateOnly Dia(DateTimeOffset d) => DateOnly.FromDateTime(d.ToOffset(Brasilia).DateTime);
+    private static DateOnly Hoje() => Dia(DateTimeOffset.UtcNow);
+
+    public static async Task<int> Noticias(Argumentos a)
+    {
+        var lista = ListaFontesNoticias.Carregar(a.Get("fontes", "data/fontes/noticias.yaml"));
+        var dir = a.Get("saida", "data/noticias");
+        List<Noticia> noticias;
+
+        if (a.Valores.TryGetValue("arquivo", out var arquivo))
+        {
+            // modo offline: lê um feed salvo em disco (útil para testar o leitor sem rede)
+            var fonte = lista.Fontes.FirstOrDefault(f => f.Id == a.Exigir("fonte"))
+                        ?? throw new ArgumentException($"fonte {a.Get("fonte", "")} não está em data/fontes/noticias.yaml");
+            noticias = LeitorFeed.Ler(File.ReadAllText(arquivo), fonte);
+            Console.WriteLine($"{fonte.Id}: {noticias.Count} notícias lidas de {arquivo}");
+        }
+        else
+        {
+            int dias = int.Parse(a.Get("dias", "2"));
+            var desde = DateTimeOffset.UtcNow.AddDays(-dias);
+            (noticias, var relatorio) = await new ColetorNoticias().Coletar(lista.Fontes, desde);
+            foreach (var r in relatorio)
+                Console.WriteLine($"{(r.Ok ? "ok  " : "FALHA"),-5} {r.Fonte,-16} {r.Itens,4} notícias{(r.Erro is null ? "" : "  (" + r.Erro + ")")}");
+            if (relatorio.All(r => !r.Ok)) throw new InvalidOperationException("nenhuma fonte respondeu");
+        }
+
+        foreach (var g in noticias.Where(n => n.Publicada != DateTimeOffset.MinValue).GroupBy(n => Dia(n.Publicada)).OrderBy(g => g.Key))
+        {
+            var arq = Path.Combine(dir, g.Key.ToString("yyyy"), $"{g.Key:yyyy-MM-dd}.json");
+            var total = ColetorNoticias.GravarDia(arq, g.ToList());
+            Console.WriteLine($"{g.Key:yyyy-MM-dd}: {total.Count} notícias → {arq}");
+        }
+        return 0;
+    }
+
+    public static async Task<int> Pauta(Argumentos a)
+    {
+        var de = DateOnly.Parse(a.Get("de", Hoje().AddDays(-7).ToString("yyyy-MM-dd")));
+        var ate = DateOnly.Parse(a.Get("ate", Hoje().AddDays(14).ToString("yyyy-MM-dd")));
+        var itens = await new IngestorPautaCamara(new ClienteHttp()).Pauta(de, ate);
+        var dir = a.Get("saida", "data/pauta");
+        foreach (var mes in itens.GroupBy(i => i.Data.ToString("yyyy-MM")))
+            Comandos.Gravar(Path.Combine(dir, $"camara-{mes.Key}.json"), mes.ToList(),
+                i => $"{i.Evento}|{i.Proposicao}|{i.Motivo}", i => (i.Data, i.Proposicao));
+        Console.WriteLine($"{itens.Select(i => i.Proposicao).Distinct().Count()} proposições na pauta entre {de:yyyy-MM-dd} e {ate:yyyy-MM-dd}");
+        return 0;
+    }
+
+    public static async Task<int> Proposicoes(Argumentos a)
+    {
+        var de = DateOnly.Parse(a.Get("de", Hoje().AddDays(-2).ToString("yyyy-MM-dd")));
+        var ate = DateOnly.Parse(a.Get("ate", Hoje().ToString("yyyy-MM-dd")));
+        var tipos = a.Get("tipos", string.Join(",", IngestorPautaCamara.TiposPadrao)).Split(',', StringSplitOptions.RemoveEmptyEntries);
+        var lista = await new IngestorPautaCamara(new ClienteHttp()).Apresentadas(de, ate, tipos);
+        var dir = a.Get("saida", "data/proposicoes-camara");
+        foreach (var mes in lista.GroupBy(p => p.Apresentada.ToString("yyyy-MM")))
+            Comandos.Gravar(Path.Combine(dir, $"{mes.Key}.json"), mes.ToList(), p => p.Id, p => (p.Apresentada, p.Id));
+        return 0;
+    }
+
+    private static List<ItemPauta> LerPauta(string raiz)
+    {
+        var dir = Path.Combine(raiz, "data/pauta");
+        if (!Directory.Exists(dir)) return new();
+        return Directory.EnumerateFiles(dir, "*.json", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.Ordinal)
+            .SelectMany(f => JsonSerializer.Deserialize<List<ItemPauta>>(File.ReadAllText(f), RepositorioDados.Json) ?? new())
+            .ToList();
+    }
+
+    public static int Abertas(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var dados = RepositorioDados.Carregar(new Cenario { Id = "abertas" }, raiz);
+        var abertas = Plenario.Core.Modelo.Pauta.Abertas(LerPauta(raiz), dados.Votacoes.Values, dados.Proposicoes.Keys.ToHashSet());
+        var saida = a.Get("saida", "out/abertas.json");
+        Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(saida))!);
+        File.WriteAllText(saida, JsonSerializer.Serialize(abertas, RepositorioDados.Json));
+        foreach (var p in abertas.Where(p => p.Estado == "aberta"))
+            Console.WriteLine($"aberta    {p.Sigla,-16} desde {p.AbertaDesde:yyyy-MM-dd} {(p.Catalogada ? "catalogada" : "sem modelo")}  {Corta(p.Ementa)}");
+        Console.WriteLine($"{abertas.Count(p => p.Estado == "aberta")} abertas, {abertas.Count(p => p.Estado == "encerrada")} encerradas → {saida}");
+        return 0;
+    }
+
+    private static string Corta(string? s) => s is null ? "" : s.Length > 70 ? s[..70] + "…" : s;
+
+    private static (Catalogador cat, ConfigIa cfg) MontarCatalogador(Argumentos a, string raiz)
+    {
+        var cfg = ConfigIa.Carregar(Path.Combine(raiz, a.Get("config", "config/ia.yaml")));
+        var cenario = CarregadorCenario.Carregar(Path.Combine(raiz, cfg.CenarioReferencia));
+        if (Environment.GetEnvironmentVariable("ANTHROPIC_API_KEY") is null or "")
+            throw new InvalidOperationException("defina ANTHROPIC_API_KEY (no GitHub: Settings > Secrets > Actions)");
+        var ia = new ClaudeIa(a.Get("modelo", cfg.Modelo), cfg.Esforco);
+        return (new Catalogador(ia, cfg, cenario.Indicadores), cfg);
+    }
+
+    public static async Task<int> CatalogarChoques(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var dia = DateOnly.Parse(a.Get("dia", Hoje().AddDays(-1).ToString("yyyy-MM-dd")));
+        var arq = Path.Combine(raiz, "data/noticias", dia.ToString("yyyy"), $"{dia:yyyy-MM-dd}.json");
+        if (!File.Exists(arq)) { Console.WriteLine($"sem notícias para {dia:yyyy-MM-dd} ({arq})"); return 0; }
+        var noticias = JsonSerializer.Deserialize<List<Noticia>>(File.ReadAllText(arq), ColetorNoticias.Json) ?? new();
+
+        // notícias já usadas por choques existentes não geram choque de novo
+        var dados = RepositorioDados.Carregar(new Cenario { Id = "catalogar" }, raiz);
+        var urlsUsadas = dados.Choques.SelectMany(c => c.Fontes).Select(f => f.Url).OfType<string>().ToHashSet();
+        var usadas = noticias.Where(n => urlsUsadas.Contains(n.Url)).Select(n => n.Id).ToHashSet();
+
+        var (cat, _) = MontarCatalogador(a, raiz);
+        var prompt = PromptVersionado.Ler(Path.Combine(raiz, "prompts/choques-noticias.md"));
+        var r = await cat.ChoquesDoDia(dia, noticias, prompt, usadas);
+        bool seco = a.Valores.ContainsKey("seco");
+        var dir = Path.Combine(raiz, "data/choques/auto", dia.ToString("yyyy"));
+        foreach (var c in r.Aceitos)
+        {
+            var yaml = EscritorYaml.Choque(c);
+            if (seco) { Console.WriteLine(yaml); continue; }
+            Directory.CreateDirectory(dir);
+            File.WriteAllText(Path.Combine(dir, c.Id + ".yaml"), yaml);
+            Console.WriteLine($"choque  {c.Id}  ({c.Efeitos.Count} efeitos, confiança {c.Auditoria?.Confianca})");
+        }
+        foreach (var x in r.Recusados) Console.WriteLine("recusado  " + x);
+        Console.WriteLine($"{noticias.Count} notícias, {r.Aceitos.Count} choques aceitos, {r.Recusados.Count} recusados pela validação");
+        return 0;
+    }
+
+    public static async Task<int> CatalogarProposicoes(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var dados = RepositorioDados.Carregar(new Cenario { Id = "catalogar" }, raiz);
+        var abertas = Plenario.Core.Modelo.Pauta.Abertas(LerPauta(raiz), dados.Votacoes.Values, dados.Proposicoes.Keys.ToHashSet());
+        var (cat, cfg) = MontarCatalogador(a, raiz);
+        int max = int.Parse(a.Get("max", cfg.Proposicoes.MaxPorDia.ToString()));
+        var fila = abertas.Where(p => !p.Catalogada && p.Estado == "aberta")
+            .OrderBy(p => p.Motivo == "pauta" ? 0 : 1).ThenBy(p => p.AbertaDesde).ThenBy(p => p.Id, StringComparer.Ordinal)
+            .Take(max).ToList();
+        var pauta = LerPauta(raiz).Where(i => i.IdCamara != null).GroupBy(i => i.Proposicao).ToDictionary(g => g.Key, g => g.Last().IdCamara!);
+        var prompt = PromptVersionado.Ler(Path.Combine(raiz, "prompts/catalogar-proposicao.md"));
+        var camara = new IngestorPautaCamara(new ClienteHttp());
+        bool seco = a.Valores.ContainsKey("seco");
+        var dir = Path.Combine(raiz, "data/proposicoes/auto");
+        foreach (var p in fila)
+        {
+            if (!pauta.TryGetValue(p.Id, out var idCamara)) continue;
+            try
+            {
+                var texto = await camara.Texto(idCamara);
+                var prop = await cat.CatalogarProposicao(texto, prompt, p.Url);
+                var yaml = EscritorYaml.Proposicao(prop);
+                if (seco) { Console.WriteLine(yaml); continue; }
+                Directory.CreateDirectory(dir);
+                File.WriteAllText(Path.Combine(dir, prop.Id + ".yaml"), yaml);
+                Console.WriteLine($"catalogada  {p.Sigla}  ({prop.Efeitos.Count} efeitos, confiança {prop.Auditoria?.Confianca})");
+            }
+            catch (Exception ex) when (ex is ModeloIaRecusou or HttpRequestException or JsonException or KeyNotFoundException)
+            {
+                Console.WriteLine($"falhou      {p.Sigla}: {ex.Message}");
+            }
+        }
+        Console.WriteLine($"{fila.Count} na fila, {abertas.Count(x => x.Estado == "aberta" && !x.Catalogada) - fila.Count} ficam para amanhã");
+        return 0;
+    }
+}

@@ -53,6 +53,10 @@ public sealed class RepositorioDados
             foreach (var at in JsonSerializer.Deserialize<List<AtoExecutivo>>(File.ReadAllText(f), Json) ?? new())
                 atos[at.Id] = at;
 
+        // Proposição catalogada sem lista de votações: liga sozinha às votações de mérito reais.
+        foreach (var p in proposicoes.Values.Where(p => p.Votacoes.Count == 0 && p.Atos.Count == 0))
+            p.Votacoes = Pauta.VotacoesDecisivas(p.Id, votacoes.Values);
+
         var choques = new List<Choque>();
         foreach (var f in Arquivos(cenario.Dados.Choques, "*.yaml", "*.yml"))
             choques.Add(CarregadorCenario.Yaml.Deserialize<Choque>(File.ReadAllText(f)));

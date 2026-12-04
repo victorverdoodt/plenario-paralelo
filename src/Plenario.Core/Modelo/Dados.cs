@@ -49,6 +49,30 @@ public sealed class Proposicao
     /// <summary>UFs mais afetadas, para marcar no mapa. Vazio = nacional.</summary>
     public List<string> Locais { get; set; } = new();
     public string Status { get; set; } = "rascunho";
+    /// <summary>Resumo neutro do que a proposição faz, sem adjetivos.</summary>
+    public string? Resumo { get; set; }
+    public List<string> ArgumentosFavor { get; set; } = new();
+    public List<string> ArgumentosContra { get; set; } = new();
+    /// <summary>Preenchido quando o modelo foi gerado por IA: quem gerou, com que prompt e a partir de quê.</summary>
+    public Auditoria? Auditoria { get; set; }
+}
+
+/// <summary>Trilha de um modelo gerado automaticamente, para qualquer pessoa refazer e conferir.</summary>
+public sealed class Auditoria
+{
+    public string Gerador { get; set; } = "";
+    public string Modelo { get; set; } = "";
+    /// <summary>SHA-256 do arquivo de prompt usado (versionado em prompts/).</summary>
+    public string PromptSha256 { get; set; } = "";
+    public string Prompt { get; set; } = "";
+    /// <summary>Data e hora UTC, ISO 8601.</summary>
+    public string GeradoEm { get; set; } = "";
+    /// <summary>SHA-256 do texto exato enviado ao modelo.</summary>
+    public string EntradaSha256 { get; set; } = "";
+    /// <summary>Confiança declarada pelo modelo (baixa, media, alta).</summary>
+    public string? Confianca { get; set; }
+    /// <summary>Ajustes feitos pela validação automática (valores cortados, indicadores descartados).</summary>
+    public List<string> Ajustes { get; set; } = new();
 }
 
 /// <summary>Um choque externo (notícia, crise, safra) que atinge as três sociedades igualmente.</summary>
@@ -63,6 +87,7 @@ public sealed class Choque
     /// <summary>UFs onde o fato aconteceu, para marcar no mapa. Vazio = nacional.</summary>
     public List<string> Locais { get; set; } = new();
     public List<Efeito> Efeitos { get; set; } = new();
+    public Auditoria? Auditoria { get; set; }
 }
 
 public sealed class Placar

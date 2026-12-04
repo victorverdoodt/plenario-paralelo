@@ -19,6 +19,9 @@ concurrency:
 jobs:
   simular:
     runs-on: ubuntu-latest
+    env:
+      # só um sinal de que o segredo existe; a chave em si vai apenas para o passo da IA
+      TEM_IA: ${{ secrets.ANTHROPIC_API_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
@@ -38,16 +41,40 @@ jobs:
           dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir mpv --ano "$ano"
           dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir decretos --ano "$ano"
 
-      - name: Lista proposições sem modelo
-        run: dotnet run --project src/Plenario.Cli -c Release --no-build -- candidatas | tee candidatas.txt
+      - name: Coleta notícias, pauta e proposições novas
+        run: |
+          cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
+          $cli ingerir noticias --dias 2
+          $cli ingerir pauta
+          $cli ingerir proposicoes
 
-      - name: Grava as votações no repositório
+      # A IA só roda se o segredo existir. Sem ele, tudo o mais continua funcionando.
+      - name: Cataloga com IA (notícias de ontem e proposições em pauta)
+        if: ${{ env.TEM_IA == 'true' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
+          ontem="$(TZ=America/Sao_Paulo date -d 'yesterday' +%F)"
+          $cli catalogar choques --dia "$ontem" | tee -a catalogacao.txt
+          $cli catalogar proposicoes | tee -a catalogacao.txt
+
+      - name: Lista o que o cidadão pode votar
+        run: |
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- abertas --saida out/abertas.json
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- candidatas | tee candidatas.txt
+
+      # Publicação automática: o commit é a trilha de auditoria (o que entrou, quando e com qual prompt).
+      - name: Grava os dados no repositório
         run: |
           git config user.name "plenario-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/votacoes data/atos
-          git diff --cached --quiet || git commit -m "dados: votações e atos até $(date -u +%F)"
-          git push
+          git add data/votacoes data/atos data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
+          if ! git diff --cached --quiet; then
+            { echo "dados: coleta diária até $(date -u +%F)"; echo; cat catalogacao.txt 2>/dev/null || true; } > msg.txt
+            git commit -F msg.txt
+            git push
+          fi
 
       - name: Roda os cenários
         run: |
@@ -61,6 +88,7 @@ jobs:
           path: |
             out/*.json
             candidatas.txt
+            catalogacao.txt
 
       - name: Publica no Cloudflare R2
         if: ${{ vars.R2_BUCKET != '' }}

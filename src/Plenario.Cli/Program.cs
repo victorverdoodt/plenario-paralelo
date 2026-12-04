@@ -14,13 +14,19 @@ try
     {
         "simular" => Comandos.Simular(opcoes),
         "cenario" => Comandos.MostrarCenario(opcoes),
+        "ingerir" when opcoes.Sub == "noticias" => await ComandosDiarios.Noticias(opcoes),
+        "ingerir" when opcoes.Sub == "pauta" => await ComandosDiarios.Pauta(opcoes),
+        "ingerir" when opcoes.Sub == "proposicoes" => await ComandosDiarios.Proposicoes(opcoes),
         "ingerir" => await Comandos.Ingerir(opcoes),
+        "catalogar" when opcoes.Sub == "choques" => await ComandosDiarios.CatalogarChoques(opcoes),
+        "catalogar" when opcoes.Sub == "proposicoes" => await ComandosDiarios.CatalogarProposicoes(opcoes),
+        "abertas" => ComandosDiarios.Abertas(opcoes),
         "candidatas" => Comandos.Candidatas(opcoes),
         "alinhamento" => Comandos.Alinhamento(opcoes),
         _ => Comandos.Ajuda(),
     };
 }
-catch (Exception ex) when (ex is InvalidOperationException or ArgumentException or FileNotFoundException or HttpRequestException)
+catch (Exception ex) when (ex is InvalidOperationException or ArgumentException or FileNotFoundException or HttpRequestException or Plenario.Ingest.Ia.ModeloIaRecusou)
 {
     Console.Error.WriteLine("erro: " + ex.Message);
     return 1;
@@ -36,7 +42,8 @@ sealed record Argumentos(string Comando, string? Sub, Dictionary<string, string>
         for (int i = 0; i < args.Length; i++)
         {
             if (args[i] == "--set" && i + 1 < args.Length) sets.Add(args[++i]);
-            else if (args[i].StartsWith("--") && i + 1 < args.Length) valores[args[i][2..]] = args[++i];
+            else if (args[i].StartsWith("--") && i + 1 < args.Length && !args[i + 1].StartsWith("--")) valores[args[i][2..]] = args[++i];
+            else if (args[i].StartsWith("--")) valores[args[i][2..]] = "true"; // flag sem valor, ex. --seco
             else posicionais.Add(args[i]);
         }
         return new Argumentos(posicionais.ElementAtOrDefault(0) ?? "", posicionais.ElementAtOrDefault(1), valores, sets);
@@ -63,6 +70,19 @@ static class Comandos
                       Carga do ano inteiro da Câmara pelos arquivos em lote (4 downloads).
             ingerir   mpv|decretos --ano AAAA [--saida data/atos]
             ingerir   ibge [--saida data/ibge/populacao-uf.yaml]
+            ingerir   noticias [--dias 2] [--fontes data/fontes/noticias.yaml] [--saida data/noticias]
+                      Baixa os feeds das fontes da lista e grava um arquivo por dia.
+                      Offline: --arquivo feed.xml --fonte <id> lê um feed salvo.
+            ingerir   pauta [--de AAAA-MM-DD] [--ate AAAA-MM-DD]
+                      Pauta do Plenário da Câmara (padrão: 7 dias atrás até 14 dias à frente).
+            ingerir   proposicoes [--de] [--ate] [--tipos PL,PLP,PEC,MPV,PDL]
+                      Proposições apresentadas no período.
+            catalogar choques [--dia AAAA-MM-DD] [--seco]
+                      IA transforma as notícias do dia em choques (precisa de ANTHROPIC_API_KEY).
+            catalogar proposicoes [--max 15] [--seco]
+                      IA cataloga às cegas as proposições em pauta que ainda não têm modelo.
+            abertas   [--saida out/abertas.json]
+                      O que o cidadão pode votar agora: em pauta e ainda não votado na Câmara.
             candidatas [--raiz .] [--todas]
                       Proposições com votação de mérito no Plenário que ainda não têm arquivo de efeitos.
             alinhamento [--raiz .] [--bancada Governo]
@@ -157,7 +177,7 @@ static class Comandos
         return 0;
     }
 
-    private static void Gravar<T>(string arquivo, List<T> novos, Func<T, string> id, Func<T, (DateOnly, string)> ordem)
+    public static void Gravar<T>(string arquivo, List<T> novos, Func<T, string> id, Func<T, (DateOnly, string)> ordem)
     {
         Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(arquivo))!);
         var porId = File.Exists(arquivo)

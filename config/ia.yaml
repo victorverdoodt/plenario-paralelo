@@ -1,0 +1,22 @@
+# Regras da catalogação automática por IA. Tudo aqui é público e auditável:
+# mudar um número muda o que a rotina diária aceita, e o histórico fica no git.
+modelo: claude-opus-5-5
+esforco: medium            # low | medium | high
+cenario_referencia: cenarios/base.yaml   # indicadores e valores iniciais usados nos limites
+
+noticias:
+  max_choques_por_dia: 5
+  max_noticias_por_chamada: 150
+  # |valor| de um efeito absoluto <= fração x |valor inicial do indicador|
+  limite_absoluto_fracao: 0.05
+  limite_relativo: 0.05
+  # Um choque só entra se citar ao menos uma fonte destas qualidades, ou duas fontes diferentes.
+  qualidades_suficientes: [agencia, imprensa]
+
+proposicoes:
+  max_por_dia: 15
+  limite_absoluto_fracao: 0.15
+  limite_relativo: 0.15
+
+max_defasagem_dias: 365
+max_duracao_dias: 1095
