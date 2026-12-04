@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "mapa": "node scripts/gerar-mapa.mjs",
-    "exemplo": "node scripts/copiar-exemplo.mjs"
+    "exemplo": "node scripts/copiar-exemplo.mjs",
+    "test:sim": "node --experimental-strip-types --no-warnings --test src/sim/sociedade.test.ts"
   },
   "dependencies": {
     "three": "^0.187.0"

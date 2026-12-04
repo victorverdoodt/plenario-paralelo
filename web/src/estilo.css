@@ -30,7 +30,8 @@ body { background: linear-gradient(180deg, var(--ceu-topo, #bfe9ff) 0%, var(--ce
 #topo { top: 14px; left: 14px; right: 14px; display: flex; align-items: center; gap: 18px; padding: 10px 16px; }
 .marca h1 { margin: 0; font-size: 17px; letter-spacing: 0.02em; }
 .marca span { font-size: 12px; color: var(--apagado); }
-#sociedades { display: flex; gap: 6px; margin: 0 auto; flex-wrap: wrap; }
+#sociedades { display: flex; gap: 6px; margin: 0 auto; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+#sociedades button { flex-shrink: 0; }
 #sociedades button {
   background: transparent; color: var(--texto); border: 1px solid var(--borda); border-radius: 999px;
   padding: 6px 14px; font: inherit; font-size: 13px; cursor: pointer; transition: background 0.2s;
@@ -185,3 +186,27 @@ table.nominais td { padding: 3px 4px; border-bottom: 1px solid rgba(60, 70, 90, 
 .real .pe a { color: #2a5db0; }
 .spark { width: 100%; height: 28px; }
 .spark polyline { fill: none; stroke: #4ea1ff; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+
+/* Monte a sua sociedade */
+#sociedades .montar-botao { border-style: dashed; }
+#sociedades button.sua { max-width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.montar { position: fixed; top: 84px; left: 50%; transform: translateX(-50%); width: min(560px, 94vw); max-height: calc(100vh - 200px);
+  overflow: auto; background: #fff; border-radius: 16px; padding: 16px 18px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18); z-index: 40; display: none; }
+.montar.aberta { display: block; }
+.montar header { display: flex; justify-content: space-between; align-items: center; }
+.montar header h3 { margin: 0; }
+.montar .fechar { border: 0; background: none; font-size: 20px; cursor: pointer; color: var(--apagado); }
+.montar .explica, .montar .descricao { font-size: 13px; color: var(--apagado); }
+.montar select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--borda); }
+.montar > select { width: 100%; }
+.montar fieldset { border: 1px solid var(--borda); border-radius: 12px; margin: 10px 0; padding: 8px 12px; }
+.montar legend { font-weight: 600; font-size: 13px; padding: 0 4px; }
+.montar .linha { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 6px 0; }
+.montar .linha .rotulo { width: 110px; font-size: 12px; color: var(--apagado); }
+.montar .chip { font-size: 12px; display: inline-flex; align-items: center; gap: 3px; padding: 2px 8px; border: 1px solid var(--borda); border-radius: 999px; cursor: pointer; }
+.montar .chip:has(input:checked) { background: rgba(78, 161, 255, 0.12); border-color: var(--lei); }
+.montar .chip input { margin: 0; }
+.montar fieldset > label { display: block; font-size: 13px; margin: 6px 0; }
+.montar .sliders label { display: flex; align-items: center; gap: 8px; font-size: 12px; margin: 4px 0 4px 12px; }
+.montar .aplicar { width: 100%; padding: 10px; border: 0; border-radius: 10px; background: #ffcf4a; font: inherit; font-weight: 700; cursor: pointer; box-shadow: 0 3px 0 #e0a92a; }
+.montar .msg { font-size: 13px; color: var(--apagado); text-align: center; }

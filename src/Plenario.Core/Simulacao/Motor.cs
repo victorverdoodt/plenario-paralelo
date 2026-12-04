@@ -25,6 +25,9 @@ public sealed class Motor
         _cenarioResolvido = cenarioResolvido;
     }
 
+    /// <summary>Material para o site recalcular sociedades com outras regras (preenchido por Rodar).</summary>
+    public Urna? Urna { get; private set; }
+
     public ResultadoSimulacao Rodar()
     {
         var agentes = GeradorPopulacao.Gerar(_cenario, _dados.PopulacaoUf);
@@ -51,6 +54,8 @@ public sealed class Motor
         var choquesPorData = _dados.Choques.Where(c => c.Data >= _cenario.Inicio && c.Data <= _cenario.Fim)
             .GroupBy(c => c.Data).ToDictionary(g => g.Key, g => g.ToList());
         var grupos = GruposBemEstar(agentes);
+        var urna = MontadorUrna.Iniciar(_cenario, agentes, bemEstar, grupos.Keys, g => grupos[g]);
+        var semLeis = new EstadoSociedade(_cenario.Indicadores);
 
         int totalDias = _cenario.Fim.DayNumber - _cenario.Inicio.DayNumber;
         for (int dia = 0; dia <= totalDias; dia++)
@@ -62,6 +67,7 @@ public sealed class Motor
                 {
                     foreach (var est in estados.Values)
                         est.Agendar(ch.Efeitos, dia, bemEstar.Indice, "choque:" + ch.Id);
+                    semLeis.Agendar(ch.Efeitos, dia, bemEstar.Indice, "choque:" + ch.Id);
                     if (ch.Oculto) continue;
                     var ev = new Evento
                     {
@@ -82,6 +88,7 @@ public sealed class Motor
                         ? new ResultadoDecisao(true, 0, 0, 0, "ato:" + ato.Id)
                         : Decisor.Indireta(votacoes);
                     var (cedulas, origem) = Cedulas(prop, eleitorado);
+                    urna.Proposicoes.Add(MontadorUrna.Proposicao(_cenario, prop, data, dia, indireta.Aprovada, origem, cedulas));
                     var dec = new DecisaoComparada { Data = data, Proposicao = prop.Id, Titulo = prop.Titulo };
                     var evento = new Evento
                     {
@@ -108,11 +115,16 @@ public sealed class Motor
             }
 
             foreach (var est in estados.Values) est.Avancar(dia);
+            semLeis.Avancar(dia);
 
             if (dia % Math.Max(1, _cenario.Saida.IntervaloDias) == 0 || dia == totalDias)
+            {
                 foreach (var serie in resultado.Sociedades)
                     serie.Serie.Add(Ponto(data, estados[serie.Id], agentes, bemEstar, grupos));
+                urna.Base.Add(new PontoBase(data, dia, semLeis.Valores.Select(v => Math.Round(v, 9)).ToArray()));
+            }
         }
+        Urna = urna;
         return resultado;
     }
 

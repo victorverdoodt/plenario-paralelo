@@ -49,7 +49,7 @@ public sealed class EleitoradoSintetico
             double inclinacao = (1 - cfg.PesoInteresse) * afinidade + cfg.PesoInteresse * interesse + ruido;
 
             var atributos = new Dictionary<string, string>(a.Categoricos) { ["uf"] = a.Uf, ["regiao"] = a.Regiao };
-            cedulas.Add(new Cedula(inclinacao > 0 ? "sim" : "nao", a.Peso / _pesoMedio, atributos, a.Continuos));
+            cedulas.Add(new Cedula(inclinacao > 0 ? "sim" : "nao", a.Peso / _pesoMedio, atributos, a.Continuos, Agente: a.Id));
         }
         return cedulas;
     }

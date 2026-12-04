@@ -110,11 +110,15 @@ static class Comandos
         var resolvido = CarregadorCenario.Resolver(arquivo, a.Sets);
         var dados = RepositorioDados.Carregar(cenario, raiz);
         var relogio = System.Diagnostics.Stopwatch.StartNew();
-        var resultado = new Motor(cenario, dados, resolvido).Rodar();
+        var motor = new Motor(cenario, dados, resolvido);
+        var resultado = motor.Rodar();
         var saida = Path.Combine(raiz, a.Get("saida", "out"));
         Directory.CreateDirectory(saida);
         var destino = Path.Combine(saida, cenario.Id + ".json");
         File.WriteAllText(destino, JsonSerializer.Serialize(resultado, RepositorioDados.Json));
+        // Material para o site montar outras sociedades (sem indentação: é grande e só máquina lê).
+        var urnaOpc = new JsonSerializerOptions(RepositorioDados.Json) { WriteIndented = false };
+        File.WriteAllText(Path.Combine(saida, cenario.Id + "-sociedades.json"), JsonSerializer.Serialize(motor.Urna, urnaOpc));
 
         Console.WriteLine($"cenário {cenario.Id}: {resultado.Agentes} agentes, {resultado.Decisoes.Count} decisões, {relogio.ElapsedMilliseconds} ms");
         Console.WriteLine($"hash da entrada: {resultado.HashEntrada}");
