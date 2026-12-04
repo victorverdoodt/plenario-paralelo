@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4012-2021
+titulo: 'PL 4012/2021: Submete pagamentos da Conta de Desenvolvimento Energético às previsões da Lei Orçamentária Anual'
+ementa: Estabelece que os pagamentos realizados pela Conta de Desenvolvimento Energético - CDE observem as provisões definidas na Lei Orçamentária Anual.
+resumo: O projeto altera a Lei nº 10.438, de 2002, para determinar que os pagamentos realizados pela Conta de Desenvolvimento Energético (CDE) observem as provisões definidas na Lei Orçamentária Anual (LOA). A CDE é o fundo setorial que financia subsídios tarifários, programas de universalização do acesso à energia e outros encargos do setor elétrico. Com a mudança, a execução desses desembolsos passa a seguir os limites e autorizações aprovados anualmente no orçamento público.
+argumentos_favor:
+- Amplia a transparência e o controle do Congresso Nacional sobre os bilhões de reais movimentados anualmente em subsídios do setor elétrico.
+- Ajuda a conter o crescimento automático das despesas da CDE, evitando aumentos imprevisíveis na conta de luz paga pelos consumidores.
+- Fortalece a previsibilidade fiscal ao integrar a política de subsídios energéticos às prioridades e aos limites do orçamento da União.
+argumentos_contra:
+- Submeter a CDE às regras do orçamento anual pode atrasar repasses e comprometer programas sociais como a Tarifa Social e o Luz para Todos.
+- Gera insegurança jurídica para contratos de longo prazo e investimentos no setor elétrico que dependem de recursos já previstos em lei.
+- Como a CDE é custeada sobretudo por encargos na tarifa e não por impostos, a rigidez da LOA pode dificultar a gestão técnica do setor.
+posicao:
+  economica: 0.2
+  orcamento: 0.6
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4012/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2307024
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2104873
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b42dd54551c28c99bae608b4151ad3504ee29b24a462a5c052cbd962db721532
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: media
+  ajustes: []

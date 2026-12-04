@@ -2,7 +2,7 @@
 # tendencia: para onde o indicador anda sem empurrão (o que o modelo ainda não explica).
 # escala_exogenas: multiplica as elasticidades das exógenas desse indicador no cenário.
 # erro_*: raiz do erro quadrático médio, na unidade do indicador. erro_validacao: últimos meses, calibrando sem eles.
-gerado_em: 2026-12-04T20:18:35Z
+gerado_em: 2026-12-04T20:35:10Z
 motor: 0.1.0
 metodo: grade de escala (0 a 3) e reversão, tendência por mínimos quadrados; penalidade leve para escala 1 e tendência inicial
 inicio: 2025-02-01

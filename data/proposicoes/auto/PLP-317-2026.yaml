@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-317-2026
+titulo: 'PLP 317/2026: Define critérios de incidência e local de cobrança de ISS e IBS para serviços de data centers e nuvem'
+ementa: Altera a Lei Complementar n.º 116, de 31 de julho de 2003, e a Lei Complementar n.º 214, de 16 de janeiro de 2025, para explicitar o alcance do subitem 1.03 da Lista de Serviços anexa à Lei Complementar nº 116, de 2003, e dispor sobre o critério espacial e o local da operação relativos aos serviços de Data Centers, colocation e computação em nuvem no âmbito do Imposto Sobre Serviços de Qualquer Natureza – ISS e do Imposto sobre Bens e Serviços – IBS.
+resumo: A proposta altera a Lei Complementar do ISS e a legislação da reforma tributária referente ao IBS para explicitar o enquadramento tributário de serviços de data centers, colocation e computação em nuvem. O texto detalha o alcance do subitem relativo ao processamento e à hospedagem de dados na lista de serviços tributáveis. Além disso, estabelece regras para definir o critério espacial e o local da operação desses serviços, visando evitar disputas entre municípios e situações de bitributação.
+argumentos_favor:
+- Defensores da proposta afirmam que a explicitação do alcance tributário traz maior segurança jurídica para empresas de tecnologia e infraestrutura digital.
+- Proponentes argumentam que a definição clara do local da operação evita conflitos de competência entre municípios e impede a cobrança em duplicidade sobre o mesmo serviço.
+- Apoiadores sustentam que regras previsíveis no ISS e na transição para o IBS incentivam a instalação e a expansão de data centers no país.
+argumentos_contra:
+- Críticos apontam que a definição específica do critério espacial pode concentrar a arrecadação em poucos municípios que abrigam grandes estruturas físicas, em detrimento dos locais onde estão os usuários.
+- Opositores argumentam que alterações interpretativas logo após a regulamentação da reforma tributária podem estimular outros setores a buscarem exceções ou regras próprias.
+- Contrários avaliam que mudanças pontuais na lista de serviços podem gerar novos questionamentos judiciais sobre o alcance da tributação durante a transição do sistema tributário.
+posicao:
+  economica: 0.2
+  federacao: -0.2
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 317/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3203586
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2a71f15ceb89d7c706a9c724a055ae7be33081b0369158169d95ec759cbd75c1
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: media
+  ajustes: []

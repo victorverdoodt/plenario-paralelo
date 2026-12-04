@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6063-2026
+titulo: 'PL 6063/2026: Transfere a previsão orçamentária do Fundo Partidário para o Anexo do Poder Executivo'
+ementa: Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.
+resumo: O projeto altera o artigo 40 da Lei Orgânica dos Partidos Políticos para determinar que a previsão de recursos do Fundo Partidário passe a ser consignada no Anexo do Poder Executivo do orçamento federal. A medida modifica a alocação formal dessa despesa na peça orçamentária da União, retirando-a da vinculação tradicional ao orçamento da Justiça Eleitoral. A proposta trata apenas do enquadramento orçamentário e não altera os critérios de cálculo ou distribuição dos valores.
+argumentos_favor:
+- Defensores da proposta afirmam que o financiamento de partidos políticos não constitui atividade jurisdicional e não deve compor o orçamento do Poder Judiciário.
+- Argumenta-se que a alocação no Anexo do Poder Executivo confere maior transparência contábil ao separar os custos da Justiça Eleitoral das verbas destinadas às legendas.
+- Aponta-se que a mudança evita distorções na apuração dos limites de despesas e dos gastos atribuídos aos tribunais eleitorais.
+argumentos_contra:
+- Críticos da medida avaliam que vincular a previsão orçamentária ao Poder Executivo pode abrir margem para interferência política ou contingenciamento de recursos.
+- Sustenta-se que a Justiça Eleitoral possui autonomia institucional consolidada para gerir e repassar os recursos partidários de maneira imparcial.
+- Argumenta-se que a realocação cria trâmites administrativos adicionais sem gerar economia de recursos públicos ou ampliar a fiscalização sobre os gastos partidários.
+posicao: {}
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6063/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661298
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208619
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: cf5cd26cb7d0b1020e17eac6092718767f3448a998b79b10b0759146f650dcda
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: alta
+  ajustes: []

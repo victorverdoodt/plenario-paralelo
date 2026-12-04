@@ -1,0 +1,45 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-8132-2014
+titulo: 'PL 8132/2014: Cria 82 cargos de juiz e amplia quadros de pessoal nos Tribunais Regionais Federais'
+ementa: Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.
+resumo: A proposta cria 82 cargos de juiz nos Tribunais Regionais Federais da 1a, 2a, 3a, 4a e 5a Regioes, alterando a composicao numerica dessas cortes. Alem dos magistrados, o texto preve a criacao de cargos de provimento efetivo, cargos em comissao e funcoes comissionadas nos quadros de pessoal dos tribunais. O projeto tambem estabelece normas para o funcionamento administrativo e jurisdicional dessas unidades.
+argumentos_favor:
+- Defensores da medida apontam que a ampliacao do numero de magistrados e servidores reduz a sobrecarga de processos acumulados nos tribunais federais, acelerando o julgamento de acoes previdenciarias, tributarias e civeis.
+- Apoiadores destacam que a expansao da estrutura acompanha o crescimento continuo da demanda judicial nas cinco regioes, contribuindo para um atendimento mais agil e eficiente aos cidadaos.
+- Proponentes sustentam que a criacao conjunta de cargos efetivos e funcoes de apoio garante o suporte tecnico necessario para que os novos gabinetes operem sem prejudicar as turmas ja existentes.
+argumentos_contra:
+- Criticos da proposta argumentam que a criacao de 82 cargos de juiz e de novos postos administrativos gera aumento permanente de despesas obrigatorias com pessoal, pressionando o orcamento da Uniao.
+- Opositores apontam que a expansao do quadro funcional, incluindo cargos em comissao, vai na contramao de esforcos de contencao de gastos e poderia ser evitada com maior investimento em digitalizacao e gestao.
+- Setores contrarios destacam que o incremento na estrutura da segunda instancia eleva custos futuros com beneficios e aposentadorias sem assegurar reducao proporcional no tempo de tramitacao processual.
+posicao:
+  orcamento: -0.25
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 180
+  duracao_dias: 365
+  persistente: true
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.01
+  defasagem_dias: 90
+  duracao_dias: 365
+  persistente: true
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 8132/2014 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=796251
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1288100
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e6bafbbb54c8dbed8358416df059723de05c86e14c3b173135ae515db4e8a3db
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: baixa
+  ajustes: []

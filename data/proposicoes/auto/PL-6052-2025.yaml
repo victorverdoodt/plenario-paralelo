@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6052-2025
+titulo: 'PL 6052/2025: Altera o Código Penal e a Lei de Execução Penal quanto às penas e benefícios para o crime de feminicídio'
+ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para elevar a pena, restringir benefícios e estabelecer regime de cumprimento para o crime de feminicídio, com vistas ao reforço do combate à violência de gênero.
+resumo: A proposta modifica o Código Penal para elevar a pena prevista para o crime de feminicídio e estabelecer efeitos específicos da condenação. Também altera a Lei de Execução Penal para fixar regras mais rígidas sobre o regime inicial e o cumprimento da pena. Entre as mudanças, restringe a progressão de regime e proíbe a concessão de liberdade condicional e de saída temporária aos condenados por esse crime.
+argumentos_favor:
+- O endurecimento das penas e a restrição de benefícios prisionais reforçam o efeito dissuasório da lei e sinalizam a gravidade do assassinato de mulheres por razões de gênero.
+- A proibição de saídas temporárias e do livramento condicional impede que condenados por crimes graves retornem precocemente ao convívio social, ampliando a proteção às famílias e à sociedade.
+- A resposta penal mais severa assegura maior proporcionalidade entre a gravidade do delito e a punição aplicada, fortalecendo os mecanismos legais de enfrentamento à violência contra a mulher.
+argumentos_contra:
+- Pesquisas criminológicas indicam que o aumento isolado de penas tem impacto limitado na redução dos feminicídios, cujo enfrentamento depende sobretudo de prevenção, proteção policial e rede de acolhimento.
+- A vedação ampla de benefícios como a progressão de regime e o livramento condicional tensiona o princípio constitucional da individualização da pena e reduz incentivos à ressocialização no cárcere.
+- O prolongamento do tempo de encarceramento em regime fechado agrava a superlotação do sistema prisional e eleva os gastos públicos sem enfrentar as causas estruturais da violência de gênero.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.8
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6052/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589797
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055574
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bcb78514ec386f64e944056afb0c5e666319d580079e0c4f80c678dd29b1c6b0
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: baixa
+  ajustes: []

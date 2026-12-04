@@ -1,0 +1,41 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4309-2021
+titulo: 'PL 4309/2021: Institui a Política Nacional de Arborização Urbana, cria sistema de informações e altera normas penais e urbanísticas'
+ementa: Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.
+resumo: A proposta institui a Política Nacional de Arborização Urbana, estabelecendo diretrizes para planos nacionais, estaduais e municipais, além de criar um comitê gestor no Ministério do Meio Ambiente e o Sistema Nacional de Informações sobre Arborização Urbana. O texto também altera a Lei do Parcelamento do Solo Urbano para exigir arborização e áreas verdes em loteamentos. Por fim, modifica a Lei dos Crimes Ambientais para incluir crimes contra a arborização urbana e revogar dispositivo específico sobre plantas ornamentais em logradouros públicos.
+argumentos_favor:
+- Defensores da proposta afirmam que uma política nacional coordenada e um sistema unificado de informações ajudam municípios a planejar e ampliar áreas verdes urbanas de forma técnica e contínua.
+- Apoiadores destacam que a exigência de arborização em novos loteamentos e a responsabilização penal contra danos a árvores urbanas fortalecem a proteção ambiental e o bem-estar nas cidades.
+- Proponentes sustentam que a vinculação de medidas compensatórias e a criação de instâncias de governança garantem maior efetividade e transparência na gestão da arborização pública.
+argumentos_contra:
+- Críticos argumentam que a criação de novos planos obrigatórios, comitês e exigências urbanísticas impõe custos administrativos e operacionais adicionais a prefeituras e ao setor de loteamentos.
+- Opositores apontam que normas federais detalhadas sobre arborização e parcelamento do solo reduzem a autonomia de estados e municípios para adaptar regras às realidades locais.
+- Críticos da alteração penal avaliam que ampliar a tipificação criminal para condutas contra a arborização urbana pode gerar insegurança jurídica e punições desproporcionais em conflitos cotidianos.
+posicao:
+  seguranca: 0.15
+  ambiente: -0.6
+  federacao: -0.2
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: 0.5
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4309/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2310535
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2118405
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2e987884ec5aff7038a370250f122eaac46cfc6a8730d934cd4628d17663961b
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: baixa
+  ajustes: []

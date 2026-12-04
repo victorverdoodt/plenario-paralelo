@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5875-2013
+titulo: 'PL 5875/2013: Determina a criação do cartão de identificação do usuário do SUS'
+ementa: Acrescenta art. 47-A à Lei nº 8.080, de 19 de setembro de 1990, para determinar a criação do cartão de identificação do usuário do Sistema Único de Saúde (SUS).
+resumo: O projeto altera a Lei Orgânica da Saúde (Lei nº 8.080/1990) para incluir o artigo 47-A, estabelecendo por lei a criação de um cartão de identificação para os usuários do Sistema Único de Saúde (SUS). A medida busca formalizar um instrumento único de identificação de pacientes para uso em atendimentos médicos em todo o território nacional.
+argumentos_favor:
+- Padroniza a identificação dos pacientes em todo o país, facilitando o acesso ao histórico clínico e evitando a duplicidade de cadastros e exames.
+- Contribui para a gestão e o planejamento da saúde pública ao organizar melhor os dados sobre atendimentos e demanda por serviços nas unidades do SUS.
+- Agiliza o acolhimento e a triagem nos postos de saúde e hospitais por meio de um documento específico e de fácil verificação.
+argumentos_contra:
+- Gera custos administrativos e operacionais adicionais para emissão e manutenção de um novo documento, pressionando o orçamento da saúde pública.
+- Pode gerar entraves burocráticos no atendimento caso o documento passe a ser exigido na prática ou ocorram falhas de cadastramento para populações vulneráveis.
+- Sobrepõe iniciativas digitais já consolidadas, como o uso do CPF e plataformas eletrônicas de saúde, além de ampliar riscos à privacidade de dados sensíveis.
+posicao:
+  liberdades: 0.15
+  federacao: -0.25
+  orcamento: -0.1
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5875/2013 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582806
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1104986
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ae33945bff9274aecc430bca36e2dbb90b33e06dcb59a47b4a871e9e78a20755
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: media
+  ajustes: []

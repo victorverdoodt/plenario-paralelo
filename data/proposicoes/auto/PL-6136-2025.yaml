@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6136-2025
+titulo: 'PL 6136/2025: Altera a Política Nacional de Busca de Pessoas Desaparecidas para prever divulgação em canais digitais do Executivo federal'
+ementa: Altera a Lei nº 13.812, de 16 de março de 2019, que institui a Política Nacional de Busca de Pessoas Desaparecidas, a fim de dispor sobre a divulgação de informações de pessoas desaparecidas no âmbito do portal digital único e das redes sociais do Poder Executivo federal.
+resumo: A proposta modifica a Lei nº 13.812 de 2019, que institui a Política Nacional de Busca de Pessoas Desaparecidas. O texto determina a divulgação de informações sobre pessoas desaparecidas no portal digital único do governo federal e nas redes sociais do Poder Executivo federal. A mudança integra os canais oficiais de comunicação digital da União às ações de busca já previstas em lei.
+argumentos_favor:
+- Amplia o alcance das buscas ao utilizar o portal gov.br e as redes sociais oficiais, canais que reúnem grande volume de acessos diários da população.
+- Acelera a circulação de informações em todo o território nacional, aumentando as chances de reconhecimento e fornecimento de pistas úteis às autoridades.
+- Aproveita a infraestrutura de comunicação digital já existente no Poder Executivo federal, permitindo a implementação da medida sem criar novos órgãos.
+argumentos_contra:
+- Pode sobrecarregar os canais oficiais e as redes sociais do governo, dispersando a atenção do público e prejudicando a visibilidade de outros serviços públicos.
+- A exposição contínua de dados pessoais e imagens na internet traz riscos à privacidade e exige mecanismos ágeis para retirada do conteúdo após a localização.
+- A obrigatoriedade de publicação digital pode gerar foco excessivo na divulgação sem resolver gargalos na integração de bancos de dados policiais e na investigação.
+posicao:
+  seguranca: -0.2
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6136/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2592000
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3058544
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8a42376f912b82fb60b3a3749b571c0d8c1857c7129974ae2576bdb9f990bb30
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: alta
+  ajustes: []

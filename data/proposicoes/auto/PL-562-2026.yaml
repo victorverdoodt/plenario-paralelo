@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-562-2026
+titulo: 'PL 562/2026: Altera os Códigos Civil e de Processo Civil para vedar herança e inventariança a condenados por crimes hediondos contra familiares'
+ementa: Altera a Lei nº 10.406/2002 (Código Civil) e a Lei nº 13.105/2015 (Código de Processo Civil) para instituir a Ficha Limpa Sucessória, vedando o direito à herança e ao exercício da inventariança para condenados por crimes hediondos contra membros da linhagem familiar.
+resumo: A proposta altera o Código Civil e o Código de Processo Civil para instituir a chamada Ficha Limpa Sucessória. Pelo texto, pessoas condenadas por crimes hediondos cometidos contra membros da própria linhagem familiar perdem o direito à herança. A medida também proíbe que esses condenados exerçam a função de inventariante, responsável por administrar os bens do espólio.
+argumentos_favor:
+- Impede que condenados por crimes graves contra parentes obtenham vantagens patrimoniais decorrentes da sucessão ou controlem a administração dos bens da família.
+- Desestimula a prática de violência intrafamiliar motivada por interesses econômicos ao ampliar as consequências civis sobre o patrimônio sucessório.
+- Atualiza as regras atuais de indignidade sucessória ao abranger expressamente o rol de crimes hediondos contra a linhagem familiar e vetar a atuação como inventariante.
+argumentos_contra:
+- Pode ampliar a punição para além da esfera penal já aplicada pelo Estado, gerando sobreposição de sanções civis sobre o direito de propriedade e de sucessão.
+- A legislação civil vigente já contempla a exclusão por indignidade em casos graves contra o autor da herança, tornando a ampliação potencialmente desproporcional para crimes contra outros parentes.
+- A vedação automática pode gerar controvérsias sobre a individualização da pena e causar impactos indiretos a dependentes ou terceiros ligados ao herdeiro excluído.
+posicao:
+  social: 0.1
+  liberdades: 0.2
+  seguranca: 0.5
+efeitos: []
+locais: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 562/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603077
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3083729
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 40a4ae29e048d4c8ba9d0d56ff2d9845fb644d837d57b950926d1480ed7e8815
+  gerado_em: 2026-12-04T20:35:03Z
+  confianca: media
+  ajustes: []
