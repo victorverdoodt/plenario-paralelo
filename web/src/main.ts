@@ -109,6 +109,8 @@ async function iniciar() {
 
   gaveta.definirIndicadores(r.indicadores);
   const mundo = new Mundo($("#cena"));
+  // ?depurar expõe o mundo no console (para testes de câmera e nível de detalhe).
+  if (new URLSearchParams(location.search).has("depurar")) (window as unknown as { mundo: Mundo }).mundo = mundo;
   const foco = new URLSearchParams(location.search).get("foco");
   if (foco) mundo.focar(foco, true);
   const inicio = data(r.inicio).getTime(), fim = data(r.fim).getTime();
