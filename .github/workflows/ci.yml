@@ -40,6 +40,7 @@ jobs:
           cache-dependency-path: web/package-lock.json
       - run: npm ci
       - run: npm run build
+      - run: npm run test:api
       - run: npm run test:sim
 
   # A documentação (docs/, vvpost.docs.json) é conferida pelo VVPost: referência quebrada ou página fora do padrão

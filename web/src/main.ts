@@ -79,9 +79,17 @@ async function iniciar() {
   acoes.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest("button")) fecharMenu(); });
   $("#abrir-legenda").onclick = () => { const l = $("#legenda") as HTMLDetailsElement; l.classList.toggle("mostrar"); l.open = true; };
   // No celular, o painel de indicadores abre e fecha tocando no bem-estar.
-  $("#indicadores").addEventListener("click", (e) => {
+  // pointerdown: o painel é redesenhado a cada dia simulado, e um "click" pode cair entre dois desenhos.
+  $("#indicadores").addEventListener("pointerdown", (e) => {
     if ((e.target as HTMLElement).closest(".bem-estar")) $("#indicadores").classList.toggle("expandido");
   });
+  // Volta do login (Google ou link por e-mail): abre a lista do que dá para votar.
+  const entrou = new URLSearchParams(location.search).get("entrou");
+  if (entrou) {
+    history.replaceState(null, "", location.pathname);
+    gaveta.carregar().then(() => gaveta.abrir("abertas"));
+    if (entrou === "expirado") alertaSuave("O link expirou ou já foi usado. Peça outro.");
+  }
 
   const resp = await fetch(urlDados());
   if (!resp.ok) throw new Error(`não foi possível carregar os dados (${resp.status})`);
@@ -188,3 +196,12 @@ iniciar().catch((e) => {
   $("#carregando").textContent = "Erro: " + (e as Error).message;
   console.error(e);
 });
+
+/** Aviso discreto no topo, sem bloquear a página. */
+function alertaSuave(texto: string) {
+  const d = document.createElement("div");
+  d.className = "aviso-topo";
+  d.textContent = texto;
+  document.body.append(d);
+  setTimeout(() => d.remove(), 6000);
+}
