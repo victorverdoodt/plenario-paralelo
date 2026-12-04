@@ -1,5 +1,18 @@
 # Regras da catalogação automática por IA. Tudo aqui é público e auditável:
 # mudar um número muda o que a rotina diária aceita, e o histórico fica no git.
+# claude (API da Anthropic, ANTHROPIC_API_KEY) ou gemini (API do Google, GEMINI_API_KEY).
+provedor: gemini
+gemini:
+  modelo: gemini-4-hydrogen
+  raciocinio: high          # low | medium | high | xhigh
+  # Limites da camada gratuita do projeto no AI Studio (dezembro de 2026). Passado o limite do dia,
+  # o resto fica para a próxima rodada.
+  max_por_minuto: 5
+  max_por_dia: 20
+  # Camada gratuita: custo zero. No pago, US$ 1,50 / 7,50 por milhão (só para o relatório de custo).
+  entrada_por_milhao: 0
+  saida_por_milhao: 0
+# Claude (quando provedor: claude)
 modelo: claude-opus-5-5
 esforco: medium            # low | medium | high
 # direto: uma chamada por vez, na hora

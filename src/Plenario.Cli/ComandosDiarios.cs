@@ -123,6 +123,13 @@ static class ComandosDiarios
         {
             ia = new ArquivoIa(Path.Combine(raiz, cfg.PastaManual), a.Get("modelo", "manual: Claude Code seguindo o mesmo prompt"));
         }
+        else if (a.Get("provedor", cfg.Provedor) == "gemini")
+        {
+            if (Environment.GetEnvironmentVariable("GEMINI_API_KEY") is null or "")
+                throw new InvalidOperationException("defina GEMINI_API_KEY (no GitHub: Settings > Secrets > Actions), ou use --ia manual");
+            var g = cfg.Gemini;
+            ia = new GeminiIa(a.Get("modelo", g.Modelo), g.Raciocinio, g.MaxPorMinuto, g.MaxPorDia);
+        }
         else
         {
             if (Environment.GetEnvironmentVariable("ANTHROPIC_API_KEY") is null or "")
@@ -137,7 +144,9 @@ static class ComandosDiarios
     {
         if (cat.Chamadas == 0 || cat.Modo == "manual") return;
         var desconto = cat.Modo == "batch" ? cfg.Precos.DescontoBatch : 1.0;
-        var custo = (cat.TokensEntrada * cfg.Precos.EntradaPorMilhao + cat.TokensSaida * cfg.Precos.SaidaPorMilhao) / 1e6 * desconto;
+        var (pe, ps) = cat.NomeModelo.StartsWith("gemini", StringComparison.Ordinal)
+            ? (cfg.Gemini.EntradaPorMilhao, cfg.Gemini.SaidaPorMilhao) : (cfg.Precos.EntradaPorMilhao, cfg.Precos.SaidaPorMilhao);
+        var custo = (cat.TokensEntrada * pe + cat.TokensSaida * ps) / 1e6 * desconto;
         var arq = Path.Combine(raiz, "data/ia/custos.csv");
         Directory.CreateDirectory(Path.GetDirectoryName(arq)!);
         if (!File.Exists(arq)) File.WriteAllText(arq, "data_utc,tarefa,modelo,modo,chamadas,tokens_entrada,tokens_saida,custo_usd\n");

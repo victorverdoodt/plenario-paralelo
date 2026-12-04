@@ -79,6 +79,11 @@ export class Gaveta {
     return this.abertas.filter((x) => x.estado === "aberta").length;
   }
 
+  /** Nome e link oficial de cada série, para a linha do tempo mostrar "dado oficial" com a fonte. */
+  infoSeries(): Map<string, { nome: string; url: string; unidade: string | null }> {
+    return new Map(this.series.map((x) => [x.id, { nome: x.nome, url: x.url, unidade: x.unidade }]));
+  }
+
   /** Valores iniciais da simulação, para comparar com a série real que mede o mesmo indicador. */
   definirIndicadores(lista: { id: string; nome: string; inicial: number }[]) {
     this.iniciais = Object.fromEntries(lista.map((i) => [i.id, i]));
@@ -140,10 +145,9 @@ export class Gaveta {
       for (const v of ["Sim", "Não", "Abstenção"]) {
         const b = el("button", "", v);
         b.disabled = true;
-        b.title = "O voto abre com o login da plataforma (próxima etapa).";
         votar.append(b);
       }
-      c.append(votar);
+      c.append(votar, el("p", "nota-voto", "O voto abre com o login (em breve)."));
     } else if (a.votacaoCamara) {
       const b = el("button", "ver-votos", "Ver como cada deputado votou");
       b.onclick = () => this.abrir("votos", a.votacaoCamara!);
@@ -162,8 +166,9 @@ export class Gaveta {
     this.corpo.append(el("p", "explica",
       "Números reais publicados por fontes oficiais, atualizados todo dia. Onde a série mede um indicador da simulação, aparece o valor de partida usado."));
     if (this.series.length === 0) { this.corpo.append(el("p", "vazio", "Séries ainda não coletadas.")); return; }
-    const num = (v: number, u: string | null) =>
-      v.toLocaleString("pt-BR", { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : u === "R$" ? 4 : 2 });
+    const num = (v: number, u: string | null) => u === "R$"
+      ? v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: 2, maximumFractionDigits: 2 })
+      : v.toLocaleString("pt-BR", { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : 2 });
     for (const g of Object.keys(GRUPO)) {
       const doGrupo = this.series.filter((s) => s.grupo === g && s.valores.length);
       if (!doGrupo.length) continue;
@@ -176,7 +181,8 @@ export class Gaveta {
         const c = el("article", "real");
         c.append(el("span", "nome", s.nome));
         const linha = el("div", "linha");
-        linha.append(el("strong", "", num(v, s.unidade)), el("span", "unidade", s.unidade ?? ""));
+        linha.append(el("strong", "", num(v, s.unidade)));
+        if (s.unidade && s.unidade !== "R$") linha.append(el("span", "unidade", s.unidade));
         c.append(linha);
         if (anoAtras) {
           const d = v - anoAtras[1];

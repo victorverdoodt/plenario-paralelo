@@ -4,6 +4,7 @@ import { DIA, data, estadoEm, eventosAte, eventosRecentes } from "./estado";
 import { desenharFeed, desenharIndicadores, rotulo } from "./ui/painel";
 import { Gaveta } from "./ui/votacoes";
 import { Montador } from "./ui/montar";
+import { Teste } from "./ui/teste";
 import type { EstadoDia, Resultado } from "./tipos";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
@@ -28,12 +29,59 @@ function baseDados(): string {
   return base ? `${base.replace(/\/$/, "")}/resultados/` : "dados/";
 }
 
+/** "Atualizado hoje às 06:12 · próxima em 13h 04min", a partir de resultados/atualizacao.json (gravado pelo Action). */
+async function mostrarAtualizacao(base: string) {
+  const r = await fetch(base + "atualizacao.json").then((x) => (x.ok ? x.json() : null)).catch(() => null) as
+    { consolidado_em: string; rodada: string; commit: string; agenda_utc: string } | null;
+  if (!r?.consolidado_em) return;
+  const quando = new Date(r.consolidado_em);
+  const [h, m] = (r.agenda_utc ?? "09:00").split(":").map(Number);
+  const hora = new Intl.DateTimeFormat("pt-BR", { hour: "2-digit", minute: "2-digit" });
+  const dia = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short" });
+  const els = document.querySelectorAll<HTMLAnchorElement>(".atualizacao");
+  const desenhar = () => {
+    const agora = new Date();
+    const prox = new Date(Date.UTC(agora.getUTCFullYear(), agora.getUTCMonth(), agora.getUTCDate(), h, m));
+    if (prox <= agora) prox.setUTCDate(prox.getUTCDate() + 1);
+    const falta = Math.max(0, prox.getTime() - agora.getTime());
+    const fh = Math.floor(falta / 3_600_000), fm = Math.floor((falta % 3_600_000) / 60_000);
+    const hoje = quando.toDateString() === agora.toDateString();
+    const ontem = new Date(agora.getTime() - 864e5).toDateString() === quando.toDateString();
+    const quandoTxt = `${hoje ? "hoje" : ontem ? "ontem" : dia.format(quando)} às ${hora.format(quando)}`;
+    for (const el of els) {
+      el.hidden = false;
+      el.href = r.rodada;
+      el.replaceChildren();
+      const a = document.createElement("span"); a.textContent = `Dados de ${quandoTxt}`;
+      const b = document.createElement("span"); b.className = "prox"; b.textContent = `próxima em ${fh}h ${String(fm).padStart(2, "0")}min`;
+      const atrasado = agora.getTime() - quando.getTime() > 30 * 3_600_000;
+      el.classList.toggle("atrasado", atrasado);
+      if (atrasado) b.textContent = "dados atrasados: a última rodada falhou";
+      el.append(a, b);
+      el.title = `Consolidado em ${quando.toLocaleString("pt-BR")} pela rodada do GitHub Actions (commit ${r.commit}). A rotina roda todo dia às ${hora.format(prox)}.`;
+    }
+  };
+  desenhar();
+  setInterval(desenhar, 30_000);
+}
+
 async function iniciar() {
+  mostrarAtualizacao(baseDados());
   const gaveta = new Gaveta(baseDados());
   gaveta.carregar().then((n) => { $("#n-abertas").textContent = String(n); });
   $("#abrir-abertas").onclick = () => gaveta.abrir("abertas");
   $("#abrir-votos").onclick = () => gaveta.abrir("votos");
   $("#abrir-real").onclick = () => gaveta.abrir("real");
+  // Menu do celular: as ações do topo viram uma lista que abre e fecha.
+  const menu = $("#menu"), acoes = $("#acoes");
+  const fecharMenu = () => { acoes.classList.remove("aberto"); menu.setAttribute("aria-expanded", "false"); };
+  menu.onclick = () => { const a = acoes.classList.toggle("aberto"); menu.setAttribute("aria-expanded", String(a)); };
+  acoes.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest("button")) fecharMenu(); });
+  $("#abrir-legenda").onclick = () => { const l = $("#legenda") as HTMLDetailsElement; l.classList.toggle("mostrar"); l.open = true; };
+  // No celular, o painel de indicadores abre e fecha tocando no bem-estar.
+  $("#indicadores").addEventListener("click", (e) => {
+    if ((e.target as HTMLElement).closest(".bem-estar")) $("#indicadores").classList.toggle("expandido");
+  });
 
   const resp = await fetch(urlDados());
   if (!resp.ok) throw new Error(`não foi possível carregar os dados (${resp.status})`);
@@ -59,7 +107,7 @@ async function iniciar() {
 
   $("#cenario").textContent = r.nomeCenario;
   const hash = $("#hash");
-  hash.textContent = "hash " + r.hashEntrada.slice(0, 10);
+  hash.textContent = "hash " + r.hashEntrada.slice(0, 10) + " · motor " + r.versaoMotor;
   hash.title = `Hash da entrada ${r.hashEntrada}, motor ${r.versaoMotor}. Com os mesmos arquivos, qualquer pessoa chega ao mesmo resultado.`;
 
   const abas = $("#sociedades");
@@ -77,17 +125,18 @@ async function iniciar() {
       b.onclick = () => { socId = s.id; ultimoDiaDesenhado = -1; marcarAba(); };
       abas.append(b);
     }
-    const m = document.createElement("button");
-    m.className = "montar-botao";
     const temSua = r.sociedades.some((x) => x.metodo === "configurada");
-    m.textContent = temSua ? "✎" : "+ Monte a sua";
-    m.title = "Escolha quem decide e como os votos contam";
-    m.onclick = () => montador.abrir();
-    abas.append(m);
+    $("#montar").textContent = temSua ? "✎ Mudar a sua" : "+ Monte a sua";
     marcarAba();
+    const at = abas.querySelector<HTMLElement>(".ativa");
+    if (at) abas.scrollLeft = Math.max(0, at.offsetLeft - 8);
   }
   const marcarAba = () => abas.querySelectorAll<HTMLButtonElement>("button[data-id]").forEach((b) => b.classList.toggle("ativa", b.dataset.id === socId));
   desenharAbas();
+  $("#montar").onclick = () => montador.abrir();
+  const teste = new Teste((alvo) => montador.comoVoce(alvo));
+  $("#abrir-teste").onclick = () => teste.abrir();
+  if (location.hash === "#teste") teste.abrir();
 
   const slider = $("#linha-do-tempo") as HTMLInputElement;
   slider.max = String(totalDias);
@@ -98,7 +147,10 @@ async function iniciar() {
   atualizarBotao();
   ($("#velocidade") as HTMLSelectElement).onchange = (e) => (velocidade = Number((e.target as HTMLSelectElement).value));
 
-  const fmt = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "long", year: "numeric", timeZone: "UTC" });
+  const estreito = matchMedia("(max-width: 760px)");
+  const fmtLongo = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "long", year: "numeric", timeZone: "UTC" });
+  const fmtCurto = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" });
+  const fmt = { format: (d: Date) => (estreito.matches ? fmtCurto : fmtLongo).format(d) };
   let ultimoDiaDesenhado = -1;
   let ultimoTempo = performance.now();
 
@@ -106,7 +158,7 @@ async function iniciar() {
     const estados: Record<string, EstadoDia> = Object.fromEntries(r.sociedades.map((s) => [s.id, estadoEm(s, quando)]));
     mundo.definirEstado(estados[socId], inicial);
     desenharIndicadores($("#indicadores"), r, socId, estados);
-    desenharFeed($("#feed"), r, eventosAte(r, quando), socId, (uf) => mundo.focar(uf), (id) => gaveta.verProposicao(id));
+    desenharFeed($("#feed"), r, eventosAte(r, quando), socId, (uf) => mundo.focar(uf), (id) => gaveta.verProposicao(id), gaveta.infoSeries());
   }
 
   function quadro(agora: number) {

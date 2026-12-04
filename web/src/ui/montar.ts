@@ -1,18 +1,21 @@
 // Painel "Monte a sua sociedade": escolhe quem decide e como os votos contam, e o site recalcula na hora.
 
 import { ATALHOS, ESPECTROS, aplicar, regraDe, type Regra, type Urna } from "../sim/sociedade";
+import { EIXOS, NOME_FAIXA } from "../sim/eixos";
+import { lerResultado } from "./teste";
 import type { Resultado } from "../tipos";
 
 const NOMES: Record<string, string> = {
   regiao: "Região", renda_quintil: "Renda", faixa_etaria: "Idade", escolaridade: "Escolaridade",
-  espectro_economico: "Eixo econômico", espectro_social: "Eixo social",
+  ...Object.fromEntries(EIXOS.map((e) => [e.id === "economica" ? "espectro_economico" : "espectro_" + e.id, e.nome])),
 };
+const LARGURA_COMO_VOCE = 0.35;
 const VALORES: Record<string, string> = {
   N: "Norte", NE: "Nordeste", CO: "Centro-Oeste", SE: "Sudeste", S: "Sul",
   q1: "20% mais pobres", q2: "2º quinto", q3: "3º quinto", q4: "4º quinto", q5: "20% mais ricos",
   "16_29": "16 a 29", "30_44": "30 a 44", "45_59": "45 a 59", "60_mais": "60 ou mais",
   ate_fundamental: "Até fundamental", medio: "Médio", superior: "Superior",
-  esquerda: "Esquerda", centro: "Centro", direita: "Direita", progressista: "Progressista", conservador: "Conservador",
+  ...NOME_FAIXA,
 };
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, texto?: string): HTMLElementTagNameMap[K] {
@@ -24,10 +27,24 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, texto?:
 
 export class Montador {
   private urna: Promise<Urna | null> | null = null;
-  private raiz = el("aside", "montar");
+  private raiz = el("aside", "modal montar");
+  private fundo = el("div", "fundo");
 
   constructor(private r: Resultado, private urlUrna: string, private aoAplicar: (id: string) => void) {
-    document.body.append(this.raiz);
+    this.raiz.setAttribute("role", "dialog");
+    this.raiz.setAttribute("aria-label", "Monte a sua sociedade");
+    this.fundo.onclick = () => this.fechar();
+    document.body.append(this.fundo, this.raiz);
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") this.fechar(); });
+  }
+
+  /** Aplica direto o atalho "como você", a partir do resultado do teste. */
+  async comoVoce(alvo: Record<string, number>) {
+    const u = await this.carregarUrna();
+    if (!u) { this.abrir(); return; }
+    const regra: Regra = { id: "sua", nome: "Como você", filtro: {}, peso: null, posEstratificacao: [], quorum: 0.5, afinidade: { alvo, largura: LARGURA_COMO_VOCE } };
+    aplicar(this.r, u, regra);
+    this.aoAplicar("sua");
   }
 
   private carregarUrna() {
@@ -36,13 +53,14 @@ export class Montador {
 
   async abrir() {
     this.raiz.classList.add("aberta");
+    this.fundo.classList.add("aberta");
     this.raiz.replaceChildren(el("p", "explica", "Carregando…"));
     const u = await this.carregarUrna();
     if (!u) { this.raiz.replaceChildren(el("p", "explica", "Os dados para montar sociedades ainda não foram publicados.")); return; }
     this.desenhar(u);
   }
 
-  fechar() { this.raiz.classList.remove("aberta"); }
+  fechar() { this.raiz.classList.remove("aberta"); this.fundo.classList.remove("aberta"); }
 
   private desenhar(u: Urna) {
     const r = this.raiz;
@@ -67,6 +85,8 @@ export class Montador {
       grupos.get(grupo)!.append(new Option(nome, id));
     };
     for (const ru of u.regras) add("Democracia direta e variações", "regra:" + ru.id, ru.nome);
+    const meu = lerResultado();
+    if (meu) add("Do seu teste de eixos", "como-voce", "Como você");
     for (const a of ATALHOS) add(a.grupo, a.id, a.nome);
     const desc = el("p", "descricao");
     r.append(atalhos, desc);
@@ -75,13 +95,17 @@ export class Montador {
     r.append(form);
     const preencher = () => {
       form.replaceChildren();
-      const attrs = [...u.atributos, ...Object.keys(ESPECTROS)];
+      const eixos = Object.keys(ESPECTROS).filter((k) => u.continuos[ESPECTROS[k].continuo]);
       const quem = el("fieldset");
       quem.append(el("legend", "", "Quem decide"));
-      for (const attr of attrs) {
-        const vals = attr in ESPECTROS ? [...ESPECTROS[attr as keyof typeof ESPECTROS].valores] : u.valores[attr];
+      const maisEixos = el("details", "mais-eixos");
+      maisEixos.append(el("summary", "", `Por posição nos eixos (${eixos.length})`));
+      maisEixos.open = eixos.some((k) => (regra.filtro[k] ?? []).length > 0);
+      for (const attr of [...u.atributos, ...eixos]) {
+        const vals = attr in ESPECTROS ? [...ESPECTROS[attr].valores] : u.valores[attr];
         const linha = el("div", "linha");
         linha.append(el("span", "rotulo", NOMES[attr] ?? attr));
+        const chips = el("div", "chips");
         for (const v of vals) {
           const lab = el("label", "chip");
           const cb = el("input");
@@ -89,16 +113,19 @@ export class Montador {
           const sel = regra.filtro[attr] ?? [];
           cb.checked = sel.length === 0 || sel.includes(v);
           cb.onchange = () => {
-            const marcados = [...linha.querySelectorAll<HTMLInputElement>("input")].filter((i) => i.checked).map((i) => i.dataset.v!);
+            const marcados = [...chips.querySelectorAll<HTMLInputElement>("input")].filter((i) => i.checked).map((i) => i.dataset.v!);
             if (marcados.length === 0) { cb.checked = true; return; } // alguém tem de decidir
             regra.filtro[attr] = marcados.length === vals.length ? [] : marcados;
           };
           cb.dataset.v = v;
           lab.append(cb, document.createTextNode(VALORES[v] ?? v));
-          linha.append(lab);
+          chips.append(lab);
         }
-        quem.append(linha);
+        linha.append(chips);
+        (attr in ESPECTROS ? maisEixos : quem).append(linha);
       }
+      if (eixos.length) quem.append(maisEixos);
+      if (regra.afinidade) quem.append(el("p", "explica", "Com o atalho Como você, o peso de cada voto também depende da distância até o seu resultado."));
       form.append(quem);
 
       const como = el("fieldset");
@@ -149,7 +176,10 @@ export class Montador {
       const id = atalhos.value;
       const ru = u.regras.find((x) => "regra:" + x.id === id);
       const a = ATALHOS.find((x) => x.id === id);
-      if (ru) { regra = { ...regraDe(ru), id: "sua", nome: ru.nome }; desc.textContent = ""; }
+      if (id === "como-voce" && meu) {
+        regra = { id: "sua", nome: "Como você", filtro: {}, peso: null, posEstratificacao: [], quorum: 0.5, afinidade: { alvo: meu, largura: LARGURA_COMO_VOCE } };
+        desc.textContent = "Todos votam, mas o voto pesa mais para quem ficou perto de você nos 12 eixos do teste. Seu resultado não sai deste navegador.";
+      } else if (ru) { regra = { ...regraDe(ru), id: "sua", nome: ru.nome }; desc.textContent = ""; }
       else if (a) { regra = { ...structuredClone(a.regra), id: "sua", nome: a.nome }; desc.textContent = a.descricao; }
       preencher();
     };
@@ -163,6 +193,7 @@ export class Montador {
       const aprovadas = this.r.decisoes.filter((d) => d.porSociedade[s.id]?.aprovada).length;
       msg.textContent = `${aprovadas} de ${this.r.decisoes.length} proposições aprovadas.`;
       this.aoAplicar(s.id);
+      setTimeout(() => this.fechar(), 700);
     };
     r.append(rodar, msg);
   }

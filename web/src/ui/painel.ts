@@ -2,7 +2,9 @@ import type { EstadoDia, Evento, IndicadorInfo, Resultado } from "../tipos";
 import { data } from "../estado";
 
 const fmtData = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" });
-const NOME_TIPO: Record<string, string> = { lei: "Lei", ato: "Ato do Executivo", choque: "Notícia" };
+const NOME_TIPO: Record<string, string> = { lei: "Lei", ato: "Ato do Executivo", choque: "Notícia", dado: "Dado oficial" };
+export type InfoSeries = Map<string, { nome: string; url: string; unidade: string | null }>;
+const fmtNum = (v: number, casas: number) => v.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas });
 const ROTULO_CURTO: Record<string, string> = {
   indireta: "Congresso", direta: "Direta", ponderada: "Ponderada", direta_reponderada: "Corrigida",
 };
@@ -31,9 +33,10 @@ export function formatar(ind: IndicadorInfo, v: number): string {
 export function desenharIndicadores(alvo: HTMLElement, r: Resultado, socId: string, estados: Record<string, EstadoDia>) {
   alvo.replaceChildren();
   const atual = estados[socId];
-  const bem = atual.bemEstar["brasil"] ?? 0;
+  const pontos = Math.round((atual.bemEstar["brasil"] ?? 0) * 10000) / 100;
   const topo = el("div", "bem-estar");
-  topo.append(el("span", "rotulo", "Bem-estar"), el("strong", bem >= 0 ? "bom" : "ruim", (bem >= 0 ? "+" : "") + (bem * 100).toFixed(2)));
+  const classe = pontos >= 0.05 ? "bom" : pontos <= -0.05 ? "ruim" : "";
+  topo.append(el("span", "rotulo", "Bem-estar"), el("strong", classe, (pontos > 0 ? "+" : pontos < 0 ? "−" : "") + fmtNum(Math.abs(pontos), 2)));
   topo.title = "Variação do bem-estar médio desde o início, em pontos (soma ponderada dos indicadores).";
   alvo.append(topo);
 
@@ -52,9 +55,11 @@ export function desenharIndicadores(alvo: HTMLElement, r: Resultado, socId: stri
     for (const s of r.sociedades) {
       const vs = estados[s.id].indicadores[ind.id];
       const linha = el("div", "barra" + (s.id === socId ? " atual" : ""));
+      const trilho = el("span", "trilho");
       const preench = el("i");
       preench.style.width = `${max === min ? 50 : 8 + ((vs - min) / (max - min)) * 92}%`;
-      linha.append(el("span", "", rotulo(s.id, s.nome)), preench);
+      trilho.append(preench);
+      linha.append(el("span", "", rotulo(s.id, s.nome)), trilho, el("span", "v", formatar(ind, vs)));
       linha.title = `${s.nome}: ${formatar(ind, vs)}`;
       comp.append(linha);
     }
@@ -65,14 +70,15 @@ export function desenharIndicadores(alvo: HTMLElement, r: Resultado, socId: stri
 
 /** Feed no estilo dos mapas de acompanhamento: o mais recente em cima, com as fontes e o efeito em cada sociedade. */
 export function desenharFeed(alvo: HTMLElement, r: Resultado, eventos: Evento[], socId: string,
-  aoFocar: (uf: string | null) => void, aoVerVotos?: (proposicao: string) => void) {
+  aoFocar: (uf: string | null) => void, aoVerVotos?: (proposicao: string) => void, series: InfoSeries = new Map()) {
   alvo.replaceChildren();
   if (eventos.length === 0) {
     alvo.append(el("p", "vazio", "Nenhum evento até esta data."));
     return;
   }
   const porId = new Map(r.indicadores.map((i) => [i.id, i]));
-  for (const e of [...eventos].reverse()) {
+  for (const ev of [...eventos].reverse()) {
+    const e = comoDado(ev, series);
     const item = el("article", "evento tipo-" + e.tipo);
     const cab = el("header");
     cab.append(el("span", "selo", NOME_TIPO[e.tipo] ?? e.tipo), el("time", "", fmtData.format(data(e.data))));
@@ -124,4 +130,23 @@ export function desenharFeed(alvo: HTMLElement, r: Resultado, eventos: Evento[],
     });
     alvo.append(item);
   }
+}
+
+/**
+ * Variações das séries oficiais (choques "exogena-<série>-<mês>") aparecem como "dado oficial",
+ * com o nome da série e o link da fonte, em vez do id técnico e do caminho do arquivo.
+ */
+function comoDado(e: Evento, series: InfoSeries): Evento {
+  const m = /^exogena-(.+)-\d{4}-\d{2}$/.exec(e.id);
+  if (!m) return e;
+  const info = series.get(m[1]);
+  const nome = info?.nome ?? m[1];
+  const resto = e.titulo.slice(e.titulo.indexOf(":") + 1).trim();
+  return {
+    ...e,
+    tipo: "dado",
+    titulo: `${nome}: ${resto}`,
+    descricao: "Variação real publicada pela fonte oficial. O cenário liga esta série aos indicadores abaixo.",
+    fontes: info?.url ? [{ titulo: "Ver na fonte oficial", url: info.url }] : [],
+  };
 }

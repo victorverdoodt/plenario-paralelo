@@ -34,7 +34,7 @@ populacao:
       # Eleitorado por idade (aprox. TSE 2024).
       distribuicao: { "16_29": 0.24, "30_44": 0.30, "45_59": 0.25, "60_mais": 0.21 }
   continuos:
-    # Eixo econômico: -1 = mais Estado, +1 = mais mercado.
+    # Eixo 1 do teste, Economia: -1 = mais Estado, +1 = mais mercado.
     ideologia_economica:
       media: 0.0
       desvio: 0.4
@@ -43,7 +43,7 @@ populacao:
       ajustes:
         renda_quintil: { q1: -0.15, q5: 0.15 }
         regiao: { NE: -0.10, S: 0.08, CO: 0.08 }
-    # Eixo social: -1 = progressista, +1 = conservador.
+    # Eixo 3 do teste, Costumes: -1 = progressista, +1 = tradicional.
     ideologia_social:
       media: 0.1
       desvio: 0.4
@@ -52,6 +52,29 @@ populacao:
       ajustes:
         faixa_etaria: { "16_29": -0.12, "60_mais": 0.12 }
         escolaridade: { superior: -0.10 }
+    # Os outros 10 eixos do teste (docs/adr/adr-7-teste-de-12-eixos.md), de -1 a +1 no polo da direita da tabela.
+    # Médias e ajustes são SUPOSIÇÕES pequenas, a calibrar com pesquisas de opinião (Datafolha, Quaest, ESEB);
+    # os eixos são sorteados independentes entre si, o que subestima a correlação real entre eles.
+    ideologia_distribuicao:   # -1 igualdade, +1 mérito
+      { media: -0.05, desvio: 0.4, min: -1, max: 1, ajustes: { renda_quintil: { q1: -0.12, q5: 0.15 } } }
+    ideologia_liberdades:     # -1 liberdades individuais, +1 ordem e autoridade
+      { media: 0.1, desvio: 0.4, min: -1, max: 1, ajustes: { faixa_etaria: { "16_29": -0.1, "60_mais": 0.1 } } }
+    ideologia_seguranca:      # -1 prevenção e direitos, +1 punição
+      { media: 0.25, desvio: 0.4, min: -1, max: 1, ajustes: { escolaridade: { superior: -0.12 } } }
+    ideologia_ambiente:       # -1 preservação, +1 produção
+      { media: -0.05, desvio: 0.4, min: -1, max: 1, ajustes: { regiao: { CO: 0.15, N: 0.05 }, faixa_etaria: { "16_29": -0.08 } } }
+    ideologia_federacao:      # -1 União, +1 estados e municípios
+      { media: 0.0, desvio: 0.35, min: -1, max: 1, ajustes: { regiao: { S: 0.1, SE: 0.05, NE: -0.08, N: -0.05 } } }
+    ideologia_mundo:          # -1 integração global, +1 soberania
+      { media: 0.05, desvio: 0.35, min: -1, max: 1, ajustes: { escolaridade: { superior: -0.1 } } }
+    ideologia_religiao:       # -1 laicidade, +1 valores religiosos
+      { media: 0.15, desvio: 0.45, min: -1, max: 1, ajustes: { faixa_etaria: { "16_29": -0.15, "60_mais": 0.12 }, escolaridade: { superior: -0.12 } } }
+    ideologia_mudanca:        # -1 reforma gradual, +1 ruptura
+      { media: -0.15, desvio: 0.35, min: -1, max: 1, ajustes: { faixa_etaria: { "16_29": 0.08 } } }
+    ideologia_decisao:        # -1 participação direta, +1 representação e especialistas
+      { media: -0.15, desvio: 0.35, min: -1, max: 1, ajustes: { escolaridade: { superior: 0.12, ate_fundamental: -0.05 } } }
+    ideologia_orcamento:      # -1 gasto social, +1 equilíbrio fiscal
+      { media: -0.1, desvio: 0.4, min: -1, max: 1, ajustes: { renda_quintil: { q1: -0.15, q5: 0.15 } } }
     # Scores dos testes (0 a 1). Na população sintética são suposições; na plataforma vêm dos testes reais.
     score_raciocinio:
       media: 0.5

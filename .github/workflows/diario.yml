@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # só um sinal de que o segredo existe; a chave em si vai apenas para o passo da IA
-      TEM_IA: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+      TEM_IA: ${{ secrets.ANTHROPIC_API_KEY != '' || secrets.GEMINI_API_KEY != '' }}
       TEM_CF: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
@@ -63,6 +63,7 @@ jobs:
         if: ${{ env.TEM_IA == 'true' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
           ontem="$(TZ=America/Sao_Paulo date -d 'yesterday' +%F)"
@@ -105,6 +106,10 @@ jobs:
           for c in cenarios/*.yaml; do
             dotnet run --project src/Plenario.Cli -c Release --no-build -- simular --cenario "$c" --saida out
           done
+          # Quando os dados foram consolidados e qual rodada fez isso: o site mostra no topo, com a contagem para a próxima.
+          jq -n --arg em "$(date -u +%FT%TZ)" --arg commit "$(git rev-parse --short HEAD)" \
+            --arg rodada "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            '{consolidado_em: $em, commit: $commit, rodada: $rodada, agenda_utc: "09:00"}' > out/atualizacao.json
 
       - uses: actions/upload-artifact@v4
         with:

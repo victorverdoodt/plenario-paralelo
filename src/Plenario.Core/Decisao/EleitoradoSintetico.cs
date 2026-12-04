@@ -41,9 +41,7 @@ public sealed class EleitoradoSintetico
                 if (a.Atributo(attr) is { } v && fatores.TryGetValue(v, out var f)) chance *= f;
             if (sorteioParticipa >= Math.Min(1, chance)) continue;
 
-            double afinidade = 0;
-            foreach (var (eixo, pos) in p.Posicao)
-                if (a.Continuos.TryGetValue("ideologia_" + eixo, out var ideol)) afinidade += ideol * pos;
+            double afinidade = Eixos.Afinidade(p.Posicao, a.Continuos);
 
             double interesse = Math.Tanh(_bemEstar.ImpactoEsperado(a, p.Efeitos) * 20);
             double inclinacao = (1 - cfg.PesoInteresse) * afinidade + cfg.PesoInteresse * interesse + ruido;
