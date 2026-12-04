@@ -1,0 +1,154 @@
+using System.Globalization;
+using System.Text.Json;
+using Plenario.Core.Config;
+
+namespace Plenario.Ingest;
+
+/// <summary>Uma série real acompanhada ao lado da simulação (data/fontes/series.yaml).</summary>
+public sealed class SerieConfig
+{
+    public string Id { get; set; } = "";
+    public string Nome { get; set; } = "";
+    public string? Unidade { get; set; }
+    /// <summary>bcb-sgs (Banco Central), yahoo (cotações de bolsa) ou ipea-atlas (Atlas da Violência).</summary>
+    public string Fonte { get; set; } = "bcb-sgs";
+    public string Codigo { get; set; } = "";
+    /// <summary>Filtro opcional dentro da série (ex. sigla da UF no Atlas da Violência).</summary>
+    public string? Filtro { get; set; }
+    public string Grupo { get; set; } = "economia";
+    /// <summary>Indicador da simulação que esta série mede, para comparar real e simulado.</summary>
+    public string? Indicador { get; set; }
+    public string Desde { get; set; } = "2019-01-01";
+    public bool Verificada { get; set; }
+    public bool Ativa { get; set; } = true;
+    public string? Nota { get; set; }
+
+    /// <summary>Página onde qualquer pessoa confere o número na fonte.</summary>
+    public string UrlPublica => Fonte switch
+    {
+        "bcb-sgs" => $"https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie={Codigo}",
+        "yahoo" => $"https://finance.yahoo.com/quote/{Uri.EscapeDataString(Codigo)}/history",
+        "ipea-atlas" => "https://www.ipea.gov.br/atlasviolencia/dados-series",
+        _ => "",
+    };
+}
+
+public sealed class ListaSeries
+{
+    public List<SerieConfig> Series { get; set; } = new();
+    public static ListaSeries Carregar(string arquivo) =>
+        CarregadorCenario.Yaml.Deserialize<ListaSeries>(File.ReadAllText(arquivo)) ?? new();
+}
+
+public sealed record PontoReal(DateOnly Data, double Valor);
+
+public sealed class ColetorSeries
+{
+    private readonly HttpClient _http;
+
+    public ColetorSeries(HttpClient? http = null)
+    {
+        _http = http ?? new HttpClient { Timeout = TimeSpan.FromSeconds(60) };
+        if (!_http.DefaultRequestHeaders.Contains("User-Agent"))
+            _http.DefaultRequestHeaders.Add("User-Agent", "plenario-paralelo/0.1 (pesquisa)");
+    }
+
+    public async Task<List<PontoReal>> Baixar(SerieConfig s, DateOnly ate, CancellationToken ct = default)
+    {
+        var desde = DateOnly.Parse(s.Desde, CultureInfo.InvariantCulture);
+        switch (s.Fonte)
+        {
+            case "bcb-sgs":
+            {
+                // a API do SGS limita séries diárias a 10 anos por consulta
+                var r = new List<PontoReal>();
+                for (var ini = desde; ini <= ate; ini = ini.AddYears(5))
+                {
+                    var fim = new[] { ini.AddYears(5).AddDays(-1), ate }.Min();
+                    var url = $"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{s.Codigo}/dados?formato=json&dataInicial={ini:dd/MM/yyyy}&dataFinal={fim:dd/MM/yyyy}";
+                    r.AddRange(LerSgs(await _http.GetStringAsync(url, ct)));
+                }
+                return r;
+            }
+            case "yahoo":
+            {
+                var p1 = new DateTimeOffset(desde.ToDateTime(TimeOnly.MinValue), TimeSpan.Zero).ToUnixTimeSeconds();
+                var p2 = new DateTimeOffset(ate.ToDateTime(TimeOnly.MaxValue), TimeSpan.Zero).ToUnixTimeSeconds();
+                var url = $"https://query1.finance.yahoo.com/v8/finance/chart/{Uri.EscapeDataString(s.Codigo)}?period1={p1}&period2={p2}&interval=1d";
+                return LerYahoo(await _http.GetStringAsync(url, ct));
+            }
+            case "ipea-atlas":
+            {
+                var url = $"https://www.ipea.gov.br/atlasviolencia/api/v1/valores-series/{s.Codigo}/{(s.Filtro is null ? 1 : 3)}";
+                return LerIpea(await _http.GetStringAsync(url, ct), s.Filtro);
+            }
+            default:
+                throw new ArgumentException($"fonte de série desconhecida: {s.Fonte}");
+        }
+    }
+
+    public static List<PontoReal> LerSgs(string json)
+    {
+        using var doc = JsonDocument.Parse(json);
+        var r = new List<PontoReal>();
+        foreach (var e in doc.RootElement.EnumerateArray())
+        {
+            if (e.Str("data") is not { } d || e.Str("valor") is not { } v) continue;
+            if (!double.TryParse(v, NumberStyles.Float, CultureInfo.InvariantCulture, out var x)) continue;
+            r.Add(new(DateOnly.ParseExact(d, "dd/MM/yyyy", CultureInfo.InvariantCulture), x));
+        }
+        return r;
+    }
+
+    public static List<PontoReal> LerYahoo(string json)
+    {
+        using var doc = JsonDocument.Parse(json);
+        var res = doc.RootElement.GetProperty("chart").GetProperty("result")[0];
+        var ts = res.GetProperty("timestamp").EnumerateArray().Select(t => t.GetInt64()).ToList();
+        var close = res.GetProperty("indicators").GetProperty("quote")[0].GetProperty("close").EnumerateArray().ToList();
+        var r = new List<PontoReal>();
+        for (int i = 0; i < ts.Count && i < close.Count; i++)
+        {
+            if (close[i].ValueKind != JsonValueKind.Number) continue; // feriado ou falha: vem null
+            // data no fuso de Brasília (o pregão fecha às 17h/18h)
+            var dia = DateOnly.FromDateTime(DateTimeOffset.FromUnixTimeSeconds(ts[i]).ToOffset(TimeSpan.FromHours(-3)).DateTime);
+            r.Add(new(dia, Math.Round(close[i].GetDouble(), 2)));
+        }
+        return r;
+    }
+
+    public static List<PontoReal> LerIpea(string json, string? filtro)
+    {
+        using var doc = JsonDocument.Parse(json);
+        var r = new List<PontoReal>();
+        foreach (var e in doc.RootElement.EnumerateArray())
+        {
+            if (filtro != null && !string.Equals(e.Str("sigla") ?? e.Str("cod"), filtro, StringComparison.OrdinalIgnoreCase)) continue;
+            var p = e.Str("periodo");
+            var v = e.Str("valor");
+            if (p is null || v is null || p.Length < 4) continue;
+            if (!double.TryParse(v.Replace(',', '.'), NumberStyles.Float, CultureInfo.InvariantCulture, out var x)) continue;
+            var data = p.Length >= 10 ? DateOnly.Parse(p[..10], CultureInfo.InvariantCulture) : new DateOnly(int.Parse(p[..4]), 12, 31);
+            r.Add(new(data, x));
+        }
+        return r;
+    }
+
+    /// <summary>Junta com o que já está em disco (a fonte pode revisar valores; o novo vence).</summary>
+    public static List<PontoReal> Mesclar(IEnumerable<PontoReal> antigos, IEnumerable<PontoReal> novos)
+    {
+        var d = antigos.ToDictionary(p => p.Data);
+        foreach (var p in novos) d[p.Data] = p;
+        return d.Values.OrderBy(p => p.Data).ToList();
+    }
+
+    /// <summary>Séries diárias viram semanais (último valor da semana) para o site ficar leve.</summary>
+    public static List<PontoReal> Semanal(IEnumerable<PontoReal> pontos)
+    {
+        var lista = pontos.OrderBy(p => p.Data).ToList();
+        if (lista.Count < 3) return lista;
+        var mediaDias = (lista[^1].Data.DayNumber - lista[0].Data.DayNumber) / (double)(lista.Count - 1);
+        if (mediaDias > 5) return lista; // já é mensal ou anual
+        return lista.GroupBy(p => p.Data.DayNumber / 7).Select(g => g.Last()).ToList();
+    }
+}

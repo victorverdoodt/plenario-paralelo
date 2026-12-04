@@ -24,6 +24,8 @@ public sealed class IngestorPautaCamara
     public IngestorPautaCamara(ClienteHttp http) => _http = http;
 
     public static readonly string[] TiposPadrao = { "PL", "PLP", "PEC", "MPV", "PDL" };
+    /// <summary>Tipos que decidem conteúdo e podem aparecer na pauta do Plenário.</summary>
+    public static readonly HashSet<string> TiposPauta = new(StringComparer.Ordinal) { "PL", "PLP", "PEC", "MPV", "PDL", "PLV", "PRC", "PLN" };
 
     public static string UrlPagina(string idCamara) =>
         $"https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao={idCamara}";
@@ -61,7 +63,9 @@ public sealed class IngestorPautaCamara
             bool ehRequerimento = siglaTipo is "REQ" or "RCP" or "INC";
             var alvo = ehRequerimento ? rel : prop;
             var (sigla, numero, ano) = (alvo.Str("siglaTipo"), alvo.Str("numero"), alvo.Int("ano"));
-            if (sigla is null || numero is null || ano is null || sigla is "REQ" or "RCP" or "INC") continue;
+            // só proposições de verdade: pareceres (PEP, PPP), emendas e afins ficam de fora
+            if (sigla is null || numero is null || ano is null || ano <= 0 || numero.Trim('0').Length == 0
+                || !TiposPauta.Contains(sigla)) continue;
             var idCamara = alvo.Str("id");
             r.Add(new ItemPauta
             {

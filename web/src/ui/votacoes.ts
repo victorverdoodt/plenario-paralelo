@@ -20,6 +20,13 @@ interface ItemIndice {
   orientacoes: Record<string, string>; temNominais: boolean;
 }
 
+export interface SerieReal {
+  id: string; nome: string; unidade: string | null; grupo: string; fonte: string; indicador: string | null;
+  nota: string | null; url: string; valores: [string, number][];
+}
+
+const GRUPO: Record<string, string> = { mercado: "Mercado", economia: "Economia", familias: "Famílias", violencia: "Violência" };
+
 type Nominal = [nome: string, partido: string, uf: string, voto: string];
 
 const VOTO: Record<string, string> = {
@@ -40,6 +47,8 @@ function link(f: Fonte): HTMLElement {
   return a;
 }
 
+type Aba = "abertas" | "votos" | "real";
+
 const semAcento = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 export class Gaveta {
@@ -48,28 +57,37 @@ export class Gaveta {
   private abertas: Aberta[] = [];
   private indice: ItemIndice[] = [];
   private meses = new Map<string, Promise<Record<string, Nominal[]>>>();
-  private aba: "abertas" | "votos" = "abertas";
+  private aba: Aba = "abertas";
+  private series: SerieReal[] = [];
+  private iniciais: Record<string, { nome: string; inicial: number }> = {};
 
   constructor(private base: string) {
     this.raiz.querySelector(".fechar")!.addEventListener("click", () => this.fechar());
     this.raiz.querySelectorAll<HTMLButtonElement>("[data-aba]").forEach((b) =>
-      b.addEventListener("click", () => this.abrir(b.dataset.aba as "abertas" | "votos")));
+      b.addEventListener("click", () => this.abrir(b.dataset.aba as Aba)));
   }
 
   async carregar(): Promise<number> {
-    const [a, i] = await Promise.all([
+    const [a, i, s] = await Promise.all([
       fetch(this.base + "abertas.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
       fetch(this.base + "votacoes/indice.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
+      fetch(this.base + "series.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
     ]);
-    this.abertas = a; this.indice = i;
+    this.abertas = a; this.indice = i; this.series = s;
     return this.abertas.filter((x) => x.estado === "aberta").length;
   }
 
-  abrir(aba: "abertas" | "votos", busca = "") {
+  /** Valores iniciais da simulação, para comparar com a série real que mede o mesmo indicador. */
+  definirIndicadores(lista: { id: string; nome: string; inicial: number }[]) {
+    this.iniciais = Object.fromEntries(lista.map((i) => [i.id, i]));
+  }
+
+  abrir(aba: Aba, busca = "") {
     this.aba = aba;
     this.raiz.classList.add("aberta");
     this.raiz.querySelectorAll<HTMLButtonElement>("[data-aba]").forEach((b) => b.classList.toggle("ativa", b.dataset.aba === aba));
     if (aba === "abertas") this.desenharAbertas();
+    else if (aba === "real") this.desenharReal();
     else this.desenharBusca(busca);
   }
 
@@ -135,6 +153,59 @@ export class Gaveta {
       c.append(f);
     }
     return c;
+  }
+
+  private desenharReal() {
+    this.corpo.replaceChildren();
+    this.corpo.append(el("p", "explica",
+      "Números reais publicados por fontes oficiais, atualizados todo dia. Onde a série mede um indicador da simulação, aparece o valor de partida usado."));
+    if (this.series.length === 0) { this.corpo.append(el("p", "vazio", "Séries ainda não coletadas.")); return; }
+    const num = (v: number, u: string | null) =>
+      v.toLocaleString("pt-BR", { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : u === "R$" ? 4 : 2 });
+    for (const g of Object.keys(GRUPO)) {
+      const doGrupo = this.series.filter((s) => s.grupo === g && s.valores.length);
+      if (!doGrupo.length) continue;
+      this.corpo.append(el("h3", "subtitulo", GRUPO[g]));
+      const grade = el("div", "grade-real");
+      for (const s of doGrupo) {
+        const [data, v] = s.valores[s.valores.length - 1];
+        const alvo = new Date(data + "T00:00:00Z"); alvo.setUTCFullYear(alvo.getUTCFullYear() - 1);
+        const anoAtras = [...s.valores].reverse().find(([d]) => new Date(d + "T00:00:00Z") <= alvo);
+        const c = el("article", "real");
+        c.append(el("span", "nome", s.nome));
+        const linha = el("div", "linha");
+        linha.append(el("strong", "", num(v, s.unidade)), el("span", "unidade", s.unidade ?? ""));
+        c.append(linha);
+        if (anoAtras) {
+          const d = v - anoAtras[1];
+          c.append(el("span", "delta", `${d >= 0 ? "▲" : "▼"} ${num(Math.abs(d), s.unidade)} em 12 meses`));
+        }
+        c.append(this.sparkline(s.valores.map((x) => x[1])));
+        const pe = el("div", "pe");
+        pe.append(el("time", "", dt(data)));
+        pe.append(link({ titulo: "fonte", url: s.url }));
+        c.append(pe);
+        const ini = s.indicador ? this.iniciais[s.indicador] : undefined;
+        if (ini) c.append(el("span", "sim", `simulação parte de ${num(ini.inicial, s.unidade)}`));
+        if (s.nota) c.title = s.nota;
+        grade.append(c);
+      }
+      this.corpo.append(grade);
+    }
+  }
+
+  private sparkline(vs: number[]): SVGSVGElement {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 100 28");
+    svg.setAttribute("preserveAspectRatio", "none");
+    svg.classList.add("spark");
+    const min = Math.min(...vs), max = Math.max(...vs);
+    const pts = vs.map((v, i) => `${(i / Math.max(1, vs.length - 1)) * 100},${26 - (max === min ? 12 : ((v - min) / (max - min)) * 24)}`);
+    const pl = document.createElementNS(ns, "polyline");
+    pl.setAttribute("points", pts.join(" "));
+    svg.append(pl);
+    return svg;
   }
 
   private mes(m: string) {

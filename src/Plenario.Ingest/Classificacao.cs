@@ -13,12 +13,18 @@ public static class Classificacao
     {
         "requerimento", "retirada de pauta", "adiamento", "encerramento da discussao", "encerramento da votacao",
         "quebra de intersticio", "urgencia", "votacao por partes", "inversao de pauta", "preferencia",
-        "dispensa de", "prorrogacao da sessao", "votacao nominal",
+        "dispensa de", "prorrogacao da sessao",
     };
+
+    // Termos que acompanham a votação da própria matéria num turno (comum em PEC no Senado:
+    // "Primeiro turno ... com dispensa de interstício"). Com eles, só um pedido explícito conta como procedimento.
+    private static readonly string[] Turno = { "primeiro turno", "segundo turno", "turno unico" };
+    private static readonly string[] ProcedimentoForte = { "requerimento", "retirada de pauta", "adiamento", "urgencia", "inversao de pauta" };
 
     public static bool EhProcedimental(string? descricao)
     {
         var d = SemAcento(descricao ?? "").ToLowerInvariant();
+        if (Turno.Any(d.Contains)) return ProcedimentoForte.Any(d.Contains);
         return Procedimento.Any(d.Contains);
     }
 

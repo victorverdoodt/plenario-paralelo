@@ -207,4 +207,62 @@ static class ComandosDiarios
         Console.WriteLine($"{indice.Count} votações, {ordenadas.Count(v => v.Nominais.Count > 0)} com voto nominal → {saida}");
         return 0;
     }
+
+    public static async Task<int> Series(Argumentos a)
+    {
+        var lista = ListaSeries.Carregar(a.Get("fontes", "data/fontes/series.yaml"));
+        var dir = a.Get("saida", "data/series");
+        Directory.CreateDirectory(dir);
+        var coletor = new ColetorSeries();
+        int falhas = 0;
+        foreach (var s in lista.Series.Where(s => s.Ativa))
+        {
+            var arq = Path.Combine(dir, s.Id + ".json");
+            try
+            {
+                var novos = await coletor.Baixar(s, Hoje());
+                var antigos = File.Exists(arq)
+                    ? JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new()
+                    : new();
+                var tudo = ColetorSeries.Mesclar(antigos, novos);
+                File.WriteAllText(arq, JsonSerializer.Serialize(tudo, RepositorioDados.Json));
+                var ult = tudo.LastOrDefault();
+                Console.WriteLine($"ok    {s.Id,-24} {tudo.Count,6} pontos  último {ult?.Data:yyyy-MM-dd} = {ult?.Valor}");
+            }
+            catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or JsonException or KeyNotFoundException or InvalidOperationException or IndexOutOfRangeException or FormatException)
+            {
+                falhas++;
+                Console.WriteLine($"FALHA {s.Id,-24} {ex.GetType().Name}: {ex.Message}");
+            }
+        }
+        if (falhas == lista.Series.Count(s => s.Ativa)) throw new InvalidOperationException("nenhuma série respondeu");
+        return 0;
+    }
+
+    /// <summary>Séries reais para o site, com link para a fonte e o indicador da simulação correspondente.</summary>
+    public static int ExportarSeries(Argumentos a)
+    {
+        var lista = ListaSeries.Carregar(a.Get("fontes", "data/fontes/series.yaml"));
+        var dir = a.Get("dados", "data/series");
+        var anos = int.Parse(a.Get("anos", "5"));
+        var corte = Hoje().AddYears(-anos);
+        var saida = new List<object>();
+        foreach (var s in lista.Series.Where(s => s.Ativa))
+        {
+            var arq = Path.Combine(dir, s.Id + ".json");
+            if (!File.Exists(arq)) continue;
+            var pontos = JsonSerializer.Deserialize<List<PontoReal>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new();
+            var leves = ColetorSeries.Semanal(pontos.Where(p => p.Data >= corte));
+            saida.Add(new
+            {
+                s.Id, s.Nome, s.Unidade, s.Grupo, s.Fonte, s.Indicador, s.Nota, Url = s.UrlPublica,
+                Valores = leves.Select(p => new object[] { p.Data.ToString("yyyy-MM-dd"), p.Valor }).ToList(),
+            });
+        }
+        var destino = a.Get("saida", "out/series.json");
+        Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(destino))!);
+        File.WriteAllText(destino, JsonSerializer.Serialize(saida, RepositorioDados.Json));
+        Console.WriteLine($"{saida.Count} séries → {destino}");
+        return 0;
+    }
 }

@@ -1,0 +1,22 @@
+# Séries reais acompanhadas ao lado da simulação. Coletadas todo dia pela rotina e publicadas com link para a fonte.
+# fonte: bcb-sgs (Sistema Gerenciador de Séries do Banco Central), yahoo (cotação de bolsa), ipea-atlas (Atlas da Violência).
+# indicador: o indicador da simulação que a série mede; o site mostra real e simulado lado a lado.
+# verificada: o código foi conferido na fonte em 2026-12-04.
+series:
+  # --- mercado ---
+  - { id: selic_meta, nome: "Selic (meta)", unidade: "% a.a.", fonte: bcb-sgs, codigo: "432", grupo: mercado, verificada: true }
+  - { id: dolar, nome: "Dólar comercial (venda)", unidade: "R$", fonte: bcb-sgs, codigo: "1", grupo: mercado, verificada: true }
+  - { id: ibovespa, nome: Ibovespa, unidade: pontos, fonte: yahoo, codigo: "^BVSP", grupo: mercado, verificada: false,
+      nota: "Cotação de fechamento via Yahoo Finance; a B3 não oferece API pública gratuita." }
+  # --- economia ---
+  - { id: ipca_12m, nome: IPCA acumulado em 12 meses, unidade: "%", fonte: bcb-sgs, codigo: "13522", grupo: economia, indicador: inflacao, verificada: true }
+  - { id: desocupacao, nome: "Taxa de desocupação (PNAD Contínua)", unidade: "%", fonte: bcb-sgs, codigo: "24369", grupo: economia, indicador: desemprego, verificada: true }
+  - { id: divida_bruta, nome: Dívida bruta do governo geral, unidade: "% do PIB", fonte: bcb-sgs, codigo: "13762", grupo: economia, indicador: divida_publica, verificada: true }
+  - { id: ibc_br, nome: "IBC-Br (prévia do PIB, dessazonalizado)", unidade: índice, fonte: bcb-sgs, codigo: "24364", grupo: economia, verificada: false }
+  # --- famílias ---
+  - { id: endividamento_familias, nome: Endividamento das famílias com o sistema financeiro, unidade: "% da renda", fonte: bcb-sgs, codigo: "29037", grupo: familias, verificada: true }
+  - { id: comprometimento_renda, nome: Comprometimento da renda das famílias com dívidas, unidade: "% da renda", fonte: bcb-sgs, codigo: "29265", grupo: familias, verificada: true }
+  - { id: inadimplencia_pf, nome: Inadimplência das pessoas físicas, unidade: "%", fonte: bcb-sgs, codigo: "21084", grupo: familias, verificada: false }
+  # --- violência ---
+  - { id: homicidios_taxa, nome: Taxa de homicídios por 100 mil habitantes, unidade: por 100 mil, fonte: ipea-atlas, codigo: "328", grupo: violencia, verificada: false,
+      nota: "Atlas da Violência (Ipea/FBSP), anual. Código da série a conferir na API." }

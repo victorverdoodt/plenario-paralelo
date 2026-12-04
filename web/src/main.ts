@@ -32,11 +32,13 @@ async function iniciar() {
   gaveta.carregar().then((n) => { $("#n-abertas").textContent = String(n); });
   $("#abrir-abertas").onclick = () => gaveta.abrir("abertas");
   $("#abrir-votos").onclick = () => gaveta.abrir("votos");
+  $("#abrir-real").onclick = () => gaveta.abrir("real");
 
   const resp = await fetch(urlDados());
   if (!resp.ok) throw new Error(`não foi possível carregar os dados (${resp.status})`);
   const r = (await resp.json()) as Resultado;
 
+  gaveta.definirIndicadores(r.indicadores);
   const mundo = new Mundo($("#cena"));
   const foco = new URLSearchParams(location.search).get("foco");
   if (foco) mundo.focar(foco, true);

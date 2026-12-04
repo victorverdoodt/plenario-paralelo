@@ -24,24 +24,25 @@ fontes:
     nome: Portal gov.br, últimas notícias
     url: https://www.gov.br/pt-br/noticias/ultimas-noticias/ultimas-noticias/RSS
     qualidade: governo
-    verificada: false
+    verificada: true
+    ativa: false   # 404 em 2026-12-04: o portal mudou o endereço do feed
   - id: folha-mercado
     nome: Folha de S.Paulo, Mercado
     url: https://feeds.folha.uol.com.br/mercado/rss091.xml
     qualidade: imprensa
-    verificada: false
+    verificada: true
   - id: folha-poder
     nome: Folha de S.Paulo, Poder
     url: https://feeds.folha.uol.com.br/poder/rss091.xml
     qualidade: imprensa
-    verificada: false
+    verificada: true
   - id: g1-economia
     nome: g1, Economia
     url: https://g1.globo.com/rss/g1/economia/
     qualidade: imprensa
-    verificada: false
+    verificada: true
   - id: g1-politica
     nome: g1, Política
     url: https://g1.globo.com/rss/g1/politica/
     qualidade: imprensa
-    verificada: false
+    verificada: true

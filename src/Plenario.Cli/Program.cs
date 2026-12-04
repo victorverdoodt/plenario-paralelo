@@ -15,6 +15,8 @@ try
         "simular" => Comandos.Simular(opcoes),
         "cenario" => Comandos.MostrarCenario(opcoes),
         "ingerir" when opcoes.Sub == "noticias" => await ComandosDiarios.Noticias(opcoes),
+        "ingerir" when opcoes.Sub == "series" => await ComandosDiarios.Series(opcoes),
+        "exportar-series" => ComandosDiarios.ExportarSeries(opcoes),
         "ingerir" when opcoes.Sub == "pauta" => await ComandosDiarios.Pauta(opcoes),
         "ingerir" when opcoes.Sub == "proposicoes" => await ComandosDiarios.Proposicoes(opcoes),
         "ingerir" => await Comandos.Ingerir(opcoes),
@@ -74,6 +76,9 @@ static class Comandos
             ingerir   noticias [--dias 2] [--fontes data/fontes/noticias.yaml] [--saida data/noticias]
                       Baixa os feeds das fontes da lista e grava um arquivo por dia.
                       Offline: --arquivo feed.xml --fonte <id> lê um feed salvo.
+            ingerir   series [--fontes data/fontes/series.yaml] [--saida data/series]
+                      Selic, dólar, Ibovespa, IPCA, desemprego, dívida, endividamento das famílias, violência.
+            exportar-series [--saida out/series.json] [--anos 5]
             ingerir   pauta [--de AAAA-MM-DD] [--ate AAAA-MM-DD]
                       Pauta do Plenário da Câmara (padrão: 7 dias atrás até 14 dias à frente).
             ingerir   proposicoes [--de] [--ate] [--tipos PL,PLP,PEC,MPV,PDL]

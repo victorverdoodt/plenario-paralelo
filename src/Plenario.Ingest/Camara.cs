@@ -29,7 +29,12 @@ public sealed class IngestorCamara
                 {
                     var id = item.Str("id");
                     if (id is null) continue;
-                    r.Add(await Detalhar(id, ct));
+                    try { r.Add(await Detalhar(id, ct)); }
+                    catch (HttpRequestException ex) when (ex.Message.Contains(" 404 "))
+                    {
+                        // a lista às vezes traz votações cujo detalhe ainda não foi publicado: pula e segue
+                        Console.Error.WriteLine($"aviso: votação {id} sem detalhe na API (404), pulada");
+                    }
                 }
                 url = doc.RootElement.Arr("links").FirstOrDefault(l => l.Str("rel") == "next").Str("href");
             }

@@ -187,7 +187,7 @@ public sealed class ColetorNoticias
         {
             try
             {
-                var xml = await _http.GetStringAsync(f.Url, ct);
+                var xml = Decodificar(await _http.GetByteArrayAsync(f.Url, ct));
                 var itens = LeitorFeed.Ler(xml, f);
                 var recentes = itens.Where(n => n.Publicada >= desde || n.Publicada == DateTimeOffset.MinValue).ToList();
                 todas.AddRange(recentes);
@@ -199,6 +199,31 @@ public sealed class ColetorNoticias
             }
         }
         return (Deduplicar(todas), relatorio);
+    }
+
+    /// <summary>
+    /// Respeita o encoding declarado no XML (a Folha serve ISO-8859-1 sem charset no cabeçalho HTTP).
+    /// </summary>
+    public static string Decodificar(byte[] bytes)
+    {
+        if (bytes.Length >= 3 && bytes[0] == 0xEF && bytes[1] == 0xBB && bytes[2] == 0xBF)
+            return Encoding.UTF8.GetString(bytes, 3, bytes.Length - 3);
+        var inicio = Encoding.ASCII.GetString(bytes, 0, Math.Min(bytes.Length, 200));
+        var m = Regex.Match(inicio, @"encoding\s*=\s*[""']([A-Za-z0-9_\-]+)[""']");
+        var enc = Encoding.UTF8;
+        if (m.Success)
+        {
+            var nome = m.Groups[1].Value.ToLowerInvariant();
+            enc = nome switch
+            {
+                "iso-8859-1" or "latin1" or "latin-1" => Encoding.Latin1,
+                // windows-1252 é um superconjunto de latin1 nos caracteres que importam aqui
+                "windows-1252" or "cp1252" => Encoding.Latin1,
+                "us-ascii" or "ascii" => Encoding.ASCII,
+                _ => Encoding.UTF8,
+            };
+        }
+        return enc.GetString(bytes);
     }
 
     /// <summary>Remove a mesma notícia vinda de feeds diferentes (mesmo link ou mesmo título).</summary>
