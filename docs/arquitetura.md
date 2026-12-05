@@ -61,8 +61,8 @@ As tabelas do D1: `usuarios`, `sessoes`, `links_email`, `votos` e `perfis`.
 ## Banco de dados (D1)
 
 O banco `plenario-paralelo-votos` guarda contas (só o HMAC do e-mail), sessões, links de login, votos e perfis
-(só faixas, com consentimento). As migrações ficam em `web/migrations/` (de `0001_inicial` a `0005_area`, que acrescenta a área de atuação
-do perfil) e a rodada diária as aplica.
+(só faixas, com consentimento). As migrações ficam em `web/migrations/` (de `0001_inicial` a `0006_contas_por_ip`, o limite de contas novas
+por IP da ADR-8, só com HMAC do IP) e a rodada diária as aplica.
 
 {{> facts table}}
 

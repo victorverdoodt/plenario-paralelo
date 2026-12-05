@@ -4,7 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
-import { tratar, identidadeEmail, VERSAO_TESTE, type Ambiente, type Banco, type Stmt } from "./api.ts";
+import { tratar, identidadeEmail, normalizarEmail, CONTAS_POR_IP_DIA, VERSAO_TESTE, type Ambiente, type Banco, type Stmt } from "./api.ts";
 import { EIXOS } from "../src/sim/eixos.ts";
 import { VERSAO_MATRIZES } from "../src/sim/matrizes.ts";
 import { VERSAO_CONHECIMENTO } from "../src/sim/conhecimento.ts";
@@ -17,7 +17,7 @@ const PERFIL = {
 
 function banco(): Banco {
   const db = new DatabaseSync(":memory:");
-  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql", "0005_area.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
+  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql", "0005_area.sql", "0006_contas_por_ip.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
   return {
     prepare(sql: string): Stmt {
       let args: unknown[] = [];
@@ -166,4 +166,83 @@ test("sem segredos configurados, o login avisa e o config mostra o que está lig
   const env: Ambiente = { DB: banco() };
   assert.deepEqual(await (await tratar(get("/api/config"), env, rede)).json(), { google: false, email: false, turnstile: null, minimoPlacar: 10 });
   assert.equal((await tratar(get("/api/entrar/google"), env, rede)).status, 503);
+});
+
+test("link por e-mail aberto duas vezes ao mesmo tempo abre uma sessão só", async () => {
+  const env = ambiente();
+  emails.length = 0;
+  assert.equal((await tratar(post("/api/entrar/email", { email: "dupla@b.com", turnstile: "ok" }), env, rede)).status, 200);
+  const link = emails[0].text.match(/https:\S+/)![0].replace(ORIGEM, "");
+  const [a, b] = await Promise.all([tratar(get(link), env, rede), tratar(get(link), env, rede)]);
+  const locais = [a, b].map((r) => r.headers.get("Location")).sort();
+  assert.deepEqual(locais, ["/?entrou=1", "/?entrou=expirado"]);
+});
+
+test("respostas da API saem com cabeçalhos de segurança e sem CORS", async () => {
+  const r = await tratar(get("/api/config"), ambiente(), rede);
+  assert.equal(r.headers.get("X-Content-Type-Options"), "nosniff");
+  assert.equal(r.headers.get("X-Frame-Options"), "DENY");
+  assert.equal(r.headers.get("Access-Control-Allow-Origin"), null);
+});
+
+test("POST de outra origem é recusado antes de tocar no banco", async () => {
+  const req = new Request(ORIGEM + "/api/apagar", { method: "POST", body: "{}", headers: { "Content-Type": "application/json", Origin: "https://mal.example" } });
+  assert.equal((await tratar(req, ambiente(), rede)).status, 403);
+});
+
+test("rotas da própria pessoa recusam sem sessão", async () => {
+  const env = ambiente();
+  assert.equal((await tratar(get("/api/meus-dados"), env, rede)).status, 401);
+  assert.equal((await tratar(get("/api/meus-dados", "__Host-sessao=forjado"), env, rede)).status, 401);
+  for (const rota of ["/api/votar", "/api/perfil", "/api/apagar"])
+    assert.equal((await tratar(post(rota, {}), env, rede)).status, 401, rota);
+});
+
+test("o mesmo e-mail escrito de jeitos diferentes vira uma identidade só", () => {
+  assert.equal(normalizarEmail(" Fu.Lano+votos@Gmail.com "), "fulano@gmail.com");
+  assert.equal(normalizarEmail("f.u.lano@googlemail.com"), "fulano@gmail.com");
+  assert.equal(normalizarEmail("fulano+x@hotmail.com"), "fulano@hotmail.com");
+  assert.equal(normalizarEmail("fu.lano@hotmail.com"), "fu.lano@hotmail.com"); // ponto só some no Gmail
+  assert.equal(normalizarEmail("fulano+x@empresa.com.br"), "fulano+x@empresa.com.br"); // fora da lista, "+" pode ser outra pessoa
+});
+
+test("apelido de e-mail cai na mesma conta, e conta antiga com apelido é levada para a identidade nova", async () => {
+  const env = ambiente();
+  emails.length = 0;
+  // Conta criada antes da normalização, com o e-mail escrito com ponto e apelido.
+  const antiga = await (async () => {
+    const k = await crypto.subtle.importKey("raw", new TextEncoder().encode("segredo-teste"), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+    const s = await crypto.subtle.sign("HMAC", k, new TextEncoder().encode("email:fu.lano+x@gmail.com"));
+    return [...new Uint8Array(s)].map((x) => x.toString(16).padStart(2, "0")).join("");
+  })();
+  await env.DB.prepare("INSERT INTO usuarios (id, identidade, metodo, criado_em) VALUES ('velho', ?, 'email', '2026-12-01T00:00:00Z')").bind(antiga).run();
+
+  for (const email of ["fu.lano+x@gmail.com", "fulano+outro@gmail.com", "FULANO@gmail.com"]) {
+    assert.equal((await tratar(post("/api/entrar/email", { email, turnstile: "ok" }), env, rede)).status, 200);
+    const link = emails.at(-1)!.text.match(/https:\S+/)![0].replace(ORIGEM, "");
+    const c = sessao(await tratar(get(link), env, rede));
+    const s = await env.DB.prepare("SELECT usuario_id FROM sessoes WHERE token_hash = (SELECT token_hash FROM sessoes ORDER BY rowid DESC LIMIT 1)").first<{ usuario_id: string }>();
+    assert.equal(s!.usuario_id, "velho", email);
+    assert.ok(c);
+  }
+  assert.equal(emails[0].to, "fu.lano+x@gmail.com"); // o e-mail vai para o endereço digitado
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM usuarios").first<{ n: number }>();
+  assert.equal(n!.n, 1);
+});
+
+test("limite de contas novas por IP em 24 horas, sem guardar o IP", async () => {
+  const env = ambiente();
+  emails.length = 0;
+  const comIp = (r: Request, ip: string) => new Request(r, { headers: { ...Object.fromEntries(r.headers), "CF-Connecting-IP": ip } });
+  const criar = async (email: string, ip: string) => {
+    await tratar(post("/api/entrar/email", { email, turnstile: "ok" }), env, rede);
+    const link = emails.at(-1)!.text.match(/https:\S+/)![0].replace(ORIGEM, "");
+    return (await tratar(comIp(get(link), ip), env, rede)).headers.get("Location");
+  };
+  for (let i = 0; i < CONTAS_POR_IP_DIA; i++) assert.equal(await criar(`p${i}@b.com`, "203.0.113.7"), "/?entrou=1");
+  assert.equal(await criar("demais@b.com", "203.0.113.7"), "/?entrou=limite");
+  assert.equal(await criar("outra-rede@b.com", "198.51.100.2"), "/?entrou=1");
+  assert.equal(await criar("p0@b.com", "203.0.113.7"), "/?entrou=1"); // quem já tem conta entra sempre
+  const { results } = await env.DB.prepare("SELECT ip_hash FROM contas_por_ip").all<{ ip_hash: string }>();
+  assert.ok(results.every((r) => !r.ip_hash.includes("203.0.113")));
 });

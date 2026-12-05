@@ -101,6 +101,7 @@ async function iniciar() {
     // Se saiu do passo a passo para entrar, volta para ele; se não, abre a pauta.
     gaveta.carregar().then(() => (wizardEmAndamento() ? gaveta.participacao.pedirPerfil() : gaveta.abrir("abertas")));
     if (entrou === "expirado") alertaSuave("O link expirou ou já foi usado. Peça outro.");
+    if (entrou === "limite") alertaSuave("Muitas contas novas foram criadas desta rede hoje. Tente de novo amanhã ou de outra conexão.");
   }
   // Link de voto compartilhado: abre a pauta e rola até a proposição.
   const proposicao = new URLSearchParams(location.search).get("proposicao");

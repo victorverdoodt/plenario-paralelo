@@ -1,0 +1,8 @@
+# Cabeçalhos de segurança do site estático (Cloudflare Pages). As respostas de /api e /p têm os seus no código.
+# frame-ancestors 'none': o site não abre dentro de iframe de outro domínio (evita clique enganado no botão de votar).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()

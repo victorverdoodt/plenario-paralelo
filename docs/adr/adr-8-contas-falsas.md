@@ -51,6 +51,13 @@ o efeito da correção sobre grupos inflados.
 - Na exportação diária (`web/servidor/agregar.ts`, constantes em `CONTAS`): o peso de cada voto é somado dentro do D1, por célula, e sai como `peso` em `data/votos-cidadaos/`. O motor usa esse peso no lugar da contagem (o número de pessoas continua em `quantidade`).
 - Dois desvios, para o lançamento não zerar todos os votos: a regra "conta criada depois da abertura não conta" só vale para proposições abertas depois de `LANCAMENTO` (2026-12-04), e a idade da conta tem um piso de 0,1 em vez de começar em zero.
 - Domínios descartáveis são recusados já no pedido do link por e-mail (`web/servidor/descartaveis.ts`), em vez de entrarem com peso zero.
+- O e-mail é normalizado antes do HMAC (`normalizarEmail` em `web/servidor/api.ts`): minúsculas, sem `+apelido` nos
+  provedores que o aceitam (Gmail, Outlook/Hotmail, iCloud, Proton, Fastmail) e sem pontos no Gmail. Uma caixa vira
+  uma conta só, e o login com Google cai na mesma conta do link por e-mail. Contas criadas antes com o e-mail escrito
+  de outro jeito passam para a identidade nova no próximo login, sem perder votos.
+- Limite de contas novas por IP: no máximo `CONTAS_POR_IP_DIA` (5) por IP em 24 horas, contado na tabela
+  `contas_por_ip` com um HMAC do IP que usa o dia como sal, sem ligação com a conta; linhas com mais de 24 horas são
+  apagadas. Quem já tem conta entra sempre. Acima do limite o site avisa para tentar no dia seguinte.
 - O teto de 20% para contas com menos de 30 dias vale por proposição.
 - Pico anômalo implementado em `web/servidor/pico.ts`, por proposição (a média de 14 dias é a da própria proposição,
   não a da plataforma, para um mutirão numa proposição não se diluir no total). Dois desvios da regra acima: o dia de

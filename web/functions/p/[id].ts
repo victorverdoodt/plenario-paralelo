@@ -13,6 +13,7 @@ export const onRequest = async (ctx: Contexto) => {
     if (r.ok) a = ((await r.json()) as ProposicaoLink[]).find((x) => x.id === id) ?? null;
   } catch { /* sem a lista, a prévia usa o título do site */ }
   return new Response(paginaProposicao(id, a, url.origin), {
-    headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=600" },
+    headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=600",
+    "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", "Content-Security-Policy": "frame-ancestors 'none'" },
   });
 };
