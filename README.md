@@ -66,4 +66,16 @@ Nenhum dado individual entra neste repositório. Veja [ADR 4](docs/adr/adr-4-tra
 
 ## Licença
 
-MIT.
+O código (C#, TypeScript, scripts e workflows) é MIT: veja [LICENSE](LICENSE).
+
+Os dados de terceiros que o repositório guarda ou publica seguem a licença de cada fonte:
+
+| Dados | Fonte | Licença |
+|---|---|---|
+| Prédios e ruas das cidades (`web/public/predios/`) | Overture Maps Foundation, release 2026-11-18.0 | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), inclui © colaboradores do OpenStreetMap; derivados seguem a ODbL |
+| Cobertura do solo (`web/src/dados/hexes.json`) | ESA WorldCover 2021 | CC BY 4.0 |
+| Altitude (`web/src/dados/hexes.json`) | Copernicus DEM GLO-90 | © DLR e Airbus, fornecido pela ESA |
+| Contornos, rios e rodovias | Natural Earth 1:10m | Domínio público |
+| Votações, proposições, séries e população | Câmara, Senado, Planalto, IBGE, Banco Central, Tesouro e outras fontes públicas citadas em `data/fontes/` | Dados públicos, com a fonte citada |
+
+Os resultados da simulação (`out/`, JSON publicado pelo site) podem ser reusados com crédito ao Plenário Paralelo.
