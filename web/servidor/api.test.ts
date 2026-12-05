@@ -167,3 +167,33 @@ test("sem segredos configurados, o login avisa e o config mostra o que está lig
   assert.deepEqual(await (await tratar(get("/api/config"), env, rede)).json(), { google: false, email: false, turnstile: null, minimoPlacar: 10 });
   assert.equal((await tratar(get("/api/entrar/google"), env, rede)).status, 503);
 });
+
+test("link por e-mail aberto duas vezes ao mesmo tempo abre uma sessão só", async () => {
+  const env = ambiente();
+  emails.length = 0;
+  assert.equal((await tratar(post("/api/entrar/email", { email: "dupla@b.com", turnstile: "ok" }), env, rede)).status, 200);
+  const link = emails[0].text.match(/https:\S+/)![0].replace(ORIGEM, "");
+  const [a, b] = await Promise.all([tratar(get(link), env, rede), tratar(get(link), env, rede)]);
+  const locais = [a, b].map((r) => r.headers.get("Location")).sort();
+  assert.deepEqual(locais, ["/?entrou=1", "/?entrou=expirado"]);
+});
+
+test("respostas da API saem com cabeçalhos de segurança e sem CORS", async () => {
+  const r = await tratar(get("/api/config"), ambiente(), rede);
+  assert.equal(r.headers.get("X-Content-Type-Options"), "nosniff");
+  assert.equal(r.headers.get("X-Frame-Options"), "DENY");
+  assert.equal(r.headers.get("Access-Control-Allow-Origin"), null);
+});
+
+test("POST de outra origem é recusado antes de tocar no banco", async () => {
+  const req = new Request(ORIGEM + "/api/apagar", { method: "POST", body: "{}", headers: { "Content-Type": "application/json", Origin: "https://mal.example" } });
+  assert.equal((await tratar(req, ambiente(), rede)).status, 403);
+});
+
+test("rotas da própria pessoa recusam sem sessão", async () => {
+  const env = ambiente();
+  assert.equal((await tratar(get("/api/meus-dados"), env, rede)).status, 401);
+  assert.equal((await tratar(get("/api/meus-dados", "__Host-sessao=forjado"), env, rede)).status, 401);
+  for (const rota of ["/api/votar", "/api/perfil", "/api/apagar"])
+    assert.equal((await tratar(post(rota, {}), env, rede)).status, 401, rota);
+});

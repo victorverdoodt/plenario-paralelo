@@ -236,11 +236,10 @@ async function emailPedir(req: Request, url: URL, env: Ambiente, rede: Rede, ago
 async function emailVolta(url: URL, env: Ambiente, agora: Date) {
   const token = url.searchParams.get("t") ?? "";
   const h = await sha256(token);
-  const l = await env.DB.prepare("SELECT identidade, expira_em, usado FROM links_email WHERE token_hash = ?").bind(h)
-    .first<{ identidade: string; expira_em: string; usado: number }>();
-  if (!l || l.usado || l.expira_em < agora.toISOString())
-    return new Response(null, { status: 302, headers: { Location: "/?entrou=expirado" } });
-  await env.DB.prepare("UPDATE links_email SET usado = 1 WHERE token_hash = ?").bind(h).run();
+  // Confere e gasta o link num comando só: dois cliques ao mesmo tempo no mesmo link não abrem duas sessões.
+  const l = await env.DB.prepare("UPDATE links_email SET usado = 1 WHERE token_hash = ? AND usado = 0 AND expira_em >= ? RETURNING identidade")
+    .bind(h, agora.toISOString()).first<{ identidade: string }>();
+  if (!l) return new Response(null, { status: 302, headers: { Location: "/?entrou=expirado" } });
   return entrar(env, l.identidade, "email", agora, "/?entrou=1");
 }
 
@@ -405,9 +404,12 @@ async function lerJson<T>(req: Request): Promise<T> {
   try { return (await req.json()) as T; } catch { throw new ErroHttp(400, "corpo inválido"); }
 }
 
+/** Cabeçalhos de segurança das respostas da API (as páginas estáticas recebem os mesmos em public/_headers). */
+export const SEGURANCA = { "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", "X-Frame-Options": "DENY" };
+
 function json(dados: unknown, status = 200, extra: Record<string, string> = {}) {
   return new Response(JSON.stringify(dados), {
-    status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...extra },
+    status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...SEGURANCA, ...extra },
   });
 }
 
@@ -444,5 +446,6 @@ function lerJwt(t: string): Record<string, unknown> {
   const p = t.split(".")[1];
   if (!p) throw new ErroHttp(400, "resposta do Google inválida");
   const b64 = p.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(p.length / 4) * 4, "=");
-  return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))));
+  try { return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64), (c) => c.charCodeAt(0)))); }
+  catch { throw new ErroHttp(400, "resposta do Google inválida"); }
 }
