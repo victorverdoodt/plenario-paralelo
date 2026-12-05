@@ -1,0 +1,50 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5582-2025
+titulo: 'PL 5582/2025: Altera a legislação penal e processual para ampliar medidas contra organizações criminosas'
+ementa: Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.
+resumo: A proposta modifica seis leis penais, processuais e de execução penal para instituir um marco legal de enfrentamento às organizações criminosas no País, incluindo redes transnacionais. O texto prevê o aumento de penas, a equiparação de condutas a crimes hediondos e a ampliação de regras para prisão temporária, monitoração eletrônica e controle em presídios. Também estabelece mudanças em medidas assecuratórias de apreensão de bens e na modernização da inteligência dos órgãos de segurança pública.
+argumentos_favor:
+- Defensores da proposta afirmam que o aumento de penas e a equiparação a crimes hediondos ampliam o efeito dissuasório da lei e dão respostas mais firmes ao avanço das facções criminosas.
+- Apoia-se o texto sob o argumento de que o fortalecimento da apreensão de bens e da inteligência policial permite atingir a estrutura financeira e logística do crime organizado transnacional.
+- Argumenta-se que a ampliação da prisão temporária, da monitoração eletrônica e do controle nos presídios ajuda a interromper o comando de atividades ilícitas a partir do sistema prisional.
+argumentos_contra:
+- Críticos da medida sustentam que o endurecimento penal, a ampliação de crimes hediondos e o maior uso da prisão temporária tendem a agravar a superlotação carcerária sem reduzir de forma duradoura a violência.
+- Aponta-se o risco de que a expansão de medidas assecuratórias, vigilância e poderes investigativos restrinja garantias do devido processo legal e aumente a possibilidade de abusos sobre liberdades individuais.
+- Especialistas contrários ao foco punitivo argumentam que o enfrentamento eficaz ao crime organizado depende sobretudo de prevenção social, controle de fronteiras e integração institucional, e não de reformas penais.
+posicao:
+  liberdades: 0.35
+  seguranca: 0.8
+efeitos:
+- indicador: seguranca
+  tipo: absoluto
+  valor: 0.8
+  defasagem_dias: 180
+  duracao_dias: 1095
+  persistente: true
+- indicador: liberdades
+  tipo: absoluto
+  valor: -0.5
+  defasagem_dias: 90
+  duracao_dias: 730
+  persistente: true
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5582/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579832
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3036273
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c6f7dddbf8ca918e49ddce78f65e1c4daa60fc85f171f4f7a31a3579bd12ce60
+  gerado_em: 2026-12-05T14:32:20Z
+  confianca: baixa
+  ajustes: []

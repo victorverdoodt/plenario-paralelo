@@ -1,0 +1,51 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1357-2026
+titulo: 'MPV 1357/2026: Altera critérios de isenção e tributação de remessas postais internacionais'
+ementa: Altera o Decreto-Lei nº 1.804, de 3 de setembro de 1980, que dispõe sobre tributação simplificada das remessas postais internacionais.
+resumo: A medida provisória modifica o Decreto-Lei nº 1.804 de 1980 para alterar as regras do Regime de Tributação Simplificada aplicado a remessas postais internacionais. O texto redefine os critérios de cobrança do imposto federal de importação e restringe a isenção tributária sobre encomendas internacionais adquiridas por meio de comércio eletrônico.
+argumentos_favor:
+- Garante isonomia tributária entre plataformas estrangeiras de comércio eletrônico e o varejo nacional, que arca com impostos e encargos trabalhistas no país.
+- Protege a indústria e os empregos locais diante da concorrência de produtos importados que entravam no mercado interno sem tributação equivalente.
+- Amplia a arrecadação federal para fortalecer o orçamento público e coibir o fracionamento irregular de remessas comerciais como se fossem pessoais.
+argumentos_contra:
+- Encarece produtos de vestuário, eletrônicos e itens de consumo cotidiano, reduzindo o poder de compra especialmente das famílias de menor renda.
+- Aumenta a tributação sobre o consumo, penalizando consumidores que não encontram alternativas nacionais com preços ou variedade equivalentes.
+- Limita o acesso a bens importados no comércio eletrônico e gera insegurança para consumidores e plataformas diante da mudança nas regras de isenção.
+posicao:
+  economica: -0.3
+  mundo: 0.5
+  orcamento: 0.3
+efeitos:
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: 0.03
+  defasagem_dias: 60
+  duracao_dias: 365
+  persistente: true
+- indicador: inflacao
+  tipo: absoluto
+  valor: 0.04
+  defasagem_dias: 30
+  duracao_dias: 180
+  persistente: false
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Finanças Públicas e Orçamento
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1357/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624161
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131650
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 41a33264f08264dc2d1c55c9a32f269798099427492a9c2096b256dddbe872c4
+  gerado_em: 2026-12-05T14:32:20Z
+  confianca: media
+  ajustes: []

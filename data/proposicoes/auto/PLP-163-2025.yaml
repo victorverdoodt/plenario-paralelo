@@ -1,0 +1,50 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-163-2025
+titulo: 'PLP 163/2025: Exclui despesas temporárias com educação, saúde e empréstimos internacionais dos limites e metas do regime fiscal'
+ementa: Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para excluir do cômputo dos limites de despesas primárias as despesas temporárias com educação pública e saúde de que trata o art. 6º da Lei nº 15.164, de 14 de julho de 2025, e as despesas financiadas com recursos oriundos de empréstimos internacionais e suas respectivas contrapartidas, bem como excluir as referidas despesas com educação pública e saúde das metas fiscais, e dá outras providências.
+resumo: A proposta altera a Lei Complementar nº 200 de 2023 para excluir do limite de despesas primárias da União gastos temporários em educação pública e saúde previstos na Lei nº 15.164 de 2025. O texto também retira essas despesas específicas do cômputo das metas fiscais. Além disso, exclui do teto de gastos do regime fiscal as despesas financiadas com empréstimos internacionais e suas respectivas contrapartidas.
+argumentos_favor:
+- Defensores da proposta afirmam que a medida evita que gastos temporários com educação pública e saúde comprimam o orçamento de outras áreas essenciais dentro do limite de despesas.
+- Apoiadores argumentam que excluir despesas financiadas por empréstimos internacionais e suas contrapartidas destrava investimentos que já contam com fonte específica de recursos.
+- Segundo essa visão, retirar esses itens específicos das metas fiscais protege políticas públicas prioritárias sem alterar as regras gerais aplicáveis às demais despesas permanentes.
+argumentos_contra:
+- Críticos da proposta apontam que a criação de novas exceções aos limites de gastos e às metas fiscais reduz a previsibilidade e a credibilidade do regime fiscal vigente.
+- Opositores argumentam que excluir despesas do cálculo das metas fiscais amplia o espaço para déficits maiores, podendo elevar a dívida pública e as expectativas de juros.
+- Segundo essa avaliação, retirar contrapartidas e gastos setoriais do teto abre precedentes para outras exceções, enfraquecendo o controle sobre o crescimento do gasto público.
+posicao:
+  economica: -0.3
+  orcamento: -0.6
+efeitos:
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.25
+  defasagem_dias: 180
+  duracao_dias: 730
+  persistente: false
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 180
+  duracao_dias: 730
+  persistente: false
+locais: []
+temas:
+- Educação
+- Finanças Públicas e Orçamento
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 163/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541109
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2967958
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 24662c4c3394a27008139c70201d8eced1fe2fefce3e99efa36e759413ebc8c3
+  gerado_em: 2026-12-05T14:32:20Z
+  confianca: baixa
+  ajustes: []
