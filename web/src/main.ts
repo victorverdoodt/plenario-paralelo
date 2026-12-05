@@ -1,3 +1,4 @@
+import { iconeEl } from "./ui/icones";
 import "@fontsource-variable/nunito";
 import "./estilo.css";
 import { Mundo } from "./cena/mundo";
@@ -165,6 +166,8 @@ async function iniciar() {
     for (const s of r.sociedades) {
       const b = document.createElement("button");
       b.textContent = s.metodo === "configurada" ? s.nome : rotulo(s.id, s.nome);
+      const ic = iconeEl(s.metodo === "configurada" ? "sua" : s.id, 20);
+      if (ic) b.prepend(ic);
       if (s.metodo === "configurada") b.classList.add("sua");
       b.title = s.nome;
       b.dataset.id = s.id;

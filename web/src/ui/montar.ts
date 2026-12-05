@@ -1,5 +1,6 @@
 // Painel "Monte a sua sociedade": escolhe quem decide e como os votos contam, e o site recalcula na hora.
 
+import { iconeEl } from "./icones";
 import { ATALHOS, ESPECTROS, aplicar, regraDe, type Regra, type Urna } from "../sim/sociedade";
 import { EIXOS, NOME_FAIXA } from "../sim/eixos";
 import { NOME_AREA } from "../sim/areas";
@@ -100,7 +101,22 @@ export class Montador {
     if (meu) add("Do seu teste de eixos", "como-voce", "Como você");
     for (const a of ATALHOS) add(a.grupo, a.id, a.nome);
     const desc = el("p", "descricao");
-    r.append(atalhos, desc);
+    // Atalhos em grade com ícone; o select continua com a lista completa (inclui as regras do cenário).
+    const grade = el("div", "atalhos-grade");
+    for (const a of ATALHOS) {
+      const b = el("button", "atalho", a.nome);
+      b.type = "button";
+      b.title = a.descricao ?? a.nome;
+      const ic = iconeEl(a.id, 30);
+      if (ic) b.prepend(ic);
+      b.onclick = () => {
+        atalhos.value = a.id;
+        atalhos.dispatchEvent(new Event("change"));
+        grade.querySelectorAll(".atalho").forEach((x) => x.classList.toggle("escolhido", x === b));
+      };
+      grade.append(b);
+    }
+    r.append(grade, atalhos, desc);
 
     const form = el("div", "controles");
     r.append(form);

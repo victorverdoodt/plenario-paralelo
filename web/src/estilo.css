@@ -642,6 +642,13 @@ body.no-futuro .bem-estar .rotulo::after { content: " projetado"; text-transform
 .gabarito .errada b { color: var(--ruim); }
 .gabarito span { color: var(--apagado); }
 @media (hover: hover) { .opcao-matriz:hover, .opcao-conhecimento:hover { border-color: var(--marca); } }
+/* Ícones (ui/icones.ts) */
+svg.icone { flex: none; vertical-align: middle; }
+.indicador .cab .nome, .teste .nome, #sociedades button { display: inline-flex; align-items: center; gap: 6px; }
+.atalhos-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; margin: 8px 0 10px; }
+.atalhos-grade .atalho { display: flex; align-items: center; gap: 8px; text-align: left; font-size: 12.5px; line-height: 1.25;
+  padding: 6px 8px; border: 1px solid var(--borda); border-radius: 10px; background: #fff; cursor: pointer; }
+.atalhos-grade .atalho.escolhido { border-color: #ffcf4a; box-shadow: inset 0 0 0 1px #ffcf4a; background: #fffbea; }
 
 /* Resultado do teste: ideologias e método mais próximos, e o botão de compartilhar */
 .teste .afinidades { margin: 18px 0 8px; }
