@@ -1,0 +1,44 @@
+C4Container
+  title Plenário Paralelo: contêineres
+  %% vvpost:cover connectors
+  Person(cidadao, "Cidadão", "Vê as sociedades, faz os testes e vota")
+  System_Boundary(pp, "Plenário Paralelo") {
+    Container(site, "Site", "Vite, TypeScript, Three.js no Cloudflare Pages", "Mapa 3D, linha do tempo, Monte a sua sociedade")
+    Container(api, "API de participação", "Cloudflare Pages Functions", "Login, perfil, votos e placar")
+    ContainerDb(d1, "D1 plenario-paralelo-votos", "SQLite na Cloudflare", "Contas (só HMAC), sessões, votos e perfis em faixas")
+    Container(rodada, "Rodada diária", "GitHub Actions e motor .NET 8", "Coleta, cataloga, calibra, simula e publica")
+    ContainerDb(repo, "Repositório", "Git (GitHub)", "data/, cenarios/, config/: tudo público e auditável")
+    ContainerDb(r2, "Resultados", "Cloudflare R2", "JSON de cada cenário")
+  }
+  System_Ext(camara, "Câmara dos Deputados (Dados Abertos)", "Votações, pauta, proposições e temas")
+  System_Ext(senado, "Senado Federal (Dados Abertos)", "Votações do Plenário")
+  System_Ext(ibge, "IBGE SIDRA", "Séries para calibração")
+  System_Ext(gemini, "Google Gemini API", "Catalogação às cegas")
+  System_Ext(anthropic, "Anthropic Messages API", "Alternativa ao Gemini")
+  System_Ext(google, "Google OAuth 2.0", "Login com o Google")
+  System_Ext(turnstile, "Cloudflare Turnstile", "Anti-robô do link por e-mail")
+  System_Ext(email, "Cloudflare Email Sending", "Link de login por e-mail")
+  %% vvpost:bind api connector:plenario-api
+  %% vvpost:bind camara connector:camara
+  %% vvpost:bind senado connector:senado
+  %% vvpost:bind ibge connector:ibge-sidra
+  %% vvpost:bind gemini connector:gemini
+  %% vvpost:bind anthropic connector:anthropic
+  %% vvpost:bind google connector:google-oauth
+  %% vvpost:bind turnstile connector:turnstile
+  %% vvpost:bind email connector:cloudflare-email
+  Rel(cidadao, site, "Usa", "HTTPS")
+  Rel(site, api, "Chama", "HTTPS, cookie __Host-sessao")
+  Rel(site, r2, "Lê os resultados", "HTTPS")
+  Rel(api, d1, "Lê e grava", "D1 binding")
+  Rel(api, google, "Troca o code pelo token", "HTTPS")
+  Rel(api, turnstile, "Confere o desafio", "HTTPS")
+  Rel(api, email, "Envia o link", "HTTPS")
+  Rel(rodada, camara, "Coleta", "HTTPS")
+  Rel(rodada, senado, "Coleta", "HTTPS")
+  Rel(rodada, ibge, "Coleta séries", "HTTPS")
+  Rel(rodada, gemini, "Cataloga", "HTTPS")
+  Rel(rodada, anthropic, "Cataloga (alternativa)", "HTTPS")
+  Rel(rodada, d1, "Conta os votos agregados e aplica migrações", "wrangler d1")
+  Rel(rodada, repo, "Grava os dados do dia", "git push")
+  Rel(rodada, r2, "Publica os resultados", "wrangler r2")

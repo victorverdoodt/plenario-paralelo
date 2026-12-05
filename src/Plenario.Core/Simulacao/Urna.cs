@@ -56,6 +56,8 @@ public sealed class PropUrna
     /// <summary>Votos reais da plataforma, já em grupos.</summary>
     public List<GrupoUrna> Grupos { get; set; } = new();
     public List<EfeitoUrna> Efeitos { get; set; } = new();
+    /// <summary>Áreas especialistas nos temas oficiais da proposição (Tecnocracia por área); vazio = nenhuma.</summary>
+    public List<string> Areas { get; set; } = new();
 }
 
 public sealed record GrupoUrna(string Voto, double Quantidade, IReadOnlyDictionary<string, string> Atributos, IReadOnlyDictionary<string, double> Scores);
@@ -65,7 +67,7 @@ public sealed record EfeitoUrna(int Indicador, double Total, int DefasagemDias, 
 
 public static class MontadorUrna
 {
-    public static readonly string[] AtributosPadrao = { "regiao", "renda_quintil", "faixa_etaria", "escolaridade" };
+    public static readonly string[] AtributosPadrao = { "regiao", "renda_quintil", "faixa_etaria", "escolaridade", "area" };
 
     public static Urna Iniciar(Cenario c, IReadOnlyList<Agente> agentes, ModeloBemEstar bem, IEnumerable<string> gruposBemEstar,
         Func<string, IEnumerable<Agente>> membros)
@@ -96,9 +98,13 @@ public static class MontadorUrna
         return u;
     }
 
-    public static PropUrna Proposicao(Cenario c, Proposicao p, DateOnly data, int dia, bool indireta, string origem, IReadOnlyList<Cedula> cedulas)
+    public static PropUrna Proposicao(Cenario c, Proposicao p, DateOnly data, int dia, bool indireta, string origem, IReadOnlyList<Cedula> cedulas,
+        IReadOnlyDictionary<string, List<string>>? areasPorTema = null)
     {
         var r = new PropUrna { Id = p.Id, Titulo = p.Titulo, Data = data, Dia = dia, Indireta = indireta, Origem = origem };
+        if (areasPorTema != null)
+            r.Areas = p.Temas.SelectMany(t => areasPorTema.TryGetValue(t, out var a) ? a : new List<string>())
+                .Distinct().OrderBy(x => x, StringComparer.Ordinal).ToList();
         foreach (var ce in cedulas)
         {
             if (ce.Origem == OrigemCedula.Grupo) { r.Grupos.Add(new GrupoUrna(ce.Voto, ce.Representacao, ce.Atributos, ce.Scores)); continue; }

@@ -7,6 +7,10 @@
   "cover": true,
   "toc": true,
   "numberHeadings": true,
-  "header": { "right": "{{title}} · v{{version}}" },
-  "footer": { "center": "{{page}} / {{pages}}" }
+  "header": {
+    "right": "{{title}} · v{{version}}"
+  },
+  "footer": {
+    "center": "{{page}} / {{pages}}"
+  }
 }

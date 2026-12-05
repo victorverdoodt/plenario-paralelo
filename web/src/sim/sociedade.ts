@@ -12,6 +12,8 @@ interface GrupoUrna { voto: string; quantidade: number; atributos: Record<string
 export interface PropUrna {
   id: string; titulo: string; data: string; dia: number; indireta: boolean; origem: string;
   sim: number[]; nao: number[]; grupos: GrupoUrna[]; efeitos: EfeitoUrna[];
+  /** Áreas especialistas nos temas oficiais da Câmara (config/tecnocracia.yaml); ausente ou vazio = nenhuma. */
+  areas?: string[];
 }
 export interface Urna {
   cenario: string; inicio: string; fim: string; intervaloDias: number;
@@ -68,6 +70,8 @@ export interface Regra {
   porRegiao?: boolean;
   /** Peso extra por afinidade com um ponto nos eixos ("como você"). */
   afinidade?: Afinidade;
+  /** Tecnocracia por área: votos a mais para quem é de uma área especialista no tema da proposição (1 = vale 2). */
+  pesoArea?: number;
 }
 
 export function regraDe(r: RegraUrna): Regra {
@@ -147,6 +151,8 @@ export function decidir(u: Urna, p: PropUrna, regra: Regra, comp?: Map<string, n
   }
   const ced: Cedula[] = [];
   const estrato = (f: (x: string) => string) => regra.posEstratificacao.map(f).join("|");
+  const areas = regra.pesoArea && p.areas?.length ? new Set(p.areas) : null;
+  const daArea = (val: (x: string) => string) => (areas && areas.has(val("area")) ? 1 + regra.pesoArea! : 1);
   for (const [lista, voto] of [[p.sim, "sim"], [p.nao, "nao"]] as const)
     for (const a of lista) {
       const val = (x: string) => atributoAgente(u, a, x);
@@ -154,7 +160,7 @@ export function decidir(u: Urna, p: PropUrna, regra: Regra, comp?: Map<string, n
       ced.push({
         voto, rep: u.representacao[a], estrato: estrato(val), grupo: false,
         peso: (regra.peso ? pesoDoVoto(regra.peso, (n) => u.continuos[n]?.[a] ?? 0) : 1)
-          * (regra.afinidade ? pesoAfinidade(regra.afinidade, (n) => u.continuos[n]?.[a]) : 1),
+          * (regra.afinidade ? pesoAfinidade(regra.afinidade, (n) => u.continuos[n]?.[a]) : 1) * daArea(val),
       });
     }
   for (const g of p.grupos) {
@@ -162,7 +168,7 @@ export function decidir(u: Urna, p: PropUrna, regra: Regra, comp?: Map<string, n
     const val = (x: string) => atributoGrupo(g, x);
     if (!passa(regra.filtro, val)) continue;
     ced.push({ voto: g.voto, rep: g.quantidade, estrato: estrato(val), grupo: true, peso: (regra.peso ? pesoDoVoto(regra.peso, (n) => g.scores[n] ?? 0) : 1)
-      * (regra.afinidade ? pesoAfinidade(regra.afinidade, (n) => g.scores[n]) : 1) });
+      * (regra.afinidade ? pesoAfinidade(regra.afinidade, (n) => g.scores[n]) : 1) * daArea(val) });
   }
 
   let fatores: Map<string, number> | null = null;
@@ -285,8 +291,12 @@ export const ATALHOS: Atalho[] = [
     descricao: "Decidem só os eleitores do polo participação direta no eixo Quem decide." },
   { id: "dir-repr", grupo: "Teste de eixos", nome: "Só quem prefere representação e especialistas", regra: { ...todos, filtro: { espectro_decisao: ["representacao"] } },
     descricao: "Decidem só os eleitores do polo representação e especialistas no eixo Quem decide." },
-  { id: "tecnocracia", grupo: "Regimes", nome: "Tecnocracia", regra: { ...todos, peso: pesoConhecimento },
-    descricao: "Todos votam, mas o voto pesa mais para quem tem mais conhecimento político (de 0,1 a 3 votos)." },
+  { id: "tecnocracia", grupo: "Regimes", nome: "Tecnocracia (conhecimento geral)", regra: { ...todos, peso: pesoConhecimento },
+    descricao: "Todos votam, mas o voto pesa mais para quem tem mais conhecimento político (de 0,1 a 3 votos), igual em qualquer tema." },
+  { id: "tecnocracia-area", grupo: "Regimes", nome: "Tecnocracia por área", regra: { ...todos, pesoArea: 1 },
+    descricao: "Todos votam, mas quem é da área do tema da proposição (pelo tema oficial da Câmara) vale 2 votos: médicos em saúde, " +
+      "professores em educação. A área é autodeclarada, e peso para quem é da área também é peso para quem ganha com a lei " +
+      "(uma categoria votando o próprio piso). Proposição sem tema classificado fica 1 pessoa, 1 voto." },
   { id: "epistocracia", grupo: "Regimes", nome: "Epistocracia", regra: { ...todos, peso: pesoRaciocinio },
     descricao: "Todos votam, mas o voto pesa pelo score de raciocínio (de 0,05 a 3 votos)." },
   { id: "consenso", grupo: "Regimes", nome: "Consenso (2/3)", regra: { ...todos, quorum: 2 / 3 },

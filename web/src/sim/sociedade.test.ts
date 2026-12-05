@@ -76,3 +76,17 @@ test("como você: peso 1 no próprio ponto e menor longe dele", async () => {
   assert.ok(longe < 0.02);
   assert.equal(pesoAfinidade(af, () => undefined), 1);
 });
+
+test("Tecnocracia por área: quem é da área do tema vale 1 + pesoArea; sem tema, 1 pessoa 1 voto", async () => {
+  const { decidir } = await import("./sociedade.ts");
+  // 3 agentes: 2 de comércio votam não, 1 de saúde vota sim
+  const u = {
+    atributos: ["area"], valores: { area: ["comercio_servicos", "saude"] }, codigos: { area: [0, 0, 1] },
+    continuos: {}, representacao: [1, 1, 1],
+  } as never;
+  const base = { id: "x", titulo: "", data: "2025-01-01", dia: 0, indireta: false, origem: "sintetico", sim: [2], nao: [0, 1], grupos: [], efeitos: [] };
+  const regra = { id: "t", nome: "t", filtro: {}, peso: null, posEstratificacao: [], quorum: 0.5, pesoArea: 2 };
+  assert.equal(decidir(u, { ...base, areas: ["saude"] }, regra).aprovada, true); // 3 contra 2
+  assert.equal(decidir(u, { ...base, areas: [] }, regra).aprovada, false); // sem tema: 1 contra 2
+  assert.equal(decidir(u, { ...base, areas: ["saude"] }, { ...regra, pesoArea: undefined }).aprovada, false);
+});

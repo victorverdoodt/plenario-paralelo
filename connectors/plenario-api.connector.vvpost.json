@@ -1,0 +1,310 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "plenario-api",
+  "name": "API de participação",
+  "version": "1.0.0",
+  "description": "Cloudflare Pages Functions em /api/* (web/functions/api/[[rota]].ts → web/servidor/api.ts), com o banco D1 plenario-paralelo-votos. Toda escrita (POST) confere a origem; sessão por cookie HttpOnly __Host-sessao.",
+  "config": {
+    "baseUrl": "{{SITE_URL}}",
+    "basePath": "/api"
+  },
+  "endpoints": [
+    {
+      "id": "config",
+      "name": "Configuração pública",
+      "method": "GET",
+      "path": "/config",
+      "description": "Quais logins estão ligados (google, email), a chave pública do Turnstile e o mínimo de votos do placar (10).",
+      "requiresAuth": false
+    },
+    {
+      "id": "eu",
+      "name": "Quem sou eu",
+      "method": "GET",
+      "path": "/eu",
+      "description": "Sessão atual pelo cookie __Host-sessao: logado, os votos da pessoa e a situação do perfil (completo e o que falta). Sem sessão, logado=false.",
+      "requiresAuth": false
+    },
+    {
+      "id": "placar",
+      "name": "Placar público",
+      "method": "GET",
+      "path": "/placar",
+      "description": "Contagem dos votos por proposição, só com 10 ou mais votos (ADR-4). Cache público de 60 s.",
+      "requiresAuth": false
+    },
+    {
+      "id": "entrar-google",
+      "name": "Entrar com o Google",
+      "method": "GET",
+      "path": "/entrar/google",
+      "description": "Redireciona para o OAuth do Google (authorization code) com estado no cookie __Host-oauth (10 min).",
+      "requiresAuth": false,
+      "queryParams": [
+        {
+          "name": "destino",
+          "description": "Caminho do site para voltar depois do login"
+        }
+      ]
+    },
+    {
+      "id": "entrar-google-volta",
+      "name": "Volta do Google",
+      "method": "GET",
+      "path": "/entrar/google/volta",
+      "description": "Troca o code pelo token no Google, exige e-mail verificado, cria a conta (identidade = HMAC do e-mail, nunca o e-mail) e a sessão de 30 dias.",
+      "requiresAuth": false,
+      "queryParams": [
+        {
+          "name": "code",
+          "required": true
+        },
+        {
+          "name": "state",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "entrar-email",
+      "name": "Pedir link por e-mail",
+      "method": "POST",
+      "path": "/entrar/email",
+      "description": "Manda um link de uso único (15 min) pelo Cloudflare Email Sending. Exige o Turnstile, recusa e-mail descartável (ADR-8) e limita a 3 pedidos por hora por e-mail.",
+      "requiresAuth": false,
+      "body": {
+        "email": "pessoa@exemplo.com",
+        "turnstile": "token-do-desafio"
+      },
+      "bodySchema": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "format": "email",
+            "maxLength": 254
+          },
+          "turnstile": {
+            "type": "string",
+            "description": "Token do desafio do Cloudflare Turnstile"
+          }
+        },
+        "required": [
+          "email",
+          "turnstile"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "id": "entrar-email-volta",
+      "name": "Volta do link do e-mail",
+      "method": "GET",
+      "path": "/entrar/email/volta",
+      "description": "Confere o token do link (uso único, 15 min), cria a conta se preciso e abre a sessão.",
+      "requiresAuth": false,
+      "queryParams": [
+        {
+          "name": "t",
+          "required": true,
+          "description": "Token do link"
+        }
+      ]
+    },
+    {
+      "id": "sair",
+      "name": "Sair",
+      "method": "POST",
+      "path": "/sair",
+      "description": "Apaga a sessão no D1 e o cookie.",
+      "requiresAuth": true
+    },
+    {
+      "id": "votar",
+      "name": "Votar",
+      "method": "POST",
+      "path": "/votar",
+      "description": "Voto numa proposição aberta (out/abertas.json). Exige perfil completo: sem ele, 403 com a lista do que falta. Dá para trocar o voto até a Câmara votar.",
+      "requiresAuth": true,
+      "body": {
+        "proposicao": "PL-1-2026",
+        "voto": "sim"
+      },
+      "bodySchema": {
+        "type": "object",
+        "properties": {
+          "proposicao": {
+            "type": "string",
+            "pattern": "^[A-Z]+-\\d+-\\d{4}$"
+          },
+          "voto": {
+            "type": "string",
+            "enum": [
+              "sim",
+              "nao",
+              "abstencao"
+            ]
+          }
+        },
+        "required": [
+          "proposicao",
+          "voto"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "id": "perfil",
+      "name": "Gravar o perfil",
+      "method": "POST",
+      "path": "/perfil",
+      "description": "Perfil para votar (ADR-9): só faixas, com consentimento explícito (LGPD art. 11). Área de atuação opcional (Tecnocracia por área).",
+      "requiresAuth": true,
+      "body": {
+        "consentimento": true,
+        "uf": "SP",
+        "faixa_etaria": "30_44",
+        "escolaridade": "superior",
+        "renda": "2_a_5",
+        "area": "saude",
+        "eixos": {
+          "economica": "centro"
+        },
+        "versao_teste": 1,
+        "raciocinio": "intermediaria",
+        "versao_matrizes": 1,
+        "conhecimento": "avancada",
+        "versao_conhecimento": 1
+      },
+      "bodySchema": {
+        "type": "object",
+        "properties": {
+          "consentimento": {
+            "const": true
+          },
+          "uf": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "faixa_etaria": {
+            "type": "string",
+            "enum": [
+              "16_29",
+              "30_44",
+              "45_59",
+              "60_mais"
+            ]
+          },
+          "escolaridade": {
+            "type": "string",
+            "enum": [
+              "ate_fundamental",
+              "medio",
+              "superior"
+            ]
+          },
+          "renda": {
+            "type": "string",
+            "enum": [
+              "ate_meio",
+              "meio_a_1",
+              "1_a_2",
+              "2_a_5",
+              "mais_5",
+              "nao_sei"
+            ]
+          },
+          "area": {
+            "type": "string",
+            "enum": [
+              "saude",
+              "educacao",
+              "direito",
+              "economia",
+              "engenharia_ti",
+              "ciencias",
+              "agro_ambiente",
+              "seguranca",
+              "adm_publica",
+              "industria",
+              "comercio_servicos",
+              "cultura_comunicacao",
+              "humanas",
+              "estudante",
+              "aposentado",
+              "outra"
+            ],
+            "description": "Área de atuação ou formação (config/tecnocracia.yaml)"
+          },
+          "eixos": {
+            "type": "object",
+            "description": "Faixa de cada um dos 12 eixos",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "versao_teste": {
+            "type": "integer"
+          },
+          "raciocinio": {
+            "type": "string",
+            "enum": [
+              "inicial",
+              "intermediaria",
+              "avancada"
+            ]
+          },
+          "versao_matrizes": {
+            "type": "integer"
+          },
+          "conhecimento": {
+            "type": "string",
+            "enum": [
+              "inicial",
+              "intermediaria",
+              "avancada"
+            ]
+          },
+          "versao_conhecimento": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "consentimento",
+          "uf",
+          "faixa_etaria",
+          "escolaridade",
+          "renda",
+          "eixos",
+          "versao_teste",
+          "raciocinio",
+          "versao_matrizes",
+          "conhecimento",
+          "versao_conhecimento"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "id": "apagar",
+      "name": "Apagar meus dados",
+      "method": "POST",
+      "path": "/apagar",
+      "description": "Apaga o perfil e os votos; com conta=true, também a conta e as sessões. Não tem volta.",
+      "requiresAuth": true,
+      "body": {
+        "conta": false
+      },
+      "bodySchema": {
+        "type": "object",
+        "properties": {
+          "conta": {
+            "type": "boolean"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

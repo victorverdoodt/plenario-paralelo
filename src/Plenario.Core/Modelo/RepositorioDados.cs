@@ -14,6 +14,8 @@ public sealed class RepositorioDados
     public IReadOnlyDictionary<string, AtoExecutivo> Atos { get; private init; } = new Dictionary<string, AtoExecutivo>();
     public IReadOnlyList<Choque> Choques { get; private init; } = Array.Empty<Choque>();
     public IReadOnlyDictionary<string, List<VotoCidadao>> VotosCidadaos { get; private init; } = new Dictionary<string, List<VotoCidadao>>();
+    /// <summary>Tema oficial da Câmara → áreas especialistas (config/tecnocracia.yaml).</summary>
+    public IReadOnlyDictionary<string, List<string>> AreasPorTema { get; private init; } = new Dictionary<string, List<string>>();
     /// <summary>Arquivos lidos, para o hash de reprodutibilidade.</summary>
     public IReadOnlyList<string> ArquivosLidos { get; private init; } = Array.Empty<string>();
 
@@ -76,8 +78,17 @@ public sealed class RepositorioDados
             votosCid[Path.GetFileNameWithoutExtension(f)] =
                 JsonSerializer.Deserialize<List<VotoCidadao>>(File.ReadAllText(f), Json) ?? new();
 
+        var areasPorTema = new Dictionary<string, List<string>>();
+        var tecArq = Abs(cenario.Dados.Tecnocracia);
+        if (File.Exists(tecArq))
+        {
+            lidos.Add(tecArq);
+            areasPorTema = CarregadorCenario.Yaml.Deserialize<TecnocraciaArquivo>(File.ReadAllText(tecArq)).Temas;
+        }
+
         return new RepositorioDados
         {
+            AreasPorTema = areasPorTema,
             PopulacaoUf = ufDoc.Ufs,
             Proposicoes = proposicoes,
             Votacoes = votacoes,
@@ -86,6 +97,12 @@ public sealed class RepositorioDados
             VotosCidadaos = votosCid,
             ArquivosLidos = lidos,
         };
+    }
+
+    public sealed class TecnocraciaArquivo
+    {
+        public Dictionary<string, string> Areas { get; set; } = new();
+        public Dictionary<string, List<string>> Temas { get; set; } = new();
     }
 
     public sealed class PopulacaoUfArquivo

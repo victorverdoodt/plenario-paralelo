@@ -72,6 +72,36 @@ static class ComandosDiarios
         return 0;
     }
 
+    /// <summary>
+    /// Completa as proposições modeladas que ainda não têm a linha <c>temas:</c> com os temas oficiais da Câmara.
+    /// Acrescenta no fim do arquivo (preserva comentários e edições à mão); sem tema na Câmara, grava a lista vazia.
+    /// </summary>
+    public static async Task<int> Temas(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var dir = Path.Combine(raiz, "data/proposicoes");
+        var camara = new IngestorPautaCamara(new ClienteHttp());
+        int feitas = 0, falhas = 0;
+        foreach (var f in Directory.EnumerateFiles(dir, "*.yaml", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.Ordinal))
+        {
+            var texto = File.ReadAllText(f);
+            if (System.Text.RegularExpressions.Regex.IsMatch(texto, @"^temas:", System.Text.RegularExpressions.RegexOptions.Multiline)) continue;
+            var id = System.Text.RegularExpressions.Regex.Match(texto, @"^id:\s*(\S+)", System.Text.RegularExpressions.RegexOptions.Multiline).Groups[1].Value;
+            try
+            {
+                if (await camara.IdPorSigla(id) is not { } idc) { Console.WriteLine($"sem id      {id}"); continue; }
+                var temas = await camara.Temas(idc);
+                var linhas = temas.Count == 0 ? "temas: []\n" : "temas:\n" + string.Concat(temas.Select(t => $"- {t}\n"));
+                File.WriteAllText(f, texto.TrimEnd('\n') + "\n" + linhas);
+                Console.WriteLine($"temas       {id}: {string.Join("; ", temas)}");
+                feitas++;
+            }
+            catch (Exception ex) when (ex is HttpRequestException or JsonException) { Console.WriteLine($"falhou      {id}: {ex.Message}"); falhas++; }
+        }
+        Console.WriteLine($"{feitas} proposições com temas, {falhas} falhas");
+        return 0;
+    }
+
     public static async Task<int> Proposicoes(Argumentos a)
     {
         var de = DateOnly.Parse(a.Get("de", Hoje().AddDays(-2).ToString("yyyy-MM-dd")));
@@ -249,6 +279,10 @@ static class ComandosDiarios
         {
             var sigla = siglas.GetValueOrDefault(r.Texto.Id, r.Texto.Sigla);
             if (r.Modelo is null) { Console.WriteLine($"{(r.Erro?.StartsWith("pendente") == true ? "pendente " : "falhou   ")}   {sigla}: {r.Erro}"); continue; }
+            // tema oficial da Câmara, para a Tecnocracia por área (falhando, o comando ingerir temas tenta de novo amanhã)
+            if (pauta.TryGetValue(r.Modelo.Id, out var idTemas))
+                try { r.Modelo.Temas = await camara.Temas(idTemas); }
+                catch (Exception ex) when (ex is HttpRequestException or JsonException) { Console.WriteLine($"sem temas   {sigla}: {ex.Message}"); }
             var yaml = EscritorYaml.Proposicao(r.Modelo);
             if (seco) { Console.WriteLine(yaml); continue; }
             Directory.CreateDirectory(dir);

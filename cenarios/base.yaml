@@ -35,6 +35,14 @@ populacao:
     faixa_etaria:
       # Eleitorado por idade (aprox. TSE 2024).
       distribuicao: { "16_29": 0.24, "30_44": 0.30, "45_59": 0.25, "60_mais": 0.21 }
+    area:
+      # Área de atuação ou formação (config/tecnocracia.yaml), para a "Tecnocracia por área".
+      # SUPOSIÇÃO aproximada da PNAD Contínua (ocupados por grupamento de atividade, mais estudantes, aposentados
+      # e quem está fora da força de trabalho em "outra"); a calibrar com a SIDRA. Sorteada independente da
+      # escolaridade, o que superestima especialistas sem curso superior.
+      distribuicao: { saude: 0.03, educacao: 0.035, direito: 0.01, economia: 0.02, engenharia_ti: 0.025, ciencias: 0.005,
+                      agro_ambiente: 0.05, seguranca: 0.008, adm_publica: 0.025, industria: 0.12, comercio_servicos: 0.22,
+                      cultura_comunicacao: 0.01, humanas: 0.01, estudante: 0.08, aposentado: 0.15, outra: 0.202 }
   continuos:
     # Eixo 1 do teste, Economia: -1 = mais Estado, +1 = mais mercado.
     ideologia_economica:
@@ -265,6 +273,8 @@ dados:
   votacoes: data/votacoes
   choques: data/choques
   votos_cidadaos: data/votos-cidadaos
+  # tema oficial da Câmara → áreas especialistas (Tecnocracia por área)
+  tecnocracia: config/tecnocracia.yaml
 
 saida:
   intervalo_dias: 7

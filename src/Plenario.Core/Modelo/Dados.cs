@@ -48,6 +48,8 @@ public sealed class Proposicao
     public List<Fonte> Fontes { get; set; } = new();
     /// <summary>UFs mais afetadas, para marcar no mapa. Vazio = nacional.</summary>
     public List<string> Locais { get; set; } = new();
+    /// <summary>Temas oficiais da Câmara (GET /proposicoes/{id}/temas), para a Tecnocracia por área.</summary>
+    public List<string> Temas { get; set; } = new();
     public string Status { get; set; } = "rascunho";
     /// <summary>Resumo neutro do que a proposição faz, sem adjetivos.</summary>
     public string? Resumo { get; set; }

@@ -127,6 +127,14 @@ public sealed class IngestorPautaCamara
         return doc.RootElement.Arr("dados").FirstOrDefault().Str("id");
     }
 
+    /// <summary>Temas oficiais da proposição, como a Câmara classifica (ex.: "Saúde", "Direito Penal e Processual Penal").</summary>
+    public async Task<List<string>> Temas(string idCamara, CancellationToken ct = default)
+    {
+        using var doc = await _http.GetJson($"{IngestorCamara.Base}/proposicoes/{idCamara}/temas", ct);
+        return doc.RootElement.Arr("dados").Select(t => t.Str("tema")).OfType<string>().Where(t => t.Length > 0)
+            .Distinct().OrderBy(t => t, StringComparer.Ordinal).ToList();
+    }
+
     /// <summary>Conteúdo da proposição para catalogar. Não busca autores nem partidos, de propósito.</summary>
     public async Task<TextoProposicao> Texto(string idCamara, CancellationToken ct = default)
     {

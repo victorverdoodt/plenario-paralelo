@@ -1,0 +1,20 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "turnstile",
+  "name": "Cloudflare Turnstile",
+  "version": "1.0.0",
+  "description": "Confirmação anti-robô do pedido de link por e-mail.",
+  "config": {
+    "baseUrl": "https://challenges.cloudflare.com",
+    "basePath": "/turnstile/v0"
+  },
+  "endpoints": [
+    {
+      "id": "siteverify",
+      "name": "Conferir o token",
+      "method": "POST",
+      "path": "/siteverify",
+      "requiresAuth": false
+    }
+  ]
+}

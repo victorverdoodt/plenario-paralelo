@@ -1,4 +1,5 @@
 {
  "fonte": "AWS Terrain Tiles (Terrarium), zoom 10: SRTM, ETOPO1 e outros DEMs públicos (ver github.com/tilezen/joerd/blob/master/docs/attribution.md)",
- "formato": "Int16 LE: meio-lado em 1e-4 grau, N, depois N x N altitudes em metros, do norte para o sul e do oeste para o leste"
+ "formato": "Int16 LE: meio-lado em 1e-4 grau, N, depois N x N valores, do norte para o sul e do oeste para o leste. >= 0: terra, altitude em metros. < 0: água, com a superfície em (-valor - 1) metros.",
+ "agua": "Overture Maps, tema base, tipo water (polígonos; inclui © colaboradores do OpenStreetMap, ODbL). Mar: altitude <= 0 no relevo."
 }

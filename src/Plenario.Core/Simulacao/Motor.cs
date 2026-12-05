@@ -90,7 +90,7 @@ public sealed class Motor
                         ? new ResultadoDecisao(true, 0, 0, 0, "ato:" + ato.Id)
                         : Decisor.Indireta(votacoes);
                     var (cedulas, origem) = Cedulas(prop, eleitorado);
-                    urna.Proposicoes.Add(MontadorUrna.Proposicao(_cenario, prop, data, dia, indireta.Aprovada, origem, cedulas));
+                    urna.Proposicoes.Add(MontadorUrna.Proposicao(_cenario, prop, data, dia, indireta.Aprovada, origem, cedulas, _dados.AreasPorTema));
                     var dec = new DecisaoComparada { Data = data, Proposicao = prop.Id, Titulo = prop.Titulo };
                     var evento = new Evento
                     {

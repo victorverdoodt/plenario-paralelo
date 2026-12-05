@@ -1,0 +1,20 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "senado",
+  "name": "Senado Federal (Dados Abertos)",
+  "version": "1.0.0",
+  "description": "Votações do Plenário do Senado (src/Plenario.Ingest/Senado.cs).",
+  "config": {
+    "baseUrl": "https://legis.senado.leg.br",
+    "basePath": "/dadosabertos"
+  },
+  "endpoints": [
+    {
+      "id": "votacoes",
+      "name": "Votações do Plenário",
+      "method": "GET",
+      "path": "/plenario/lista/votacao/{data}",
+      "requiresAuth": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "google-oauth",
+  "name": "Google OAuth 2.0",
+  "version": "1.0.0",
+  "description": "Troca do code pelo token no login com o Google (web/servidor/api.ts).",
+  "config": {
+    "baseUrl": "https://oauth2.googleapis.com",
+    "basePath": "/"
+  },
+  "endpoints": [
+    {
+      "id": "token",
+      "name": "Trocar o code pelo token",
+      "method": "POST",
+      "path": "/token",
+      "requiresAuth": false
+    }
+  ]
+}

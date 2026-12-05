@@ -1,0 +1,20 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "anthropic",
+  "name": "Anthropic Messages API",
+  "version": "1.0.0",
+  "description": "Alternativa ao Gemini na catalogação (config/ia.yaml).",
+  "config": {
+    "baseUrl": "https://api.anthropic.com",
+    "basePath": "/v1"
+  },
+  "endpoints": [
+    {
+      "id": "mensagens",
+      "name": "Criar mensagem",
+      "method": "POST",
+      "path": "/messages",
+      "requiresAuth": false
+    }
+  ]
+}
