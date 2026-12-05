@@ -105,10 +105,8 @@ async function iniciar() {
   // Link de voto compartilhado: abre a pauta e rola até a proposição.
   const proposicao = new URLSearchParams(location.search).get("proposicao");
   if (proposicao && !entrou) {
-    gaveta.carregar().then(() => {
-      gaveta.abrir("abertas");
-      document.getElementById(`p-${proposicao}`)?.scrollIntoView({ block: "start" });
-    });
+    history.replaceState(null, "", location.pathname);
+    gaveta.carregar().then(() => gaveta.mostrarProposicao(proposicao));
   }
 
   progresso(0.03, "Baixando a simulação…");

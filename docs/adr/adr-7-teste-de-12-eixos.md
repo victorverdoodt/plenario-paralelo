@@ -71,8 +71,12 @@ e quem deve decidir. O site também precisava de atalhos do tipo "e se quem pens
   `web/public/figuras/` com `creditos.json`, e o site mostra o crédito do retrato junto da imagem. Ilustração de retrato
   CC BY-SA herda a mesma licença. Quem ainda não tem ilustração aparece só com o texto.
 - **Compartilhar**: o resultado e o voto viram uma imagem gerada no navegador (`web/src/ui/compartilhar.ts`), enviada
-  pelo compartilhamento do aparelho ou baixada. Só a pessoa decide compartilhar; o link do voto leva à proposição
-  (`?proposicao=`), sem identificar quem votou.
+  pelo compartilhamento do aparelho ou baixada. Só a pessoa decide compartilhar. Logo depois do voto, o cartão mostra
+  "Voto registrado!" com Compartilhar, WhatsApp e Copiar link, sem a lista voltar ao topo; nas proposições que a Câmara
+  já votou, quem votou antes vê "Você votou X. A Câmara aprovou/rejeitou" e pode compartilhar o mesmo card com o
+  resultado. O link é `/p/<id>`: uma Pages Function (`web/functions/p/[id].ts`, HTML em `web/servidor/compartilhado.ts`)
+  devolve título e descrição da proposição para a prévia no WhatsApp e nas redes e manda para `/?proposicao=<id>`, que
+  abre a pauta destacando o cartão. O link é igual para todo mundo e não identifica quem votou nem como (ADR-4).
 
 ## Consequências
 
