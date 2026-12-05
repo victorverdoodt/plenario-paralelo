@@ -1,0 +1,26 @@
+{
+  "marx": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001_restored.jpg",
+    "autor": "John Jabez Edwin Mayall",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  },
+  "keynes": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Keynes_1933.jpg",
+    "autor": "Unknown author",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  },
+  "furtado": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Celso_Furtado.tif",
+    "autor": "Unknown",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  }
+}

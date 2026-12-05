@@ -218,8 +218,29 @@ export class Teste {
           const li = el("li");
           const topo = el("div", "afinidade-topo");
           topo.append(el("b", "", `${f.item.nome} (${f.item.anos})`), el("span", "pct", `${f.afinidade}%`));
-          li.append(topo, el("span", "", f.item.descricao), el("small", "fonte", `Base: ${f.item.fonte}`));
+          const texto = el("div", "figura-texto");
+          texto.append(topo, el("span", "", f.item.descricao), el("small", "fonte", `Base: ${f.item.fonte}`));
+          li.append(texto);
           ul.append(li);
+          // Ilustração (pipe em web/scripts/figuras), só para quem já tem; o crédito do retrato vai junto.
+          creditosFiguras().then((cr) => {
+            const c = cr[f.item.id];
+            if (!c) return;
+            const img = el("img", "retrato");
+            img.src = `${import.meta.env.BASE_URL}figuras/${f.item.id}.svg`;
+            img.alt = `Ilustração de ${f.item.nome}`;
+            img.loading = "lazy";
+            li.classList.add("com-retrato");
+            li.prepend(img);
+            const cred = el("small", "fonte");
+            cred.append("Ilustração feita por IA a partir de ");
+            const a = el("a", "", "retrato");
+            a.href = c.retrato; a.target = "_blank"; a.rel = "noopener";
+            const autor = /unknown|desconhecid/i.test(c.autor) ? "autor desconhecido" : c.autor;
+            const licenca = /public domain/i.test(c.licenca) ? "domínio público" : c.licenca;
+            cred.append(a, ` de ${autor} (${licenca})`);
+            texto.append(cred);
+          });
         }
         bloco.append(ul);
       }
@@ -254,4 +275,12 @@ export class Teste {
     acoes.append(refazer, apagar);
     r.append(usar, acoes);
   }
+}
+
+interface CreditoFigura { retrato: string; autor: string; licenca: string }
+let creditos: Promise<Record<string, CreditoFigura>> | null = null;
+/** Créditos das ilustrações prontas (public/figuras/creditos.json); vazio se ainda não houver nenhuma. */
+function creditosFiguras(): Promise<Record<string, CreditoFigura>> {
+  creditos ??= fetch(`${import.meta.env.BASE_URL}figuras/creditos.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  return creditos;
 }

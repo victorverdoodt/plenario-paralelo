@@ -1,0 +1,40 @@
+name: Figuras (retratos e ilustrações)
+
+# Pipe das ilustrações dos pensadores (ADR-7). Etapa 1: acha retratos com licença livre (fontes.json).
+# Etapa 2 é a IA de imagem, fora daqui. Etapa 3: baixa e otimiza as ilustrações escolhidas (ilustracoes.json).
+# Roda quando o pipe muda num ramo de trabalho e grava o resultado no próprio ramo, para revisão no PR.
+on:
+  push:
+    paths: ["web/scripts/figuras/**", ".github/workflows/figuras.yml"]
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  figuras:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: web/.nvmrc
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: node --experimental-strip-types --no-warnings scripts/figuras/fontes.ts
+      - run: node --experimental-strip-types --no-warnings scripts/figuras/baixar.ts
+      - name: Grava no ramo
+        env:
+          RAMO: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/figuras public/figuras 2>/dev/null || git add scripts/figuras
+          git diff --cached --quiet && exit 0
+          git commit -m "Figuras: retratos e ilustrações"
+          git push origin "HEAD:$RAMO"

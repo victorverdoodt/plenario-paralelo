@@ -57,6 +57,13 @@ e quem deve decidir. O site também precisava de atalhos do tipo "e se quem pens
   comum. As listas são equilibradas entre os dois lados da economia (teste em `ideologias.test.ts`). Pensadores são
   só pessoas já falecidas, cada uma com a obra ou o ato público que embasa a posição; políticos vivos ou em atividade
   ficam de fora, por neutralidade. A conta roda no navegador e nada vai ao servidor.
+- **Ilustrações dos pensadores**: um pipe em `web/scripts/figuras/` e no workflow `figuras.yml`, que roda quando o
+  pipe muda num ramo de trabalho. (1) `fontes.ts` acha a pessoa no Wikidata, conferindo nascimento e morte, e pega o
+  retrato oficial no Commons, aceitando só domínio público, CC0, CC BY e CC BY-SA. (2) Uma IA de imagem redesenha o
+  retrato em quatro cores chapadas da paleta, fora do repositório. Os links vão para `ilustracoes.json`. (3)
+  `baixar.ts` e `vetorizar.ts` encaixam cada pixel na paleta e traçam as manchas em SVG (vtracer). O resultado vai para
+  `web/public/figuras/` com `creditos.json`, e o site mostra o crédito do retrato junto da imagem. Ilustração de retrato
+  CC BY-SA herda a mesma licença. Quem ainda não tem ilustração aparece só com o texto.
 - **Compartilhar**: o resultado e o voto viram uma imagem gerada no navegador (`web/src/ui/compartilhar.ts`), enviada
   pelo compartilhamento do aparelho ou baixada. Só a pessoa decide compartilhar; o link do voto leva à proposição
   (`?proposicao=`), sem identificar quem votou.
