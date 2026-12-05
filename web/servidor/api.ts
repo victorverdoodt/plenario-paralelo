@@ -42,6 +42,8 @@ const COOKIE_ESTADO = "__Host-oauth";
 const DIAS_SESSAO = 30;
 const MINUTOS_LINK = 15;
 const LINKS_POR_HORA = 3;
+/** Contas novas por IP em 24 horas (ADR-8). Folgado porque operadoras móveis põem muita gente atrás do mesmo IP. */
+export const CONTAS_POR_IP_DIA = 5;
 const VOTOS = ["sim", "nao", "abstencao"] as const;
 /** Versão do teste de eixos; se as afirmações mudarem, sobe e quem tem perfil antigo refaz. */
 export const VERSAO_TESTE = 1;
@@ -70,7 +72,7 @@ const ROTAS: [string, string, (c: Contexto) => Response | Promise<Response>][] =
   ["GET", "/api/entrar/google", (c) => googleIr(c.url, c.env)],
   ["GET", "/api/entrar/google/volta", (c) => googleVolta(c.req, c.url, c.env, c.rede, c.agora)],
   ["POST", "/api/entrar/email", (c) => emailPedir(c.req, c.url, c.env, c.rede, c.agora)],
-  ["GET", "/api/entrar/email/volta", (c) => emailVolta(c.url, c.env, c.agora)],
+  ["GET", "/api/entrar/email/volta", (c) => emailVolta(c.req, c.url, c.env, c.agora)],
   ["POST", "/api/sair", (c) => sair(c.req, c.env)],
   ["POST", "/api/votar", (c) => votar(c.req, c.url, c.env, c.rede, c.agora)],
   ["POST", "/api/perfil", (c) => gravarPerfil(c.req, c.env, c.agora)],
@@ -126,9 +128,10 @@ async function eu(req: Request, env: Ambiente, agora: Date) {
   return json({ logado: true, votos: Object.fromEntries(results.map((v) => [v.proposicao, v.voto])), perfil: await situacaoPerfil(env, id) });
 }
 
-async function entrar(env: Ambiente, identidade: string, metodo: string, agora: Date, destino: string): Promise<Response> {
+async function entrar(req: Request, env: Ambiente, identidade: string, metodo: string, agora: Date, destino: string): Promise<Response> {
   let u = await env.DB.prepare("SELECT id FROM usuarios WHERE identidade = ?").bind(identidade).first<{ id: string }>();
   if (!u) {
+    if (!(await contaNovaPermitida(req, env, agora))) return new Response(null, { status: 302, headers: { Location: "/?entrou=limite" } });
     u = { id: aleatorio(16) };
     await env.DB.prepare("INSERT INTO usuarios (id, identidade, metodo, criado_em) VALUES (?, ?, ?, ?)")
       .bind(u.id, identidade, metodo, agora.toISOString()).run();
@@ -142,6 +145,27 @@ async function entrar(env: Ambiente, identidade: string, metodo: string, agora: 
   h.append("Set-Cookie", cookie(COOKIE, token, DIAS_SESSAO * 86400));
   h.append("Set-Cookie", cookie(COOKIE_ESTADO, "", 0));
   return new Response(null, { status: 302, headers: h });
+}
+
+/**
+ * Limite de contas novas por IP (ADR-8): conta e registra um HMAC do IP com o dia como sal. Sem IP (testes, rede
+ * local) não limita. Nunca guarda o IP nem liga o registro à conta criada.
+ */
+async function contaNovaPermitida(req: Request, env: Ambiente, agora: Date): Promise<boolean> {
+  const ip = req.headers.get("CF-Connecting-IP");
+  if (!ip || !env.SEGREDO_HASH) return true;
+  const ipHash = await hmac(env.SEGREDO_HASH, `ip:${agora.toISOString().slice(0, 10)}:${ip}`);
+  const ontem = new Date(agora.getTime() - 864e5).toISOString();
+  try {
+    await env.DB.prepare("DELETE FROM contas_por_ip WHERE criado_em < ?").bind(ontem).run();
+    const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM contas_por_ip WHERE ip_hash = ?").bind(ipHash).first<{ n: number }>();
+    if ((n?.n ?? 0) >= CONTAS_POR_IP_DIA) return false;
+    await env.DB.prepare("INSERT INTO contas_por_ip (ip_hash, criado_em) VALUES (?, ?)").bind(ipHash, agora.toISOString()).run();
+  } catch (e) {
+    // Sem a tabela (migração 0006 ainda não aplicada), o login segue: o limite é uma barreira a mais, não a única.
+    console.error("limite por IP indisponível", e);
+  }
+  return true;
 }
 
 async function sair(req: Request, env: Ambiente) {
@@ -187,7 +211,7 @@ async function googleVolta(req: Request, url: URL, env: Ambiente, rede: Rede, ag
       || c.aud !== env.GOOGLE_CLIENT_ID || Number(c.exp) * 1000 < agora.getTime()
       || c.email_verified !== true || typeof c.email !== "string")
     throw new ErroHttp(400, "conta do Google sem e-mail verificado");
-  return entrar(env, await identidadeEmail(env, c.email), "google", agora, "/?entrou=1");
+  return entrar(req, env, await identidadeMigrada(env, c.email), "google", agora, "/?entrou=1");
 }
 
 // ---------- link por e-mail ----------
@@ -206,7 +230,7 @@ async function emailPedir(req: Request, url: URL, env: Ambiente, rede: Rede, ago
   });
   if (!ts.ok || !((await ts.json()) as { success?: boolean }).success) throw new ErroHttp(400, "confirmação anti-robô falhou");
 
-  const identidade = await identidadeEmail(env, email);
+  const identidade = await identidadeMigrada(env, email);
   const umaHora = new Date(agora.getTime() - 3600e3).toISOString();
   const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM links_email WHERE identidade = ? AND criado_em > ?")
     .bind(identidade, umaHora).first<{ n: number }>();
@@ -233,14 +257,14 @@ async function emailPedir(req: Request, url: URL, env: Ambiente, rede: Rede, ago
   return json({ ok: true });
 }
 
-async function emailVolta(url: URL, env: Ambiente, agora: Date) {
+async function emailVolta(req: Request, url: URL, env: Ambiente, agora: Date) {
   const token = url.searchParams.get("t") ?? "";
   const h = await sha256(token);
   // Confere e gasta o link num comando só: dois cliques ao mesmo tempo no mesmo link não abrem duas sessões.
   const l = await env.DB.prepare("UPDATE links_email SET usado = 1 WHERE token_hash = ? AND usado = 0 AND expira_em >= ? RETURNING identidade")
     .bind(h, agora.toISOString()).first<{ identidade: string }>();
   if (!l) return new Response(null, { status: 302, headers: { Location: "/?entrou=expirado" } });
-  return entrar(env, l.identidade, "email", agora, "/?entrou=1");
+  return entrar(req, env, l.identidade, "email", agora, "/?entrou=1");
 }
 
 // ---------- votos ----------
@@ -435,11 +459,50 @@ async function sha256(s: string) {
   return [...new Uint8Array(d)].map((x) => x.toString(16).padStart(2, "0")).join("");
 }
 
+/** Provedores em que "+apelido" chega na mesma caixa. Em domínios fora da lista o "+" fica (pode ser outra pessoa). */
+const COM_APELIDO = new Set(["gmail.com", "googlemail.com", "outlook.com", "outlook.com.br", "hotmail.com", "hotmail.com.br",
+  "live.com", "msn.com", "icloud.com", "me.com", "mac.com", "proton.me", "protonmail.com", "pm.me", "fastmail.com"]);
+
+/**
+ * A mesma caixa de e-mail escrita de jeitos diferentes vira uma identidade só (ADR-8): minúsculas, sem "+apelido"
+ * nos provedores que o aceitam e, no Gmail, sem pontos (googlemail.com é o mesmo Gmail).
+ */
+export function normalizarEmail(email: string): string {
+  const e = email.trim().toLowerCase();
+  const arroba = e.lastIndexOf("@");
+  if (arroba < 1) return e;
+  let local = e.slice(0, arroba);
+  let dominio = e.slice(arroba + 1);
+  if (dominio === "googlemail.com") dominio = "gmail.com";
+  if (COM_APELIDO.has(dominio)) local = local.split("+")[0] || local;
+  if (dominio === "gmail.com") local = local.replace(/\./g, "");
+  return `${local}@${dominio}`;
+}
+
+async function hmac(segredo: string, texto: string) {
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(segredo), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const s = await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(texto));
+  return [...new Uint8Array(s)].map((x) => x.toString(16).padStart(2, "0")).join("");
+}
+
 export async function identidadeEmail(env: Ambiente, email: string) {
   if (!env.SEGREDO_HASH) throw new ErroHttp(503, "servidor sem SEGREDO_HASH");
-  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(env.SEGREDO_HASH), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
-  const s = await crypto.subtle.sign("HMAC", k, new TextEncoder().encode("email:" + email.trim().toLowerCase()));
-  return [...new Uint8Array(s)].map((x) => x.toString(16).padStart(2, "0")).join("");
+  return hmac(env.SEGREDO_HASH, "email:" + normalizarEmail(email));
+}
+
+/**
+ * Identidade normalizada, levando junto a conta de quem entrou antes da normalização com o e-mail escrito de outro
+ * jeito (com ponto ou "+apelido"): se só existe a conta antiga, ela passa a usar a identidade nova e não perde nada.
+ * Se já existem as duas, fica a normalizada. É seguro fazer antes do clique no link: as duas formas são a mesma caixa.
+ */
+async function identidadeMigrada(env: Ambiente, email: string) {
+  const nova = await identidadeEmail(env, email);
+  const antiga = await hmac(env.SEGREDO_HASH!, "email:" + email.trim().toLowerCase());
+  if (antiga !== nova) {
+    const jaTem = await env.DB.prepare("SELECT 1 AS x FROM usuarios WHERE identidade = ?").bind(nova).first();
+    if (!jaTem) await env.DB.prepare("UPDATE usuarios SET identidade = ? WHERE identidade = ?").bind(nova, antiga).run();
+  }
+  return nova;
 }
 
 function lerJwt(t: string): Record<string, unknown> {
