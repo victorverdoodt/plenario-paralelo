@@ -10,7 +10,7 @@
     "mapa": "node scripts/gerar-mapa.mjs",
     "exemplo": "node scripts/copiar-exemplo.mjs",
     "test:api": "node --experimental-strip-types --no-warnings --test servidor/api.test.ts servidor/agregar.test.ts servidor/pico.test.ts",
-    "test:sim": "node --experimental-strip-types --no-warnings --test src/sim/sociedade.test.ts src/sim/impacto.test.ts src/sim/amostra.test.ts src/sim/matrizes.test.ts src/sim/conhecimento.test.ts src/sim/areas.test.ts src/sim/eixos.test.ts"
+    "test:sim": "node --experimental-strip-types --no-warnings --test src/sim/sociedade.test.ts src/sim/impacto.test.ts src/sim/amostra.test.ts src/sim/matrizes.test.ts src/sim/conhecimento.test.ts src/sim/areas.test.ts src/sim/eixos.test.ts src/sim/ideologias.test.ts"
   },
   "dependencies": {
     "@fontsource-variable/nunito": "^5.3.0",

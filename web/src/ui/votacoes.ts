@@ -1,5 +1,6 @@
 import { Participacao, type Voto } from "./participacao";
 import { avisoAmostra, LIMITE_BASE_PEQUENA } from "../sim/amostra";
+import { cardVoto, compartilhar } from "./compartilhar";
 
 // Gaveta com o que está em votação (prazo igual ao da Câmara) e com o voto de cada parlamentar nas votações reais.
 
@@ -164,6 +165,7 @@ export class Gaveta {
 
   private cartao(a: Aberta): HTMLElement {
     const c = el("article", "proposta " + a.estado);
+    c.id = `p-${a.id}`;
     const cab = el("header");
     cab.append(el("span", "selo", a.sigla));
     cab.append(el("span", "prazo", a.estado === "aberta"
@@ -205,6 +207,19 @@ export class Gaveta {
         votar.append(b);
       }
       if (meu) msg.textContent = "Seu voto pode ser trocado até a Câmara votar.";
+      let comp: HTMLButtonElement | null = null;
+      if (meu) {
+        // Compartilhar o próprio voto é escolha da pessoa; o link leva só à proposição.
+        comp = el("button", "compartilhar", "Compartilhar meu voto");
+        const rot = { sim: "SIM", nao: "NÃO", abstencao: "ABSTENÇÃO" }[meu];
+        comp.onclick = async () => {
+          msg.textContent = await compartilhar({
+            imagem: cardVoto(`Votei ${rot}`, a.sigla, a.titulo ?? a.ementa ?? a.id, "A Câmara ainda vai votar."), arquivo: `voto-${a.id}.png`,
+            texto: `Votei ${rot} no ${a.sigla} antes dos deputados. E você?`,
+            url: `${location.origin}/?proposicao=${encodeURIComponent(a.id)}`,
+          }) || msg.textContent;
+        };
+      }
       else if (!p.disponivel) msg.textContent = "O voto abre com o login (em breve).";
       const pl = p.placar[a.id];
       const placar = el("div", "placar-popular");
@@ -230,6 +245,8 @@ export class Gaveta {
         placar.append(aviso);
         if (av.nivel !== "faltam") placar.append(el("p", "nota-amostra", "Quem vota aqui escolheu participar; não é uma amostra sorteada da população."));
       }
+      votar.append(msg);
+      if (comp) votar.append(comp);
       c.append(votar, placar);
     } else if (a.votacaoCamara) {
       const b = el("button", "ver-votos", "Ver como cada deputado votou");
