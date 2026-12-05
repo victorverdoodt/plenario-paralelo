@@ -120,7 +120,12 @@ h2, h3, .modal > header h3, .projecoes > header h2 { font-family: "Nunito Variab
 #legenda summary { cursor: pointer; color: var(--apagado); }
 #legenda ul { margin: 8px 0 0; padding-left: 16px; line-height: 1.5; }
 
-#carregando { position: fixed; inset: 0; display: grid; place-items: center; font-size: 15px; color: var(--apagado); }
+#carregando { position: fixed; inset: 0; display: grid; place-items: center; font-size: 14px; color: var(--apagado); z-index: 80; transition: opacity 0.4s; }
+#carregando.saindo { opacity: 0; pointer-events: none; }
+#carregando .caixa { display: grid; justify-items: center; gap: 14px; width: min(280px, 76vw); }
+#carregando .barra { width: 100%; height: 8px; border-radius: 999px; background: rgba(31, 58, 95, 0.12); overflow: hidden; }
+#carregando .cheio { height: 100%; width: 0; border-radius: 999px; background: var(--urna); box-shadow: inset 0 -2px 0 rgba(0,0,0,0.08); transition: width 0.25s ease-out; }
+#carregando .etapa { text-align: center; min-height: 1.4em; }
 
 .evento.novo { animation: entrar 0.4s ease; }
 @keyframes entrar { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
