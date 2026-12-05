@@ -245,13 +245,12 @@
     "id": "degaulle",
     "qid": "Q2042",
     "arquivo": "General Charles de Gaulle in 1945.jpg",
-    "aceita": false,
+    "aceita": true,
     "licenca": "No restrictions",
     "autor": "The National Archives UK",
     "licencaUrl": "https://www.flickr.com/commons/usage/",
     "pagina": "https://commons.wikimedia.org/wiki/File:General_Charles_de_Gaulle_in_1945.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/General_Charles_de_Gaulle_in_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "motivo": "licença não livre"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/General_Charles_de_Gaulle_in_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "mendes",
