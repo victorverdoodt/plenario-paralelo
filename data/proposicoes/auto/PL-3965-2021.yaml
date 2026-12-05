@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3965-2021
+titulo: 'PL 3965/2021: Permite destinar receita de multas de trânsito para custear habilitação de pessoas de baixa renda'
+ementa: >-
+  Altera a Lei nº 9.503, de 23 de setembro de 1997, para prever destinação de recursos arrecadados com multas para custeio do processo de habilitação de condutores de baixa renda.
+
+
+  NOVA EMENTA: Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), a fim de permitir a destinação de recursos arrecadados com multas de trânsito para o custeio da habilitação de condutores de baixa renda.
+resumo: O projeto altera o Código de Trânsito Brasileiro para autorizar o uso de recursos arrecadados com multas de trânsito no custeio do processo de formação de condutores de baixa renda. A medida é direcionada a candidatos hipossuficientes inscritos no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico). Na prática, a proposta cria uma nova possibilidade de aplicação para a receita das infrações de trânsito pelos órgãos competentes.
+argumentos_favor:
+- Defensores apontam que a medida amplia o acesso ao mercado de trabalho e à geração de renda para cidadãos que dependem da habilitação para atuar como motoristas ou entregadores.
+- Argumenta-se que o custeio reduz a circulação de condutores sem carteira de habilitação, contribuindo para a formalização, a qualificação técnica e a segurança no trânsito.
+- Sustenta-se que a proposta aproveita recursos já vinculados ao sistema de trânsito para promover inclusão social, sem a necessidade de criar novos tributos.
+argumentos_contra:
+- Críticos apontam que a medida desvia recursos destinados à sinalização, engenharia de tráfego, fiscalização e educação viária, podendo reduzir investimentos na prevenção de acidentes.
+- Argumenta-se que vincular a receita de infrações ao financiamento de benefícios sociais pode gerar incentivos inadequados para o aumento da arrecadação por meio de multas.
+- Sustenta-se que o subsídio à habilitação não resolve custos contínuos de acesso e manutenção de veículos, além de gerar novas despesas administrativas para triagem e controle.
+posicao:
+  distribuicao: -0.4
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3965/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2306513
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2102634
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9562067dc573a14323e3a4d2e37c7d0e344d559d00350e0045be01cb9d0904cc
+  gerado_em: 2026-12-05T14:32:20Z
+  confianca: baixa
+  ajustes: []

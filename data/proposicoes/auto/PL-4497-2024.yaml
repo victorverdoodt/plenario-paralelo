@@ -1,0 +1,49 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4497-2024
+titulo: 'PL 4497/2024: Altera regras para ratificação de registros de imóveis rurais em faixa de fronteira'
+ementa: Dispõe sobre a ratificação dos registros imobiliários decorrentes de alienações e concessões de terras públicas situadas nas faixas de fronteira e altera a Lei nº 13.178, de 22 de outubro de 2015.
+resumo: A proposta estabelece diretrizes e requisitos para a ratificação de registros imobiliários originados de alienações e concessões de terras públicas situadas nas faixas de fronteira. Para isso, altera a Lei nº 13.178, de 22 de outubro de 2015, que trata da validação de títulos de propriedade rural nessas regiões. O texto busca definir os critérios administrativos e registrais aplicáveis aos imóveis rurais localizados ao longo das fronteiras terrestres nacionais.
+argumentos_favor:
+- Defensores da medida afirmam que a atualização das regras traz segurança jurídica para produtores rurais que ocupam e produzem nessas áreas há décadas, evitando disputas fundiárias.
+- Argumenta-se que a regularização dos registros facilita o acesso a crédito agrícola, financiamentos e investimentos produtivos, impulsionando o desenvolvimento econômico das regiões de fronteira.
+- Apoiadores destacam que critérios claros na lei reduzem entraves cartoriais e administrativos, permitindo que proprietários cumpram exigências legais e ambientais de forma mais ágil.
+argumentos_contra:
+- Críticos da proposta alertam que mudanças nos critérios de ratificação podem enfraquecer a fiscalização sobre terras públicas da União, favorecendo a grilagem e a concentração fundiária.
+- Argumenta-se que a flexibilização na validação de títulos em áreas de fronteira pode estimular o desmatamento e dificultar a proteção ambiental e de territórios tradicionais.
+- Opositores apontam que a confirmação de propriedades privadas na faixa de fronteira exige controle rigoroso por envolver questões estratégicas de soberania e segurança nacional.
+posicao:
+  economica: 0.25
+  ambiente: 0.2
+efeitos: []
+locais:
+- AC
+- AM
+- AP
+- MS
+- MT
+- PA
+- PR
+- RO
+- RR
+- RS
+- SC
+temas:
+- Administração Pública
+- Direito Civil e Processual Civil
+- Estrutura Fundiária
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4497/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471177
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2825379
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: aa9166a71e4e2476e9d341e5a3ff5e65214591bf5b627a9349005204e5739473
+  gerado_em: 2026-12-05T14:32:20Z
+  confianca: baixa
+  ajustes: []

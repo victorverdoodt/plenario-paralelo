@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5041-2025
+titulo: 'PL 5041/2025: Garante o transporte gratuito de bagagem de mão e item pessoal em voos no país'
+ementa: Dispõe sobre o direito do passageiro aéreo ao transporte gratuito de bagagem de mão e item pessoal em voos domésticos e internacionais operados em território nacional, e dá outras providências.
+resumo: O projeto assegura aos passageiros o direito ao transporte gratuito de uma bagagem de mão e de um item pessoal em voos domésticos e internacionais operados em território brasileiro. A proposta proíbe as empresas de transporte aéreo de cobrarem tarifas adicionais por esses volumes. Também estabelece diretrizes voltadas à defesa do consumidor na prestação do serviço aéreo.
+argumentos_favor:
+- Defensores da proposta apontam que a gratuidade protege o consumidor contra cobranças adicionais e evita surpresas no valor final da passagem aérea.
+- Apoiadores argumentam que garantir o transporte de bagagem de mão sem custo promove transparência nos preços e assegura um padrão mínimo no serviço prestado.
+- Grupos de defesa do consumidor sustentam que a proibição de cobrança preserva o direito básico de locomoção com pertences essenciais sem onerar quem viaja a trabalho ou lazer.
+argumentos_contra:
+- Críticos da medida afirmam que proibir a cobrança por bagagem de mão reduz a flexibilidade comercial das empresas e impede tarifas mais baratas para quem viaja sem volumes.
+- Representantes do setor aéreo argumentam que os custos operacionais pelo uso do espaço em cabine tendem a ser repassados ao preço médio das passagens, encarecendo os bilhetes para todos.
+- Opositores avaliam que maior regulação sobre serviços e preços desestimula a entrada de companhias de baixo custo no mercado brasileiro e restringe a concorrência.
+posicao:
+  economica: -0.4
+efeitos: []
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Turismo
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5041/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570007
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3017762
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ab82d87492fe40e5f1b254c93f40e90b6a75587130d58804e05a644965ea313a
+  gerado_em: 2026-12-05T14:32:20Z
+  confianca: media
+  ajustes: []

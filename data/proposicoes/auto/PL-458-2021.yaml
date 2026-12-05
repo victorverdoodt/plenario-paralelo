@@ -1,0 +1,49 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-458-2021
+titulo: 'PL 458/2021: Institui o Regime Especial de Atualização e Regularização Patrimonial (Rearp) para bens de origem lícita'
+ementa: Institui o Regime Especial de Atualização e Regularização Patrimonial (Rearp) para atualização, por pessoa física, do valor de bens móveis e imóveis adquiridos com recursos de origem lícita e localizados no território nacional, e regularização, por pessoa física ou jurídica, de bens ou direitos de origem lícita que não tenham sido declarados ou tenham sido declarados com omissão ou incorreção em relação a dados essenciais.
+resumo: A proposta cria o Regime Especial de Atualização e Regularização Patrimonial (Rearp) voltado a bens e direitos de origem lícita. Pelo mecanismo, pessoas físicas podem atualizar o valor de bens móveis e imóveis localizados no Brasil mediante pagamento de Imposto de Renda. Além disso, pessoas físicas e jurídicas podem regularizar ativos lícitos não declarados ou informados com omissão ou incorreção, obtendo a extinção da punibilidade tributária após o recolhimento do tributo devido.
+argumentos_favor:
+- Defensores da proposta afirmam que o regime amplia a arrecadação tributária no curto prazo ao estimular a regularização e a atualização voluntária de ativos.
+- Apontam que a atualização dos valores de imóveis e bens corrige defasagens acumuladas ao longo do tempo e aumenta a segurança jurídica dos contribuintes.
+- Sustentam que a medida facilita a reinserção de bens e direitos lícitos na formalidade econômica, favorecendo o acesso a crédito e novos investimentos.
+argumentos_contra:
+- Críticos da proposta argumentam que a extinção de punibilidade e condições diferenciadas beneficiam quem omitiu dados ao fisco em comparação aos contribuintes adimplentes.
+- Afirmam que programas recorrentes de regularização criam incentivos negativos, estimulando a expectativa de futuras anistias fiscais.
+- Apontam que a medida tende a concentrar benefícios em contribuintes de maior patrimônio e pode reduzir a arrecadação potencial de longo prazo sobre ganhos de capital.
+posicao:
+  distribuicao: 0.2
+  seguranca: -0.2
+  orcamento: 0.3
+efeitos:
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: 0.08
+  defasagem_dias: 90
+  duracao_dias: 365
+  persistente: false
+- indicador: divida_publica
+  tipo: absoluto
+  valor: -0.08
+  defasagem_dias: 90
+  duracao_dias: 365
+  persistente: false
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 458/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2279186
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1997864
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d9d07a809b1c14ba607df53870d758253820465d3e92c5994c6659b6de335730
+  gerado_em: 2026-12-05T14:32:20Z
+  confianca: baixa
+  ajustes: []
