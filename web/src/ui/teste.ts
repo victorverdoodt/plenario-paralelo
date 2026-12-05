@@ -3,7 +3,7 @@
 
 import { iconeEl } from "./icones";
 import { AFIRMACOES, EIXOS, ORDEM, ORDEM_CURTO, ORDEM_RESTO, pontuar, type Resposta } from "../sim/eixos";
-import { FIGURAS, IDEOLOGIAS, METODOS, comparar, maisProximos, type Metodo } from "../sim/ideologias";
+import { FIGURAS, IDEOLOGIAS, METODOS, comparar, maisProximos, type Afinidade, type Arquetipo, type Figura, type Metodo } from "../sim/ideologias";
 import { cardResultado, compartilhar } from "./compartilhar";
 
 const CHAVE = "plenario.teste12.v1";
@@ -155,10 +155,56 @@ export class Teste {
     if (this.aoConcluir) { const f = this.aoConcluir; this.aoConcluir = null; this.fechar(); f(); }
   }
 
+  /** Card do topo: a ideologia mais perto, o jeito de decidir e a figura mais parecida, com o botão de compartilhar. */
+  private destaque(ideo: Afinidade<Arquetipo>, metodo: Afinidade<Metodo> | undefined, fig: Afinidade<Figura> | undefined,
+    comp: HTMLElement, msg: HTMLElement): HTMLElement {
+    const card = el("section", "destaque");
+    const topo = el("div", "destaque-topo");
+    const titulo = el("div", "destaque-titulo");
+    titulo.append(el("small", "", "Você fica mais perto de"), el("strong", "", ideo.item.nome), el("span", "pct", `${ideo.afinidade}% de afinidade`));
+    topo.append(titulo);
+    card.append(topo);
+    const linhas = el("div", "destaque-linhas");
+    if (metodo) {
+      const m = el("div", "destaque-linha");
+      const ic = iconeEl(metodo.item.atalho ?? (metodo.item.sociedade === "congresso" ? "indireta" : "direta"), 44);
+      if (ic) m.append(ic);
+      const t = el("span");
+      t.append(el("small", "", "Seu jeito de decidir"), el("b", "", metodo.item.nome));
+      m.append(t);
+      linhas.append(m);
+    }
+    if (fig) {
+      const f = el("div", "destaque-linha");
+      const t = el("span");
+      t.append(el("small", "", "Suas respostas lembram"), el("b", "", fig.item.nome));
+      f.append(t);
+      linhas.append(f);
+      retratoDe(fig.item).then((r) => { if (r) f.prepend(r.img); });
+    }
+    card.append(linhas, comp, msg);
+    return card;
+  }
+
   private resultado() {
     const p = pontuar(this.s.respostas);
     const r = this.raiz;
     r.replaceChildren(this.cabecalho("Seu resultado"));
+    // Ideologias e método mais próximos: arquétipos públicos em sim/ideologias.ts, conta feita aqui no navegador.
+    const ideos = maisProximos(p, IDEOLOGIAS, 3);
+    const [metodo] = maisProximos(p, METODOS, 1);
+    const figs = maisProximos(p, FIGURAS, 3);
+    const comp = el("button", "compartilhar", "Compartilhar meu resultado");
+    const msgComp = el("p", "msg");
+    comp.onclick = async () => {
+      const nome = ideos[0]?.item.nome ?? null;
+      msgComp.textContent = await compartilhar({
+        imagem: cardResultado(p, nome, metodo?.item.nome ?? null, figs[0]?.item.nome ?? null), arquivo: "meu-resultado-12-eixos.png",
+        texto: nome ? `Deu ${nome} no teste de 12 eixos do Plenário Paralelo. E você?` : "Fiz o teste de 12 eixos do Plenário Paralelo. E você?",
+        url: `${location.origin}/#teste`,
+      });
+    };
+    if (ideos.length) r.append(this.destaque(ideos[0], metodo, figs[0], comp, msgComp));
     r.append(el("p", "explica", "Cada barra vai de um polo ao outro. O ponto marca onde você ficou; eixos com menos de 3 respostas ficam em branco."));
     if (this.s.modo === "curto") r.append(el("p", "explica", "Você fez o teste curto, com 3 afirmações por eixo. Completando as outras 24, o resultado fica mais preciso."));
     const lista = el("div", "eixos");
@@ -184,10 +230,6 @@ export class Teste {
     }
     r.append(lista);
 
-    // Ideologias e método mais próximos: arquétipos públicos em sim/ideologias.ts, conta feita aqui no navegador.
-    const ideos = maisProximos(p, IDEOLOGIAS, 3);
-    const [metodo] = maisProximos(p, METODOS, 1);
-    const figs = maisProximos(p, FIGURAS, 3);
     if (ideos.length) {
       const bloco = el("div", "afinidades");
       bloco.append(el("h4", "", "Ideologias mais perto de você"));
@@ -227,15 +269,11 @@ export class Teste {
           li.append(texto);
           ul.append(li);
           // Ilustração (pipe em web/scripts/figuras), só para quem já tem; o crédito do retrato vai junto.
-          creditosFiguras().then((cr) => {
-            const c = cr[f.item.id];
-            if (!c) return;
-            const img = el("img", "retrato");
-            img.src = `${import.meta.env.BASE_URL}figuras/${f.item.id}.svg`;
-            img.alt = `Ilustração de ${f.item.nome}`;
-            img.loading = "lazy";
+          retratoDe(f.item).then((r) => {
+            if (!r) return;
+            const c = r.credito;
             li.classList.add("com-retrato");
-            li.prepend(img);
+            li.prepend(r.img);
             const cred = el("small", "fonte");
             cred.append("Ilustração feita por IA a partir de ");
             const a = el("a", "", "retrato");
@@ -251,17 +289,7 @@ export class Teste {
       bloco.append(el("p", "explica", "São arquétipos, não partidos: cada um fixa só os eixos que o definem. Os pensadores são figuras históricas, lidas pela obra citada. A porcentagem é a proximidade nesses eixos: 100% é igual, 0% é o oposto."));
       r.append(bloco);
     }
-    const comp = el("button", "compartilhar", "Compartilhar meu resultado");
-    const msgComp = el("p", "msg");
-    comp.onclick = async () => {
-      const nome = ideos[0]?.item.nome ?? null;
-      msgComp.textContent = await compartilhar({
-        imagem: cardResultado(p, nome, metodo?.item.nome ?? null, figs[0]?.item.nome ?? null), arquivo: "meu-resultado-12-eixos.png",
-        texto: nome ? `Deu ${nome} no teste de 12 eixos do Plenário Paralelo. E você?` : "Fiz o teste de 12 eixos do Plenário Paralelo. E você?",
-        url: `${location.origin}/#teste`,
-      });
-    };
-    r.append(comp, msgComp);
+    if (!ideos.length) r.append(comp, msgComp);
     const alvo = Object.fromEntries(Object.entries(p).filter(([, v]) => v !== null)) as Record<string, number>;
     const usar = el("button", "primario", "Ver o Brasil decidido por quem pensa como você");
     usar.disabled = Object.keys(alvo).length === 0;
@@ -279,6 +307,17 @@ export class Teste {
     acoes.append(refazer, apagar);
     r.append(usar, acoes);
   }
+}
+
+/** Retrato ilustrado da figura, se já houver um (pipe em web/scripts/figuras); `null` enquanto não houver. */
+async function retratoDe(f: Figura): Promise<{ img: HTMLImageElement; credito: CreditoFigura } | null> {
+  const c = (await creditosFiguras())[f.id];
+  if (!c) return null;
+  const img = el("img", "retrato");
+  img.src = `${import.meta.env.BASE_URL}figuras/${f.id}.svg`;
+  img.alt = `Ilustração de ${f.nome}`;
+  img.loading = "lazy";
+  return { img, credito: c };
 }
 
 interface CreditoFigura { retrato: string; autor: string; licenca: string }

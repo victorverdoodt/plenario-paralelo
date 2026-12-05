@@ -55,11 +55,16 @@ e quem deve decidir. O site também precisava de atalhos do tipo "e se quem pens
   (`IDEOLOGIAS`, `METODOS` e `FIGURAS` em `web/src/sim/ideologias.ts`). Cada item fixa só os eixos que o definem; a
   afinidade é 100 × (1 − d ÷ 1,5), no mínimo 0, com d a raiz da média dos quadrados das diferenças nesses eixos, e exige 2
   eixos em comum (com ÷ 2, quase tudo ficava entre 60% e 80%). Cada item mostra os eixos em que a pessoa fica perto (diferença
-  até 0,4) e longe (0,9 ou mais), com o ícone do eixo, para explicar a porcentagem. As listas são equilibradas entre os dois lados da economia (teste em `ideologias.test.ts`). Pensadores são
+  até 0,4) e longe (0,9 ou mais), com o ícone do eixo, para explicar a porcentagem. Um item pode pesar um eixo mais que os
+  outros (`pesos`): nos métodos, "Quem decide" pesa 3, porque é ele que separa votar cada lei de delegar; "Mudança"
+  desempata vizinhos (representativa e consenso, tecnocracia e epistocracia) e "Federação" puxa o federativo. As listas são
+  equilibradas entre os dois lados da economia, e cada ideologia tem um pensador com 70% ou mais, com teto parecido à
+  esquerda e à direita (testes em `ideologias.test.ts`). O topo do resultado é um card com a ideologia mais perto, o
+  método, o pensador mais parecido (com a ilustração, se houver) e o botão de compartilhar. Pensadores são
   só pessoas já falecidas, cada uma com a obra ou o ato público que embasa a posição; políticos vivos ou em atividade
   ficam de fora, por neutralidade. A conta roda no navegador e nada vai ao servidor.
 - **Ilustrações dos pensadores**: um pipe em `web/scripts/figuras/` e no workflow `figuras.yml`, que roda quando o
-  pipe muda num ramo de trabalho. (1) `fontes.ts` acha a pessoa no Wikidata, conferindo nascimento e morte, e pega o
+  pipe ou a lista de figuras (`ideologias.ts`) muda num ramo de trabalho. (1) `fontes.ts` acha a pessoa no Wikidata, conferindo nascimento e morte, e pega o
   retrato oficial no Commons, aceitando só domínio público, CC0, CC BY e CC BY-SA. (2) Uma IA de imagem redesenha o
   retrato em quatro cores chapadas da paleta, fora do repositório. Os links vão para `ilustracoes.json`. (3)
   `baixar.ts` e `vetorizar.ts` encaixam cada pixel na paleta e traçam as manchas em SVG (vtracer). O resultado vai para

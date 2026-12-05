@@ -98,7 +98,7 @@ public sealed class Motor
                         Locais = prop.Locais.ToList(),
                         Fontes = (ato != null
                                 ? new[] { new FonteEvento($"{ato.Tipo} {ato.Numero}: {ato.Ementa}", ato.Url) }
-                                : votacoes.Select(v => new FonteEvento($"Votação {(v.Casa == "camara" ? "na Câmara" : "no Senado")} em {v.Data:dd/MM/yyyy}: {v.Placar.Sim} sim, {v.Placar.Nao} não", v.Url)))
+                                : votacoes.Select(v => new FonteEvento(DescreverVotacao(v), v.Url)))
                             .Concat(prop.Fontes.Select(f => new FonteEvento(f.Titulo, f.Url))).ToList(),
                     };
                     foreach (var s in sociedades)
@@ -226,5 +226,20 @@ public sealed class Motor
         }
         sha.TransformFinalBlock(Array.Empty<byte>(), 0, 0);
         return Convert.ToHexString(sha.Hash!).ToLowerInvariant();
+    }
+
+    /// <summary>Texto da fonte de uma votação no feed; votação simbólica (placar 0 x 0) diz o resultado em vez do placar.</summary>
+    public static string DescreverVotacao(Votacao v)
+    {
+        var casa = v.Casa == "camara" ? "na Câmara" : "no Senado";
+        var data = v.Data.ToString("dd/MM/yyyy", System.Globalization.CultureInfo.InvariantCulture);
+        if (v.Placar.Sim + v.Placar.Nao == 0)
+            return $"Votação simbólica {casa} em {data}: " + (v.Aprovada switch
+            {
+                true => "aprovada",
+                false => "rejeitada",
+                _ => "resultado não informado",
+            });
+        return $"Votação {casa} em {data}: {v.Placar.Sim} sim, {v.Placar.Nao} não";
     }
 }

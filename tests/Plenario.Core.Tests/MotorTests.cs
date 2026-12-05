@@ -110,4 +110,13 @@ public class MotorTests
         double sp = agentes.Where(a => a.Uf == "SP").Sum(a => a.Peso) / agentes.Sum(a => a.Peso);
         Assert.Equal(44_411_238.0 / 203_080_756, sp, 6);
     }
+
+    [Fact]
+    public void Votacao_simbolica_mostra_o_resultado_e_nao_um_placar_zerado()
+    {
+        var simb = new Votacao { Casa = "camara", Data = new DateOnly(2026, 12, 4), Aprovada = true };
+        Assert.Equal("Votação simbólica na Câmara em 04/12/2026: aprovada", Motor.DescreverVotacao(simb));
+        var nominal = new Votacao { Casa = "senado", Data = new DateOnly(2026, 12, 4), Aprovada = false, Placar = new Placar { Sim = 20, Nao = 41 } };
+        Assert.Equal("Votação no Senado em 04/12/2026: 20 sim, 41 não", Motor.DescreverVotacao(nominal));
+    }
 }
