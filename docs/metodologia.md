@@ -154,6 +154,13 @@ e cor sorteados de forma estável: a posição da mancha urbana é real, o desen
 registrada, a altura é sorteada entre 1 e 4 andares. A cidade inteira assenta numa base plana na altura do degrau
 mais alto sob ela, porque o mapa é feito de hexágonos de ~33 km em degraus e uma cidade cobre vários deles.
 
+As ruas do centro de cada lugar (raio de 0,04 grau nas capitais e 0,03 nas outras cidades) vêm do tema
+transportation do mesmo release do Overture, das vias expressas às ruas locais (sem trilhas, calçadas e acessos
+internos), extraídas por `scripts/geo/predios/ov_vias.py` em `web/public/predios/v/<id>.bin` e desenhadas como faixas
+com a largura típica de cada classe. De perto, carros andam por elas e pessoas pelas calçadas, em tamanho real e um
+pouco mais rápidos que na vida real para o movimento aparecer; são ilustrativos, não dados de tráfego. De longe, o
+mapa continua a maquete, com peças maiores que o real para serem vistas.
+
 ### Desmatamento
 
 `web/src/dados/desmatamento.json`, gerado por `scripts/geo/gerar_desmatamento.py`, traz para cada hexágono a perda de

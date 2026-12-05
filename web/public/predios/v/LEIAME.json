@@ -1,0 +1,13 @@
+{
+ "fonte": "Overture Maps Foundation, transportation 2026-11-18.0 (ODbL; inclui © colaboradores do OpenStreetMap)",
+ "formato": "Int16 little-endian; por via: classe, n, depois n pares dx dy em 1e-5 grau a partir do centro do lugar",
+ "classes": [
+  "via expressa",
+  "tronco",
+  "primária",
+  "secundária",
+  "terciária",
+  "sem classe",
+  "local"
+ ]
+}
