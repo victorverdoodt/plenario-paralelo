@@ -1,0 +1,213 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.votar",
+  "name": "Votar",
+  "description": "Registra ou troca o voto da pessoa numa proposição em votação (abertas.json publicado com o site). Exige sessão e perfil completo; um voto por pessoa por proposição (chave usuario_id + proposicao).",
+  "extends": "api-participacao",
+  "order": 9,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "POST",
+        "url": "/votar",
+        "headers": {
+          "Content-Type": "application/json",
+          "Origin": "{{BASE_URL}}"
+        },
+        "body": {
+          "proposicao": "PEC-34-2024",
+          "voto": "sim"
+        },
+        "bodySchema": {
+          "type": "object",
+          "required": [
+            "proposicao",
+            "voto"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "proposicao": {
+              "type": "string",
+              "pattern": "^[A-Z]+-\\d+-\\d{4}$",
+              "example": "PEC-34-2024"
+            },
+            "voto": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "abstencao"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "requiresAuth": true,
+  "scenarios": [
+    {
+      "id": "sem-sessao",
+      "name": "Sem sessão: 401",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 401
+        },
+        {
+          "target": "body.erro",
+          "operator": "equals",
+          "expected": "entre para votar"
+        }
+      ]
+    },
+    {
+      "id": "sem-origem",
+      "name": "Sem Origin do site: 403",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 403
+        },
+        {
+          "target": "body.erro",
+          "operator": "equals",
+          "expected": "origem inválida"
+        }
+      ],
+      "overrides": {
+        "headers": {
+          "Origin": null
+        }
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "ok",
+      "name": "Voto registrado",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "voto": "sim"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "ok",
+          "voto"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "voto": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "id": "sem-sessao",
+      "name": "Sem sessão",
+      "status": 401,
+      "body": {
+        "erro": "entre para votar"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    },
+    {
+      "id": "perfil",
+      "name": "Perfil incompleto",
+      "status": 403,
+      "body": {
+        "erro": "complete seu perfil para votar",
+        "falta": [
+          "teste"
+        ]
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro",
+          "falta"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string"
+          },
+          "falta": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "consentimento",
+                "dados",
+                "teste",
+                "matrizes",
+                "conhecimento"
+              ]
+            },
+            "description": "O que falta para poder votar (ADR-9)."
+          }
+        }
+      }
+    },
+    {
+      "id": "fechada",
+      "name": "Proposição fora de votação",
+      "status": 409,
+      "body": {
+        "erro": "esta proposição não está em votação"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    },
+    {
+      "id": "invalido",
+      "name": "Voto inválido",
+      "status": 400,
+      "body": {
+        "erro": "voto inválido"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    }
+  ]
+}

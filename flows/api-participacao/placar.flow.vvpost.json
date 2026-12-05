@@ -1,0 +1,107 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.placar",
+  "name": "Placar da plataforma",
+  "description": "Contagem agregada por proposição. Abaixo de 10 votos vem só o total (para o site dizer quantos faltam), nunca como votaram. Com pico anômalo de votos num dia (ADR-8), vem também o placar sem aquele dia. Cache público de 60 s.",
+  "extends": "api-participacao",
+  "order": 11,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "GET",
+        "url": "/placar"
+      }
+    }
+  ],
+  "requiresAuth": false,
+  "scenarios": [
+    {
+      "id": "responde",
+      "name": "Responde agregado",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 200
+        },
+        {
+          "target": "body.minimo",
+          "operator": "equals",
+          "expected": 10
+        },
+        {
+          "target": "body.participantes",
+          "operator": "exists"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ok",
+      "name": "Placar",
+      "status": 200,
+      "body": {
+        "minimo": 10,
+        "participantes": 12,
+        "proposicoes": {
+          "PEC-34-2024": {
+            "sim": 7,
+            "nao": 4,
+            "abstencao": 1,
+            "total": 12
+          },
+          "PL-2231-2019": {
+            "total": 3
+          }
+        }
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "minimo",
+          "participantes",
+          "proposicoes"
+        ],
+        "properties": {
+          "minimo": {
+            "type": "integer"
+          },
+          "participantes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "proposicoes": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "total"
+              ],
+              "properties": {
+                "sim": {
+                  "type": "integer"
+                },
+                "nao": {
+                  "type": "integer"
+                },
+                "abstencao": {
+                  "type": "integer"
+                },
+                "total": {
+                  "type": "integer"
+                },
+                "pico": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

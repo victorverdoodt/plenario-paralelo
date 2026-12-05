@@ -1,0 +1,164 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.entrar-email",
+  "name": "Pedir link por e-mail",
+  "description": "Manda um link de uso único (15 minutos) para o e-mail. Exige o token do Turnstile, recusa e-mail temporário (ADR-8) e limita a 3 links por hora por pessoa. 503 enquanto o envio de e-mail não estiver configurado (hoje: desligado).",
+  "extends": "api-participacao",
+  "order": 5,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "POST",
+        "url": "/entrar/email",
+        "headers": {
+          "Content-Type": "application/json",
+          "Origin": "{{BASE_URL}}"
+        },
+        "body": {
+          "email": "pessoa@exemplo.com.br",
+          "turnstile": "0.xxxx"
+        },
+        "bodySchema": {
+          "type": "object",
+          "required": [
+            "email",
+            "turnstile"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "email": {
+              "type": "string",
+              "format": "email",
+              "maxLength": 254,
+              "example": "pessoa@exemplo.com.br"
+            },
+            "turnstile": {
+              "type": "string",
+              "description": "Token devolvido pelo widget do Turnstile no navegador",
+              "example": "0.xxxx"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "requiresAuth": false,
+  "scenarios": [
+    {
+      "id": "desligado",
+      "name": "Hoje: e-mail desligado",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 503
+        }
+      ]
+    },
+    {
+      "id": "sem-origem",
+      "name": "Sem Origin do site: recusado",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 403
+        },
+        {
+          "target": "body.erro",
+          "operator": "equals",
+          "expected": "origem inválida"
+        }
+      ],
+      "overrides": {
+        "headers": {
+          "Origin": null
+        }
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "ok",
+      "name": "Link enviado",
+      "status": 200,
+      "body": {
+        "ok": true
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "ok"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    {
+      "id": "desligado",
+      "name": "Envio de e-mail não configurado",
+      "status": 503,
+      "body": {
+        "erro": "login por e-mail ainda não configurado"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    },
+    {
+      "id": "robo",
+      "name": "Turnstile falhou",
+      "status": 400,
+      "body": {
+        "erro": "confirmação anti-robô falhou"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    },
+    {
+      "id": "limite",
+      "name": "Mais de 3 links na hora",
+      "status": 429,
+      "body": {
+        "erro": "muitos pedidos; espere uma hora"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    }
+  ]
+}

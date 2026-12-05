@@ -1,0 +1,120 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.apagar",
+  "name": "Apagar meus dados",
+  "description": "Apaga o perfil e os votos da pessoa. Com conta=true, apaga também a conta e as sessões e limpa o cookie. Não tem volta.",
+  "extends": "api-participacao",
+  "order": 10,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "POST",
+        "url": "/apagar",
+        "headers": {
+          "Content-Type": "application/json",
+          "Origin": "{{BASE_URL}}"
+        },
+        "body": {
+          "conta": false
+        },
+        "bodySchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "conta": {
+              "type": "boolean",
+              "default": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "requiresAuth": true,
+  "scenarios": [
+    {
+      "id": "sem-sessao",
+      "name": "Sem sessão: 401",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 401
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ok",
+      "name": "Perfil e votos apagados",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "conta": false
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "ok",
+          "conta"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "conta": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    {
+      "id": "conta",
+      "name": "Conta apagada",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "conta": true
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "ok",
+          "conta"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "conta": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    {
+      "id": "sem-sessao",
+      "name": "Sem sessão",
+      "status": 401,
+      "body": {
+        "erro": "entre para continuar"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    }
+  ]
+}

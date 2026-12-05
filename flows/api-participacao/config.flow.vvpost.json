@@ -1,0 +1,82 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.config",
+  "name": "Configuração pública",
+  "description": "O que está ligado no servidor: login com Google, login por e-mail (exige Turnstile, envio de e-mail e SEGREDO_HASH), a chave pública do Turnstile e o mínimo de votos para mostrar o placar. Não lê o banco.",
+  "extends": "api-participacao",
+  "order": 1,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "GET",
+        "url": "/config"
+      }
+    }
+  ],
+  "requiresAuth": false,
+  "scenarios": [
+    {
+      "id": "responde",
+      "name": "Responde com a configuração",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 200
+        },
+        {
+          "target": "body.minimoPlacar",
+          "operator": "equals",
+          "expected": 10
+        },
+        {
+          "target": "body.google",
+          "operator": "exists"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ok",
+      "name": "Produção hoje",
+      "status": 200,
+      "body": {
+        "google": true,
+        "email": false,
+        "turnstile": "0x4AAAAAAGgSwATPjQqQ0P3e",
+        "minimoPlacar": 10
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "google",
+          "email",
+          "minimoPlacar"
+        ],
+        "properties": {
+          "google": {
+            "type": "boolean"
+          },
+          "email": {
+            "type": "boolean"
+          },
+          "turnstile": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Chave pública (site key) do Turnstile"
+          },
+          "minimoPlacar": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.entrar-google",
+  "name": "Entrar com Google",
+  "description": "Começa o OAuth do Google: grava o estado no cookie __Host-oauth e redireciona (302) para accounts.google.com. 503 se GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET ou SEGREDO_HASH faltarem.",
+  "extends": "api-participacao",
+  "order": 3,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "GET",
+        "url": "/entrar/google"
+      }
+    }
+  ],
+  "requiresAuth": false,
+  "scenarios": [
+    {
+      "id": "redireciona",
+      "name": "Redireciona para o Google",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 302
+        },
+        {
+          "target": "headers.location",
+          "operator": "contains",
+          "expected": "accounts.google.com"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "redireciona",
+      "name": "Redireciona para o Google",
+      "status": 302,
+      "body": null,
+      "headers": {
+        "Location": "https://accounts.google.com/o/oauth2/v2/auth?..."
+      }
+    },
+    {
+      "id": "desligado",
+      "name": "Google não configurado",
+      "status": 503,
+      "body": {
+        "erro": "login com Google ainda não configurado"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    }
+  ]
+}

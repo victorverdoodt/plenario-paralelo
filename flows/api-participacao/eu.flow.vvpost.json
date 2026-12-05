@@ -1,0 +1,128 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.eu",
+  "name": "Quem sou eu",
+  "description": "Sessão atual pelo cookie __Host-sessao. Sem sessão devolve logado=false. Com sessão, os votos da pessoa (proposição → voto) e o que falta no perfil para votar.",
+  "extends": "api-participacao",
+  "order": 2,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "GET",
+        "url": "/eu"
+      }
+    }
+  ],
+  "requiresAuth": false,
+  "scenarios": [
+    {
+      "id": "anonimo",
+      "name": "Sem cookie: não logado",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 200
+        },
+        {
+          "target": "body.logado",
+          "operator": "equals",
+          "expected": false
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "anonimo",
+      "name": "Sem sessão",
+      "status": 200,
+      "body": {
+        "logado": false,
+        "votos": {},
+        "perfil": null
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "logado",
+          "votos",
+          "perfil"
+        ],
+        "properties": {
+          "logado": {
+            "type": "boolean"
+          },
+          "votos": {
+            "type": "object",
+            "required": [],
+            "properties": {}
+          },
+          "perfil": {}
+        }
+      }
+    },
+    {
+      "id": "logado",
+      "name": "Com sessão e perfil completo",
+      "status": 200,
+      "body": {
+        "logado": true,
+        "votos": {
+          "PEC-34-2024": "sim"
+        },
+        "perfil": {
+          "completo": true,
+          "falta": []
+        }
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "logado",
+          "votos"
+        ],
+        "properties": {
+          "logado": {
+            "type": "boolean"
+          },
+          "votos": {
+            "type": "object",
+            "additionalProperties": {
+              "enum": [
+                "sim",
+                "nao",
+                "abstencao"
+              ]
+            }
+          },
+          "perfil": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "falta": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "consentimento",
+                    "dados",
+                    "teste",
+                    "matrizes",
+                    "conhecimento"
+                  ]
+                },
+                "description": "O que falta para poder votar (ADR-9)."
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

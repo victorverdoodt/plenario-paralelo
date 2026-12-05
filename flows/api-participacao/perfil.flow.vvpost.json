@@ -1,0 +1,378 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.perfil",
+  "name": "Gravar perfil",
+  "description": "Grava o perfil (ADR-9), que é obrigatório para votar: consentimento, dados em faixas, as 12 faixas do teste de eixos e as faixas dos testes de raciocínio (matrizes) e de conhecimento, cada um na versão atual. Nada fica ligado ao e-mail.",
+  "extends": "api-participacao",
+  "order": 8,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "POST",
+        "url": "/perfil",
+        "headers": {
+          "Content-Type": "application/json",
+          "Origin": "{{BASE_URL}}"
+        },
+        "bodySchema": {
+          "type": "object",
+          "required": [
+            "consentimento",
+            "uf",
+            "faixa_etaria",
+            "escolaridade",
+            "renda",
+            "eixos",
+            "versao_teste",
+            "raciocinio",
+            "versao_matrizes",
+            "conhecimento",
+            "versao_conhecimento"
+          ],
+          "properties": {
+            "consentimento": {
+              "type": "boolean",
+              "enum": [
+                true
+              ],
+              "description": "Consentimento específico (LGPD, dado sensível)"
+            },
+            "uf": {
+              "type": "string",
+              "enum": [
+                "AC",
+                "AL",
+                "AM",
+                "AP",
+                "BA",
+                "CE",
+                "DF",
+                "ES",
+                "GO",
+                "MA",
+                "MG",
+                "MS",
+                "MT",
+                "PA",
+                "PB",
+                "PE",
+                "PI",
+                "PR",
+                "RJ",
+                "RN",
+                "RO",
+                "RR",
+                "RS",
+                "SC",
+                "SE",
+                "SP",
+                "TO"
+              ]
+            },
+            "faixa_etaria": {
+              "type": "string",
+              "enum": [
+                "16_29",
+                "30_44",
+                "45_59",
+                "60_mais"
+              ]
+            },
+            "escolaridade": {
+              "type": "string",
+              "enum": [
+                "ate_fundamental",
+                "medio",
+                "superior"
+              ]
+            },
+            "renda": {
+              "type": "string",
+              "enum": [
+                "ate_meio",
+                "meio_a_1",
+                "1_a_2",
+                "2_a_5",
+                "mais_5",
+                "nao_sei"
+              ],
+              "description": "Renda domiciliar por pessoa, em salários mínimos"
+            },
+            "eixos": {
+              "type": "object",
+              "required": [
+                "economica",
+                "distribuicao",
+                "social",
+                "liberdades",
+                "seguranca",
+                "ambiente",
+                "federacao",
+                "mundo",
+                "religiao",
+                "mudanca",
+                "decisao",
+                "orcamento"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "economica": {
+                  "type": "string",
+                  "enum": [
+                    "esquerda",
+                    "centro",
+                    "direita"
+                  ]
+                },
+                "distribuicao": {
+                  "type": "string",
+                  "enum": [
+                    "igualdade",
+                    "centro",
+                    "merito"
+                  ]
+                },
+                "social": {
+                  "type": "string",
+                  "enum": [
+                    "progressista",
+                    "centro",
+                    "conservador"
+                  ]
+                },
+                "liberdades": {
+                  "type": "string",
+                  "enum": [
+                    "liberdades",
+                    "centro",
+                    "ordem"
+                  ]
+                },
+                "seguranca": {
+                  "type": "string",
+                  "enum": [
+                    "prevencao",
+                    "centro",
+                    "punicao"
+                  ]
+                },
+                "ambiente": {
+                  "type": "string",
+                  "enum": [
+                    "preservacao",
+                    "centro",
+                    "producao"
+                  ]
+                },
+                "federacao": {
+                  "type": "string",
+                  "enum": [
+                    "uniao",
+                    "centro",
+                    "estados"
+                  ]
+                },
+                "mundo": {
+                  "type": "string",
+                  "enum": [
+                    "integracao",
+                    "centro",
+                    "soberania"
+                  ]
+                },
+                "religiao": {
+                  "type": "string",
+                  "enum": [
+                    "laicidade",
+                    "centro",
+                    "religiosos"
+                  ]
+                },
+                "mudanca": {
+                  "type": "string",
+                  "enum": [
+                    "reforma",
+                    "centro",
+                    "ruptura"
+                  ]
+                },
+                "decisao": {
+                  "type": "string",
+                  "enum": [
+                    "direta",
+                    "centro",
+                    "representacao"
+                  ]
+                },
+                "orcamento": {
+                  "type": "string",
+                  "enum": [
+                    "gasto",
+                    "centro",
+                    "equilibrio"
+                  ]
+                }
+              }
+            },
+            "versao_teste": {
+              "type": "integer",
+              "description": "Versão do teste de eixos (hoje 1)"
+            },
+            "raciocinio": {
+              "type": "string",
+              "enum": [
+                "inicial",
+                "intermediaria",
+                "avancada"
+              ]
+            },
+            "versao_matrizes": {
+              "type": "integer"
+            },
+            "conhecimento": {
+              "type": "string",
+              "enum": [
+                "inicial",
+                "intermediaria",
+                "avancada"
+              ]
+            },
+            "versao_conhecimento": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "requiresAuth": true,
+  "scenarios": [
+    {
+      "id": "sem-sessao",
+      "name": "Sem sessão: 401",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 401
+        },
+        {
+          "target": "body.erro",
+          "operator": "exists"
+        }
+      ],
+      "overrides": {
+        "body": {
+          "consentimento": true
+        }
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "ok",
+      "name": "Perfil gravado",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "perfil": {
+          "completo": true,
+          "falta": []
+        }
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "ok",
+          "perfil"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "perfil": {
+            "type": "object",
+            "required": [
+              "completo",
+              "falta"
+            ],
+            "properties": {
+              "completo": {
+                "type": "boolean"
+              },
+              "falta": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "sem-sessao",
+      "name": "Sem sessão",
+      "status": 401,
+      "body": {
+        "erro": "entre para continuar"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    },
+    {
+      "id": "sem-consentimento",
+      "name": "Sem consentimento",
+      "status": 400,
+      "body": {
+        "erro": "sem o seu consentimento o perfil não é guardado"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    },
+    {
+      "id": "versao",
+      "name": "Teste em versão antiga",
+      "status": 400,
+      "body": {
+        "erro": "teste em versão antiga: refaça o teste"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+C4Container
+  title Plenário Paralelo: contêineres
+  Person(cidadao, "Cidadão", "Navega, faz os testes e vota")
+  System_Ext(fontes, "Fontes oficiais", "Câmara, Senado, BCB, IBGE, Sinesp, Ipea, INPE, feeds de notícias")
+  System_Ext(google, "Google OAuth", "Login com Google")
+  System_Ext(turnstile, "Cloudflare Turnstile", "Anti-robô")
+  System_Ext(gemini, "Gemini / Claude", "Catalogação por IA")
+  System_Boundary(gh, "GitHub") {
+    Container(action, "Action diário", "GitHub Actions, .NET 8", "Coleta, cataloga, calibra, simula e publica (06:00 BRT)")
+    ContainerDb(repo, "Repositório", "Git", "data/ (dados versionados), cenarios/, config/")
+  }
+  System_Boundary(cf, "Cloudflare") {
+    Container(site, "Site", "Pages, Vite, TypeScript, Three.js", "Mapa 3D, linha do tempo, votações, Brasil real, Monte a sua")
+    Container(api, "API de participação", "Pages Functions", "Login, perfil, voto e placar")
+    ContainerDb(d1, "plenario-paralelo-votos", "D1 (SQLite)", "usuários, sessões, links, votos, perfis")
+  }
+  Rel(cidadao, site, "Usa", "HTTPS")
+  Rel(site, api, "Chama /api/*", "HTTPS, JSON, cookie de sessão")
+  Rel(api, d1, "Lê e grava")
+  Rel(api, google, "Troca o code", "OAuth 2.0")
+  Rel(api, turnstile, "Confere o token", "siteverify")
+  Rel(action, fontes, "Coleta", "APIs abertas, RSS, planilhas")
+  Rel(action, gemini, "Pede catalogação", "API")
+  Rel(action, repo, "Grava data/", "git push com rebase")
+  Rel(action, d1, "Exporta votos agregados", "wrangler d1")
+  Rel(action, site, "Publica dist/ e resultados/", "wrangler pages deploy")
+  %% vvpost:bind api connector:api-participacao

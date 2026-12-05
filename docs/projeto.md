@@ -16,6 +16,8 @@ Como tudo o mais é igual, qualquer diferença entre as sociedades vem só do m�
 
 {{> include docs/pesquisa/ingestao.md}}
 
+{{> include docs/arquitetura.md}}
+
 ## Decisões
 
 {{> pages type=adr sort=id}}

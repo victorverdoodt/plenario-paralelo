@@ -1,0 +1,52 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.entrar-email-volta",
+  "name": "Volta do link por e-mail",
+  "description": "Abre a sessão a partir do link do e-mail (token t). Link usado, expirado ou inválido redireciona para /?entrou=expirado.",
+  "extends": "api-participacao",
+  "order": 6,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "GET",
+        "url": "/entrar/email/volta",
+        "query": {
+          "t": ""
+        }
+      }
+    }
+  ],
+  "requiresAuth": false,
+  "scenarios": [
+    {
+      "id": "invalido",
+      "name": "Token inválido: volta ao site",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 302
+        },
+        {
+          "target": "headers.location",
+          "operator": "contains",
+          "expected": "entrou=expirado"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "expirado",
+      "name": "Link inválido ou usado",
+      "status": 302,
+      "body": null,
+      "headers": {
+        "Location": "/?entrou=expirado"
+      }
+    }
+  ]
+}

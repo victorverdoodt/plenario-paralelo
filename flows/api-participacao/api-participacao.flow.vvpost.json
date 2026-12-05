@@ -1,0 +1,15 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao",
+  "name": "API de participação",
+  "description": "Login (Google e link por e-mail), perfil obrigatório, voto do cidadão e placar agregado. Pages Functions + D1.",
+  "version": "1.0.0",
+  "defaults": {
+    "baseUrl": "{{BASE_URL}}",
+    "basePath": "/api",
+    "auth": {
+      "type": "none"
+    }
+  },
+  "nodes": []
+}

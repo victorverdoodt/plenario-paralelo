@@ -1,0 +1,104 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/flow.json",
+  "id": "api-participacao.entrar-google-volta",
+  "name": "Volta do Google",
+  "description": "Retorno do OAuth. Confere o state com o cookie, troca o code por tokens, exige e-mail verificado e guarda só HMAC-SHA256(SEGREDO_HASH, e-mail). Cria a sessão (cookie __Host-sessao, 30 dias, HttpOnly, Secure, SameSite=Lax) e redireciona (302) ao site.",
+  "extends": "api-participacao",
+  "order": 4,
+  "nodes": [
+    {
+      "id": "request",
+      "name": "Request",
+      "type": "request",
+      "request": {
+        "method": "GET",
+        "url": "/entrar/google/volta",
+        "query": {
+          "state": "",
+          "code": ""
+        }
+      }
+    }
+  ],
+  "requiresAuth": false,
+  "scenarios": [
+    {
+      "id": "sem-state",
+      "name": "Sem state: login expirado",
+      "assertions": [
+        {
+          "target": "status",
+          "operator": "equals",
+          "expected": 400
+        },
+        {
+          "target": "body.erro",
+          "operator": "contains",
+          "expected": "expirado"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "expirado",
+      "name": "State ausente ou diferente",
+      "status": 400,
+      "body": {
+        "erro": "login expirado; tente de novo"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    },
+    {
+      "id": "sem-email",
+      "name": "Conta sem e-mail verificado",
+      "status": 400,
+      "body": {
+        "erro": "conta do Google sem e-mail verificado"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    },
+    {
+      "id": "google-recusou",
+      "name": "Google recusou a troca do code",
+      "status": 502,
+      "body": {
+        "erro": "o Google recusou o login"
+      },
+      "schema": {
+        "type": "object",
+        "required": [
+          "erro"
+        ],
+        "properties": {
+          "erro": {
+            "type": "string",
+            "description": "Mensagem em português para mostrar à pessoa."
+          }
+        }
+      }
+    }
+  ]
+}
