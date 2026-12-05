@@ -65,10 +65,30 @@ export const METODOS: Metodo[] = [
     pos: { decisao: 1, mudanca: 0.3, liberdades: 0.2 } },
 ];
 
+/**
+ * Distância (raiz da média dos quadrados) que leva a afinidade a 0. Com 2 (o máximo possível), quase todo mundo
+ * ficava entre 60% e 80% de tudo; com 1,5 a lista separa melhor o que é perto do que é longe.
+ */
+const ESCALA = 1.5;
+
+/** Eixos em que a pessoa e o arquétipo concordam (diferença até 0,4) e em que divergem (0,9 ou mais), em ordem. */
+export function comparar(resultado: Record<string, number | null | undefined>, item: Arquetipo): { perto: string[]; longe: string[] } {
+  const perto: [string, number][] = [], longe: [string, number][] = [];
+  for (const [eixo, alvo] of Object.entries(item.pos)) {
+    const v = resultado[eixo];
+    if (v === null || v === undefined || alvo === undefined) continue;
+    const d = Math.abs(v - alvo);
+    if (d <= 0.4) perto.push([eixo, d]);
+    else if (d >= 0.9) longe.push([eixo, -d]);
+  }
+  const ord = (l: [string, number][]) => l.sort((a, b) => a[1] - b[1]).map(([e]) => e);
+  return { perto: ord(perto), longe: ord(longe) };
+}
+
 export interface Afinidade<T extends Arquetipo> { item: T; afinidade: number; eixos: number }
 
 /**
- * Afinidade de 0 a 100: 100 × (1 − d/2), em que d é a raiz da média dos quadrados das diferenças nos eixos que o
+ * Afinidade de 0 a 100: 100 × (1 − d/1,5), no mínimo 0, em que d é a raiz da média dos quadrados das diferenças nos eixos que o
  * arquétipo define e que a pessoa respondeu. Precisa de pelo menos 2 eixos em comum. Ordem: mais perto primeiro.
  */
 export function maisProximos<T extends Arquetipo>(resultado: Record<string, number | null | undefined>, lista: T[], n = 3): Afinidade<T>[] {
@@ -82,7 +102,7 @@ export function maisProximos<T extends Arquetipo>(resultado: Record<string, numb
       k++;
     }
     if (k < 2) continue;
-    saida.push({ item, afinidade: Math.round(100 * (1 - Math.sqrt(soma / k) / 2)), eixos: k });
+    saida.push({ item, afinidade: Math.max(0, Math.round(100 * (1 - Math.sqrt(soma / k) / ESCALA))), eixos: k });
   }
   return saida.sort((a, b) => b.afinidade - a.afinidade || b.eixos - a.eixos).slice(0, n);
 }

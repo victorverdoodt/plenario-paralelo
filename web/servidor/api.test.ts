@@ -104,6 +104,13 @@ test("link por e-mail entra, vota, troca o voto e o banco não guarda o e-mail",
   assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "talvez" }, c), env, rede)).status, 400);
   const eu = await (await tratar(get("/api/eu", c), env, rede)).json();
   assert.deepEqual(eu, { logado: true, votos: { "PL-1-2026": "nao" }, perfil: { completo: true, falta: [], extras: [], versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES, versaoConhecimento: VERSAO_CONHECIMENTO } });
+  // A pessoa vê tudo o que está guardado dela (LGPD), sem o e-mail nem a identidade.
+  assert.equal((await tratar(get("/api/meus-dados"), env, rede)).status, 401);
+  const md = await (await tratar(get("/api/meus-dados", c), env, rede)).json();
+  assert.equal(md.conta.metodo, "email");
+  assert.deepEqual([md.perfil.uf, md.perfil.area, md.perfil.raciocinio, md.perfil.eixos.economica], ["BA", "saude", "intermediaria", PERFIL.eixos.economica]);
+  assert.deepEqual(md.votos.map((v: { proposicao: string; voto: string }) => [v.proposicao, v.voto]), [["PL-1-2026", "nao"]]);
+  assert.ok(!JSON.stringify(md).includes("a@b.com") && !("identidade" in md.conta));
   // O perfil guarda só faixas.
   const p = await env.DB.prepare("SELECT eixos FROM perfis").first<{ eixos: string }>();
   assert.ok(Object.values(JSON.parse(p!.eixos)).every((f) => typeof f === "string" && !/\d/.test(f as string)));

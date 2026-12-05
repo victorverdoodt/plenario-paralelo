@@ -3,7 +3,7 @@
 
 import { iconeEl } from "./icones";
 import { AFIRMACOES, EIXOS, ORDEM, ORDEM_CURTO, ORDEM_RESTO, pontuar, type Resposta } from "../sim/eixos";
-import { FIGURAS, IDEOLOGIAS, METODOS, maisProximos, type Metodo } from "../sim/ideologias";
+import { FIGURAS, IDEOLOGIAS, METODOS, comparar, maisProximos, type Metodo } from "../sim/ideologias";
 import { cardResultado, compartilhar } from "./compartilhar";
 
 const CHAVE = "plenario.teste12.v1";
@@ -196,14 +196,18 @@ export class Teste {
         const li = el("li");
         const topo = el("div", "afinidade-topo");
         topo.append(el("b", "", a.item.nome), el("span", "pct", `${a.afinidade}%`));
-        li.append(topo, el("span", "", a.item.descricao));
+        li.append(topo, barraAfinidade(a.afinidade), el("span", "", a.item.descricao), pertoLonge(p, a.item));
         ol.append(li);
       }
       bloco.append(ol);
       if (metodo) {
         bloco.append(el("h4", "", "Seu jeito de decidir"));
-        const m = el("p", "");
-        m.append(el("b", "", metodo.item.nome), document.createTextNode(`: ${metodo.item.descricao}`));
+        const m = el("p", "metodo");
+        const icm = iconeEl(metodo.item.atalho ?? (metodo.item.sociedade === "congresso" ? "indireta" : "direta"), 40);
+        if (icm) m.append(icm);
+        const tm = el("span");
+        tm.append(el("b", "", metodo.item.nome), document.createTextNode(`: ${metodo.item.descricao}`));
+        m.append(tm);
         bloco.append(m);
         if (this.verMetodo) {
           const ver = el("button", "link", `Ver o Brasil decidido por ${metodo.item.nome.toLowerCase()}`);
@@ -219,7 +223,7 @@ export class Teste {
           const topo = el("div", "afinidade-topo");
           topo.append(el("b", "", `${f.item.nome} (${f.item.anos})`), el("span", "pct", `${f.afinidade}%`));
           const texto = el("div", "figura-texto");
-          texto.append(topo, el("span", "", f.item.descricao), el("small", "fonte", `Base: ${f.item.fonte}`));
+          texto.append(topo, barraAfinidade(f.afinidade), el("span", "", f.item.descricao), pertoLonge(p, f.item), el("small", "fonte", `Base: ${f.item.fonte}`));
           li.append(texto);
           ul.append(li);
           // Ilustração (pipe em web/scripts/figuras), só para quem já tem; o crédito do retrato vai junto.
@@ -244,7 +248,7 @@ export class Teste {
         }
         bloco.append(ul);
       }
-      bloco.append(el("p", "explica", "São arquétipos, não partidos: cada um fixa só os eixos que o definem. Os pensadores são figuras históricas, lidas pela obra citada. A porcentagem é a proximidade nesses eixos."));
+      bloco.append(el("p", "explica", "São arquétipos, não partidos: cada um fixa só os eixos que o definem. Os pensadores são figuras históricas, lidas pela obra citada. A porcentagem é a proximidade nesses eixos: 100% é igual, 0% é o oposto."));
       r.append(bloco);
     }
     const comp = el("button", "compartilhar", "Compartilhar meu resultado");
@@ -283,4 +287,31 @@ let creditos: Promise<Record<string, CreditoFigura>> | null = null;
 function creditosFiguras(): Promise<Record<string, CreditoFigura>> {
   creditos ??= fetch(`${import.meta.env.BASE_URL}figuras/creditos.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   return creditos;
+}
+
+function barraAfinidade(pct: number): HTMLElement {
+  const b = el("span", "barra-afinidade");
+  const i = el("i");
+  i.style.width = `${pct}%`;
+  b.append(i);
+  return b;
+}
+
+/** "Perto em" e "longe em", com o ícone de cada eixo: diz de onde vem a porcentagem. */
+function pertoLonge(p: Record<string, number | null>, item: Parameters<typeof comparar>[1]): HTMLElement {
+  const { perto, longe } = comparar(p, item);
+  const caixa = el("div", "perto-longe");
+  for (const [rot, lista, cls] of [["Perto em", perto, "perto"], ["Longe em", longe, "longe"]] as const) {
+    if (!lista.length) continue;
+    const linha = el("div", cls);
+    linha.append(el("small", "", rot));
+    for (const id of lista.slice(0, 4)) {
+      const chip = el("span", "chip-eixo", EIXOS.find((e) => e.id === id)?.nome ?? id);
+      const ic = iconeEl(id, 16);
+      if (ic) chip.prepend(ic);
+      linha.append(chip);
+    }
+    caixa.append(linha);
+  }
+  return caixa;
 }

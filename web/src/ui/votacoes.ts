@@ -88,6 +88,12 @@ export class Gaveta {
     return this.abertas.filter((x) => x.estado === "aberta").length;
   }
 
+  /** "PL 1/2026: título" de uma proposição da pauta, para a lista de votos da pessoa. */
+  tituloDe(id: string): string | undefined {
+    const a = this.abertas.find((x) => x.id === id);
+    return a ? `${a.sigla}: ${a.titulo ?? a.ementa ?? ""}`.replace(/: $/, "") : undefined;
+  }
+
   /** Nome e link oficial de cada série, para a linha do tempo mostrar "dado oficial" com a fonte. */
   /** Séries reais já carregadas (para os balões de crimes do mapa). */
   seriesReais(): readonly SerieReal[] { return this.series; }

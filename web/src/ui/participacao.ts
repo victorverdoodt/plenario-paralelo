@@ -17,6 +17,15 @@ declare global {
   }
 }
 
+export interface MeusDados {
+  conta: { metodo: string | null; criadoEm: string | null };
+  perfil: {
+    uf: string; faixa_etaria: string; escolaridade: string; renda: string; area: string | null; eixos: Record<string, string>;
+    raciocinio: string | null; conhecimento: string | null; consentimento_em: string; atualizado_em: string;
+  } | null;
+  votos: { proposicao: string; voto: Voto; atualizadoEm: string }[];
+}
+
 export class Participacao {
   config: Config | null = null;
   logado = false;
@@ -79,6 +88,17 @@ export class Participacao {
   }
 
   /** Apaga perfil e votos; com conta=true, a conta inteira. */
+  /** Título legível de uma proposição (definido em main.ts a partir da pauta carregada). */
+  tituloDe: (id: string) => string | undefined = () => undefined;
+
+  /** Tudo o que o servidor guarda desta pessoa (GET /api/meus-dados); null sem sessão ou sem rede. */
+  async meusDados(): Promise<MeusDados | null> {
+    try {
+      const r = await fetch("/api/meus-dados", { credentials: "same-origin" });
+      return r.ok ? ((await r.json()) as MeusDados) : null;
+    } catch { return null; }
+  }
+
   async apagar(conta: boolean) {
     await fetch("/api/apagar", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ conta }) });
     this.votos = {}; this.perfil = { ...this.perfil, completo: false, falta: ["consentimento", "dados", "teste"], versaoTeste: this.perfil?.versaoTeste ?? 1 };

@@ -1273,6 +1273,120 @@
           }
         }
       ]
+    },
+    {
+      "id": "meus-dados",
+      "name": "Meus dados",
+      "method": "GET",
+      "path": "/meus-dados",
+      "description": "Tudo o que o servidor guarda da pessoa logada (direito de acesso, LGPD art. 18): conta (método e data, sem a identidade), perfil em faixas e votos com data. Só a própria sessão; sem cookie, 401. O site mostra em Meu perfil e oferece o download em JSON.",
+      "requiresAuth": true,
+      "scenarios": [
+        {
+          "id": "sem-sessao",
+          "name": "Sem cookie: 401",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 401
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "logado",
+          "name": "Com sessão e perfil",
+          "status": 200,
+          "body": {
+            "conta": {
+              "metodo": "google",
+              "criadoEm": "2026-12-01T12:00:00Z"
+            },
+            "perfil": {
+              "uf": "BA",
+              "faixa_etaria": "30_44",
+              "escolaridade": "superior",
+              "renda": "2_a_5",
+              "area": "saude",
+              "eixos": {
+                "economica": "esquerda"
+              },
+              "versao_teste": 1,
+              "raciocinio": "intermediaria",
+              "versao_matrizes": 1,
+              "conhecimento": null,
+              "versao_conhecimento": null,
+              "consentimento_em": "2026-12-01T12:05:00Z",
+              "atualizado_em": "2026-12-04T09:00:00Z"
+            },
+            "votos": [
+              {
+                "proposicao": "PL-1-2026",
+                "voto": "sim",
+                "atualizadoEm": "2026-12-04T10:00:00Z"
+              }
+            ]
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "conta",
+              "perfil",
+              "votos"
+            ],
+            "properties": {
+              "conta": {
+                "type": "object",
+                "properties": {
+                  "metodo": {
+                    "enum": [
+                      "google",
+                      "email",
+                      null
+                    ]
+                  },
+                  "criadoEm": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "description": "Sem e-mail nem identidade (ADR-4)."
+              },
+              "perfil": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "description": "Só faixas (ADR-9); eixos é {eixo: faixa}."
+              },
+              "votos": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "proposicao",
+                    "voto",
+                    "atualizadoEm"
+                  ],
+                  "properties": {
+                    "voto": {
+                      "enum": [
+                        "sim",
+                        "nao",
+                        "abstencao"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   ]
 }

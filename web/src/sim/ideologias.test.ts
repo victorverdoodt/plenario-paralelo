@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { EIXOS } from "./eixos.ts";
 import { ATALHOS } from "./sociedade.ts";
-import { FIGURAS, IDEOLOGIAS, METODOS, maisProximos } from "./ideologias.ts";
+import { FIGURAS, IDEOLOGIAS, METODOS, comparar, maisProximos } from "./ideologias.ts";
 
 const ids = new Set(EIXOS.map((e) => e.id));
 
@@ -51,4 +51,13 @@ test("figuras: históricas (com anos de morte), com fonte, e equilibradas na eco
 
 test("quem responde igual a uma figura fica com ela em primeiro", () => {
   for (const f of FIGURAS) assert.equal(maisProximos(f.pos as Record<string, number>, FIGURAS, 1)[0].item.id, f.id);
+});
+
+test("comparar separa eixos perto e longe e a afinidade fica perto de 0 no oposto", () => {
+  const a = IDEOLOGIAS.find((x) => x.id === "libertarianismo")!;
+  const oposto = Object.fromEntries(Object.entries(a.pos).map(([e, v]) => [e, -v!]));
+  assert.ok(maisProximos(oposto, [a], 1)[0].afinidade <= 10);
+  const meio = { ...(a.pos as Record<string, number>), economica: -1 };
+  const c = comparar(meio, a);
+  assert.ok(c.longe.includes("economica") && c.perto.includes("orcamento") && !c.perto.includes("economica"));
 });
