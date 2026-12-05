@@ -1,0 +1,5882 @@
+[
+  {
+    "id": "senado:7082",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174151",
+    "proposicoes": [
+      "MSF-25-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 25, de 2026 - Ricardo de Souza Monteiro (ONU).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7083",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173688",
+    "proposicoes": [
+      "MSF-19-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 19, de 2026 - Fabio Vaz Pitaluga (Albânia).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7084",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173684",
+    "proposicoes": [
+      "MSF-16-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 16, de 2026 - Paulo Roberto Soares Pacheco (Japão).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7085",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173680",
+    "proposicoes": [
+      "MSF-15-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 15, de 2026 - Marcelo Paz Saraiva Câmara (Vietnã).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7086",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173679",
+    "proposicoes": [
+      "MSF-14-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 14, de 2026 - João Batista do Nascimento Magalhães (Omã).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7087",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173685",
+    "proposicoes": [
+      "MSF-17-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 17, de 2026 - Olyntho Vieira (Belize).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7088",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173686",
+    "proposicoes": [
+      "MSF-18-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 18, de 2026 - Ricardo André Vieira Diniz (Bahamas).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7089",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172400",
+    "proposicoes": [
+      "MSF-1-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 1, de 2026 - Otto Eduardo Fonseca de Albuquerque Lobo (CVM).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7090",
+    "casa": "senado",
+    "data": "2026-05-20",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172407",
+    "proposicoes": [
+      "MSF-2-2026"
+    ],
+    "descricao": "Votação nominal da Mensagem nº 2, de 2026 - Igor Muniz (CVM).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 81
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  },
+  {
+    "id": "senado:7091",
+    "casa": "senado",
+    "data": "2026-05-27",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172550",
+    "proposicoes": [
+      "PLP-11-2026"
+    ],
+    "descricao": "Votação nominal do Projeto de Lei Complementar nº 11, de 2026.",
+    "aprovada": true,
+    "placar": {
+      "sim": 69,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 12
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": [
+      {
+        "parlamentar": "senado:5672",
+        "nome": "Alan Rick",
+        "partido": "REPUBLICANOS",
+        "uf": "AC",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5982",
+        "nome": "Alessandro Vieira",
+        "partido": "MDB",
+        "uf": "SE",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6358",
+        "nome": "Ana Paula Lobato",
+        "partido": "PSB",
+        "uf": "MA",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5967",
+        "nome": "Angelo Coronel",
+        "partido": "REPUBLICANOS",
+        "uf": "BA",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6009",
+        "nome": "Astronauta Marcos Pontes",
+        "partido": "PL",
+        "uf": "SP",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:4639",
+        "nome": "Beto Faro",
+        "partido": "PT",
+        "uf": "PA",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6336",
+        "nome": "Camilo Santana",
+        "partido": "PT",
+        "uf": "CE",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6295",
+        "nome": "Carlos Fávaro",
+        "partido": "PSD",
+        "uf": "MT",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5936",
+        "nome": "Carlos Portinho",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5990",
+        "nome": "Carlos Viana",
+        "partido": "PSD",
+        "uf": "MG",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:470",
+        "nome": "Chico Rodrigues",
+        "partido": "PSB",
+        "uf": "RR",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5973",
+        "nome": "Cid Gomes",
+        "partido": "PSB",
+        "uf": "CE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:739",
+        "nome": "Ciro Nogueira",
+        "partido": "PP",
+        "uf": "PI",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6337",
+        "nome": "Cleitinho",
+        "partido": "REPUBLICANOS",
+        "uf": "MG",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:475",
+        "nome": "Confúcio Moura",
+        "partido": "MDB",
+        "uf": "RO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6335",
+        "nome": "Damares Alves",
+        "partido": "REPUBLICANOS",
+        "uf": "DF",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5998",
+        "nome": "Daniella Ribeiro",
+        "partido": "PP",
+        "uf": "PB",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:3830",
+        "nome": "Davi Alcolumbre",
+        "partido": "UNIÃO",
+        "uf": "AP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5793",
+        "nome": "Dr. Hiran",
+        "partido": "PP",
+        "uf": "RR",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5906",
+        "nome": "Dra. Eudócia",
+        "partido": "PSDB",
+        "uf": "AL",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:4994",
+        "nome": "Eduardo Braga",
+        "partido": "MDB",
+        "uf": "AM",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5976",
+        "nome": "Eduardo Girão",
+        "partido": "NOVO",
+        "uf": "CE",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:3777",
+        "nome": "Eduardo Gomes",
+        "partido": "PL",
+        "uf": "TO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:4642",
+        "nome": "Efraim Filho",
+        "partido": "PL",
+        "uf": "PB",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5718",
+        "nome": "Eliziane Gama",
+        "partido": "PSD",
+        "uf": "MA",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:22",
+        "nome": "Esperidião Amin",
+        "partido": "PP",
+        "uf": "SC",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5953",
+        "nome": "Fabiano Contarato",
+        "partido": "PT",
+        "uf": "ES",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5917",
+        "nome": "Fernando Dueire",
+        "partido": "PSD",
+        "uf": "PE",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:345",
+        "nome": "Flávio Arns",
+        "partido": "PSB",
+        "uf": "PR",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5894",
+        "nome": "Flávio Bolsonaro",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6008",
+        "nome": "Giordano",
+        "partido": "PODE",
+        "uf": "SP",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6341",
+        "nome": "Hamilton Mourão",
+        "partido": "REPUBLICANOS",
+        "uf": "RS",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6381",
+        "nome": "Hermes Klann",
+        "partido": "PL",
+        "uf": "SC",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5008",
+        "nome": "Humberto Costa",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5385",
+        "nome": "Irajá",
+        "partido": "PSD",
+        "uf": "TO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6010",
+        "nome": "Ivete da Silveira",
+        "partido": "MDB",
+        "uf": "SC",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:4770",
+        "nome": "Izalci Lucas",
+        "partido": "PL",
+        "uf": "DF",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:35",
+        "nome": "Jader Barbalho",
+        "partido": "MDB",
+        "uf": "PA",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:6340",
+        "nome": "Jaime Bagattoli",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:581",
+        "nome": "Jaques Wagner",
+        "partido": "PT",
+        "uf": "BA",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:4531",
+        "nome": "Jayme Campos",
+        "partido": "UNIÃO",
+        "uf": "MT",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5895",
+        "nome": "Jorge Kajuru",
+        "partido": "PSB",
+        "uf": "GO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6369",
+        "nome": "Jussara Lima",
+        "partido": "PSD",
+        "uf": "PI",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:4811",
+        "nome": "Laércio Oliveira",
+        "partido": "PP",
+        "uf": "SE",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5979",
+        "nome": "Leila Barros",
+        "partido": "PDT",
+        "uf": "DF",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5926",
+        "nome": "Lucas Barreto",
+        "partido": "PSD",
+        "uf": "AP",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:1186",
+        "nome": "Luis Carlos Heinze",
+        "partido": "PP",
+        "uf": "RS",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:631",
+        "nome": "Magno Malta",
+        "partido": "PL",
+        "uf": "ES",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5376",
+        "nome": "Mara Gabrilli",
+        "partido": "PSD",
+        "uf": "SP",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:742",
+        "nome": "Marcelo Castro",
+        "partido": "MDB",
+        "uf": "PI",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:285",
+        "nome": "Marcio Bittar",
+        "partido": "PL",
+        "uf": "AC",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5422",
+        "nome": "Marcos Rogério",
+        "partido": "PL",
+        "uf": "RO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5942",
+        "nome": "Marcos do Val",
+        "partido": "AVANTE",
+        "uf": "ES",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5985",
+        "nome": "Nelsinho Trad",
+        "partido": "PSD",
+        "uf": "MS",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5525",
+        "nome": "Omar Aziz",
+        "partido": "PSD",
+        "uf": "AM",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5924",
+        "nome": "Oriovisto Guimarães",
+        "partido": "PSDB",
+        "uf": "PR",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5523",
+        "nome": "Otto Alencar",
+        "partido": "PSD",
+        "uf": "BA",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:825",
+        "nome": "Paulo Paim",
+        "partido": "PT",
+        "uf": "RS",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5502",
+        "nome": "Plínio Valério",
+        "partido": "PSDB",
+        "uf": "AM",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5386",
+        "nome": "Professora Dorinha Seabra",
+        "partido": "UNIÃO",
+        "uf": "TO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5012",
+        "nome": "Randolfe Rodrigues",
+        "partido": "PT",
+        "uf": "AP",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:70",
+        "nome": "Renan Calheiros",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5207",
+        "nome": "Renan Filho",
+        "partido": "MDB",
+        "uf": "AL",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6025",
+        "nome": "Roberta Acioly",
+        "partido": "REPUBLICANOS",
+        "uf": "RR",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5732",
+        "nome": "Rodrigo Pacheco",
+        "partido": "PSB",
+        "uf": "MG",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:4694",
+        "nome": "Rogerio Marinho",
+        "partido": "PL",
+        "uf": "RN",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5352",
+        "nome": "Rogério Carvalho",
+        "partido": "PT",
+        "uf": "SE",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5322",
+        "nome": "Romário",
+        "partido": "PL",
+        "uf": "RJ",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6331",
+        "nome": "Sergio Moro",
+        "partido": "PL",
+        "uf": "PR",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5988",
+        "nome": "Soraya Thronicke",
+        "partido": "PSB",
+        "uf": "MS",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5959",
+        "nome": "Styvenson Valentim",
+        "partido": "PODE",
+        "uf": "RN",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:4560",
+        "nome": "Sérgio Petecão",
+        "partido": "PSD",
+        "uf": "AC",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:6338",
+        "nome": "Teresa Leitão",
+        "partido": "PT",
+        "uf": "PE",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5736",
+        "nome": "Tereza Cristina",
+        "partido": "PP",
+        "uf": "MS",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5899",
+        "nome": "Vanderlan Cardoso",
+        "partido": "PSD",
+        "uf": "GO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5748",
+        "nome": "Veneziano Vital do Rêgo",
+        "partido": "MDB",
+        "uf": "PB",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:1173",
+        "nome": "Wellington Fagundes",
+        "partido": "PL",
+        "uf": "MT",
+        "voto": "outro"
+      },
+      {
+        "parlamentar": "senado:5411",
+        "nome": "Weverton",
+        "partido": "PDT",
+        "uf": "MA",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5070",
+        "nome": "Wilder Morais",
+        "partido": "PL",
+        "uf": "GO",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:5783",
+        "nome": "Zenaide Maia",
+        "partido": "PSD",
+        "uf": "RN",
+        "voto": "sim"
+      },
+      {
+        "parlamentar": "senado:3806",
+        "nome": "Zequinha Marinho",
+        "partido": "PODE",
+        "uf": "PA",
+        "voto": "outro"
+      }
+    ]
+  }
+]
