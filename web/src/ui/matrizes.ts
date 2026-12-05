@@ -118,7 +118,7 @@ export class TesteMatrizes {
     topo.append(el("span", "", `Quadro ${i + 1} de ${ITENS.length}`));
     const barra = el("div", "barra");
     const cheio = el("i");
-    cheio.style.width = `${(i / ITENS.length) * 100}%`;
+    cheio.style.width = `${((i + 1) / ITENS.length) * 100}%`;
     barra.append(cheio);
     topo.append(barra);
     c.append(topo);

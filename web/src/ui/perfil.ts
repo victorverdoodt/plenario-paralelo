@@ -184,7 +184,22 @@ export class Perfil {
       li.append(el("b", "", t), el("span", "", d));
       lista.append(li);
     }
-    c.append(lista, el("p", "explica", "São 7 passos e uns 25 minutos no total. Dá para parar e continuar depois: o que você fez fica guardado neste navegador."));
+    c.append(lista, el("h4", "", "O que vem pela frente"));
+    const etapas = el("ol", "etapas-tempo");
+    for (const [t, d, min] of [
+      ["Entrar e aceitar", "Login com Google ou e-mail e o termo de uso dos dados", "2 min"],
+      ["Seus dados", "Estado, idade, escolaridade, renda e área, só em faixas", "2 min"],
+      ["Teste de eixos", "Onde você fica em 12 temas. Curto (36 afirmações) ou completo (60), você escolhe", "5 ou 8 min"],
+      ["Teste de matrizes", "Raciocínio com figuras, do fácil ao difícil, sem cronômetro", "8 min"],
+      ["Teste de conhecimento", "12 perguntas sobre as regras do jogo político", "4 min"],
+    ]) {
+      const li = el("li");
+      const txt = el("div");
+      txt.append(el("b", "", t), el("span", "", d));
+      li.append(txt, el("span", "tempo-etapa", min));
+      etapas.append(li);
+    }
+    c.append(etapas, el("p", "explica", "No total, uns 20 minutos com o teste curto ou 25 com o completo. Dá para parar e continuar depois: o que você fez fica guardado neste navegador."));
     seguir.textContent = "Começar";
   }
 
@@ -265,8 +280,8 @@ export class Perfil {
       c.append(refazer);
     } else {
       c.append(
-        el("p", "", "60 afirmações sobre economia, costumes, segurança, ambiente e mais. Você diz o quanto concorda com cada uma."),
-        el("p", "explica", "Cerca de 8 minutos. Não tem resposta certa. Dá para parar e continuar depois."),
+        el("p", "", "Afirmações sobre economia, costumes, segurança, ambiente e mais. Você diz o quanto concorda com cada uma."),
+        el("p", "explica", "Você escolhe: curto (36, cerca de 5 minutos) ou completo (60, cerca de 8 minutos, mais preciso). Não tem resposta certa. Dá para parar e continuar depois."),
       );
       const ir = el("button", "entrar", "Fazer o teste de eixos");
       ir.onclick = () => this.irParaTeste();

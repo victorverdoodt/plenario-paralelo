@@ -115,6 +115,23 @@ export const AFIRMACOES: Afirmacao[] = [
  */
 export const ORDEM: number[] = AFIRMACOES.map((_, k) => (k * 37 + 11) % AFIRMACOES.length);
 
+/**
+ * Versão curta: 3 afirmações por eixo (o mínimo para o eixo ter score), 36 no total. Em cada eixo entram a primeira
+ * que puxa para cada polo e a seguinte na ordem da especificação, para que concordar com tudo não empurre o eixo.
+ */
+export const CURTO: number[] = EIXOS.flatMap((e) => {
+  const doEixo = AFIRMACOES.map((a, k) => ({ a, k })).filter(({ a }) => a.eixo === e.id);
+  const escolhidas = [doEixo.find(({ a }) => a.sinal === 1)!.k, doEixo.find(({ a }) => a.sinal === -1)!.k];
+  escolhidas.push(doEixo.find(({ k }) => !escolhidas.includes(k))!.k);
+  return escolhidas;
+}).sort((x, y) => x - y);
+
+/** Ordem de apresentação da versão curta: a mesma ordem fixa, só com as 36. */
+export const ORDEM_CURTO: number[] = ORDEM.filter((k) => CURTO.includes(k));
+
+/** O que falta para quem fez o curto chegar ao completo, na mesma ordem fixa. */
+export const ORDEM_RESTO: number[] = ORDEM.filter((k) => !CURTO.includes(k));
+
 /** Resposta: −2 (discordo totalmente) a +2 (concordo totalmente); null = não sei / prefiro não responder. */
 export type Resposta = -2 | -1 | 0 | 1 | 2 | null;
 
