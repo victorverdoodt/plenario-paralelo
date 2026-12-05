@@ -179,6 +179,7 @@ async function iniciar() {
   const perfil = new Perfil(gaveta.participacao, teste);
   gaveta.participacao.pedirPerfil = () => perfil.abrir();
   $("#abrir-teste").onclick = () => perfil.abrir();
+  $("#participe-topo").onclick = () => perfil.abrir();
   if (location.hash === "#participar") perfil.abrir();
   if (location.hash === "#teste") teste.abrir();
 

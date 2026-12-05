@@ -353,6 +353,17 @@ button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-v
   .teste .regua { grid-template-columns: 72px 1fr 72px; }
 }
 .so-menu { display: none; }
+/* No celular o menu esconde as ações, mas o Participe fica sempre à vista no topo. */
+#participe-topo { display: none; }
+@media (max-width: 980px) {
+  #participe-topo { display: block; margin-left: auto; padding: 8px 14px; white-space: nowrap; }
+  #participe-topo ~ #menu { margin-left: 0; }
+  #acoes #abrir-teste { display: none; }
+}
+@media (max-width: 380px) {
+  .marca .logo { display: none; }
+  #participe-topo { padding: 6px 10px; font-size: 13px; }
+}
 @media (max-width: 980px) { #acoes .so-menu { display: block; } }
 
 /* Última consolidação e contagem para a próxima */
