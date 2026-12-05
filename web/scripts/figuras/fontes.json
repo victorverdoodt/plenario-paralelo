@@ -185,5 +185,83 @@
     "licencaUrl": null,
     "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_(portrait).jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_%28portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "locke",
+    "qid": "Q9353",
+    "arquivo": "JohnLocke.png",
+    "aceita": true,
+    "licenca": "Public domain",
+    "autor": "Godfrey Kneller",
+    "licencaUrl": null,
+    "pagina": "https://commons.wikimedia.org/wiki/File:JohnLocke.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/JohnLocke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "mises",
+    "qid": "Q84233",
+    "arquivo": "Ludwig von Mises.jpg",
+    "aceita": true,
+    "licenca": "CC BY-SA 3.0",
+    "autor": "Ludwig von Mises Institute",
+    "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ludwig_von_Mises.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ludwig_von_Mises.jpg/1280px-Ludwig_von_Mises.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "rothbard",
+    "qid": "Q297079",
+    "arquivo": "MurrayBW.jpg",
+    "aceita": true,
+    "licenca": "CC BY 3.0",
+    "autor": "Ludwig von Mises Institute",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MurrayBW.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/MurrayBW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "scruton",
+    "qid": "Q445939",
+    "arquivo": "Roger Scruton by Pete Helme.jpg",
+    "aceita": true,
+    "licenca": "CC BY-SA 3.0",
+    "autor": "Pete Helme",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Roger_Scruton_by_Pete_Helme.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Roger_Scruton_by_Pete_Helme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "adenauer",
+    "qid": "Q2492",
+    "arquivo": "Konrad Adenauer - 14. CDU-Bundesparteitag-kasf0095.JPG",
+    "aceita": true,
+    "licenca": "CC BY-SA 3.0 de",
+    "autor": "CDU, Fotograf: Peter Bouserath",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Konrad_Adenauer_-_14._CDU-Bundesparteitag-kasf0095.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Konrad_Adenauer_-_14._CDU-Bundesparteitag-kasf0095.JPG/1280px-Konrad_Adenauer_-_14._CDU-Bundesparteitag-kasf0095.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "degaulle",
+    "qid": "Q2042",
+    "arquivo": "General Charles de Gaulle in 1945.jpg",
+    "aceita": false,
+    "licenca": "No restrictions",
+    "autor": "The National Archives UK",
+    "licencaUrl": "https://www.flickr.com/commons/usage/",
+    "pagina": "https://commons.wikimedia.org/wiki/File:General_Charles_de_Gaulle_in_1945.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/General_Charles_de_Gaulle_in_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "motivo": "licença não livre"
+  },
+  {
+    "id": "mendes",
+    "qid": "Q550176",
+    "arquivo": "Chico Mendes in 1988.jpg",
+    "aceita": true,
+    "licenca": "CC BY-SA 3.0",
+    "autor": "Miranda Smith, Miranda Productions, Inc.",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chico_Mendes_in_1988.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chico_Mendes_in_1988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
 ]
