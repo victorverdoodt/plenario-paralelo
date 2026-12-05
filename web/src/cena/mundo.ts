@@ -152,6 +152,7 @@ export class Mundo {
   private tmpS = new THREE.Vector3();
   private tmpC = new THREE.Color();
   private quadroN = 0;
+  private tAnterior = 0;
 
   constructor(private container: HTMLElement) {
     this.renderer = new THREE.WebGLRenderer({ antialias: !this.leve, alpha: true, powerPreference: this.leve ? "low-power" : "default" });
@@ -208,7 +209,7 @@ export class Mundo {
     this.criarChuva();
     this.cena.add(this.grupoPinos);
     this.gente.push(this.grupoPinos);
-    this.predios = new PrediosReais(import.meta.env.BASE_URL, (lat, lon) => this.alturaEm(lat, lon));
+    this.predios = new PrediosReais(import.meta.env.BASE_URL, (lat, lon) => this.alturaEm(lat, lon), this.leve);
     this.cena.add(this.predios.grupo);
 
     new ResizeObserver(() => this.redimensionar()).observe(container);
@@ -768,12 +769,17 @@ export class Mundo {
     this.predios.atualizar(dist, alvo.x, alvo.z);
     const uf = this.predios.ufAtiva, nivel = this.predios.nivel;
     // Perto de uma capital dá para descer até a rua; longe delas, o zoom para na maquete.
-    this.controles.minDistance = uf ? 0.04 : 4;
-    const near = THREE.MathUtils.clamp(dist * 0.02, 0.002, 1);
+    this.controles.minDistance = uf ? 0.006 : 4;
+    const near = THREE.MathUtils.clamp(dist * 0.02, 0.0001, 1);
     if (Math.abs(near - this.camera.near) / this.camera.near > 0.2) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
     // O alvo da câmera desce até o chão da cidade na tela (não da capital do estado: em outra cidade, a altitude é outra).
     const lugar = this.predios.lugarAtivo;
-    if (lugar) alvo.y += (this.predios.centroChao - alvo.y) * 0.2;
+    if (lugar) {
+      alvo.y += (this.predios.centroChao - alvo.y) * 0.5;
+      // bem de perto, a câmera nunca desce abaixo do chão da cidade (entrava no degrau do hexágono)
+      const minimo = this.predios.centroChao + Math.max(0.0015, dist * 0.15);
+      if (this.camera.position.y < minimo) this.camera.position.y = minimo;
+    }
     if (uf !== this.ufVista) {
       this.ufVista = uf;
       this.atualizarCasas();
@@ -797,6 +803,9 @@ export class Mundo {
     const dt = 0.016;
     this.quadroN++;
     if (this.quadroN % 4 === 0) this.detalhePorZoom();
+    // de perto, carros e pessoas reais andam pelas ruas da cidade (dt real, com teto para não pular quando a aba volta)
+    this.predios.quadro(Math.min(0.1, t - this.tAnterior));
+    this.tAnterior = t;
 
     // Dia e noite em 90 s, começando de manhã. A noite é lilás, não preta.
     const fase = (t / 90 + 0.06) % 1;

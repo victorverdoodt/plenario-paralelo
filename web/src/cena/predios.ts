@@ -43,11 +43,20 @@ export function nivelPara(distancia: number): Nivel {
   return distancia > 26 ? "longe" : distancia > 3 ? "cidade" : distancia > 0.6 ? "bairro" : "rua";
 }
 
+/** Um agente (carro ou pessoa) andando numa via: índice da via, posição ao longo dela (0..comprimento), sentido e velocidade. */
+interface Agente { via: number; s: number; sentido: 1 | -1; vel: number; lado: number }
+interface Via { pts: Float32Array; acum: Float32Array; total: number; classe: number }
+interface Vida { vias: Via[]; carros: THREE.InstancedMesh; pessoas: THREE.InstancedMesh; agCarros: Agente[]; agPessoas: Agente[]; y: number }
+
 interface Cidade {
   id: string;
   grupos: Record<"cidadeFora" | "cidadeDentro" | "bairroFora" | "bairroDentro" | "rua", THREE.InstancedMesh>;
   /** Base plana sob a cidade, na altura do chão dela. */
   base: THREE.Mesh;
+  /** Ruas reais (faixas planas sobre a base), ou null se o lugar não tiver o arquivo. */
+  vias: THREE.Mesh | null;
+  /** Carros andando pelas ruas reais e pessoas nas calçadas, em escala real; só existem de perto. */
+  vida: Vida | null;
 }
 
 export class PrediosReais {
@@ -60,6 +69,8 @@ export class PrediosReais {
   private geo = new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0);
   private arquivos = new Map<string, Promise<Arquivo | null>>();
   private ruas = new Map<string, Promise<Int16Array | null>>();
+  private vias = new Map<string, Promise<Int16Array | null>>();
+  private materialVias = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide });
   private cidade: Cidade | null = null;
   private carregando: string | null = null;
   private lugares: Lugar[] = [...CAPITAIS];
@@ -68,7 +79,7 @@ export class PrediosReais {
   ufAtiva: Uf | null = null;
   nivel: Nivel = "longe";
 
-  constructor(private base: string, private alturaEm: (lat: number, lon: number) => number) {
+  constructor(private base: string, private alturaEm: (lat: number, lon: number) => number, private leve = false) {
     this.material = new THREE.MeshStandardMaterial({ roughness: 0.85, flatShading: true });
     // A altura de cada prédio vai na matriz em metros; o shader a converte com o exagero do momento, sem refazer as matrizes.
     this.material.onBeforeCompile = (s) => {
@@ -127,6 +138,8 @@ export class PrediosReais {
       g.bairroDentro.visible = n === "bairro";
       g.rua.visible = n === "rua";
       this.cidade.base.visible = n !== "longe";
+      if (this.cidade.vias) this.cidade.vias.visible = n === "bairro" || n === "rua";
+      if (this.cidade.vida) this.cidade.vida.carros.visible = this.cidade.vida.pessoas.visible = n === "rua";
     }
   }
 
@@ -139,6 +152,123 @@ export class PrediosReais {
   }
 
   /** Os prédios um a um do centro (predios/r/<id>.bin): contorno real como retângulo orientado, todos, não só os maiores. */
+  /** Ruas do centro (predios/v/<id>.bin): [classe, n, dx1, dy1, ...] por via, em 1e-5 grau a partir do centro. */
+  private lerVias(l: Lugar) {
+    if (!this.vias.has(l.id))
+      this.vias.set(l.id, fetch(`${this.base}predios/v/${l.id}.bin`)
+        .then((r) => (r.ok ? r.arrayBuffer() : null)).then((b) => (b && b.byteLength % 2 === 0 ? new Int16Array(b) : null)).catch(() => null));
+    return this.vias.get(l.id)!;
+  }
+
+  /** Uma malha só com todas as ruas: cada trecho vira uma faixa plana, mais larga e mais escura nas vias grandes. */
+  private montarVias(v: Int16Array, lat0: number, lon0: number, y: number): THREE.Mesh {
+    // largura em metros por classe: via expressa, tronco, primária, secundária, terciária, sem classe, local
+    const LARGURA = [26, 22, 18, 14, 11, 8, 7];
+    const COR = ["#8d8f96", "#8d8f96", "#9a9ca3", "#a6a8ae", "#b1b3b8", "#bcbdc1", "#c2c3c6"].map((c) => new THREE.Color(c));
+    const pos: number[] = [], cor: number[] = [], idx: number[] = [];
+    for (let k = 0; k + 1 < v.length;) {
+      const classe = Math.min(6, Math.max(0, v[k])), n = v[k + 1];
+      const meia = (LARGURA[classe] * METRO) / 2, c = COR[classe];
+      // as vias grandes ficam um fio acima das pequenas, para o cruzamento não piscar
+      const yy = y + (7 - classe) * 0.000002;
+      for (let p = 0; p + 1 < n; p++) {
+        const a = k + 2 + p * 2, b = a + 2;
+        const [x1, z1] = projetar(lat0 + v[a + 1] / 1e5, lon0 + v[a] / 1e5);
+        const [x2, z2] = projetar(lat0 + v[b + 1] / 1e5, lon0 + v[b] / 1e5);
+        const dx = x2 - x1, dz = z2 - z1, l = Math.hypot(dx, dz) || 1;
+        // prolonga meia largura nas pontas para os trechos se emendarem sem buraco nas curvas
+        const ex = (dx / l) * meia, ez = (dz / l) * meia, nx = -ez, nz = ex;
+        const i0 = pos.length / 3;
+        pos.push(x1 - ex + nx, yy, z1 - ez + nz, x1 - ex - nx, yy, z1 - ez - nz, x2 + ex + nx, yy, z2 + ez + nz, x2 + ex - nx, yy, z2 + ez - nz);
+        for (let q = 0; q < 4; q++) cor.push(c.r, c.g, c.b);
+        idx.push(i0, i0 + 2, i0 + 1, i0 + 1, i0 + 2, i0 + 3);
+      }
+      k += 2 + n * 2;
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+    g.setAttribute("color", new THREE.Float32BufferAttribute(cor, 3));
+    g.setIndex(idx);
+    g.computeVertexNormals();
+    const m = new THREE.Mesh(g, this.materialVias);
+    m.receiveShadow = true; m.frustumCulled = false; m.visible = false;
+    return m;
+  }
+
+  /** Carros nas ruas de verdade (mais nas avenidas) e pessoas andando na beira das ruas locais, em tamanho real. */
+  private montarVida(v: Int16Array, lat0: number, lon0: number, y: number): Vida | null {
+    const vias: Via[] = [];
+    for (let k = 0; k + 1 < v.length;) {
+      const classe = v[k], n = v[k + 1];
+      const pts = new Float32Array(n * 2), acum = new Float32Array(n);
+      for (let p = 0; p < n; p++) {
+        const [x, z] = projetar(lat0 + v[k + 3 + p * 2] / 1e5, lon0 + v[k + 2 + p * 2] / 1e5);
+        pts[p * 2] = x; pts[p * 2 + 1] = z;
+        if (p) acum[p] = acum[p - 1] + Math.hypot(x - pts[p * 2 - 2], z - pts[p * 2 - 1]);
+      }
+      if (n >= 2 && acum[n - 1] > 20 * METRO) vias.push({ pts, acum, total: acum[n - 1], classe });
+      k += 2 + n * 2;
+    }
+    if (!vias.length) return null;
+    const leve = this.leve;
+    const nCarros = leve ? 250 : 700, nPessoas = leve ? 250 : 700;
+    // sorteio de via com peso: avenidas recebem muito mais carros; pessoas ficam nas ruas locais e terciárias
+    const pesoCarro = vias.map((w) => w.total * [8, 7, 6, 4, 3, 1.5, 1][w.classe]);
+    const pesoPessoa = vias.map((w) => w.total * (w.classe >= 4 ? 1 : 0.3));
+    const sortear = (pesos: number[], r: number) => {
+      const tot = pesos.reduce((a, b) => a + b, 0); let x = r * tot;
+      for (let i = 0; i < pesos.length; i++) { x -= pesos[i]; if (x <= 0) return i; }
+      return pesos.length - 1;
+    };
+    const agentes = (n: number, pesos: number[], vel: [number, number], semente: number): Agente[] =>
+      Array.from({ length: n }, (_, i) => {
+        const via = sortear(pesos, sorteio(i, semente));
+        return { via, s: sorteio(i, semente + 1) * vias[via].total, sentido: sorteio(i, semente + 2) < 0.5 ? 1 : -1,
+          vel: (vel[0] + sorteio(i, semente + 3) * (vel[1] - vel[0])) * METRO, lado: sorteio(i, semente + 4) < 0.5 ? 1 : -1 };
+      });
+    const malha = (geo: THREE.BufferGeometry, n: number) => {
+      const m = new THREE.InstancedMesh(geo, new THREE.MeshStandardMaterial({ roughness: 0.6 }), n);
+      m.frustumCulled = false; m.visible = false; return m;
+    };
+    const carros = malha(new THREE.BoxGeometry(4.4 * METRO, 1.5 * METRO, 1.8 * METRO).translate(0, 0.75 * METRO, 0), nCarros);
+    const pessoas = malha(new THREE.CylinderGeometry(0.25 * METRO, 0.25 * METRO, 1.7 * METRO, 6).translate(0, 0.85 * METRO, 0), nPessoas);
+    const CORES_CARRO = ["#f4f4f2", "#c9ccd1", "#2b2f36", "#9aa1aa", "#b3261e", "#1f4e8c", "#e8c33a", "#f4f4f2", "#5a5f66"];
+    const CORES_ROUPA = ["#3b6fb6", "#d9534f", "#f0ad4e", "#5cb85c", "#333a44", "#ffffff", "#8e5ea2", "#e67e22"];
+    const cor = new THREE.Color();
+    for (let i = 0; i < nCarros; i++) carros.setColorAt(i, cor.set(CORES_CARRO[Math.floor(sorteio(i, 91) * CORES_CARRO.length)]));
+    for (let i = 0; i < nPessoas; i++) pessoas.setColorAt(i, cor.set(CORES_ROUPA[Math.floor(sorteio(i, 92) * CORES_ROUPA.length)]));
+    // velocidades em metros por segundo de animação, aceleradas umas 3 vezes para o movimento aparecer
+    return { vias, carros, pessoas, agCarros: agentes(nCarros, pesoCarro, [25, 45], 100), agPessoas: agentes(nPessoas, pesoPessoa, [3, 5], 200), y };
+  }
+
+  /** Anda com os carros e as pessoas da cidade na tela. Chamado a cada quadro pelo mundo. */
+  quadro(dt: number) {
+    const vida = this.cidade?.vida;
+    if (!vida || !vida.carros.visible) return;
+    const tmp = new THREE.Matrix4(), q = new THREE.Quaternion(), p = new THREE.Vector3(), um = new THREE.Vector3(1, 1, 1);
+    const mover = (ag: Agente[], m: THREE.InstancedMesh, afastar: number) => {
+      ag.forEach((a, i) => {
+        const w = vida.vias[a.via];
+        a.s += a.sentido * a.vel * dt;
+        // chegou na ponta da via: volta pelo outro lado (simples, sem rede de cruzamentos)
+        if (a.s > w.total) { a.s = w.total; a.sentido = -1; } else if (a.s < 0) { a.s = 0; a.sentido = 1; }
+        let k = 1;
+        while (k < w.acum.length - 1 && w.acum[k] < a.s) k++;
+        const s0 = w.acum[k - 1], f = (a.s - s0) / Math.max(1e-9, w.acum[k] - s0);
+        const x1 = w.pts[(k - 1) * 2], z1 = w.pts[(k - 1) * 2 + 1], x2 = w.pts[k * 2], z2 = w.pts[k * 2 + 1];
+        const dx = x2 - x1, dz = z2 - z1, l = Math.hypot(dx, dz) || 1;
+        // mão de direção (ou calçada) para o lado certo do sentido
+        const off = afastar * a.sentido * a.lado;
+        p.set(x1 + dx * f - (dz / l) * off, vida.y, z1 + dz * f + (dx / l) * off);
+        q.setFromAxisAngle(EIXO_Y, Math.atan2(-dz, dx) + (a.sentido < 0 ? Math.PI : 0));
+        m.setMatrixAt(i, tmp.compose(p, q, um));
+      });
+      m.instanceMatrix.needsUpdate = true;
+    };
+    mover(vida.agCarros, vida.carros, 1.8 * METRO);
+    mover(vida.agPessoas, vida.pessoas, 5 * METRO);
+  }
+
   private lerRua(l: Lugar) {
     if (!this.ruas.has(l.id))
       this.ruas.set(l.id, fetch(`${this.base}predios/r/${l.id}.bin`)
@@ -150,12 +280,14 @@ export class PrediosReais {
     if (!this.cidade) return;
     for (const m of Object.values(this.cidade.grupos)) { this.grupo.remove(m); m.dispose(); }
     this.grupo.remove(this.cidade.base); this.cidade.base.geometry.dispose();
+    if (this.cidade.vias) { this.grupo.remove(this.cidade.vias); this.cidade.vias.geometry.dispose(); }
+    if (this.cidade.vida) for (const m of [this.cidade.vida.carros, this.cidade.vida.pessoas]) { this.grupo.remove(m); m.dispose(); }
     this.cidade = null;
   }
 
   private async montar(l: Lugar) {
     this.carregando = l.id;
-    const [a, ruaReal] = await Promise.all([this.ler(l), this.lerRua(l)]);
+    const [a, ruaReal, viasReais] = await Promise.all([this.ler(l), this.lerRua(l), this.lerVias(l)]);
     this.carregando = null;
     if (!a || this.lugarAtivo?.id !== l.id) return;
     const [lat0, lon0] = a.centro;
@@ -234,7 +366,11 @@ export class PrediosReais {
     }
     this.descartar();
     this.grupo.add(base);
-    this.cidade = { id: l.id, grupos: g, base };
+    const vias = viasReais ? this.montarVias(viasReais, lat0, lon0, chao) : null;
+    if (vias) this.grupo.add(vias);
+    const vida = viasReais ? this.montarVida(viasReais, lat0, lon0, chao) : null;
+    if (vida) this.grupo.add(vida.carros, vida.pessoas);
+    this.cidade = { id: l.id, grupos: g, base, vias, vida };
     this.aplicarNivel();
   }
 }
