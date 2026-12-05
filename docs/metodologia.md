@@ -45,6 +45,14 @@ FGV IBRE e Mapa de Empresas): os números de cada publicação ficam escritos em
 trimestres com número no texto (o resto dos boletins está em gráfico), e a do Mapa de Empresas junta boletins
 quadrimestrais e notas do governo; por isso ela fica como não verificada.
 
+Dois indicadores medem condições de vida que as leis mexem devagar: o IDH (Radar IDHM 2026, de PNUD, IBGE e Fundação
+João Pinheiro, calculado com a PNAD Contínua: 0,805 em 2024) e a parte da população atendida por rede coletora de esgoto
+(SINISA 2025, do Ministério das Cidades: 62,3% em 2024, 59,7% em 2023). Eles pesam 2% e 3% no bem-estar, tirados da renda,
+do desemprego, da inflação e dos serviços públicos. Os dois saem uma vez por ano e ficam em `data/fontes/series.yaml`
+(fonte `publicacao`); do Radar IDHM entram só os anos com número no texto da divulgação (2012, 2021 e 2024). O SNIS, que o
+SINISA substituiu, tem outra metodologia e fica de fora. Sem lei que os mexa, os dois ficam parados no valor de partida,
+igual em todas as sociedades.
+
 O índice de segurança (0 a 100) é calibrado pelos homicídios dolosos do Sinesp: a soma dos últimos 12 meses vira taxa
 por 100 mil habitantes (213,4 milhões, estimativa do IBGE para 2025) e o índice é `100 − 2,5 × taxa`, ou seja, 0 com
 40 homicídios por 100 mil e 100 com nenhum. O valor inicial do cenário (59,4) é essa conta em fevereiro de 2025. A
@@ -160,6 +168,23 @@ internos), extraídas por `scripts/geo/predios/ov_vias.py` em `web/public/predio
 com a largura típica de cada classe. De perto, carros andam por elas e pessoas pelas calçadas, em tamanho real e um
 pouco mais rápidos que na vida real para o movimento aparecer; são ilustrativos, não dados de tráfego. De longe, o
 mapa continua a maquete, com peças maiores que o real para serem vistas.
+
+### Crescimento das cidades
+
+A mancha urbana do nível cidade (as células de ~1 km ou ~450 m em volta do centro) acompanha a população estimada pelo
+IBGE para o dia simulado. Para cada capital e cada cidade com prédios, `web/scripts/gerar-crescimento.ts` tira de
+`data/ibge/municipios.json` (Censo 2022 e estimativas anuais, SIDRA 6579, coletadas pela rodada diária) uma taxa de
+crescimento por ajuste log-linear nas estimativas feitas depois do Censo, e grava `web/src/dados/crescimento.json` antes
+de cada build (`web/src/sim/crescimento.ts`, com testes). As estimativas de antes do Censo ficam de fora (estavam na base
+antiga), e o próprio Censo só entra quando há uma estimativa só: as estimativas corrigem a cobertura do Censo (em São
+Paulo, 3,9% a mais em 2024), e ligar as duas pontas daria um crescimento que não houve. A taxa fica entre −3% e +5% ao ano.
+
+A mancha medida é a do release dos prédios (Overture, 2026-11-18). Em outro dia, ela tem `exp(taxa × anos)` dessa área:
+a área acompanha a população, com densidade constante, o que é uma simplificação. Antes da data dos prédios, as células
+mais longe do centro somem; depois, entram células novas encostadas na mancha (vizinhas de três ou mais ocupadas, só em
+terra e dentro dos hexes da cidade), com 60% da cobertura média das vizinhas. Onde a cidade cresce é medido; o desenho
+das células novas é ilustrativo. O crescimento é o mesmo em todas as sociedades: a simulação ainda não liga migração a
+renda ou emprego. Os prédios um a um (nível rua) são os do release e não mudam.
 
 ### Desmatamento
 

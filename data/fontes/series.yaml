@@ -81,3 +81,12 @@ series:
       desde: "2022-01-01", verificada: false, pagina: "https://www.gov.br/empresas-e-negocios/pt-br/mapa-de-empresas",
       nota: "Mapa de Empresas (governo federal), média do Brasil por quadrimestre; 2022 e 2023 dos boletins quadrimestrais, 2024 e 2025 das notas do governo e da imprensa.",
       valores: { "2022-04-30": 40, "2022-12-31": 24, "2023-04-30": 30, "2024-06-30": 28, "2025-11-30": 25 } }
+  # --- desenvolvimento humano e saneamento (relatórios oficiais sem API: números copiados de cada publicação) ---
+  - { id: idhm_brasil, nome: "IDHM do Brasil (Radar IDHM)", unidade: índice, fonte: publicacao, grupo: social, indicador: idh,
+      desde: "2012-01-01", verificada: true, pagina: "https://www.undp.org/pt/node/586216",
+      nota: "PNUD, IBGE e Fundação João Pinheiro, Radar IDHM 2026 (anual, calculado com a PNAD Contínua, de 2012 a 2024). Só os anos com o número no texto da divulgação; o resto está nos gráficos do relatório.",
+      valores: { "2012-12-31": 0.744, "2021-12-31": 0.757, "2024-12-31": 0.805 } }
+  - { id: coleta_esgoto, nome: "População atendida por rede coletora de esgoto (SINISA IES0001)", unidade: "%", fonte: publicacao, grupo: social, indicador: saneamento,
+      desde: "2023-01-01", verificada: true, pagina: "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/RELATORIO_SINISA_ESGOTAMENTO_SANITARIO_2025.pdf",
+      nota: "Ministério das Cidades, SINISA (anual; o relatório de cada ano traz o ano anterior). 2023 do relatório SINISA 2024, p. 19; 2024 do SINISA 2025, p. 20. O SNIS, que o SINISA substituiu, tem outra metodologia e fica de fora. No mesmo relatório, 51,8% do esgoto gerado é tratado; a água por rede chega a 84,1% (SINISA 2025, água, p. 20).",
+      valores: { "2023-12-31": 59.7, "2024-12-31": 62.3 } }

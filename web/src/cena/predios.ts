@@ -4,6 +4,8 @@
 // de ~280 m no centro; bem perto, os prédios um a um. Cada nível só existe na memória da cidade que está na tela.
 import * as THREE from "three";
 import { projetar, UFS, type Uf } from "../dados/geografia";
+import crescimento from "../dados/crescimento.json";
+import { anoFracionario, celulasVisiveis, fatorCrescimento } from "../sim/crescimento";
 
 interface Celulas { raio: number; passo: number; celulas: number[][] }
 interface Arquivo { centro: [number, number]; fonte: string;
@@ -131,6 +133,62 @@ interface Cidade {
   elev: Elevacao;
   /** Carros andando pelas ruas reais e pessoas nas calçadas, em escala real; só existem de perto. */
   vida: Vida | null;
+  /** Mancha urbana que cresce com a população (nível cidade, fora do centro): células do centro para a borda e,
+   *  depois delas, as de crescimento; `fim[k]` é quantas instâncias de cidadeFora as k+1 primeiras ocupam. */
+  mancha: { taxa: number; existentes: number; extras: number; fim: number[] };
+}
+
+/** Taxa anual de crescimento de cada lugar (capital por UF, outras cidades pelo código IBGE), do IBGE. */
+const TAXAS = crescimento.taxas as Record<string, number>;
+/** Ano (fracionário) dos prédios e ruas do Overture: a mancha medida é a desta data. */
+const ANO_PREDIOS = anoFracionario(new Date(crescimento.referencia_predios + "T00:00:00Z"));
+/** Células de crescimento preparadas por cidade, como fração das medidas (13% cobre 4 anos a 3% ao ano). */
+const FOLGA_CRESCIMENTO = 0.13;
+
+/**
+ * Onde a cidade cresce: células vazias encostadas na mancha (vizinhas de 3 ou mais ocupadas, as mais cercadas e mais
+ * perto do centro primeiro), uma de cada vez, como um anel que engorda. Só em terra e dentro dos hexes da cidade.
+ * A cobertura é 60% da média das vizinhas: bairro novo é menos denso. O desenho dentro da célula é ilustrativo.
+ */
+export function celulasDeCrescimento(celulas: number[][], quantas: number, cabe: (i: number, j: number) => boolean): number[][] {
+  const chave = (i: number, j: number) => i * 100003 + j;
+  const ocupadas = new Map<number, number>();
+  for (const c of celulas) ocupadas.set(chave(c[0], c[1]), c[2]);
+  const viz = (i: number, j: number) => {
+    let n = 0, soma = 0;
+    for (let di = -1; di <= 1; di++) for (let dj = -1; dj <= 1; dj++) {
+      if (!di && !dj) continue;
+      const v = ocupadas.get(chave(i + di, j + dj));
+      if (v !== undefined) { n++; soma += v; }
+    }
+    return { n, soma };
+  };
+  const borda = new Map<number, [number, number]>();
+  const olhar = (i: number, j: number) => {
+    for (let di = -1; di <= 1; di++) for (let dj = -1; dj <= 1; dj++) {
+      const a = i + di, b = j + dj, k = chave(a, b);
+      if (!ocupadas.has(k) && !borda.has(k) && cabe(a, b)) borda.set(k, [a, b]);
+    }
+  };
+  for (const c of celulas) olhar(c[0], c[1]);
+  const extras: number[][] = [];
+  while (extras.length < quantas && borda.size) {
+    let melhor: [number, number] | null = null, nota = -Infinity, chaveMelhor = 0;
+    for (const [k, [i, j]] of borda) {
+      const { n } = viz(i, j);
+      if (n < 3) continue;
+      const v = n * 1000 - Math.hypot(i, j);
+      if (v > nota) { nota = v; melhor = [i, j]; chaveMelhor = k; }
+    }
+    if (!melhor) break;
+    const [i, j] = melhor, { n, soma } = viz(i, j);
+    const cob = Math.max(30, Math.round((soma / n) * 0.6));
+    extras.push([i, j, cob, 0, 0, 0]);
+    borda.delete(chaveMelhor);
+    ocupadas.set(chaveMelhor, cob);
+    olhar(i, j);
+  }
+  return extras;
 }
 
 export class PrediosReais {
@@ -248,7 +306,24 @@ export class PrediosReais {
     }
   }
 
-  get fonte() { return "Prédios: Overture Maps Foundation (ODbL; inclui © colaboradores do OpenStreetMap)"; }
+  get fonte() { return "Prédios: Overture Maps Foundation (ODbL; inclui © colaboradores do OpenStreetMap). Crescimento: estimativas de população do IBGE"; }
+
+  /** Ano (fracionário) do dia simulado; a mancha urbana acompanha a população estimada ou projetada para ele. */
+  private ano = ANO_PREDIOS;
+  definirData(data: Date) {
+    const ano = anoFracionario(data);
+    if (Math.abs(ano - this.ano) < 1 / 365) return;
+    this.ano = ano;
+    this.aplicarMancha();
+  }
+
+  private aplicarMancha() {
+    const c = this.cidade;
+    if (!c) return;
+    const { taxa, existentes, extras, fim } = c.mancha;
+    const n = celulasVisiveis(existentes, extras, fatorCrescimento(taxa, this.ano, ANO_PREDIOS));
+    c.grupos.cidadeFora.count = fim[n - 1] ?? 0;
+  }
 
   private ler(l: Lugar) {
     if (!this.arquivos.has(l.id))
@@ -592,7 +667,7 @@ export class PrediosReais {
     };
     // Uma célula vira um quarteirão: alguns prédios de tamanhos diferentes espalhados nela, e não uma caixa só.
     const POR_CELULA = 4;
-    const celulas = async (c: Celulas, raioDentro: number, fora: THREE.InstancedMesh, dentro: THREE.InstancedMesh) => {
+    const celulas = async (c: Celulas, raioDentro: number, fora: THREE.InstancedMesh, dentro: THREE.InstancedMesh, fim?: number[]) => {
       for (const [i, j, cob, media, , ] of c.celulas) {
         if (f.passou()) await f.pausa();
         const ehDentro = Math.abs((i + 0.5) * c.passo) < raioDentro && Math.abs((j + 0.5) * c.passo) < raioDentro;
@@ -605,13 +680,30 @@ export class PrediosReais {
           const h = media ? media * (0.6 + sorteio(s, 6) * 0.8) : 0;
           por(ehDentro ? dentro : fora, lat, lon, l1, h, s, l2);
         }
+        fim?.push(fora.count);
       }
     };
+    // A mancha do nível cidade, do centro para a borda, mais as células onde ela cresce (no fim da lista): o dia
+    // simulado decide quantas aparecem (definirData). Antes do release dos prédios a cidade era menor; depois, maior.
+    const ordenadas = [...cidade.celulas].sort((a, b) => Math.hypot(a[0] + 0.5, a[1] + 0.5) - Math.hypot(b[0] + 0.5, b[1] + 0.5));
+    const limite = Math.floor(cidade.raio / cidade.passo) - 1;
+    const naTerra = (lat: number, lon: number) => {
+      if (!relevo) return true;
+      const k = (relevo.n - 1) / (2 * relevo.r);
+      const u = Math.round((lon - (lon0 - relevo.r)) * k), w = Math.round(((lat0 + relevo.r) - lat) * k);
+      return u < 0 || w < 0 || u >= relevo.n || w >= relevo.n || relevo.m[w * relevo.n + u] >= 0;
+    };
+    const extras = celulasDeCrescimento(ordenadas, Math.ceil(ordenadas.length * FOLGA_CRESCIMENTO), (i, j) => {
+      if (Math.abs(i) > limite || Math.abs(j) > limite) return false;
+      const lat = lat0 + (j + 0.5) * cidade.passo, lon = lon0 + (i + 0.5) * cidade.passo;
+      return dentro(lat, lon) && naTerra(lat, lon);
+    });
+    const mancha = { taxa: TAXAS[l.id] ?? 0, existentes: ordenadas.length, extras: extras.length, fim: [] as number[] };
     const g = {
-      cidadeFora: malha(cidade.celulas.length * POR_CELULA), cidadeDentro: malha(cidade.celulas.length * POR_CELULA),
+      cidadeFora: malha((cidade.celulas.length + extras.length) * POR_CELULA), cidadeDentro: malha(cidade.celulas.length * POR_CELULA),
       bairroFora: malha(bairro.celulas.length * POR_CELULA), bairroDentro: malha(bairro.celulas.length * POR_CELULA), rua: malha(ruaReal ? ruaReal.length / 6 : rua.predios.length),
     };
-    const nova: Cidade = { id: l.id, uf: l.uf, relevo: !!chaoReal, grupos: g, vias: null, vida: null, chao: chaoReal, base: chao, elev };
+    const nova: Cidade = { id: l.id, uf: l.uf, relevo: !!chaoReal, grupos: g, vias: null, vida: null, chao: chaoReal, base: chao, elev, mancha };
     // daqui em diante, se a câmera sair da cidade numa pausa, o que já foi montado é jogado fora
     const seguir = async () => {
       if (!f.passou()) return true;
@@ -620,7 +712,7 @@ export class PrediosReais {
       this.descartar(nova);
       return false;
     };
-    await celulas(cidade, bairro.raio, g.cidadeFora, g.cidadeDentro);
+    await celulas({ ...cidade, celulas: [...ordenadas, ...extras] }, bairro.raio, g.cidadeFora, g.cidadeDentro, mancha.fim);
     if (!(await seguir())) return;
     await celulas(bairro, rua.raio, g.bairroFora, g.bairroDentro);
     if (!(await seguir())) return;
@@ -664,6 +756,7 @@ export class PrediosReais {
     this.chaoSemCidade = chao;
     for (const o of [...Object.values(g), nova.vias, nova.vida?.carros, nova.vida?.pessoas, nova.chao]) if (o) this.grupo.add(o);
     this.cidade = nova;
+    this.aplicarMancha();
     this.aplicarNivel();
   }
 }
