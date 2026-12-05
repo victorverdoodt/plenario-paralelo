@@ -53,8 +53,9 @@ e quem deve decidir. O site também precisava de atalhos do tipo "e se quem pens
 - **Ideologias, jeito de decidir e pensadores**: o resultado mostra as 3 ideologias mais perto, o método de decisão
   mais perto (ligado a uma aba ou a um atalho do Monte a sua) e os 3 pensadores e estadistas históricos mais perto
   (`IDEOLOGIAS`, `METODOS` e `FIGURAS` em `web/src/sim/ideologias.ts`). Cada item fixa só os eixos que o definem; a
-  afinidade é 100 × (1 − d ÷ 2), com d a raiz da média dos quadrados das diferenças nesses eixos, e exige 2 eixos em
-  comum. As listas são equilibradas entre os dois lados da economia (teste em `ideologias.test.ts`). Pensadores são
+  afinidade é 100 × (1 − d ÷ 1,5), no mínimo 0, com d a raiz da média dos quadrados das diferenças nesses eixos, e exige 2
+  eixos em comum (com ÷ 2, quase tudo ficava entre 60% e 80%). Cada item mostra os eixos em que a pessoa fica perto (diferença
+  até 0,4) e longe (0,9 ou mais), com o ícone do eixo, para explicar a porcentagem. As listas são equilibradas entre os dois lados da economia (teste em `ideologias.test.ts`). Pensadores são
   só pessoas já falecidas, cada uma com a obra ou o ato público que embasa a posição; políticos vivos ou em atividade
   ficam de fora, por neutralidade. A conta roda no navegador e nada vai ao servidor.
 - **Ilustrações dos pensadores**: um pipe em `web/scripts/figuras/` e no workflow `figuras.yml`, que roda quando o

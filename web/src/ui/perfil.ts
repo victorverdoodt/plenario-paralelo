@@ -6,6 +6,7 @@ import { NOME_FAIXA_RACIOCINIO } from "../sim/matrizes";
 import { VERSAO_CONHECIMENTO } from "../sim/conhecimento";
 import { AREAS } from "../sim/areas";
 import type { MeusDados, Participacao } from "./participacao";
+import { iconeEl } from "./icones";
 import { lerResultado, type Teste } from "./teste";
 import { lerFaixaRaciocinio, TesteMatrizes } from "./matrizes";
 import { lerFaixaConhecimento, TesteConhecimento } from "./conhecimento";
@@ -309,24 +310,13 @@ export class Perfil {
   private guardado(md: MeusDados): HTMLElement {
     const caixa = el("div", "guardado");
     caixa.append(el("h4", "", "O que guardamos de você"));
-    const dl = el("dl", "resumo-perfil");
-    const linha = (k: string, v: string) => dl.append(el("dt", "", k), el("dd", "", v));
     const p = md.perfil;
-    if (p) {
-      const nome = (id: string, v: string | null) => CAMPOS.find((x) => x.id === id)?.opcoes.find(([o]) => o === v)?.[1] ?? "—";
-      linha("Estado", p.uf);
-      linha("Idade", nome("faixa_etaria", p.faixa_etaria));
-      linha("Escolaridade", nome("escolaridade", p.escolaridade));
-      linha("Renda", nome("renda", p.renda));
-      linha("Área", nome("area", p.area));
-      linha("Eixos", EIXOS.map((x) => `${x.nome}: ${NOME_FAIXA[p.eixos[x.id]] ?? "centro"}`).join(" · "));
-      linha("Raciocínio", p.raciocinio ? `faixa ${NOME_FAIXA_RACIOCINIO[p.raciocinio as keyof typeof NOME_FAIXA_RACIOCINIO]}` : "não feito");
-      linha("Conhecimento", p.conhecimento ? `faixa ${NOME_FAIXA_RACIOCINIO[p.conhecimento as keyof typeof NOME_FAIXA_RACIOCINIO]}` : "não feito");
-      linha("Consentimento", data(p.consentimento_em));
-      linha("Atualizado", data(p.atualizado_em));
-    }
-    if (md.conta.criadoEm) linha("Conta", `desde ${data(md.conta.criadoEm)}, entrando por ${md.conta.metodo === "google" ? "Google" : "e-mail"}`);
-    caixa.append(dl, el("p", "explica", "Seu e-mail não fica guardado: a conta é um código aleatório. Só estas faixas e seus votos."));
+    if (p) caixa.append(fichaPerfil({ uf: p.uf, faixa_etaria: p.faixa_etaria, escolaridade: p.escolaridade, renda: p.renda, area: p.area }, p.eixos, p.raciocinio, p.conhecimento));
+    const meta = el("p", "meta-perfil");
+    if (p) meta.append(`Consentimento em ${data(p.consentimento_em)} · atualizado em ${data(p.atualizado_em)}`);
+    if (md.conta.criadoEm) meta.append(`${p ? " · " : ""}conta desde ${data(md.conta.criadoEm)}, entrando por ${md.conta.metodo === "google" ? "Google" : "e-mail"}`);
+    caixa.append(meta);
+    caixa.append(el("p", "explica", "Seu e-mail não fica guardado: a conta é um código aleatório. Só estas faixas e seus votos."));
 
     caixa.append(el("h4", "", md.votos.length ? `Seus votos (${md.votos.length})` : "Você ainda não votou"));
     if (md.votos.length) {
@@ -374,19 +364,8 @@ export class Perfil {
       if (pendentes.length) c.append(el("p", "aviso", `Falta: ${pendentes.map((p) => NOME_PASSO[p]).join(", ")}.`));
     }
     const res = lerResultado();
-    const rac = lerFaixaRaciocinio();
-    const resumo = el("dl", "resumo-perfil");
-    const linha = (k: string, v: string) => resumo.append(el("dt", "", k), el("dd", "", v));
-    const nome = (id: string) => CAMPOS.find((x) => x.id === id)?.opcoes.find(([v]) => v === this.dados[id])?.[1] ?? "—";
-    linha("Estado", this.dados.uf ?? "—");
-    linha("Idade", nome("faixa_etaria"));
-    linha("Escolaridade", nome("escolaridade"));
-    linha("Renda", nome("renda"));
-    linha("Área", nome("area"));
-    if (res) linha("Eixos", EIXOS.map((x) => `${x.nome}: ${NOME_FAIXA[faixa(res[x.id], x.faixas)] ?? "centro"}`).join(" · "));
-    if (rac) linha("Raciocínio", `faixa ${NOME_FAIXA_RACIOCINIO[rac]}`);
-    const con = lerFaixaConhecimento();
-    if (con) linha("Conhecimento", `faixa ${NOME_FAIXA_RACIOCINIO[con]}`);
+    const eixosLocais = res ? Object.fromEntries(EIXOS.map((x) => [x.id, faixa(res[x.id], x.faixas)])) : undefined;
+    const resumo = fichaPerfil(this.dados, eixosLocais, lerFaixaRaciocinio(), lerFaixaConhecimento());
     c.append(resumo);
     // Com perfil enviado, a fonte é o servidor: vale em qualquer aparelho e mostra o que de fato está guardado.
     if (this.p.perfil?.completo) {
@@ -457,3 +436,48 @@ export class Perfil {
 function data(iso: string): string {
   return new Date(iso).toLocaleDateString("pt-BR");
 }
+
+/** Ficha visual do perfil (dados em faixas, os 12 eixos com ícone e régua de 3 posições, testes opcionais). */
+function fichaPerfil(d: Record<string, string | undefined | null>, eixos?: Record<string, string>, rac?: string | null, con?: string | null): HTMLElement {
+  const f = el("div", "ficha-perfil");
+  const nome = (id: string) => CAMPOS.find((x) => x.id === id)?.opcoes.find(([v]) => v === d[id])?.[1] ?? "—";
+  f.append(el("h5", "", "Seus dados"));
+  const dados = el("div", "ficha-dados");
+  for (const [rot, val] of [["Estado", d.uf ?? "—"], ["Idade", nome("faixa_etaria")], ["Escolaridade", nome("escolaridade")], ["Renda por pessoa", nome("renda")], ["Área", nome("area")]]) {
+    const t = el("div", "ficha-item");
+    t.append(el("small", "", rot), el("b", "", val));
+    dados.append(t);
+  }
+  f.append(dados);
+  if (eixos) {
+    f.append(el("h5", "", "Seus 12 eixos"));
+    const lista = el("div", "ficha-eixos");
+    for (const x of EIXOS) {
+      const linha = el("div", "ficha-eixo");
+      const cab = el("span", "ficha-eixo-nome", x.nome);
+      const ic = iconeEl(x.id, 26);
+      if (ic) cab.prepend(ic);
+      const regua = el("div", "ficha-regua");
+      const atual = eixos[x.id] ?? x.faixas[1];
+      x.faixas.forEach((fx, i) => regua.append(el("span", fx === atual ? "marcada" : "", i === 0 ? x.polos[0] : i === 2 ? x.polos[1] : "Centro")));
+      linha.append(cab, regua);
+      lista.append(linha);
+    }
+    f.append(lista);
+  }
+  f.append(el("h5", "", "Testes opcionais"));
+  const testes = el("div", "ficha-dados");
+  for (const [rot, ic, v] of [["Raciocínio (matrizes)", "epistocracia", rac], ["Conhecimento político", "tecnocracia", con]] as const) {
+    const t = el("div", "ficha-item" + (v ? "" : " vazio"));
+    const i = iconeEl(ic, 30);
+    if (i) t.append(i);
+    const tx = el("span");
+    tx.append(el("small", "", rot), el("b", "", v ? cap(NOME_FAIXA_RACIOCINIO[v as keyof typeof NOME_FAIXA_RACIOCINIO]) : "não feito"));
+    t.append(tx);
+    testes.append(t);
+  }
+  f.append(testes);
+  return f;
+}
+
+const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
