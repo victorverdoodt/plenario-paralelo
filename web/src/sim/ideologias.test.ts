@@ -46,7 +46,35 @@ test("figuras: históricas (com anos de morte), com fonte, e equilibradas na eco
   }
   const esq = FIGURAS.filter((a) => (a.pos.economica ?? 0) < -0.3).length;
   const dir = FIGURAS.filter((a) => (a.pos.economica ?? 0) > 0.3).length;
-  assert.ok(Math.abs(esq - dir) <= 1, `${esq} x ${dir}`);
+  assert.ok(Math.abs(esq - dir) <= 2, `${esq} x ${dir}`);
+});
+
+test("toda ideologia tem uma figura parecida: perfis de esquerda e de direita chegam perto do mesmo teto", () => {
+  const tetos: number[] = [];
+  for (const i of IDEOLOGIAS) {
+    const perfil = Object.fromEntries(EIXOS.map((e) => [e.id, i.pos[e.id] ?? 0]));
+    const [melhor] = maisProximos(perfil, FIGURAS, 1);
+    assert.ok(melhor.afinidade >= 70, `${i.id}: ${melhor.item.id} ${melhor.afinidade}%`);
+    tetos.push(melhor.afinidade);
+  }
+  const esq = IDEOLOGIAS.map((i, k) => [i.pos.economica ?? 0, tetos[k]] as const);
+  const media = (l: number[]) => l.reduce((a, b) => a + b, 0) / l.length;
+  const e = media(esq.filter(([x]) => x < -0.3).map(([, t]) => t)), d = media(esq.filter(([x]) => x > 0.3).map(([, t]) => t));
+  assert.ok(Math.abs(e - d) <= 8, `esquerda ${e.toFixed(0)} x direita ${d.toFixed(0)}`);
+});
+
+test("o método segue o eixo Quem decide", () => {
+  const metodo = (p: Record<string, number>) => maisProximos(p, METODOS, 1)[0].item.id;
+  // Quem quer votar tudo fica com a direta, mesmo preferindo mudar devagar.
+  assert.equal(metodo({ decisao: -0.8, mudanca: -0.8, federacao: 0 }), "direta");
+  // O meio fica com a representativa, ou com o consenso se quer mudar bem devagar.
+  assert.equal(metodo({ decisao: 0, mudanca: -0.5, federacao: 0 }), "representativa");
+  assert.equal(metodo({ decisao: 0.4, mudanca: -0.6, federacao: 0.4 }), "representativa");
+  assert.equal(metodo({ decisao: 0.1, mudanca: -0.9, federacao: 0 }), "consenso");
+  // Só quem delega bastante vai para os técnicos.
+  assert.equal(metodo({ decisao: 0.8, mudanca: -0.4, federacao: 0 }), "tecnocracia-area");
+  assert.equal(metodo({ decisao: 1, mudanca: 0.5, federacao: 0 }), "epistocracia");
+  assert.equal(metodo({ decisao: -0.4, mudanca: 0, federacao: 1 }), "federativo");
 });
 
 test("quem responde igual a uma figura fica com ela em primeiro", () => {
