@@ -14,7 +14,8 @@
       "name": "Criar mensagem",
       "method": "POST",
       "path": "/messages",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Mesma catalogação do Gemini, usada quando config/ia.yaml escolhe a Anthropic."
     }
   ]
 }

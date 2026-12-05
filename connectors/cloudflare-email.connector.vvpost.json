@@ -14,7 +14,8 @@
       "name": "Enviar e-mail",
       "method": "POST",
       "path": "/accounts/{{CF_ACCOUNT_ID}}/email/sending/send",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Envia o link de login de uso único (vale 15 minutos)."
     }
   ]
 }

@@ -14,7 +14,8 @@
       "name": "Trocar o code pelo token",
       "method": "POST",
       "path": "/token",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Troca o code do retorno do Google pelo id_token; só o e-mail verificado é lido e guardado como hash."
     }
   ]
 }

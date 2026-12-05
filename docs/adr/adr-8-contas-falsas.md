@@ -61,5 +61,7 @@ o efeito da correção sobre grupos inflados.
 
 - Se o peso deve cair para contas que só votam em lote, sempre no mesmo sentido e em poucos segundos. Esse sinal
   olha o comportamento, não o conteúdo, mas é mais difícil de explicar.
+- Onde isso acontece: {{> endpoint plenario-api/entrar-google}}, {{> endpoint plenario-api/entrar-email}} (com
+  {{> endpoint turnstile/siteverify}}) e {{> endpoint plenario-api/votar}}.
 - Se vale exigir, para a sociedade "ponderada", que o teste de raciocínio tenha sido feito num dia diferente da
   criação da conta.

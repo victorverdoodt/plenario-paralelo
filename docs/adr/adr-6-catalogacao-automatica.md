@@ -43,5 +43,6 @@ a votação (estimar efeitos melhores para um lado) ou inventar fatos.
 - A simulação continua determinística: ela lê os YAML gravados, não chama a IA.
 - Custo estimado: uma chamada por dia para as notícias e até 15 por dia para proposições. Sem o segredo
   `ANTHROPIC_API_KEY`, a coleta continua e só a catalogação fica parada.
+- Chamadas usadas: {{> endpoint gemini/gerar}} e, na alternativa, {{> endpoint anthropic/mensagens}}.
 - Viés residual do modelo é possível. Mitigações: prompt público, entrada cega, argumentos dos dois lados com o mesmo
   tamanho e limites duros nos efeitos.
