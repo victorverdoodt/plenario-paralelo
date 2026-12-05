@@ -40,15 +40,51 @@ function sorteio(a: number, b: number, c = 0): number {
 /** Cores de fachada e telhado de cidade brasileira: reboco claro, cerâmica, concreto, algumas pintadas. */
 const PALETA = ["#efe6d8", "#e8dccb", "#d9cdbd", "#cfd3d6", "#b9c0c7", "#d98b5f", "#c7764f", "#e6c79c", "#f3efe7", "#a9b4bd", "#e9d3b4", "#c9b8a4"];
 
-/** O nível de detalhe para esta distância da câmera ao alvo. */
-export function nivelPara(distancia: number): Nivel {
-  return distancia > 26 ? "longe" : distancia > 3 ? "cidade" : distancia > 0.6 ? "bairro" : "rua";
+const LIMITES: [Nivel, number][] = [["longe", 26], ["cidade", 3], ["bairro", 0.6]];
+/**
+ * O nível de detalhe para esta distância da câmera ao alvo. Com o nível de antes, há uma folga de 6% em volta de
+ * cada limite: parado bem na divisa (a inércia do zoom balança a distância), o nível não fica trocando e piscando.
+ */
+export function nivelPara(distancia: number, antes?: Nivel): Nivel {
+  const ordem: Nivel[] = ["longe", "cidade", "bairro", "rua"];
+  const novo: Nivel = distancia > 26 ? "longe" : distancia > 3 ? "cidade" : distancia > 0.6 ? "bairro" : "rua";
+  if (!antes || antes === novo) return novo;
+  // só troca se passou do limite entre os dois com folga
+  const subindo = ordem.indexOf(novo) < ordem.indexOf(antes);
+  const limite = LIMITES[Math.min(ordem.indexOf(novo), ordem.indexOf(antes))][1];
+  return (subindo ? distancia > limite * 1.06 : distancia < limite / 1.06) ? novo : antes;
 }
 
 /** O mapa de hexágonos, para a cidade nivelar os hexes que ocupa e devolvê-los quando sai da tela. */
 export interface Terreno {
+  /** Os hexes que a cidade cobriria, sem mexer neles (para montar a cidade antes de ela entrar na tela). */
+  medir(lat: number, lon: number, raio: number): { chao: number; dentro: (lat: number, lon: number) => boolean };
   nivelar(lat: number, lon: number, raio: number, relevo?: boolean): { chao: number; dentro: (lat: number, lon: number) => boolean };
   restaurar(): void;
+  /** Compila os shaders do objeto antes de ele aparecer, sem travar a tela. */
+  preparar?(o: THREE.Object3D): Promise<void>;
+}
+
+/** Normais todas para cima: as ruas e o chão são planos na malha (o relevo entra depois, no shader). */
+function paraCima(n: number) {
+  const a = new Float32Array(n * 3);
+  for (let i = 1; i < a.length; i += 3) a[i] = 1;
+  return new THREE.BufferAttribute(a, 3);
+}
+
+/** Espera o próximo quadro ser desenhado: a montagem da cidade vai em fatias, sem travar o zoom. */
+const proximoQuadro = () => new Promise<void>((ok) => {
+  if (typeof requestAnimationFrame === "function" && document.visibilityState === "visible") requestAnimationFrame(() => setTimeout(ok, 0));
+  else setTimeout(ok, 0);
+});
+
+/** Mede o trabalho em fatias de até `ms` milissegundos: passado o tempo, `pausa()` espera o próximo quadro. */
+function fatiador(ms = 8) {
+  let inicio = performance.now();
+  return {
+    passou: () => performance.now() - inicio > ms,
+    async pausa() { await proximoQuadro(); inicio = performance.now(); },
+  };
 }
 
 /** Um agente (carro ou pessoa) andando numa via: índice da via, posição ao longo dela (0..comprimento), sentido e velocidade. */
@@ -83,6 +119,9 @@ function comRelevo(mat: THREE.Material, escala: { value: number }, relevo: { val
 
 interface Cidade {
   id: string;
+  uf: Uf;
+  /** Se tem o chão de relevo real (os hexes dela ficam sem tampa quando ela entra na tela). */
+  relevo: boolean;
   grupos: Record<"cidadeFora" | "cidadeDentro" | "bairroFora" | "bairroDentro" | "rua", THREE.InstancedMesh>;
   /** Base plana sob a cidade, na altura do chão dela. */
   /** Ruas reais (faixas sobre o chão), ou null se o lugar não tiver o arquivo. */
@@ -179,15 +218,23 @@ export class PrediosReais {
   private relevos = new Map<string, Promise<Relevo | null>>();
   // a rua é desenhada um pouco à frente do chão (polygonOffset), para não sumir nele onde os dois quase se tocam
   private materialVias = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide,
-    polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
+    polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, depthWrite: false });
   private materialChao = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.97, flatShading: true, side: THREE.DoubleSide });
+  /** Carros e pessoas de todas as cidades (a cor vai por instância). */
+  private materialVida = new THREE.MeshStandardMaterial({ roughness: 0.6 });
   private cidade: Cidade | null = null;
+  /** Materiais (com o tipo de malha) cujos shaders já foram compilados. */
+  private compilados = new Set<string>();
   private carregando: string | null = null;
   private lugares: Lugar[] = [...CAPITAIS];
   /** O lugar na tela (capital ou cidade) e a UF dele. */
   lugarAtivo: Lugar | null = null;
   ufAtiva: Uf | null = null;
   nivel: Nivel = "longe";
+  /** O nível pela distância, com a folga dos limites (nivelPara). */
+  private nivelZoom: Nivel = "longe";
+  /** A UF da cidade montada na tela (a anterior fica até a nova estar pronta); null sem cidade. */
+  get ufPronta(): Uf | null { return this.cidade?.uf ?? null; }
 
   constructor(private base: string, private alturaEm: (lat: number, lon: number) => number, private leve = false,
     private terreno?: Terreno) {
@@ -221,7 +268,12 @@ export class PrediosReais {
 
   /** Chamado com a distância da câmera e o alvo: escolhe a cidade e o nível, carrega o que faltar. */
   atualizar(distancia: number, alvoX: number, alvoZ: number) {
-    const nivel = nivelPara(distancia);
+    const nivel = (this.nivelZoom = nivelPara(distancia, this.nivelZoom));
+    // Chegando perto (antes de a cidade entrar, na distância 26), os arquivos dela já começam a baixar.
+    if (distancia < 45) {
+      const perto = PrediosReais.maisPerto(this.lugares, alvoX, alvoZ);
+      if (perto) this.baixar(perto);
+    }
     let lugar = nivel === "longe" ? null : PrediosReais.maisPerto(this.lugares, alvoX, alvoZ);
     // Histerese: com o alvo ainda dentro da cidade atual, ela fica, mesmo que o centro de outra (numa região
     // metropolitana, há várias a poucos km) esteja um pouco mais perto. Sem isso, a cidade trocava e sumia no zoom.
@@ -234,8 +286,9 @@ export class PrediosReais {
     if (lugar?.id !== this.lugarAtivo?.id) {
       this.lugarAtivo = lugar;
       // A cidade anterior só sai quando a nova estiver pronta (em montar); saindo de todas, sai já.
-      if (!lugar) this.descartar();
-      else if (this.carregando !== lugar.id) void this.montar(lugar);
+      if (!lugar) this.descartar(this.cidade);
+      // de volta à cidade que ainda está montada (a outra não chegou a ficar pronta): não precisa montar de novo
+      else if (this.carregando !== lugar.id && this.cidade?.id !== lugar.id) void this.montar(lugar);
     }
     this.aplicarNivel();
   }
@@ -288,16 +341,19 @@ export class PrediosReais {
   }
 
   /** Uma malha só com todas as ruas: cada trecho vira uma faixa plana, mais larga e mais escura nas vias grandes. */
-  private montarVias(v: Int16Array, lat0: number, lon0: number, y: number, dentro: (lat: number, lon: number) => boolean, elev: Elevacao): THREE.Mesh {
+  private async montarVias(v: Int16Array, lat0: number, lon0: number, y: number, dentro: (lat: number, lon: number) => boolean, elev: Elevacao,
+    f: ReturnType<typeof fatiador>): Promise<THREE.Mesh> {
     // largura em metros por classe: via expressa, tronco, primária, secundária, terciária, sem classe, local
     const LARGURA = [26, 22, 18, 14, 11, 8, 7];
     const COR = ["#8d8f96", "#8d8f96", "#9a9ca3", "#a6a8ae", "#b1b3b8", "#bcbdc1", "#c2c3c6"].map((c) => new THREE.Color(c));
-    const pos: number[] = [], cor: number[] = [], idx: number[] = [], el: number[] = [];
+    const pos: number[] = [], cor: number[] = [], el: number[] = [];
+    // os triângulos de cada classe à parte: a malha desenha das ruas locais às vias expressas, e a maior cobre a menor
+    // no cruzamento pela ordem de desenho (antes era um fio de altura, menor que a precisão da profundidade: piscava)
+    const idxClasse: number[][] = LARGURA.map(() => []);
     for (let k = 0; k + 1 < v.length;) {
+      if (f.passou()) await f.pausa();
       const classe = Math.min(6, Math.max(0, v[k])), n = v[k + 1];
-      const meia = (LARGURA[classe] * METRO) / 2, c = COR[classe];
-      // as vias grandes ficam um fio acima das pequenas, para o cruzamento não piscar
-      const yy = y + (7 - classe) * 0.000002;
+      const meia = (LARGURA[classe] * METRO) / 2, c = COR[classe], idx = idxClasse[classe];
       for (let p = 0; p + 1 < n; p++) {
         const a = k + 2 + p * 2, b = a + 2;
         // trecho fora dos hexes da cidade fica de fora (a rua acaba na borda do hex, como os prédios)
@@ -313,7 +369,7 @@ export class PrediosReais {
         // prolonga meia largura nas pontas para os trechos se emendarem sem buraco nas curvas
         const ex = (dx / l) * meia, ez = (dz / l) * meia, nx = -ez, nz = ex;
         const i0 = pos.length / 3;
-        pos.push(x1 - ex + nx, yy, z1 - ez + nz, x1 - ex - nx, yy, z1 - ez - nz, x2 + ex + nx, yy, z2 + ez + nz, x2 + ex - nx, yy, z2 + ez - nz);
+        pos.push(x1 - ex + nx, y, z1 - ez + nz, x1 - ex - nx, y, z1 - ez - nz, x2 + ex + nx, y, z2 + ez + nz, x2 + ex - nx, y, z2 + ez - nz);
         // a rua sobe e desce com o morro (um pouco acima do chão, para não sumir dentro dele entre dois pontos da grade)
         const e1 = elev(-z1 - 14, x1 - 52) + 1.5, e2 = elev(-z2 - 14, x2 - 52) + 1.5;
         el.push(e1, e1, e2, e2);
@@ -327,10 +383,14 @@ export class PrediosReais {
     g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
     g.setAttribute("color", new THREE.Float32BufferAttribute(cor, 3));
     g.setAttribute("aElev", new THREE.Float32BufferAttribute(el, 1));
-    g.setIndex(idx);
-    g.computeVertexNormals();
+    g.setAttribute("normal", paraCima(pos.length / 3));
+    const idx = new Uint32Array(idxClasse.reduce((a, l) => a + l.length, 0));
+    let o = 0;
+    for (let c = idxClasse.length - 1; c >= 0; c--) { idx.set(idxClasse[c], o); o += idxClasse[c].length; }
+    g.setIndex(new THREE.BufferAttribute(idx, 1));
     const m = new THREE.Mesh(g, this.materialVias);
-    m.receiveShadow = true; m.frustumCulled = false; m.visible = false;
+    // desenhada depois do chão, sem gravar profundidade (a ordem decide entre as ruas; o chão e os prédios, pela profundidade)
+    m.receiveShadow = true; m.frustumCulled = false; m.visible = false; m.renderOrder = 1;
     return m;
   }
 
@@ -355,19 +415,24 @@ export class PrediosReais {
     // sorteio de via com peso: avenidas recebem muito mais carros; pessoas ficam nas ruas locais e terciárias
     const pesoCarro = vias.map((w) => w.total * [8, 7, 6, 4, 3, 1.5, 1][w.classe]);
     const pesoPessoa = vias.map((w) => w.total * (w.classe >= 4 ? 1 : 0.3));
-    const sortear = (pesos: number[], r: number) => {
-      const tot = pesos.reduce((a, b) => a + b, 0); let x = r * tot;
-      for (let i = 0; i < pesos.length; i++) { x -= pesos[i]; if (x <= 0) return i; }
-      return pesos.length - 1;
+    // sorteio com peso por busca binária na soma acumulada (antes somava todos os pesos a cada carro e pessoa)
+    const acumular = (pesos: number[]) => { const a = new Float64Array(pesos.length); let t = 0; pesos.forEach((p, i) => (a[i] = t += p)); return a; };
+    const sortear = (acum: Float64Array, r: number) => {
+      const x = r * acum[acum.length - 1];
+      let lo = 0, hi = acum.length - 1;
+      while (lo < hi) { const m = (lo + hi) >> 1; if (acum[m] < x) lo = m + 1; else hi = m; }
+      return lo;
     };
-    const agentes = (n: number, pesos: number[], vel: [number, number], semente: number): Agente[] =>
-      Array.from({ length: n }, (_, i) => {
-        const via = sortear(pesos, sorteio(i, semente));
+    const agentes = (n: number, pesos: number[], vel: [number, number], semente: number): Agente[] => {
+      const acum = acumular(pesos);
+      return Array.from({ length: n }, (_, i) => {
+        const via = sortear(acum, sorteio(i, semente));
         return { via, s: sorteio(i, semente + 1) * vias[via].total, sentido: sorteio(i, semente + 2) < 0.5 ? 1 : -1,
           vel: (vel[0] + sorteio(i, semente + 3) * (vel[1] - vel[0])) * METRO, lado: sorteio(i, semente + 4) < 0.5 ? 1 : -1 };
       });
+    };
     const malha = (geo: THREE.BufferGeometry, n: number) => {
-      const m = new THREE.InstancedMesh(geo, new THREE.MeshStandardMaterial({ roughness: 0.6 }), n);
+      const m = new THREE.InstancedMesh(geo, this.materialVida, n);
       m.frustumCulled = false; m.visible = false; return m;
     };
     const carros = malha(new THREE.BoxGeometry(4.4 * METRO, 1.5 * METRO, 1.8 * METRO).translate(0, 0.75 * METRO, 0), nCarros);
@@ -417,14 +482,19 @@ export class PrediosReais {
     return this.ruas.get(l.id)!;
   }
 
-  private descartar() {
-    if (!this.cidade) return;
-    for (const m of Object.values(this.cidade.grupos)) { this.grupo.remove(m); m.geometry.dispose(); m.dispose(); }
-    this.terreno?.restaurar();
-    if (this.cidade.chao) { this.grupo.remove(this.cidade.chao); this.cidade.chao.geometry.dispose(); }
-    if (this.cidade.vias) { this.grupo.remove(this.cidade.vias); this.cidade.vias.geometry.dispose(); }
-    if (this.cidade.vida) for (const m of [this.cidade.vida.carros, this.cidade.vida.pessoas]) { this.grupo.remove(m); m.dispose(); }
-    this.cidade = null;
+  /** Tira a cidade da tela (ou joga fora uma montada que não chegou a entrar) e devolve a memória de vídeo. */
+  private descartar(c: Cidade | null) {
+    if (!c) return;
+    for (const m of Object.values(c.grupos)) { this.grupo.remove(m); m.geometry.dispose(); m.dispose(); }
+    if (c.chao) { this.grupo.remove(c.chao); c.chao.geometry.dispose(); }
+    if (c.vias) { this.grupo.remove(c.vias); c.vias.geometry.dispose(); }
+    if (c.vida) for (const m of [c.vida.carros, c.vida.pessoas]) { this.grupo.remove(m); m.geometry.dispose(); m.dispose(); }
+    if (c === this.cidade) { this.terreno?.restaurar(); this.cidade = null; }
+  }
+
+  /** Começa a baixar os arquivos do lugar (prédios, ruas, vias e relevo), se ainda não baixou. */
+  private baixar(l: Lugar) {
+    return Promise.all([this.ler(l), this.lerRua(l), this.lerVias(l), this.lerRelevo(l)]);
   }
 
   private lerRelevo(l: Lugar) {
@@ -453,7 +523,8 @@ export class PrediosReais {
    * O chão da cidade com o relevo real: a grade do arquivo vira uma malha contínua, só nos hexes da cidade, com uma
    * saia descendo na borda até a terra do hex. Cada vértice guarda quantos metros está acima do ponto mais baixo.
    */
-  private montarChao(t: Relevo, lat0: number, lon0: number, base: number, dentro: (lat: number, lon: number) => boolean, elev: Elevacao) {
+  private async montarChao(t: Relevo, lat0: number, lon0: number, base: number, dentro: (lat: number, lon: number) => boolean, elev: Elevacao,
+    f: ReturnType<typeof fatiador>) {
     const n = t.n, passo = (2 * t.r) / (n - 1);
     const pos: number[] = [], cor: number[] = [], el: number[] = [], idx: number[] = [];
     const urbano = new THREE.Color("#cfccc0"), alto = new THREE.Color("#b9b5a6"), agua = new THREE.Color("#8fb8cf"), c = new THREE.Color();
@@ -472,9 +543,11 @@ export class PrediosReais {
     };
     // quadrado da grade entra se o centro dele está nos hexes da cidade; a borda é onde o vizinho não entra
     const entra = new Uint8Array((n - 1) * (n - 1));
-    for (let i = 0; i < n - 1; i++)
+    for (let i = 0; i < n - 1; i++) {
+      if (f.passou()) await f.pausa();
       for (let j = 0; j < n - 1; j++)
         entra[i * (n - 1) + j] = dentro(lat0 + t.r - (i + 0.5) * passo, lon0 - t.r + (j + 0.5) * passo) ? 1 : 0;
+    }
     const ok = (i: number, j: number) => i >= 0 && j >= 0 && i < n - 1 && j < n - 1 && entra[i * (n - 1) + j] === 1;
     const fundo = base - 0.06;
     const saia = (a: number, b: number) => {
@@ -487,7 +560,8 @@ export class PrediosReais {
       cor.push(0.55, 0.42, 0.3, 0.55, 0.42, 0.3);
       idx.push(i0 + 2, i0, i0 + 3, i0 + 3, i0, i0 + 1);
     };
-    for (let i = 0; i < n - 1; i++)
+    for (let i = 0; i < n - 1; i++) {
+      if (f.passou()) await f.pausa();
       for (let j = 0; j < n - 1; j++) {
         if (!ok(i, j)) continue;
         const a = vert(i, j), b = vert(i, j + 1), cc = vert(i + 1, j), d = vert(i + 1, j + 1);
@@ -498,23 +572,39 @@ export class PrediosReais {
         if (!ok(i, j - 1)) saia(a, cc);
         if (!ok(i, j + 1)) saia(d, b);
       }
+    }
     if (!idx.length) return null;
     const g = new THREE.BufferGeometry();
     g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
     g.setAttribute("color", new THREE.Float32BufferAttribute(cor, 3));
     g.setAttribute("aElev", new THREE.Float32BufferAttribute(el, 1));
     g.setIndex(idx);
-    g.computeVertexNormals();
+    // sombreado chapado: a normal sai da própria superfície no shader; esta só preenche o atributo
+    g.setAttribute("normal", paraCima(pos.length / 3));
     const m = new THREE.Mesh(g, this.materialChao);
     m.receiveShadow = true; m.frustumCulled = false;
     return m;
   }
 
+  /**
+   * Monta a cidade fora da tela, em fatias de poucos milissegundos por quadro (antes era tudo num quadro só: 100 a
+   * 300 ms de tela parada bem quando a cidade aparecia), compila os shaders sem travar e só então troca a cidade
+   * anterior por ela, de uma vez. Se a câmera sair dela no meio, a montagem para e é jogada fora.
+   */
   private async montar(l: Lugar) {
     this.carregando = l.id;
-    const [a, ruaReal, viasReais, relevo] = await Promise.all([this.ler(l), this.lerRua(l), this.lerVias(l), this.lerRelevo(l)]);
-    this.carregando = null;
-    if (!a || this.lugarAtivo?.id !== l.id) return;
+    try {
+      await this.montarFatiado(l);
+    } finally {
+      if (this.carregando === l.id) this.carregando = null;
+    }
+  }
+
+  private async montarFatiado(l: Lugar) {
+    const [a, ruaReal, viasReais, relevo] = await this.baixar(l);
+    const ativo = () => this.lugarAtivo?.id === l.id;
+    if (!a || !ativo()) return;
+    const f = fatiador();
     const [lat0, lon0] = a.centro;
     const { cidade, bairro, rua } = a.niveis;
     const tmp = new THREE.Matrix4(), pos = new THREE.Vector3(), esc = new THREE.Vector3(), q = new THREE.Quaternion(), cor = new THREE.Color();
@@ -530,31 +620,32 @@ export class PrediosReais {
     // A cidade ocupa os próprios hexágonos do mapa: os que ela cobre descem ou sobem até a altura do hex do centro
     // e ganham o tom de chão urbano. Prédios, ruas e gente ficam só dentro desses hexes, então a cidade tem o
     // contorno hexagonal do mapa e tudo pousa no mesmo chão (antes, parte ficava no ar na beira dos degraus).
-    this.descartar();
+    // Aqui só se mede quais são; eles mudam quando a cidade entra na tela, no fim.
     const raioCidade = cidade.raio;
+    const area = this.terreno?.medir(lat0, lon0, raioCidade);
+    const chao = area?.chao ?? this.alturaEm(lat0, lon0);
+    const dentro = area?.dentro ?? (() => true);
     // Com o relevo real, a tampa desses hexes some e entra um chão contínuo com os morros de verdade (de perto);
     // de longe continuam os hexágonos. Tudo (prédio, rua, carro) pousa nesse chão.
-    const nivel = this.terreno?.nivelar(lat0, lon0, raioCidade, !!relevo);
-    const chao = nivel?.chao ?? this.alturaEm(lat0, lon0);
-    const dentro = nivel?.dentro ?? (() => true);
-    this.chaoSemCidade = chao;
     let elev: Elevacao = PLANO, chaoReal: THREE.Mesh | null = null;
     if (relevo) {
       // o ponto mais baixo dos hexes da cidade fica na altura do hex do centro; o resto sobe a partir dele
       let minimo = Infinity;
       const passo = (2 * relevo.r) / (relevo.n - 1);
-      for (let i = 0; i < relevo.n; i++)
+      for (let i = 0; i < relevo.n; i++) {
+        if (f.passou()) { await f.pausa(); if (!ativo()) return; }
         for (let j = 0; j < relevo.n; j++) {
           const lat = lat0 + relevo.r - i * passo, lon = lon0 - relevo.r + j * passo;
           if (dentro(lat, lon)) minimo = Math.min(minimo, metros(relevo.m[i * relevo.n + j]));
         }
+      }
       if (Number.isFinite(minimo)) {
         elev = (lat, lon) => PrediosReais.altitude(relevo, lat0, lon0, lat, lon) - minimo;
-        chaoReal = this.montarChao(relevo, lat0, lon0, chao, dentro, elev);
+        chaoReal = await this.montarChao(relevo, lat0, lon0, chao, dentro, elev, f);
       }
     }
-    // sem a malha de relevo (arquivo faltando ou vazio), a tampa do hex volta e o chão é plano
-    if (relevo && !chaoReal) { this.terreno?.restaurar(); this.terreno?.nivelar(lat0, lon0, raioCidade, false); elev = PLANO; }
+    // sem a malha de relevo (arquivo faltando ou vazio), a tampa do hex fica e o chão é plano
+    if (!chaoReal) elev = PLANO;
     const por = (m: THREE.InstancedMesh, lat: number, lon: number, lado: number, altura: number, semente: number, largura = lado, giro?: number) => {
       if (!dentro(lat, lon)) return;
       const [x, z] = projetar(lat, lon);
@@ -576,8 +667,9 @@ export class PrediosReais {
     };
     // Uma célula vira um quarteirão: alguns prédios de tamanhos diferentes espalhados nela, e não uma caixa só.
     const POR_CELULA = 4;
-    const celulas = (c: Celulas, raioDentro: number, fora: THREE.InstancedMesh, dentro: THREE.InstancedMesh, fim?: number[]) => {
+    const celulas = async (c: Celulas, raioDentro: number, fora: THREE.InstancedMesh, dentro: THREE.InstancedMesh, fim?: number[]) => {
       for (const [i, j, cob, media, , ] of c.celulas) {
+        if (f.passou()) await f.pausa();
         const ehDentro = Math.abs((i + 0.5) * c.passo) < raioDentro && Math.abs((j + 0.5) * c.passo) < raioDentro;
         const lado = c.passo * Math.sqrt(cob / 1000) * 0.92;
         for (let k = 0; k < POR_CELULA; k++) {
@@ -597,8 +689,8 @@ export class PrediosReais {
     const limite = Math.floor(cidade.raio / cidade.passo) - 1;
     const naTerra = (lat: number, lon: number) => {
       if (!relevo) return true;
-      const f = (relevo.n - 1) / (2 * relevo.r);
-      const u = Math.round((lon - (lon0 - relevo.r)) * f), w = Math.round(((lat0 + relevo.r) - lat) * f);
+      const k = (relevo.n - 1) / (2 * relevo.r);
+      const u = Math.round((lon - (lon0 - relevo.r)) * k), w = Math.round(((lat0 + relevo.r) - lat) * k);
       return u < 0 || w < 0 || u >= relevo.n || w >= relevo.n || relevo.m[w * relevo.n + u] >= 0;
     };
     const extras = celulasDeCrescimento(ordenadas, Math.ceil(ordenadas.length * FOLGA_CRESCIMENTO), (i, j) => {
@@ -611,11 +703,23 @@ export class PrediosReais {
       cidadeFora: malha((cidade.celulas.length + extras.length) * POR_CELULA), cidadeDentro: malha(cidade.celulas.length * POR_CELULA),
       bairroFora: malha(bairro.celulas.length * POR_CELULA), bairroDentro: malha(bairro.celulas.length * POR_CELULA), rua: malha(ruaReal ? ruaReal.length / 6 : rua.predios.length),
     };
-    celulas({ ...cidade, celulas: [...ordenadas, ...extras] }, bairro.raio, g.cidadeFora, g.cidadeDentro, mancha.fim);
-    celulas(bairro, rua.raio, g.bairroFora, g.bairroDentro);
+    const nova: Cidade = { id: l.id, uf: l.uf, relevo: !!chaoReal, grupos: g, vias: null, vida: null, chao: chaoReal, base: chao, elev, mancha };
+    // daqui em diante, se a câmera sair da cidade numa pausa, o que já foi montado é jogado fora
+    const seguir = async () => {
+      if (!f.passou()) return true;
+      await f.pausa();
+      if (ativo()) return true;
+      this.descartar(nova);
+      return false;
+    };
+    await celulas({ ...cidade, celulas: [...ordenadas, ...extras] }, bairro.raio, g.cidadeFora, g.cidadeDentro, mancha.fim);
+    if (!(await seguir())) return;
+    await celulas(bairro, rua.raio, g.bairroFora, g.bairroDentro);
+    if (!(await seguir())) return;
     if (ruaReal) {
       // [dx, dy, comprimento, largura, ângulo a partir do leste, altura]: o leste é +x e o norte é -z na cena
       for (let k = 0; k < ruaReal.length; k += 6) {
+        if ((k & 1023) === 0 && !(await seguir())) return;
         const [dx, dy, c, w, ang, h] = ruaReal.subarray(k, k + 6);
         por(g.rua, lat0 + dy / 1e5, lon0 + dx / 1e5, c * METRO, h, k + 17, w * METRO, (ang * Math.PI) / 180);
       }
@@ -626,14 +730,32 @@ export class PrediosReais {
       m.instanceMatrix.needsUpdate = true;
       m.geometry.getAttribute("aElev").needsUpdate = true;
       if (m.instanceColor) m.instanceColor.needsUpdate = true;
-      this.grupo.add(m);
     }
-    const vias = viasReais ? this.montarVias(viasReais, lat0, lon0, chao, dentro, elev) : null;
-    if (vias) this.grupo.add(vias);
-    const vida = viasReais ? this.montarVida(viasReais, lat0, lon0, dentro) : null;
-    if (vida) this.grupo.add(vida.carros, vida.pessoas);
-    if (chaoReal) this.grupo.add(chaoReal);
-    this.cidade = { id: l.id, grupos: g, vias, vida, chao: chaoReal, base: chao, elev, mancha };
+    if (viasReais) {
+      nova.vias = await this.montarVias(viasReais, lat0, lon0, chao, dentro, elev, f);
+      if (!(await seguir())) return;
+      nova.vida = this.montarVida(viasReais, lat0, lon0, dentro);
+    }
+    if (!(await seguir())) return;
+    // Os shaders da cidade compilam antes de ela aparecer, sem travar a tela (só a primeira cidade compila de fato).
+    const pecas = new THREE.Group();
+    pecas.add(...Object.values(g), ...[nova.vias, nova.chao, nova.vida?.carros, nova.vida?.pessoas].filter((o): o is THREE.Mesh => !!o));
+    const visiveis = pecas.children.map((o) => o.visible);
+    pecas.children.forEach((o) => (o.visible = true));
+    // só o que ainda não foi compilado (material e tipo de malha): a partir da segunda cidade, nada
+    const chaves = pecas.children.map((o) => `${((o as THREE.Mesh).material as THREE.Material).uuid}:${o instanceof THREE.InstancedMesh}`);
+    if (chaves.some((k) => !this.compilados.has(k))) {
+      try { await this.terreno?.preparar?.(pecas); chaves.forEach((k) => this.compilados.add(k)); } catch { /* compila ao desenhar */ }
+    }
+    pecas.children.forEach((o, i) => (o.visible = visiveis[i]));
+    pecas.clear();
+    if (!ativo()) { this.descartar(nova); return; }
+    // A troca, num quadro só e curta: sai a cidade anterior, os hexes se ajustam e a nova entra no nível do momento.
+    this.descartar(this.cidade);
+    this.terreno?.nivelar(lat0, lon0, raioCidade, nova.relevo);
+    this.chaoSemCidade = chao;
+    for (const o of [...Object.values(g), nova.vias, nova.vida?.carros, nova.vida?.pessoas, nova.chao]) if (o) this.grupo.add(o);
+    this.cidade = nova;
     this.aplicarMancha();
     this.aplicarNivel();
   }
