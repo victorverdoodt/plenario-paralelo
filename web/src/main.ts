@@ -97,9 +97,11 @@ async function iniciar() {
     if (entrou === "expirado") alertaSuave("O link expirou ou já foi usado. Peça outro.");
   }
 
-  const resp = await fetch(urlDados());
-  if (!resp.ok) throw new Error(`não foi possível carregar os dados (${resp.status})`);
-  const r = (await resp.json()) as Resultado;
+  progresso(0.03, "Baixando a simulação…");
+  const r = (await baixarComProgresso(urlDados(), (f) => progresso(0.05 + f * 0.6, "Baixando a simulação…"))) as Resultado;
+  progresso(0.7, "Montando o mapa do Brasil…");
+  // deixa a barra aparecer antes do trabalho pesado (o mapa é montado de uma vez, sem pausas)
+  await new Promise((ok) => requestAnimationFrame(() => setTimeout(ok, 0)));
   // Abas fixas: só o Congresso real (referência) e a democracia direta. As outras sociedades do cenário
   // (ponderada, corrigida...) continuam no motor e aparecem como atalhos no "Monte a sua".
   const fixas = new Set(r.sociedades.filter((s) => s.metodo === "indireta" || s.id === "direta").map((s) => s.id));
@@ -245,12 +247,15 @@ async function iniciar() {
     }
     requestAnimationFrame(quadro);
   }
+  progresso(1, "Pronto");
   requestAnimationFrame(quadro);
-  $("#carregando").remove();
+  const tela = $("#carregando");
+  tela.classList.add("saindo");
+  setTimeout(() => tela.remove(), 450);
 }
 
 iniciar().catch((e) => {
-  $("#carregando").textContent = "Erro: " + (e as Error).message;
+  $("#carregando .etapa").textContent = "Erro: " + (e as Error).message;
   console.error(e);
 });
 
@@ -275,4 +280,38 @@ function semMapa(): Mundo {
     },
     set() { return true; },
   });
+}
+
+/** Avança a barra de carregamento (0..1) e diz em que etapa está. */
+function progresso(fracao: number, etapa: string) {
+  const tela = document.querySelector<HTMLElement>("#carregando");
+  if (!tela) return;
+  const pct = Math.round(Math.max(0, Math.min(1, fracao)) * 100);
+  tela.querySelector<HTMLElement>(".cheio")!.style.width = pct + "%";
+  tela.querySelector<HTMLElement>(".etapa")!.textContent = etapa;
+  tela.setAttribute("aria-valuenow", String(pct));
+}
+
+/** Baixa um JSON contando os bytes que chegam, para a barra andar de verdade. Sem tamanho conhecido, estima. */
+async function baixarComProgresso(url: string, aoAvancar: (fracao: number) => void): Promise<unknown> {
+  const resp = await fetch(url);
+  if (!resp.ok) throw new Error(`não foi possível carregar os dados (${resp.status})`);
+  const total = Number(resp.headers.get("content-length")) || 0;
+  // gzip: o content-length é do comprimido e os bytes lidos são os descomprimidos; usa a estimativa nesse caso
+  const comprimido = /gzip|br|deflate/.test(resp.headers.get("content-encoding") ?? "");
+  if (!resp.body) return resp.json();
+  const leitor = resp.body.getReader();
+  const partes: Uint8Array[] = [];
+  let lidos = 0;
+  for (;;) {
+    const { done, value } = await leitor.read();
+    if (done) break;
+    partes.push(value);
+    lidos += value.length;
+    aoAvancar(total && !comprimido ? lidos / total : 1 - Math.exp(-lidos / 600_000));
+  }
+  const tudo = new Uint8Array(lidos);
+  let o = 0;
+  for (const p of partes) { tudo.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(tudo));
 }

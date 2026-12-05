@@ -771,10 +771,9 @@ export class Mundo {
     this.controles.minDistance = uf ? 0.04 : 4;
     const near = THREE.MathUtils.clamp(dist * 0.02, 0.002, 1);
     if (Math.abs(near - this.camera.near) / this.camera.near > 0.2) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
-    if (uf) {
-      const u = POR_UF.get(uf)!;
-      alvo.y += (this.alturaEm(u.capitalPos[0], u.capitalPos[1]) - alvo.y) * 0.2;
-    }
+    // O alvo da câmera desce até o chão da cidade na tela (não da capital do estado: em outra cidade, a altitude é outra).
+    const lugar = this.predios.lugarAtivo;
+    if (lugar) alvo.y += (this.alturaEm(lugar.lat, lugar.lon) - alvo.y) * 0.2;
     if (uf !== this.ufVista) {
       this.ufVista = uf;
       this.atualizarCasas();
@@ -782,8 +781,8 @@ export class Mundo {
     }
     if (nivel !== this.nivelVisto) {
       this.nivelVisto = nivel;
-      const miudo = nivel === "bairro" || nivel === "rua";
-      for (const o of this.miudezas) o.visible = !miudo;
+      // Árvores e casinhas de maquete saem já no nível cidade: perto delas, os prédios reais parecem minúsculos.
+      for (const o of this.miudezas) o.visible = nivel === "longe";
       for (const o of this.gente) o.visible = nivel === "longe";
     }
   }

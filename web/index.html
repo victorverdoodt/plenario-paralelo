@@ -87,7 +87,13 @@
       </header>
       <div class="corpo"></div>
     </aside>
-    <div id="carregando">Carregando o Brasil…</div>
+    <div id="carregando" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Carregando">
+      <div class="caixa">
+        <img src="/logo.svg" alt="" width="64" height="35" />
+        <div class="barra"><div class="cheio"></div></div>
+        <div class="etapa">Carregando o Brasil…</div>
+      </div>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

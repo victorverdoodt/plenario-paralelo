@@ -16,15 +16,27 @@ export type Nivel = "longe" | "cidade" | "bairro" | "rua";
 const ALTURA_PADRAO = 6;
 /** Metros em unidades da cena (1 unidade = 1 grau). */
 const METRO = 1 / 111_000;
+const EIXO_Y = new THREE.Vector3(0, 1, 0);
 
 /** Um lugar com prédios reais: a capital (arquivo predios/UF.json) ou outra cidade grande (predios/m/<código IBGE>.json). */
-interface Lugar { id: string; uf: Uf; pos: [number, number]; arquivo: string }
-const CAPITAIS: Lugar[] = UFS.map((u) => ({ id: u.uf, uf: u.uf, pos: projetar(u.capitalPos[0], u.capitalPos[1]), arquivo: `${u.uf}.json` }));
+interface Lugar { id: string; uf: Uf; pos: [number, number]; lat: number; lon: number; arquivo: string }
+const CAPITAIS: Lugar[] = UFS.map((u) => ({ id: u.uf, uf: u.uf, pos: projetar(u.capitalPos[0], u.capitalPos[1]), lat: u.capitalPos[0], lon: u.capitalPos[1], arquivo: `${u.uf}.json` }));
 
-/** Quanto a altura é exagerada: muito de longe (senão a cidade some), quase nada de perto. */
+/** Quanto a altura é exagerada: um pouco de longe (para a cidade aparecer), quase nada de perto.
+ *  Era até 600x, o que transformava casas de dois andares em pilares brancos. */
 export function exagero(distancia: number): number {
-  return THREE.MathUtils.clamp(Math.pow(distancia, 1.3) * 40, 1.5, 600);
+  return THREE.MathUtils.clamp(Math.pow(distancia, 1.1) * 6, 1.5, 30);
 }
+
+/** Número pseudoaleatório estável (0..1) a partir de dois inteiros: o mesmo prédio sempre sorteia igual. */
+function sorteio(a: number, b: number, c = 0): number {
+  let h = Math.imul(a | 0, 374761393) ^ Math.imul(b | 0, 668265263) ^ Math.imul(c | 0, 2246822519);
+  h = Math.imul(h ^ (h >>> 13), 1274126177);
+  return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
+}
+
+/** Cores de fachada e telhado de cidade brasileira: reboco claro, cerâmica, concreto, algumas pintadas. */
+const PALETA = ["#efe6d8", "#e8dccb", "#d9cdbd", "#cfd3d6", "#b9c0c7", "#d98b5f", "#c7764f", "#e6c79c", "#f3efe7", "#a9b4bd", "#e9d3b4", "#c9b8a4"];
 
 /** O nível de detalhe para esta distância da câmera ao alvo. */
 export function nivelPara(distancia: number): Nivel {
@@ -61,7 +73,7 @@ export class PrediosReais {
     // As outras cidades grandes entram quando o índice chegar; até lá, só as capitais.
     fetch(`${base}predios/m/indice.json`).then((r) => (r.ok ? r.json() : null)).then((ind: { cidades: [string, Uf, string, number, number, number][] } | null) => {
       for (const [cod, uf, , lat, lon] of ind?.cidades ?? [])
-        this.lugares.push({ id: cod, uf, pos: projetar(lat, lon), arquivo: `m/${cod}.json` });
+        this.lugares.push({ id: cod, uf, pos: projetar(lat, lon), lat, lon, arquivo: `m/${cod}.json` });
     }).catch(() => undefined);
   }
 
@@ -83,15 +95,24 @@ export class PrediosReais {
   /** Chamado com a distância da câmera e o alvo: escolhe a cidade e o nível, carrega o que faltar. */
   atualizar(distancia: number, alvoX: number, alvoZ: number) {
     const nivel = nivelPara(distancia);
-    const lugar = nivel === "longe" ? null : PrediosReais.maisPerto(this.lugares, alvoX, alvoZ);
+    let lugar = nivel === "longe" ? null : PrediosReais.maisPerto(this.lugares, alvoX, alvoZ);
+    // Histerese: com o alvo ainda dentro da cidade atual, ela fica, mesmo que o centro de outra (numa região
+    // metropolitana, há várias a poucos km) esteja um pouco mais perto. Sem isso, a cidade trocava e sumia no zoom.
+    const atual = this.lugarAtivo;
+    if (lugar && atual && lugar.id !== atual.id && Math.hypot(atual.pos[0] - alvoX, atual.pos[1] - alvoZ) < 0.25) lugar = atual;
     this.escala.value = exagero(distancia) * METRO;
     this.nivel = lugar ? nivel : "longe";
     this.ufAtiva = lugar?.uf ?? null;
     if (lugar?.id !== this.lugarAtivo?.id) {
       this.lugarAtivo = lugar;
-      if (this.cidade && this.cidade.id !== lugar?.id) this.descartar();
-      if (lugar && this.carregando !== lugar.id) void this.montar(lugar);
+      // A cidade anterior só sai quando a nova estiver pronta (em montar); saindo de todas, sai já.
+      if (!lugar) this.descartar();
+      else if (this.carregando !== lugar.id) void this.montar(lugar);
     }
+    this.aplicarNivel();
+  }
+
+  private aplicarNivel() {
     if (this.cidade) {
       const g = this.cidade.grupos, n = this.nivel;
       g.cidadeFora.visible = n !== "longe";
@@ -129,33 +150,48 @@ export class PrediosReais {
       m.count = 0; m.receiveShadow = true; m.frustumCulled = false; m.visible = false;
       return m;
     };
-    const por = (m: THREE.InstancedMesh, lat: number, lon: number, lado: number, altura: number) => {
+    const azul = new THREE.Color("#c9d4e3");
+    const por = (m: THREE.InstancedMesh, lat: number, lon: number, lado: number, altura: number, semente: number, largura = lado) => {
       const [x, z] = projetar(lat, lon);
-      const alt = altura || ALTURA_PADRAO;
-      m.setMatrixAt(m.count, tmp.compose(pos.set(x, this.alturaEm(lat, lon), z), q, esc.set(lado, alt, lado)));
-      // mais alto, mais frio: casas em tons quentes, torres em cinza azulado
-      m.setColorAt(m.count, cor.set("#f1e6d6").lerp(new THREE.Color("#c9d4e3"), Math.min(1, alt / 80)));
+      // Sem altura registrada (a maioria fora de SP, DF, Rio e Fortaleza): de 1 a 4 andares, sorteados por prédio.
+      const alt = altura || ALTURA_PADRAO * (0.5 + sorteio(semente, 7) * 1.6);
+      q.setFromAxisAngle(EIXO_Y, (sorteio(semente, 11) - 0.5) * 0.5);
+      m.setMatrixAt(m.count, tmp.compose(pos.set(x, this.alturaEm(lat, lon), z), q, esc.set(lado, alt, largura)));
+      // cores variadas como numa cidade real; torres altas puxam para o cinza azulado do vidro e do concreto
+      cor.set(PALETA[Math.floor(sorteio(semente, 3) * PALETA.length)]).lerp(azul, Math.min(0.8, alt / 90));
+      m.setColorAt(m.count, cor);
       m.count++;
     };
+    // Uma célula vira um quarteirão: alguns prédios de tamanhos diferentes espalhados nela, e não uma caixa só.
+    const POR_CELULA = 4;
     const celulas = (c: Celulas, raioDentro: number, fora: THREE.InstancedMesh, dentro: THREE.InstancedMesh) => {
       for (const [i, j, cob, media, , ] of c.celulas) {
-        const lon = lon0 + (i + 0.5) * c.passo, lat = lat0 + (j + 0.5) * c.passo;
-        const ehDentro = Math.abs(lon - lon0) < raioDentro && Math.abs(lat - lat0) < raioDentro;
-        por(ehDentro ? dentro : fora, lat, lon, c.passo * Math.sqrt(cob / 1000) * 0.92, media);
+        const ehDentro = Math.abs((i + 0.5) * c.passo) < raioDentro && Math.abs((j + 0.5) * c.passo) < raioDentro;
+        const lado = c.passo * Math.sqrt(cob / 1000) * 0.92;
+        for (let k = 0; k < POR_CELULA; k++) {
+          const s = (i * 7919 + j) * 4 + k;
+          const di = k % 2 === 0 ? 0.25 : 0.75, dj = k < 2 ? 0.25 : 0.75;
+          const lon = lon0 + (i + di + (sorteio(s, 1) - 0.5) * 0.2) * c.passo, lat = lat0 + (j + dj + (sorteio(s, 2) - 0.5) * 0.2) * c.passo;
+          const l1 = lado * (0.32 + sorteio(s, 4) * 0.2), l2 = lado * (0.32 + sorteio(s, 5) * 0.2);
+          const h = media ? media * (0.6 + sorteio(s, 6) * 0.8) : 0;
+          por(ehDentro ? dentro : fora, lat, lon, l1, h, s, l2);
+        }
       }
     };
     const g = {
-      cidadeFora: malha(cidade.celulas.length), cidadeDentro: malha(cidade.celulas.length),
-      bairroFora: malha(bairro.celulas.length), bairroDentro: malha(bairro.celulas.length), rua: malha(rua.predios.length),
+      cidadeFora: malha(cidade.celulas.length * POR_CELULA), cidadeDentro: malha(cidade.celulas.length * POR_CELULA),
+      bairroFora: malha(bairro.celulas.length * POR_CELULA), bairroDentro: malha(bairro.celulas.length * POR_CELULA), rua: malha(rua.predios.length),
     };
     celulas(cidade, bairro.raio, g.cidadeFora, g.cidadeDentro);
     celulas(bairro, rua.raio, g.bairroFora, g.bairroDentro);
-    for (const [dx, dy, lado, altura] of rua.predios) por(g.rua, lat0 + dy / 1e5, lon0 + dx / 1e5, lado * METRO, altura);
+    rua.predios.forEach(([dx, dy, lado, altura], n) => por(g.rua, lat0 + dy / 1e5, lon0 + dx / 1e5, lado * METRO, altura, n * 31 + 17));
     for (const m of Object.values(g)) {
       m.instanceMatrix.needsUpdate = true;
       if (m.instanceColor) m.instanceColor.needsUpdate = true;
       this.grupo.add(m);
     }
+    this.descartar();
     this.cidade = { id: l.id, grupos: g };
+    this.aplicarNivel();
   }
 }
