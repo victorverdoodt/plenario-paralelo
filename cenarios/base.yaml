@@ -139,7 +139,7 @@ indicadores:
   - id: servicos_publicos
     nome: Qualidade percebida dos serviços públicos
     unidade: índice 0-100
-    inicial: 59.4      # 100 − 2,5 × homicídios por 100 mil em 12 meses (Sinesp, mar/2024 a fev/2025: 16,3); ver series.yaml
+    inicial: 50        # suposição: índice de referência
     min: 0
     max: 100
     reversao: 0.002
@@ -155,7 +155,7 @@ indicadores:
   - id: meio_ambiente
     nome: Qualidade ambiental
     unidade: índice 0-100
-    inicial: 59.4      # 100 − 2,5 × homicídios por 100 mil em 12 meses (Sinesp, mar/2024 a fev/2025: 16,3); ver series.yaml
+    inicial: 50        # suposição: índice de referência
     min: 0
     max: 100
     reversao: 0.001
@@ -190,21 +190,39 @@ indicadores:
     min: 1
     reversao: 0.001
     sentido: -1
+  - id: idh
+    nome: Índice de Desenvolvimento Humano
+    unidade: índice 0-1
+    inicial: 0.805     # Radar IDHM 2026 (PNUD, IBGE e FJP, com a PNAD Contínua): IDHM do Brasil em 2024, o maior da série
+    min: 0
+    max: 1
+    reversao: 0.0005
+    sentido: 1
+  - id: saneamento
+    nome: População com coleta de esgoto
+    unidade: "%"
+    inicial: 62.3      # SINISA 2025 (Ministério das Cidades), IES0001 em 2024: população total atendida por rede coletora (2023: 59,7%)
+    min: 0
+    max: 100
+    reversao: 0.0
+    sentido: 1
 
 bem_estar:
   pesos:
-    renda_media: 0.21
-    desemprego: 0.14
-    inflacao: 0.13
+    renda_media: 0.20
+    desemprego: 0.13
+    inflacao: 0.12
     desigualdade: 0.05
     divida_publica: 0.04
-    servicos_publicos: 0.11
+    servicos_publicos: 0.09
     seguranca: 0.10
     meio_ambiente: 0.06
     liberdades: 0.07
     carga_tributaria: 0.03
     produtividade: 0.04
     burocracia: 0.02
+    idh: 0.02
+    saneamento: 0.03
   por_grupo:
     renda_quintil:
       q1: { inflacao: 0.10, servicos_publicos: 0.08, desemprego: 0.05 }

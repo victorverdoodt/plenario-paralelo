@@ -773,6 +773,8 @@ export class Mundo {
     for (const [k, v] of Object.entries(estado.bemEstar)) if (k.startsWith("regiao:")) this.humorRegiao[k.slice(7)] = v;
     this.atualizarPlantas();
     this.atualizarTorres();
+    // a mancha urbana da cidade na tela cresce com a população estimada pelo IBGE para o dia simulado
+    this.predios.definirData(estado.data);
   }
 
   /** Marcadores dos eventos recentes, como nos mapas de acompanhamento. */

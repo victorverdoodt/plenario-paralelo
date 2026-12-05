@@ -22,6 +22,8 @@ pull request citando a fonte.
 | `seguranca` | 59,4 | 100 − 2,5 × homicídios por 100 mil habitantes em 12 meses (Sinesp, mar/24 a fev/25: 16,3); ver "Calibração automática" | convenção calibrada |
 | `meio_ambiente` | 50 | índice de referência; candidato: desmatamento anual do PRODES (Inpe) | suposição |
 | `liberdades` | 70 | índice de referência; candidato: subíndice de liberdades civis do V-Dem | suposição |
+| `idh` | 0,805 | PNUD, IBGE e FJP, Radar IDHM 2026: IDHM do Brasil em 2024, calculado com a PNAD Contínua ([PNUD](https://www.undp.org/pt/node/586216)) | verificado |
+| `saneamento` | 62,3% | Ministério das Cidades, SINISA 2025: população total atendida por rede coletora de esgoto em 2024, IES0001 ([relatório](https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/RELATORIO_SINISA_ESGOTAMENTO_SANITARIO_2025.pdf), p. 20) | verificado |
 
 ## População
 

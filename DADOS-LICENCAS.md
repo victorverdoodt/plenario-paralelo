@@ -18,10 +18,12 @@ e seguir os termos da fonte original.
 | Votações, pauta e proposições | `data/votacoes/`, `data/pauta/`, `data/proposicoes-camara/` | Câmara dos Deputados e Senado Federal (dados abertos) | Dados abertos governamentais: uso livre, com citação da fonte |
 | Decretos e medidas provisórias | `data/atos/` | Senado Federal, base de legislação (dados abertos) | Dados abertos governamentais: uso livre, com citação da fonte |
 | Selic, câmbio, IPCA, dívida, IBC-Br, crédito e IC-Br | `data/series/` | Banco Central do Brasil (SGS) | Dados abertos do BCB: uso livre, com citação da fonte |
-| Desocupação, produção industrial, safra e população | `data/series/`, `data/ibge/` | IBGE (SIDRA e estimativas de população) | Dados abertos do IBGE: uso livre, com citação da fonte |
+| Desocupação, produção industrial, safra e população (também o crescimento das cidades no mapa) | `data/series/`, `data/ibge/`, `web/src/dados/crescimento.json` | IBGE (SIDRA e estimativas de população) | Dados abertos do IBGE: uso livre, com citação da fonte |
 | Homicídios e outros crimes | `data/series/` | Ministério da Justiça e Segurança Pública, Sinesp VDE | Dados abertos governamentais: uso livre, com citação da fonte |
 | Taxa de homicídios | `data/series/` | Ipea e FBSP, Atlas da Violência | Uso livre, com citação da fonte |
 | Carga tributária | `data/fontes/series.yaml` | Tesouro Nacional, Boletim da Carga Tributária Bruta | Publicação oficial: citar a fonte |
+| IDH | `data/fontes/series.yaml` | PNUD, IBGE e Fundação João Pinheiro, Radar IDHM 2026 | Publicação oficial: citar a fonte |
+| Saneamento (coleta de esgoto) | `data/fontes/series.yaml` | Ministério das Cidades, SINISA | Dados abertos governamentais: uso livre, com citação da fonte |
 | Produtividade do trabalho | `data/fontes/series.yaml` | FGV IBRE, Observatório da Produtividade | Números copiados das publicações, com citação. Não redistribuímos os relatórios |
 | Ibovespa | `data/series/` | Cotação via Yahoo Finance | Só para referência no site. A redistribuição em massa segue os termos do Yahoo |
 | Notícias | `data/noticias/` | Feeds RSS de Agência Brasil, Agência Câmara, Agência Senado, Folha e g1 | Guardamos só título, resumo curto e link. O texto e os direitos são de cada veículo |

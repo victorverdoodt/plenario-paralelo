@@ -30,7 +30,7 @@ export interface SerieReal {
 }
 
 const GRUPO: Record<string, string> = {
-  mercado: "Mercado", commodities: "Commodities", producao: "Produção", economia: "Economia", familias: "Famílias", violencia: "Violência",
+  mercado: "Mercado", commodities: "Commodities", producao: "Produção", economia: "Economia", familias: "Famílias", violencia: "Violência", social: "Social",
 };
 
 type Nominal = [nome: string, partido: string, uf: string, voto: string];
@@ -335,7 +335,7 @@ export class Gaveta {
     if (this.series.length === 0) { this.corpo.append(el("p", "vazio", "Séries ainda não coletadas.")); return; }
     const num = (v: number, u: string | null) => u === "R$"
       ? v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: 2, maximumFractionDigits: 2 })
-      : v.toLocaleString("pt-BR", { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : 2 });
+      : v.toLocaleString("pt-BR", { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : Math.abs(v) < 1 ? 3 : 2 });
     for (const g of Object.keys(GRUPO)) {
       const doGrupo = this.series.filter((s) => s.grupo === g && s.valores.length);
       if (!doGrupo.length) continue;

@@ -130,6 +130,8 @@ peso × sentido × variação relativa ao início, com pesos que mudam por grupo
 | Carga tributária | Tesouro Nacional, Boletim da Carga Tributária Bruta (32,22% do PIB em 2024). |
 | Produtividade | FGV IBRE, produtividade do trabalho por hora (4º tri 2019 = 100). |
 | Burocracia | Tempo para abrir uma empresa, Mapa de Empresas do governo federal (horas). |
+| IDH | Radar IDHM 2026 (PNUD, IBGE e Fundação João Pinheiro, com a PNAD Contínua): 0,805 em 2024. |
+| Saneamento | População atendida por rede coletora de esgoto, SINISA 2025 do Ministério das Cidades: 62,3% em 2024. |
 | Desmatamento | Perda de cobertura arbórea por hexágono de 2001 a 2024 (Global Forest Change, Hansen/UMD). Depois de 2024, o ritmo de cada hex é o médio de 2020 a 2024 corrigido pelo PRODES/INPE (Amazônia ×0,33 e Cerrado ×0,60, a razão entre a taxa mais recente e a média do período) e multiplicado por quanto o índice de meio ambiente da sociedade piorou ou melhorou. |
 | Pobreza, renda e mortes por UF (mapa) | Base oficial por UF (IBGE, Síntese de Indicadores Sociais; FBSP, Anuário de Segurança Pública 2025). A simulação só aplica a variação desde o início, com elasticidades de visualização indicadas como suposição. |
 
@@ -149,6 +151,9 @@ séries reais e guarda o erro de validação de cada indicador; é esse erro que
 - **Prédios:** as 27 capitais e as 289 cidades com 100 mil habitantes ou mais (Censo 2022) têm os prédios do Overture
   Maps (OpenStreetMap e mapeamentos por satélite), com contorno orientado e altura registrada quando existe. O desenho
   muda com o zoom: células de ~1 km de longe, prédio a prédio no centro.
+- **Crescimento:** a mancha urbana de cada cidade acompanha a população estimada pelo IBGE para o dia simulado. A taxa
+  sai das estimativas anuais por município feitas depois do Censo 2022: no passado a mancha encolhe, na projeção ganha
+  células novas encostadas na borda.
 - **Ruas:** o tema de transporte do Overture, das vias expressas às ruas locais, com carros e pessoas ilustrativos de
   perto.
 - **Clima agora:** temperatura e chuva das 27 capitais pela Open-Meteo, consultada pelo navegador.
@@ -160,9 +165,8 @@ séries reais e guarda o erro de validação de cada indicador; é esse erro que
 - Quem vota na plataforma não representa o Brasil. A Direta corrigida existe para mostrar o tamanho desse viés.
 - O peso por teste é, na prática, uma epistocracia. O projeto o trata como objeto de estudo, não como proposta. O teste
   de matrizes não é um teste de QI validado; por isso o score se chama "raciocínio".
-- Ainda não entram: as expectativas do boletim Focus como choques futuros, a correlação entre os eixos dos agentes e o
-  crescimento das cidades no mapa pelas estimativas anuais de população do IBGE (a série por município já é coletada
-  em `data/ibge/municipios.json`; o mapa ainda usa o Censo 2022).
+- Ainda não entram: as expectativas do boletim Focus como choques futuros, a correlação entre os eixos dos agentes e um
+  crescimento das cidades que dependa da sociedade (hoje ele segue o IBGE, igual em todas).
 
 ## Fontes de dados
 
@@ -173,6 +177,8 @@ séries reais e guarda o erro de validação de cada indicador; é esse erro que
 | População por UF e município, desocupação, produção industrial, safra | [IBGE, SIDRA](https://sidra.ibge.gov.br) (Censo 2022, tabela 4709; estimativas, tabela 6579) |
 | Selic, câmbio, IPCA, dívida, IBC-Br, crédito, IC-Br | [Banco Central, SGS](https://dadosabertos.bcb.gov.br/dataset/29265-sgs) |
 | Homicídios e outros crimes | [Ministério da Justiça, Sinesp VDE](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/base-de-dados-e-notas-metodologicas-dos-gestores-estaduais-sinesp-vde-2015-a-2025) e [Atlas da Violência (Ipea e FBSP)](https://www.ipea.gov.br/atlasviolencia/) |
+| IDH | [PNUD, IBGE e Fundação João Pinheiro, Radar IDHM 2026](https://www.undp.org/pt/node/586216) |
+| Saneamento | [Ministério das Cidades, SINISA 2025](https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/RELATORIO_SINISA_ESGOTAMENTO_SANITARIO_2025.pdf) |
 | Mortes violentas por UF | [Fórum Brasileiro de Segurança Pública, Anuário 2025](https://forumseguranca.org.br/anuario-brasileiro-seguranca-publica/) |
 | Carga tributária | [Tesouro Nacional, Boletim da Carga Tributária Bruta 2025](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/54334_1699660/Boletim_CTB_2025.pdf) |
 | Produtividade do trabalho | [FGV IBRE, Observatório da Produtividade](https://ibre.fgv.br/observatorio-produtividade) |

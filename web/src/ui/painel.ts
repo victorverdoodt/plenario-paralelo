@@ -26,7 +26,7 @@ export function formatar(ind: IndicadorInfo, v: number): string {
   if (u === "R$") return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
   if (u === "%") return v.toLocaleString("pt-BR", { maximumFractionDigits: 2 }) + "%";
   if (u === "% do PIB") return v.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + "% PIB";
-  if (ind.id === "desigualdade") return v.toLocaleString("pt-BR", { minimumFractionDigits: 3, maximumFractionDigits: 3 });
+  if (ind.id === "desigualdade" || ind.id === "idh") return v.toLocaleString("pt-BR", { minimumFractionDigits: 3, maximumFractionDigits: 3 });
   return v.toLocaleString("pt-BR", { maximumFractionDigits: 1 });
 }
 
