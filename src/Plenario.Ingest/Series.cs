@@ -12,7 +12,8 @@ public sealed class SerieConfig
     public string Nome { get; set; } = "";
     public string? Unidade { get; set; }
     /// <summary>bcb-sgs (Banco Central), sidra (IBGE), yahoo (cotações de bolsa e commodities), ipea-atlas (Atlas da Violência),
-    /// sinesp-vde (MJSP) ou publicacao (números de um relatório oficial sem API, copiados no series.yaml com a página de cada um).</summary>
+    /// sinesp-vde (MJSP), inpe-queimadas (focos de queimada do satélite de referência), siconfi-dca (despesa por função
+    /// dos estados, Tesouro Nacional) ou publicacao (números de um relatório oficial sem API, copiados no series.yaml com a página de cada um).</summary>
     public string Fonte { get; set; } = "bcb-sgs";
     public string Codigo { get; set; } = "";
     /// <summary>Filtro opcional dentro da série (ex. sigla da UF no Atlas da Violência).</summary>
@@ -48,6 +49,8 @@ public sealed class SerieConfig
         "yahoo" => $"https://finance.yahoo.com/quote/{Uri.EscapeDataString(Codigo)}/history",
         "ipea-atlas" => "https://www.ipea.gov.br/atlasviolencia/dados-series",
         "sidra" => "https://sidra.ibge.gov.br/tabela/" + Codigo.Split('/', StringSplitOptions.RemoveEmptyEntries).ElementAtOrDefault(1),
+        "inpe-queimadas" => "https://data.inpe.br/queimadas/estatisticas/?tipo=paises&item=brasil",
+        "siconfi-dca" => "https://siconfi.tesouro.gov.br/siconfi/pages/public/consulta_finbra/finbra_list.jsf",
         _ => "",
     };
 }
@@ -167,6 +170,10 @@ public sealed class ColetorSeries
                 }
                 return r;
             }
+            case "inpe-queimadas":
+                return await BaixarQueimadas(desde, ate, ultimoConhecido, ct);
+            case "siconfi-dca":
+                return await BaixarSiconfi(s, desde, ate, ultimoConhecido, ct);
             case "publicacao":
                 // Relatórios oficiais sem API (Tesouro, FGV IBRE, Mapa de Empresas): os números ficam no series.yaml,
                 // cada série com a página da publicação. Atualizar quando sair um relatório novo.
@@ -261,6 +268,178 @@ public sealed class ColetorSeries
             r.Add(new(data, x));
         }
         return r;
+    }
+
+    // ---------------- Focos de queimada (INPE, Programa Queimadas) ----------------
+
+    private const string Queimadas = "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/";
+
+    private static HttpClient ClienteGrande()
+    {
+        var c = new HttpClient(new HttpClientHandler { AutomaticDecompression = System.Net.DecompressionMethods.All }) { Timeout = TimeSpan.FromMinutes(15) };
+        c.DefaultRequestHeaders.Add("User-Agent", "plenario-paralelo/0.1 (pesquisa)");
+        return c;
+    }
+
+    /// <summary>
+    /// Focos por mês no Brasil, só do satélite de referência (AQUA), o único comparável ano a ano. Anos fechados vêm do
+    /// arquivo anual "Brasil_sat_ref" (~10 MB, só a referência); o ano corrente, dos arquivos mensais com todos os
+    /// satélites (até ~140 MB), filtrando a referência. O mês em curso fica de fora: a contagem parcial pareceria queda.
+    /// </summary>
+    private async Task<List<PontoReal>> BaixarQueimadas(DateOnly desde, DateOnly ate, DateOnly? ultimo, CancellationToken ct)
+    {
+        using var grande = ClienteGrande();
+        var r = new List<PontoReal>();
+        int de = Math.Max(desde.Year, 2003);
+        if (ultimo is { } u && u.Year > de) de = u.Year; // anos anteriores já estão fechados no disco
+        for (int ano = de; ano <= ate.Year; ano++)
+        {
+            using (var resp = await grande.GetAsync($"{Queimadas}anual/Brasil_sat_ref/focos_br_ref_{ano}.zip", ct))
+            {
+                if (resp.IsSuccessStatusCode)
+                {
+                    using var mem = new MemoryStream(await resp.Content.ReadAsByteArrayAsync(ct), writable: false);
+                    r.AddRange(LerFocosZip(mem, satelite: null));
+                    continue;
+                }
+                if (resp.StatusCode != System.Net.HttpStatusCode.NotFound) resp.EnsureSuccessStatusCode();
+            }
+            // os arquivos mensais fechados não mudam: só baixa os meses que ainda não estão no disco (até ~140 MB cada)
+            int mesIni = ultimo is { } u2 && u2.Year == ano ? u2.Month + 1 : 1;
+            for (int mes = mesIni; mes <= 12; mes++)
+            {
+                if (new DateOnly(ano, mes, 1).AddMonths(1) > ate) break;
+                var nome = $"{Queimadas}mensal/Brasil/focos_mensal_br_{ano}{mes:00}";
+                using var resp = await grande.GetAsync(nome + ".csv", HttpCompletionOption.ResponseHeadersRead, ct);
+                if (resp.IsSuccessStatusCode)
+                {
+                    await using var csv = await resp.Content.ReadAsStreamAsync(ct);
+                    r.AddRange(LerFocosCsv(csv, SateliteReferencia));
+                    continue;
+                }
+                // meses mais antigos ficam compactados
+                using var respZip = await grande.GetAsync(nome + ".zip", ct);
+                if (respZip.StatusCode == System.Net.HttpStatusCode.NotFound) continue;
+                respZip.EnsureSuccessStatusCode();
+                using var mem = new MemoryStream(await respZip.Content.ReadAsByteArrayAsync(ct), writable: false);
+                r.AddRange(LerFocosZip(mem, SateliteReferencia));
+            }
+        }
+        return r.GroupBy(p => p.Data).Select(g => new PontoReal(g.Key, g.Sum(p => p.Valor))).OrderBy(p => p.Data).ToList();
+    }
+
+    /// <summary>Nome do satélite de referência no campo satelite dos arquivos do INPE ("AQUA_M-T").</summary>
+    public const string SateliteReferencia = "AQUA";
+
+    public static List<PontoReal> LerFocosZip(Stream zip, string? satelite)
+    {
+        using var z = new System.IO.Compression.ZipArchive(zip, System.IO.Compression.ZipArchiveMode.Read);
+        var r = new List<PontoReal>();
+        foreach (var e in z.Entries.Where(e => e.FullName.EndsWith(".csv", StringComparison.OrdinalIgnoreCase)))
+        {
+            using var s = e.Open();
+            r.AddRange(LerFocosCsv(s, satelite));
+        }
+        return r;
+    }
+
+    /// <summary>
+    /// Conta os focos por mês num CSV do INPE (colunas id, lat, lon, data_hora_gmt, satelite, ...). Lê linha a linha,
+    /// sem carregar o arquivo. Com <paramref name="satelite"/>, só conta as linhas cujo satélite começa com ele.
+    /// </summary>
+    public static List<PontoReal> LerFocosCsv(Stream csv, string? satelite)
+    {
+        using var rd = new StreamReader(csv, System.Text.Encoding.UTF8);
+        var cab = rd.ReadLine();
+        if (cab is null) return new();
+        var colunas = cab.Split(',').Select(c => Normalizar(c.Trim('"'))).ToList();
+        int iData = colunas.FindIndex(c => c is "data_hora_gmt" or "datahora" or "data_hora" or "data_pas");
+        if (iData < 0) iData = colunas.FindIndex(c => c.StartsWith("data", StringComparison.Ordinal));
+        if (iData < 0) throw new InvalidOperationException("CSV de focos sem coluna de data: " + cab);
+        int iSat = colunas.FindIndex(c => c is "satelite" or "satellite");
+        if (satelite != null && iSat < 0) throw new InvalidOperationException("CSV de focos sem coluna satelite: " + cab);
+        var soma = new SortedDictionary<DateOnly, double>();
+        string? linha;
+        while ((linha = rd.ReadLine()) != null)
+        {
+            if (linha.Length == 0) continue;
+            // os campos usados vêm antes do nome do município, o único que pode ter vírgula entre aspas
+            var campos = linha.Split(',', Math.Max(iData, iSat) + 2);
+            if (campos.Length <= Math.Max(iData, iSat)) continue;
+            if (satelite != null && !campos[iSat].Trim('"').StartsWith(satelite, StringComparison.OrdinalIgnoreCase)) continue;
+            var d = campos[iData].Trim('"');
+            // 2026-12-04 00:00:00 ou 2026/12/04 00:00:00
+            if (d.Length < 7 || !int.TryParse(d.AsSpan(0, 4), out var ano) || !int.TryParse(d.AsSpan(5, 2), out var mes) || mes is < 1 or > 12) continue;
+            var k = new DateOnly(ano, mes, 1);
+            soma[k] = soma.GetValueOrDefault(k) + 1;
+        }
+        return soma.Select(kv => new PontoReal(kv.Key, kv.Value)).ToList();
+    }
+
+    // ---------------- Despesa por função dos estados (Tesouro Nacional, Siconfi, DCA Anexo I-E) ----------------
+
+    /// <summary>Códigos IBGE das 27 UFs (o ente estadual no Siconfi).</summary>
+    public static readonly int[] CodigosUf = { 11, 12, 13, 14, 15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 35, 41, 42, 43, 50, 51, 52, 53 };
+
+    /// <summary>
+    /// Despesa liquidada numa função de governo (codigo = conta, ex. "10 - Saúde"), em R$ por habitante: soma dos 27
+    /// estados dividida pela população que o próprio Siconfi informa, ou um estado só (filtro = código IBGE da UF).
+    /// A DCA de um ano sai até abril do ano seguinte; um ano em que falte algum estado fica de fora, para não sair baixo.
+    /// </summary>
+    private async Task<List<PontoReal>> BaixarSiconfi(SerieConfig s, DateOnly desde, DateOnly ate, DateOnly? ultimo, CancellationToken ct)
+    {
+        var entes = s.Filtro is null ? CodigosUf : new[] { int.Parse(s.Filtro, CultureInfo.InvariantCulture) };
+        int de = desde.Year;
+        if (ultimo is { } u && u.Year - 1 > de) de = u.Year - 1; // a DCA pode ser retificada no ano seguinte
+        var r = new List<PontoReal>();
+        for (int ano = de; ano < ate.Year; ano++)
+        {
+            double valor = 0, pop = 0;
+            int achados = 0;
+            foreach (var ente in entes)
+            {
+                double? v = null, p = null;
+                for (int offset = 0; ; )
+                {
+                    var url = $"https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio={ano}&no_anexo=DCA-Anexo%20I-E&id_ente={ente}&offset={offset}";
+                    var pag = LerSiconfiDca(await _http.GetStringAsync(url, ct), s.Codigo);
+                    v ??= pag.Valor; p ??= pag.Populacao;
+                    if (!pag.Mais || pag.Itens == 0 || v is not null) break;
+                    offset += pag.Itens;
+                }
+                if (v is null || p is null or <= 0) continue;
+                valor += v.Value; pop += p.Value; achados++;
+            }
+            if (achados < entes.Length || pop <= 0) continue;
+            r.Add(new(new DateOnly(ano, 12, 31), Math.Round(valor / pop, 2)));
+        }
+        return r;
+    }
+
+    public sealed record PaginaSiconfi(double? Valor, double? Populacao, int Itens, bool Mais);
+
+    /// <summary>
+    /// Uma página da API do Siconfi (ORDS: items, hasMore). Acha a linha da função pedida na coluna "Despesas
+    /// Liquidadas"; havendo mais de uma (intraorçamentárias separadas), usa a "exceto intraorçamentárias".
+    /// </summary>
+    public static PaginaSiconfi LerSiconfiDca(string json, string conta)
+    {
+        using var doc = JsonDocument.Parse(json);
+        var raiz = doc.RootElement;
+        var itens = raiz.TryGetProperty("items", out var it) ? it.EnumerateArray().ToList() : new();
+        bool mais = raiz.TryGetProperty("hasMore", out var hm) && hm.ValueKind == JsonValueKind.True;
+        string alvo = Normalizar(conta);
+        static double? Num(JsonElement e, string nome) => e.TryGetProperty(nome, out var v) ? v.ValueKind switch
+        {
+            JsonValueKind.Number => v.GetDouble(),
+            JsonValueKind.String when double.TryParse(v.GetString(), NumberStyles.Float, CultureInfo.InvariantCulture, out var x) => x,
+            _ => null,
+        } : null;
+        var linhas = itens.Where(e => Normalizar(e.Str("conta") ?? "") == alvo && Normalizar(e.Str("coluna") ?? "") == "despesas liquidadas").ToList();
+        var escolhida = linhas.FirstOrDefault(e => Normalizar(e.Str("rotulo") ?? "").Contains("exceto intra"));
+        if (escolhida.ValueKind == JsonValueKind.Undefined && linhas.Count > 0) escolhida = linhas[0];
+        double? pop = itens.Select(e => Num(e, "populacao")).FirstOrDefault(x => x is > 0);
+        return new(escolhida.ValueKind == JsonValueKind.Undefined ? null : Num(escolhida, "valor"), pop, itens.Count, mais);
     }
 
     private static readonly Dictionary<int, byte[]> PlanilhasSinesp = new();

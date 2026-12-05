@@ -8,7 +8,7 @@ import type { EstadoDia, Evento, IndicadorInfo, Resultado } from "../tipos";
 import {
   FONTES_IMPACTO, impactoBrasil, multiplicadores, pessoas, ritmo, sortearUf, type ImpactoBrasil, type ImpactoUf,
 } from "../sim/impacto";
-import { buscarTempo, descreverTempo, type TempoCapital } from "./clima";
+import { buscarAr, buscarTempo, descreverTempo, type TempoCapital } from "./clima";
 import { formatar, rotulo } from "./painel";
 import { rng } from "../cena/aleatorio";
 
@@ -17,14 +17,17 @@ const reais = (v: number) => v.toLocaleString("pt-BR", { style: "currency", curr
 const pct = (v: number) => v.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + "%";
 const nomeUf = (uf: string) => POR_UF.get(uf as Uf)?.capital ?? uf;
 
-type Camada = "normal" | "violencia" | "pobreza" | "renda" | "desmatamento" | "clima";
+type Camada = "normal" | "violencia" | "pobreza" | "renda" | "desigualdade" | "educacao" | "desmatamento" | "clima" | "ar";
 const CAMADAS: { id: Camada; nome: string }[] = [
   { id: "normal", nome: "Normal" },
   { id: "violencia", nome: "Violência" },
   { id: "pobreza", nome: "Pobreza" },
   { id: "renda", nome: "Renda" },
+  { id: "desigualdade", nome: "Desigualdade" },
+  { id: "educacao", nome: "Educação" },
   { id: "desmatamento", nome: "Desmatamento" },
   { id: "clima", nome: "Temperatura agora" },
+  { id: "ar", nome: "Ar agora" },
 ];
 
 /** Escalas fixas (não mudam com o dia), para que a cor mude quando a simulação muda. */
@@ -33,6 +36,17 @@ const ESCALAS: Record<Exclude<Camada, "normal" | "desmatamento">, { min: number;
   pobreza: { min: 8, max: 52, de: "#e8f6ee", ate: "#7a3db8", fmt: (v) => v.toFixed(0) + "%" },
   renda: { min: 1200, max: 3200, de: "#fde2c8", ate: "#178f5a", fmt: (v) => reais(v) },
   clima: { min: 14, max: 36, de: "#5aa9ff", ate: "#ff5a36", fmt: (v) => v.toFixed(0) + " °C" },
+  desigualdade: { min: 0.42, max: 0.58, de: "#e3f1fb", ate: "#b5179e", fmt: (v) => "Gini " + v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) },
+  educacao: { min: 4.2, max: 6.2, de: "#fbe3d4", ate: "#1d6fb8", fmt: (v) => "Ideb " + v.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) },
+  // PM2,5 em µg/m³: a OMS recomenda até 15 na média de 24 horas.
+  ar: { min: 0, max: 50, de: "#d8f3dc", ate: "#6a040f", fmt: (v) => v.toFixed(0) + " µg/m³" },
+};
+
+/** Explicação de cada camada, no título da legenda. */
+const NOTAS: Partial<Record<Camada, string>> = {
+  desigualdade: FONTES_IMPACTO.gini.titulo + ". A simulação aplica a cada estado a variação do Gini nacional.",
+  educacao: FONTES_IMPACTO.ideb.titulo + ". A simulação aplica a cada estado a variação do indicador de educação.",
+  ar: FONTES_IMPACTO.ar.titulo + ". A OMS recomenda até 15 µg/m³ na média de 24 horas.",
 };
 
 const DESM = { de: "#e7f2dc", ate: "#8a3b12", max: 0.3 };
@@ -71,6 +85,7 @@ export class AoVivo {
   private baloes: Balao[] = [];
   private camadaBaloes: HTMLElement;
   private tempo: TempoCapital[] = [];
+  private ar = new Map<string, number>();
   private atual: ImpactoBrasil | null = null;
   private ref: ImpactoBrasil | null = null;
   private socNome = "";
@@ -137,6 +152,12 @@ export class AoVivo {
       if (this.camadaAtual === "clima") this.pintar(true);
     } catch (e) {
       console.warn("tempo agora indisponível:", (e as Error).message);
+    }
+    try {
+      this.ar = await buscarAr();
+      if (this.camadaAtual === "ar") this.pintar(true);
+    } catch (e) {
+      console.warn("qualidade do ar indisponível:", (e as Error).message);
     }
   }
 
@@ -254,12 +275,13 @@ export class AoVivo {
       }
       return;
     }
-    this.legendaCamada.title = "";
+    this.legendaCamada.title = NOTAS[this.camadaAtual] ?? "";
     const esc_ = ESCALAS[this.camadaAtual];
     const valores = new Map<string, number>();
     if (this.camadaAtual === "clima") for (const t of this.tempo) valores.set(t.uf, t.temperatura);
+    else if (this.camadaAtual === "ar") for (const [uf, v] of this.ar) valores.set(uf, v);
     else if (this.atual) for (const [uf, i] of this.atual.porUf) valores.set(uf, this.valorCamada(i));
-    const versao = this.camadaAtual + [...valores.values()].map((v) => v.toFixed(1)).join(",");
+    const versao = this.camadaAtual + [...valores.values()].map((v) => v.toPrecision(4)).join(",");
     if (!forcar && versao === this.camadaVersao) return;
     this.camadaVersao = versao;
     const de = new THREE.Color(esc_.de), ate = new THREE.Color(esc_.ate);
@@ -268,11 +290,17 @@ export class AoVivo {
     this.mundo.definirCamada(cores.size ? cores : null);
     this.legendaCamada.innerHTML = valores.size
       ? `<span>${esc_.fmt(esc_.min)}</span><i style="background:linear-gradient(90deg,${esc_.de},${esc_.ate})"></i><span>${esc_.fmt(esc_.max)}</span>`
-      : `<span>${this.camadaAtual === "clima" ? "Buscando o tempo agora…" : ""}</span>`;
+      : `<span>${this.camadaAtual === "clima" ? "Buscando o tempo agora…" : this.camadaAtual === "ar" ? "Buscando a qualidade do ar…" : ""}</span>`;
   }
 
   private valorCamada(i: ImpactoUf): number {
-    return this.camadaAtual === "violencia" ? i.taxaMvi : this.camadaAtual === "pobreza" ? i.pobrezaPct : i.renda;
+    switch (this.camadaAtual) {
+      case "violencia": return i.taxaMvi;
+      case "pobreza": return i.pobrezaPct;
+      case "desigualdade": return i.gini;
+      case "educacao": return i.ideb;
+      default: return i.renda;
+    }
   }
 
   /** Chamado a cada quadro: conta o tempo real, cria balões de tempos em tempos e os mantém presos ao mapa. */

@@ -163,7 +163,7 @@ indicadores:
   - id: liberdades
     nome: Liberdades civis
     unidade: índice 0-100
-    inicial: 70        # suposição: índice de referência
+    inicial: 87.1      # V-Dem v16, índice de liberdades civis do Brasil em 2025 (0,871) × 100; ver vdem_liberdades_civis em series.yaml
     min: 0
     max: 100
     reversao: 0.001
@@ -206,15 +206,30 @@ indicadores:
     max: 100
     reversao: 0.0
     sentido: 1
+  - id: educacao
+    nome: Qualidade da educação básica (Ideb, anos finais)
+    unidade: índice 0-10
+    inicial: 5.0       # INEP, Ideb 2023 dos anos finais do fundamental, todas as redes (2025: 5,3)
+    min: 0
+    max: 10
+    reversao: 0.0
+    sentido: 1
+  - id: mortalidade_infantil
+    nome: Mortalidade infantil
+    unidade: por mil nascidos vivos
+    inicial: 12.3      # IBGE, Tábuas Completas de Mortalidade 2024
+    min: 0
+    reversao: 0.0005
+    sentido: -1
 
 bem_estar:
   pesos:
-    renda_media: 0.20
+    renda_media: 0.18
     desemprego: 0.13
     inflacao: 0.12
     desigualdade: 0.05
     divida_publica: 0.04
-    servicos_publicos: 0.09
+    servicos_publicos: 0.06
     seguranca: 0.10
     meio_ambiente: 0.06
     liberdades: 0.07
@@ -223,6 +238,8 @@ bem_estar:
     burocracia: 0.02
     idh: 0.02
     saneamento: 0.03
+    educacao: 0.03
+    mortalidade_infantil: 0.02
   por_grupo:
     renda_quintil:
       q1: { inflacao: 0.10, servicos_publicos: 0.08, desemprego: 0.05 }
@@ -285,6 +302,9 @@ exogenas:
   # O Atlas da Violência (anual, com ~1,5 ano de atraso) fica no site para conferir, sem entrar aqui, para não contar duas vezes.
   - { serie: homicidios_sinesp, indicador: seguranca, variacao: relativa, janela_meses: 12, elasticidade: -30, tipo: absoluto, defasagem_dias: 0, duracao_dias: 90, persistente: true, limiar_evento: 0.03 }
   - { serie: safra_graos, indicador: inflacao, variacao: relativa, elasticidade: -1, tipo: absoluto, defasagem_dias: 60, duracao_dias: 240 }
+  # meio ambiente: focos de queimada do satélite de referência (INPE), soma de 12 meses; +10% de focos = -1 ponto.
+  # É a única ligação relativa de meio_ambiente, então o calibrador usa a mesma série como alvo (como homicídios → segurança).
+  - { serie: focos_queimadas, indicador: meio_ambiente, variacao: relativa, janela_meses: 12, elasticidade: -10, tipo: absoluto, defasagem_dias: 0, duracao_dias: 90, persistente: true, limiar_evento: 0.1 }
 
 dados:
   proposicoes: data/proposicoes

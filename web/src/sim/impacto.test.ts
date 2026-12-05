@@ -11,7 +11,7 @@ const POP: Record<string, number> = {
   PI: 3271199, PR: 11444380, RJ: 16055174, RN: 3302729, RO: 1581196, RR: 636707, RS: 10882965, SC: 7610361,
   SE: 2210004, SP: 44411238, TO: 1511460,
 };
-const INICIAL = { seguranca: 50, renda_media: 3343, desigualdade: 0.506 };
+const INICIAL = { seguranca: 50, renda_media: 3343, desigualdade: 0.506, educacao: 5.0 };
 
 test("as 27 UFs têm base", () => assert.equal(Object.keys(BASE_UF).length, 27));
 
@@ -45,4 +45,17 @@ test("sorteio respeita os pesos", () => {
   assert.equal(sortearUf(p, 0.1), "A");
   assert.equal(sortearUf(p, 0.3), "B");
   assert.equal(sortearUf(p, 0.999), "B");
+});
+
+test("Gini e Ideb por UF batem com o nacional e andam com a simulação", () => {
+  const base = impactoBrasil(POP, multiplicadores(INICIAL, INICIAL));
+  // Ideb 2025 dos anos finais: 5,3 no Brasil; a média ponderada pela população dos estados tem de ficar perto.
+  let ideb = 0;
+  for (const i of base.porUf.values()) ideb += i.ideb * i.populacao;
+  assert.ok(Math.abs(ideb / base.populacao - 5.3) < 0.25, `ideb ${ideb / base.populacao}`);
+  for (const i of base.porUf.values()) assert.ok(i.gini > 0.4 && i.gini < 0.6, `${i.uf} gini ${i.gini}`);
+  const melhor = impactoBrasil(POP, multiplicadores({ ...INICIAL, educacao: 5.5 }, INICIAL));
+  assert.ok(melhor.porUf.get("SP")!.ideb > base.porUf.get("SP")!.ideb);
+  const desigual = impactoBrasil(POP, multiplicadores({ ...INICIAL, desigualdade: 0.53 }, INICIAL));
+  assert.ok(desigual.porUf.get("BA")!.gini > base.porUf.get("BA")!.gini);
 });

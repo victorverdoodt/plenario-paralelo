@@ -25,7 +25,7 @@ public class SeriesPublicacaoTests
         var raiz = AppContext.BaseDirectory;
         while (!File.Exists(Path.Combine(raiz, "data", "fontes", "series.yaml"))) raiz = Path.GetDirectoryName(raiz)!;
         var lista = ListaSeries.Carregar(Path.Combine(raiz, "data", "fontes", "series.yaml"));
-        foreach (var ind in new[] { "carga_tributaria", "produtividade", "burocracia", "idh", "saneamento" })
+        foreach (var ind in new[] { "carga_tributaria", "produtividade", "burocracia", "idh", "saneamento", "educacao", "mortalidade_infantil" })
         {
             var s = Assert.Single(lista.Series, x => x.Indicador == ind);
             Assert.Equal("publicacao", s.Fonte);
