@@ -741,7 +741,7 @@
     "id": "3cfca0b18ee8",
     "fonte": "folha-poder",
     "qualidade": "imprensa",
-    "titulo": "STF tem quatro votos para validar dosimetria e abrir caminho para pena menor a Bolsonaro",
+    "titulo": "STF tem cinco votos para validar dosimetria e abrir caminho para pena menor a Bolsonaro",
     "resumo": "O ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), votou nesta sexta-feira (4) para validar a Lei da Dosimetria , que permite reduzir a pena de condenados pelos ataques de 8 de janeiro de 2023 e pela trama golpista, abrindo caminho para redução do tempo de prisão do ex-presidente Jair Bolsonaro ( PL ). Leia mais (12/04/2026 - 11h12)",
     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-vota-para-validar-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro.shtml",
     "publicada": "2026-12-04T11:12:00-03:00"
@@ -1861,5 +1861,50 @@
     "resumo": "O deputado federal André Janones (Rede-MG) foi homenageado pelo grupo Prerrogativas na noite desta sexta-feira (4) durante a festa de fim de ano do coletivo jurídico de esquerda, que contou com a presença do presidente Lula (PT). Leia mais (12/04/2026 - 22h28)",
     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-e-recebido-com-gritos-de-general-e-homenageado-em-festa-do-prerrogativas-com-a-presenca-de-lula.shtml",
     "publicada": "2026-12-04T22:28:00-03:00"
+  },
+  {
+    "id": "40dffcf7bed2",
+    "fonte": "g1-politica",
+    "qualidade": "imprensa",
+    "titulo": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
+    "resumo": "Lula e primeira-dama, Janja da Silva, no evento do grupo Prerrogativas em SP nesta sexta-feira (4). Hadass Leventhal / g1 O presidente Luiz Inácio Lula da Silva (PT) participou, na noite desta sexta-feira (4), de um jantar promovido pelo grupo de advogados Prerrogativas, em São Paulo. Lula estava acompanhado da primeira-dama, Janja da Silva, do vice-presidente Geraldo Alckmin (PSB) e do deputado federal André Janones (Rede-MG), que foi homenageado no evento. O presidente chegou ao jantar após participar de uma reunião do Mercosul, no Uruguai, e não fez discurso. No palco, Janones relembrou a p…",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml",
+    "publicada": "2026-12-05T01:58:54+00:00"
+  },
+  {
+    "id": "15a9a6c7db7d",
+    "fonte": "folha-poder",
+    "qualidade": "imprensa",
+    "titulo": "Definição de nova pena a Bolsonaro dependerá do STF após julgamento da Lei da Dosimetria",
+    "resumo": "Se validada pelo STF (Supremo Tribunal Federal), a Lei da Dosimetria reduzirá a pena de 27 anos e 3 meses imposta ao ex-presidente Jair Bolsonaro pela trama golpista, mas o tamanho desse abatimento ainda é incerto. Leia mais (12/04/2026 - 23h00)",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/definicao-de-nova-pena-a-bolsonaro-dependera-do-stf-apos-julgamento-da-lei-da-dosimetria.shtml",
+    "publicada": "2026-12-04T23:00:00-03:00"
+  },
+  {
+    "id": "3ded4ca13482",
+    "fonte": "folha-mercado",
+    "qualidade": "imprensa",
+    "titulo": "A proteção do consumidor termina na fronteira?",
+    "resumo": "Tem uma contradição no Brasil que eu não consigo entender. Leia mais (12/04/2026 - 23h00)",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/sergio-zimerman/2026/12/a-protecao-do-consumidor-termina-na-fronteira.shtml",
+    "publicada": "2026-12-04T23:00:00-03:00"
+  },
+  {
+    "id": "53b5d3d94146",
+    "fonte": "folha-poder",
+    "qualidade": "imprensa",
+    "titulo": "Google descumpriu regras do TSE e divulgou propaganda eleitoral apesar de proibição",
+    "resumo": "O Google descumpriu nas eleições as regras estabelecidas pelo TSE (Tribunal Superior Eleitoral) ao permitir propaganda de candidatos em suas plataformas, inclusive no dia da votação, quando há vedação à publicidade. A empresa se recusou a cumprir as normas de transparência sobre valores recebidos, financiadores e público atingido, e por isso estava proibida de receber para divulgar conteúdo eleitoral. Leia mais (12/04/2026 - 23h00)",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/google-descumpriu-regras-do-tse-e-divulgou-propaganda-eleitoral-apesar-de-proibicao.shtml",
+    "publicada": "2026-12-04T23:00:00-03:00"
+  },
+  {
+    "id": "7917069dc2da",
+    "fonte": "folha-mercado",
+    "qualidade": "imprensa",
+    "titulo": "'Tudo Pode Ser Visto' pinta retrato impreciso de Elizabeth Holmes, fundadora da Theranos",
+    "resumo": "Condenada a 11 anos de prisão por fraude criminal, a ex-empresária Elizabeth Holmes, 42, teve seus últimos 34 dias em liberdade retratados no documentário \"Tudo Pode Ser Visto\", dirigido pela dupla Nathan Fielder e Lance Oppenheim. Leia mais (12/04/2026 - 23h00)",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tudo-pode-ser-visto-pinta-retrato-impreciso-de-elizabeth-holmes-fundadora-da-theranos.shtml",
+    "publicada": "2026-12-04T23:00:00-03:00"
   }
 ]
