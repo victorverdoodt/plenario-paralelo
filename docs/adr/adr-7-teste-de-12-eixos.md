@@ -65,7 +65,7 @@ e quem deve decidir. O site também precisava de atalhos do tipo "e se quem pens
   ficam de fora, por neutralidade. A conta roda no navegador e nada vai ao servidor.
 - **Ilustrações dos pensadores**: um pipe em `web/scripts/figuras/` e no workflow `figuras.yml`, que roda quando o
   pipe ou a lista de figuras (`ideologias.ts`) muda num ramo de trabalho. (1) `fontes.ts` acha a pessoa no Wikidata, conferindo nascimento e morte, e pega o
-  retrato oficial no Commons, aceitando só domínio público, CC0, CC BY e CC BY-SA. (2) Uma IA de imagem redesenha o
+  retrato oficial no Commons, aceitando só domínio público, "No restrictions" (acervos públicos sem restrição de direitos), CC0, CC BY e CC BY-SA. (2) Uma IA de imagem redesenha o
   retrato em quatro cores chapadas da paleta, fora do repositório. Os links vão para `ilustracoes.json`. (3)
   `baixar.ts` e `vetorizar.ts` encaixam cada pixel na paleta e traçam as manchas em SVG (vtracer). O resultado vai para
   `web/public/figuras/` com `creditos.json`, e o site mostra o crédito do retrato junto da imagem. Ilustração de retrato

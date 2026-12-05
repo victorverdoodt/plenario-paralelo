@@ -6,7 +6,8 @@ import { writeFileSync } from "node:fs";
 import { FIGURAS } from "../../src/sim/ideologias.ts";
 
 const UA = { "User-Agent": "figuras-pipeline/1.0 (retratos com licença livre)" };
-const LIVRE = /^(public domain|pd\b|pd-|cc0|cc[ -]by(-sa)?[ -]\d)/i;
+// "No restrictions" é a marca do Commons para acervos públicos sem restrição de direitos (ex.: Nationaal Archief).
+const LIVRE = /^(public domain|pd\b|pd-|cc0|no restrictions|cc[ -]by(-sa)?[ -]\d)/i;
 
 const espera = (ms: number) => new Promise((ok) => setTimeout(ok, ms));
 // Uma chamada por vez, com folga entre elas; em 429/503 respeita o Retry-After.
