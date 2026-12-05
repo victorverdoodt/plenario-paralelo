@@ -43,6 +43,12 @@ export function nivelPara(distancia: number): Nivel {
   return distancia > 26 ? "longe" : distancia > 3 ? "cidade" : distancia > 0.6 ? "bairro" : "rua";
 }
 
+/** O mapa de hexágonos, para a cidade nivelar os hexes que ocupa e devolvê-los quando sai da tela. */
+export interface Terreno {
+  nivelar(lat: number, lon: number, raio: number): { chao: number; dentro: (lat: number, lon: number) => boolean };
+  restaurar(): void;
+}
+
 /** Um agente (carro ou pessoa) andando numa via: índice da via, posição ao longo dela (0..comprimento), sentido e velocidade. */
 interface Agente { via: number; s: number; sentido: 1 | -1; vel: number; lado: number }
 interface Via { pts: Float32Array; acum: Float32Array; total: number; classe: number }
@@ -52,7 +58,6 @@ interface Cidade {
   id: string;
   grupos: Record<"cidadeFora" | "cidadeDentro" | "bairroFora" | "bairroDentro" | "rua", THREE.InstancedMesh>;
   /** Base plana sob a cidade, na altura do chão dela. */
-  base: THREE.Mesh;
   /** Ruas reais (faixas planas sobre a base), ou null se o lugar não tiver o arquivo. */
   vias: THREE.Mesh | null;
   /** Carros andando pelas ruas reais e pessoas nas calçadas, em escala real; só existem de perto. */
@@ -63,12 +68,6 @@ export class PrediosReais {
   readonly grupo = new THREE.Group();
   private escala = { value: exagero(50) * METRO };
   private material: THREE.MeshStandardMaterial;
-  // A base da cidade imita um degrau do mapa: laterais de terra, como as dos hexágonos, e o topo num tom de chão
-  // urbano claro. Antes era toda bege e, de média distância, parecia um pedestal no meio do mapa.
-  private materialBase = [
-    new THREE.MeshStandardMaterial({ color: "#c99a6b", roughness: 1, flatShading: true }),
-    new THREE.MeshStandardMaterial({ color: "#c9c8b4", roughness: 1, flatShading: true }),
-  ];
   /** Altura do chão da cidade na tela (a câmera mira nele). */
   centroChao = 0;
   private geo = new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0);
@@ -84,7 +83,8 @@ export class PrediosReais {
   ufAtiva: Uf | null = null;
   nivel: Nivel = "longe";
 
-  constructor(private base: string, private alturaEm: (lat: number, lon: number) => number, private leve = false) {
+  constructor(private base: string, private alturaEm: (lat: number, lon: number) => number, private leve = false,
+    private terreno?: Terreno) {
     this.material = new THREE.MeshStandardMaterial({ roughness: 0.85, flatShading: true });
     // A altura de cada prédio vai na matriz em metros; o shader a converte com o exagero do momento, sem refazer as matrizes.
     this.material.onBeforeCompile = (s) => {
@@ -142,7 +142,6 @@ export class PrediosReais {
       g.bairroFora.visible = n === "bairro" || n === "rua";
       g.bairroDentro.visible = n === "bairro";
       g.rua.visible = n === "rua";
-      this.cidade.base.visible = n !== "longe";
       if (this.cidade.vias) this.cidade.vias.visible = n === "bairro" || n === "rua";
       if (this.cidade.vida) this.cidade.vida.carros.visible = this.cidade.vida.pessoas.visible = n === "rua";
     }
@@ -166,7 +165,7 @@ export class PrediosReais {
   }
 
   /** Uma malha só com todas as ruas: cada trecho vira uma faixa plana, mais larga e mais escura nas vias grandes. */
-  private montarVias(v: Int16Array, lat0: number, lon0: number, y: number): THREE.Mesh {
+  private montarVias(v: Int16Array, lat0: number, lon0: number, y: number, dentro: (lat: number, lon: number) => boolean): THREE.Mesh {
     // largura em metros por classe: via expressa, tronco, primária, secundária, terciária, sem classe, local
     const LARGURA = [26, 22, 18, 14, 11, 8, 7];
     const COR = ["#8d8f96", "#8d8f96", "#9a9ca3", "#a6a8ae", "#b1b3b8", "#bcbdc1", "#c2c3c6"].map((c) => new THREE.Color(c));
@@ -178,6 +177,8 @@ export class PrediosReais {
       const yy = y + (7 - classe) * 0.000002;
       for (let p = 0; p + 1 < n; p++) {
         const a = k + 2 + p * 2, b = a + 2;
+        // trecho fora dos hexes da cidade fica de fora (a rua acaba na borda do hex, como os prédios)
+        if (!dentro(lat0 + (v[a + 1] + v[b + 1]) / 2e5, lon0 + (v[a] + v[b]) / 2e5)) continue;
         const [x1, z1] = projetar(lat0 + v[a + 1] / 1e5, lon0 + v[a] / 1e5);
         const [x2, z2] = projetar(lat0 + v[b + 1] / 1e5, lon0 + v[b] / 1e5);
         const dx = x2 - x1, dz = z2 - z1, l = Math.hypot(dx, dz) || 1;
@@ -201,7 +202,7 @@ export class PrediosReais {
   }
 
   /** Carros nas ruas de verdade (mais nas avenidas) e pessoas andando na beira das ruas locais, em tamanho real. */
-  private montarVida(v: Int16Array, lat0: number, lon0: number, y: number): Vida | null {
+  private montarVida(v: Int16Array, lat0: number, lon0: number, y: number, dentro: (lat: number, lon: number) => boolean): Vida | null {
     const vias: Via[] = [];
     for (let k = 0; k + 1 < v.length;) {
       const classe = v[k], n = v[k + 1];
@@ -211,7 +212,8 @@ export class PrediosReais {
         pts[p * 2] = x; pts[p * 2 + 1] = z;
         if (p) acum[p] = acum[p - 1] + Math.hypot(x - pts[p * 2 - 2], z - pts[p * 2 - 1]);
       }
-      if (n >= 2 && acum[n - 1] > 20 * METRO) vias.push({ pts, acum, total: acum[n - 1], classe });
+      const ok = n >= 2 && dentro(lat0 + v[k + 3] / 1e5, lon0 + v[k + 2] / 1e5) && dentro(lat0 + v[k + 1 + n * 2] / 1e5, lon0 + v[k + n * 2] / 1e5);
+      if (ok && acum[n - 1] > 20 * METRO) vias.push({ pts, acum, total: acum[n - 1], classe });
       k += 2 + n * 2;
     }
     if (!vias.length) return null;
@@ -284,7 +286,7 @@ export class PrediosReais {
   private descartar() {
     if (!this.cidade) return;
     for (const m of Object.values(this.cidade.grupos)) { this.grupo.remove(m); m.dispose(); }
-    this.grupo.remove(this.cidade.base); this.cidade.base.geometry.dispose();
+    this.terreno?.restaurar();
     if (this.cidade.vias) { this.grupo.remove(this.cidade.vias); this.cidade.vias.geometry.dispose(); }
     if (this.cidade.vida) for (const m of [this.cidade.vida.carros, this.cidade.vida.pessoas]) { this.grupo.remove(m); m.dispose(); }
     this.cidade = null;
@@ -304,19 +306,17 @@ export class PrediosReais {
       return m;
     };
     const azul = new THREE.Color("#c9d4e3");
-    // A cidade inteira assenta num chão só: o mapa é de hexágonos de ~33 km, cada um um degrau, e uma cidade cobre
-    // dois a quatro deles. Prédio a prédio no degrau de cada hex deixava parte da cidade no ar, na beira do degrau.
-    // O chão é o degrau mais alto sob a cidade (nenhum prédio fica enterrado num degrau vizinho mais alto), e uma
-    // base preenche até o degrau mais baixo (nenhum prédio fica no ar).
-    // as células da cidade cobrem um quadrado de lado 2 x raio em volta do centro: a base é esse quadrado
+    // A cidade ocupa os próprios hexágonos do mapa: os que ela cobre descem ou sobem até a altura do hex do centro
+    // e ganham o tom de chão urbano. Prédios, ruas e gente ficam só dentro desses hexes, então a cidade tem o
+    // contorno hexagonal do mapa e tudo pousa no mesmo chão (antes, parte ficava no ar na beira dos degraus).
+    this.descartar();
     const raioCidade = cidade.raio;
-    let chao = -Infinity, fundo = Infinity;
-    for (let a = -4; a <= 4; a++) for (let b = -4; b <= 4; b++) {
-      const h = this.alturaEm(lat0 + (a / 4) * raioCidade, lon0 + (b / 4) * raioCidade);
-      chao = Math.max(chao, h); fundo = Math.min(fundo, h);
-    }
+    const nivel = this.terreno?.nivelar(lat0, lon0, raioCidade);
+    const chao = nivel?.chao ?? this.alturaEm(lat0, lon0);
+    const dentro = nivel?.dentro ?? (() => true);
     this.centroChao = chao;
     const por = (m: THREE.InstancedMesh, lat: number, lon: number, lado: number, altura: number, semente: number, largura = lado, giro?: number) => {
+      if (!dentro(lat, lon)) return;
       const [x, z] = projetar(lat, lon);
       // Sem altura registrada (a maioria fora de SP, DF, Rio e Fortaleza): de 1 a 4 andares, sorteados por prédio.
       const alt = altura || ALTURA_PADRAO * (0.5 + sorteio(semente, 7) * 1.6);
@@ -359,26 +359,16 @@ export class PrediosReais {
     } else {
       rua.predios.forEach(([dx, dy, lado, altura], n) => por(g.rua, lat0 + dy / 1e5, lon0 + dx / 1e5, lado * METRO, altura, n * 31 + 17));
     }
-    const [bx, bz] = projetar(lat0, lon0);
-    const espessura = Math.max(0.004, chao - fundo);
-    const caixa = new THREE.BoxGeometry(raioCidade * 2.04, espessura, raioCidade * 2.04);
-    // grupos da caixa: +x, -x, +y (topo), -y, +z, -z; só o topo usa o material de chão urbano
-    caixa.groups.forEach((g, i) => (g.materialIndex = i === 2 ? 1 : 0));
-    const base = new THREE.Mesh(caixa, this.materialBase);
-    base.position.set(bx, chao - espessura / 2 - 0.00002, bz);
-    base.receiveShadow = true;
     for (const m of Object.values(g)) {
       m.instanceMatrix.needsUpdate = true;
       if (m.instanceColor) m.instanceColor.needsUpdate = true;
       this.grupo.add(m);
     }
-    this.descartar();
-    this.grupo.add(base);
-    const vias = viasReais ? this.montarVias(viasReais, lat0, lon0, chao) : null;
+    const vias = viasReais ? this.montarVias(viasReais, lat0, lon0, chao, dentro) : null;
     if (vias) this.grupo.add(vias);
-    const vida = viasReais ? this.montarVida(viasReais, lat0, lon0, chao) : null;
+    const vida = viasReais ? this.montarVida(viasReais, lat0, lon0, chao, dentro) : null;
     if (vida) this.grupo.add(vida.carros, vida.pessoas);
-    this.cidade = { id: l.id, grupos: g, base, vias, vida };
+    this.cidade = { id: l.id, grupos: g, vias, vida };
     this.aplicarNivel();
   }
 }

@@ -26,6 +26,8 @@ const GRAMA: Record<Bioma, string> = {
 };
 const AREIA = new THREE.Color("#f7e2b0");
 const TERRA = "#c99a6b";
+/** Tom do topo dos hexes ocupados pela cidade de perto: asfalto e calçada claros. */
+const CHAO_URBANO = new THREE.Color("#cfccc0");
 const DESMATADO = new THREE.Color("#d9b27c");
 const FELIZ = new THREE.Color("#5fd38d"), TRISTE = new THREE.Color("#ff7b72"), NEUTRO = new THREE.Color("#ffd66b");
 const AZUL = new THREE.Color("#4f8bff"), VERMELHO = new THREE.Color("#ff4d4d");
@@ -92,6 +94,9 @@ export class Mundo {
   private ceu = new THREE.HemisphereLight("#fff4e0", "#a8cf9a", 1.15);
   private oceano!: THREE.Mesh;
   private hexes: Hex[] = [];
+  private terra!: THREE.InstancedMesh;
+  /** Hexes que a cidade na tela nivelou (voltam ao normal quando ela sai). */
+  private nivelados: number[] = [];
   private alturaPorChave = new Map<string, number>();
   private grama!: THREE.InstancedMesh;
   private plantas: Planta[] = [];
@@ -209,7 +214,10 @@ export class Mundo {
     this.criarChuva();
     this.cena.add(this.grupoPinos);
     this.gente.push(this.grupoPinos);
-    this.predios = new PrediosReais(import.meta.env.BASE_URL, (lat, lon) => this.alturaEm(lat, lon), this.leve);
+    this.predios = new PrediosReais(import.meta.env.BASE_URL, (lat, lon) => this.alturaEm(lat, lon), this.leve, {
+      nivelar: (lat, lon, raio) => this.nivelarCidade(lat, lon, raio),
+      restaurar: () => this.restaurarCidade(),
+    });
     this.cena.add(this.predios.grupo);
 
     new ResizeObserver(() => this.redimensionar()).observe(container);
@@ -279,18 +287,67 @@ export class Mundo {
     const geoGrama = new THREE.CylinderGeometry(RAIO_HEX * 1.0, RAIO_HEX * 0.98, 1, 6);
     geoGrama.translate(0, 0.5, 0);
     const terra = new THREE.InstancedMesh(geoTerra, P.material(), this.hexes.length);
+    this.terra = terra;
     this.grama = new THREE.InstancedMesh(geoGrama, new THREE.MeshStandardMaterial({ roughness: 0.95, flatShading: true }), this.hexes.length);
     this.grama.receiveShadow = true;
     terra.receiveShadow = true;
     this.grama.castShadow = true;
     this.hexes.forEach((h, i) => {
-      this.tmp.compose(this.tmpV.set(h.x, -0.5, h.z), this.tmpQ.identity(), this.tmpS.set(1, h.h + 0.5 - 0.06, 1));
-      terra.setMatrixAt(i, this.tmp);
-      this.tmp.compose(this.tmpV.set(h.x, h.h - 0.06, h.z), this.tmpQ.identity(), this.tmpS.set(1, 0.06, 1));
-      this.grama.setMatrixAt(i, this.tmp);
+      this.alturaHex(i, h.h);
       this.grama.setColorAt(i, h.cor);
     });
     this.cena.add(terra, this.grama);
+  }
+
+  /** Põe o hex i na altura h (a coluna de terra e a tampa de grama). */
+  private alturaHex(i: number, hAlt: number) {
+    const h = this.hexes[i];
+    this.tmp.compose(this.tmpV.set(h.x, -0.5, h.z), this.tmpQ.identity(), this.tmpS.set(1, hAlt + 0.5 - 0.06, 1));
+    this.terra.setMatrixAt(i, this.tmp);
+    this.tmp.compose(this.tmpV.set(h.x, hAlt - 0.06, h.z), this.tmpQ.identity(), this.tmpS.set(1, 0.06, 1));
+    this.grama.setMatrixAt(i, this.tmp);
+  }
+
+  /**
+   * A cidade na tela ocupa os hexes que cobre: todos vão para a altura do hex do centro e ganham o tom de chão
+   * urbano. Devolve essa altura e quem está dentro (o ponto cujo hex mais próximo é um desses).
+   */
+  private nivelarCidade(lat0: number, lon0: number, raio: number) {
+    this.restaurarCidade();
+    const margem = raio + 2 * RAIO_HEX;
+    const perto = this.hexes.map((_, i) => i).filter((i) => Math.abs(this.hexes[i].lat - lat0) < margem && Math.abs(this.hexes[i].lon - lon0) < margem);
+    const maisPerto = (lat: number, lon: number) => {
+      let melhor = -1, menor = Infinity;
+      for (const i of perto) {
+        const d = (this.hexes[i].lat - lat) ** 2 + (this.hexes[i].lon - lon) ** 2;
+        if (d < menor) { menor = d; melhor = i; }
+      }
+      return melhor;
+    };
+    const centro = maisPerto(lat0, lon0);
+    if (centro < 0) return { chao: this.alturaEm(lat0, lon0), dentro: () => true };
+    const chao = this.hexes[centro].h;
+    // os hexes cujo centro cai dentro do quadrado da cidade, com meia margem de hex (e sempre o do centro)
+    const lim = raio + RAIO_HEX * 0.5;
+    const set = new Set(perto.filter((i) => !this.hexes[i].praia && Math.abs(this.hexes[i].lat - lat0) <= lim && Math.abs(this.hexes[i].lon - lon0) <= lim));
+    set.add(centro);
+    for (const i of set) {
+      this.alturaHex(i, chao);
+      this.grama.setColorAt(i, this.tmpC.copy(this.hexes[i].cor).lerp(CHAO_URBANO, 0.85));
+    }
+    this.terra.instanceMatrix.needsUpdate = this.grama.instanceMatrix.needsUpdate = true;
+    if (this.grama.instanceColor) this.grama.instanceColor.needsUpdate = true;
+    this.nivelados = [...set];
+    return { chao, dentro: (lat: number, lon: number) => set.has(maisPerto(lat, lon)) };
+  }
+
+  /** Devolve os hexes da cidade que saiu da tela à altura e à cor de antes. */
+  private restaurarCidade() {
+    if (!this.nivelados.length) return;
+    for (const i of this.nivelados) { this.alturaHex(i, this.hexes[i].h); this.grama.setColorAt(i, this.hexes[i].cor); }
+    this.nivelados = [];
+    this.terra.instanceMatrix.needsUpdate = this.grama.instanceMatrix.needsUpdate = true;
+    if (this.grama.instanceColor) this.grama.instanceColor.needsUpdate = true;
   }
 
   private criarPlantas() {
