@@ -63,7 +63,12 @@ export class PrediosReais {
   readonly grupo = new THREE.Group();
   private escala = { value: exagero(50) * METRO };
   private material: THREE.MeshStandardMaterial;
-  private materialBase = new THREE.MeshStandardMaterial({ color: "#d8d2c4", roughness: 1, flatShading: true });
+  // A base da cidade imita um degrau do mapa: laterais de terra, como as dos hexágonos, e o topo num tom de chão
+  // urbano claro. Antes era toda bege e, de média distância, parecia um pedestal no meio do mapa.
+  private materialBase = [
+    new THREE.MeshStandardMaterial({ color: "#c99a6b", roughness: 1, flatShading: true }),
+    new THREE.MeshStandardMaterial({ color: "#c9c8b4", roughness: 1, flatShading: true }),
+  ];
   /** Altura do chão da cidade na tela (a câmera mira nele). */
   centroChao = 0;
   private geo = new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0);
@@ -356,7 +361,10 @@ export class PrediosReais {
     }
     const [bx, bz] = projetar(lat0, lon0);
     const espessura = Math.max(0.004, chao - fundo);
-    const base = new THREE.Mesh(new THREE.BoxGeometry(raioCidade * 2.04, espessura, raioCidade * 2.04), this.materialBase);
+    const caixa = new THREE.BoxGeometry(raioCidade * 2.04, espessura, raioCidade * 2.04);
+    // grupos da caixa: +x, -x, +y (topo), -y, +z, -z; só o topo usa o material de chão urbano
+    caixa.groups.forEach((g, i) => (g.materialIndex = i === 2 ? 1 : 0));
+    const base = new THREE.Mesh(caixa, this.materialBase);
     base.position.set(bx, chao - espessura / 2 - 0.00002, bz);
     base.receiveShadow = true;
     for (const m of Object.values(g)) {
