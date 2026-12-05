@@ -26,6 +26,8 @@ const GRAMA: Record<Bioma, string> = {
 };
 const AREIA = new THREE.Color("#f7e2b0");
 const TERRA = "#c99a6b";
+/** Tom do topo dos hexes ocupados pela cidade de perto: asfalto e calçada claros. */
+const CHAO_URBANO = new THREE.Color("#cfccc0");
 const DESMATADO = new THREE.Color("#d9b27c");
 const FELIZ = new THREE.Color("#5fd38d"), TRISTE = new THREE.Color("#ff7b72"), NEUTRO = new THREE.Color("#ffd66b");
 const AZUL = new THREE.Color("#4f8bff"), VERMELHO = new THREE.Color("#ff4d4d");
@@ -92,6 +94,9 @@ export class Mundo {
   private ceu = new THREE.HemisphereLight("#fff4e0", "#a8cf9a", 1.15);
   private oceano!: THREE.Mesh;
   private hexes: Hex[] = [];
+  private terra!: THREE.InstancedMesh;
+  /** Hexes que a cidade na tela nivelou (voltam ao normal quando ela sai). */
+  private nivelados: number[] = [];
   private alturaPorChave = new Map<string, number>();
   private grama!: THREE.InstancedMesh;
   private plantas: Planta[] = [];
@@ -209,7 +214,10 @@ export class Mundo {
     this.criarChuva();
     this.cena.add(this.grupoPinos);
     this.gente.push(this.grupoPinos);
-    this.predios = new PrediosReais(import.meta.env.BASE_URL, (lat, lon) => this.alturaEm(lat, lon), this.leve);
+    this.predios = new PrediosReais(import.meta.env.BASE_URL, (lat, lon) => this.alturaEm(lat, lon), this.leve, {
+      nivelar: (lat, lon, raio, relevo) => this.nivelarCidade(lat, lon, raio, relevo),
+      restaurar: () => this.restaurarCidade(),
+    });
     this.cena.add(this.predios.grupo);
 
     new ResizeObserver(() => this.redimensionar()).observe(container);
@@ -279,18 +287,69 @@ export class Mundo {
     const geoGrama = new THREE.CylinderGeometry(RAIO_HEX * 1.0, RAIO_HEX * 0.98, 1, 6);
     geoGrama.translate(0, 0.5, 0);
     const terra = new THREE.InstancedMesh(geoTerra, P.material(), this.hexes.length);
+    this.terra = terra;
     this.grama = new THREE.InstancedMesh(geoGrama, new THREE.MeshStandardMaterial({ roughness: 0.95, flatShading: true }), this.hexes.length);
     this.grama.receiveShadow = true;
     terra.receiveShadow = true;
     this.grama.castShadow = true;
     this.hexes.forEach((h, i) => {
-      this.tmp.compose(this.tmpV.set(h.x, -0.5, h.z), this.tmpQ.identity(), this.tmpS.set(1, h.h + 0.5 - 0.06, 1));
-      terra.setMatrixAt(i, this.tmp);
-      this.tmp.compose(this.tmpV.set(h.x, h.h - 0.06, h.z), this.tmpQ.identity(), this.tmpS.set(1, 0.06, 1));
-      this.grama.setMatrixAt(i, this.tmp);
+      this.alturaHex(i, h.h);
       this.grama.setColorAt(i, h.cor);
     });
     this.cena.add(terra, this.grama);
+  }
+
+  /** Põe o hex i na altura h (a coluna de terra e a tampa de grama). */
+  private alturaHex(i: number, hAlt: number, semTampa = false) {
+    const h = this.hexes[i];
+    this.tmp.compose(this.tmpV.set(h.x, -0.5, h.z), this.tmpQ.identity(), this.tmpS.set(1, hAlt + 0.5 - 0.06, 1));
+    this.terra.setMatrixAt(i, this.tmp);
+    // sem tampa: o relevo real da cidade cobre o hex, e a tampa some (fica com altura quase zero, escondida na terra)
+    this.tmp.compose(this.tmpV.set(h.x, hAlt - 0.06, h.z), this.tmpQ.identity(), this.tmpS.set(semTampa ? 0.001 : 1, semTampa ? 0.0001 : 0.06, semTampa ? 0.001 : 1));
+    this.grama.setMatrixAt(i, this.tmp);
+  }
+
+  /**
+   * A cidade na tela ocupa os hexes que cobre: todos vão para a altura do hex do centro e ganham o tom de chão
+   * urbano. Devolve essa altura e quem está dentro (o ponto cujo hex mais próximo é um desses). Com `relevo`, a tampa
+   * desses hexes some e a cidade desenha por cima o relevo real contínuo, partindo dessa altura.
+   */
+  private nivelarCidade(lat0: number, lon0: number, raio: number, relevo = false) {
+    this.restaurarCidade();
+    const margem = raio + 2 * RAIO_HEX;
+    const perto = this.hexes.map((_, i) => i).filter((i) => Math.abs(this.hexes[i].lat - lat0) < margem && Math.abs(this.hexes[i].lon - lon0) < margem);
+    const maisPerto = (lat: number, lon: number) => {
+      let melhor = -1, menor = Infinity;
+      for (const i of perto) {
+        const d = (this.hexes[i].lat - lat) ** 2 + (this.hexes[i].lon - lon) ** 2;
+        if (d < menor) { menor = d; melhor = i; }
+      }
+      return melhor;
+    };
+    const centro = maisPerto(lat0, lon0);
+    if (centro < 0) return { chao: this.alturaEm(lat0, lon0), dentro: () => true };
+    const chao = this.hexes[centro].h;
+    // os hexes cujo centro cai dentro do quadrado da cidade, com meia margem de hex (e sempre o do centro)
+    const lim = raio + RAIO_HEX * 0.5;
+    const set = new Set(perto.filter((i) => !this.hexes[i].praia && Math.abs(this.hexes[i].lat - lat0) <= lim && Math.abs(this.hexes[i].lon - lon0) <= lim));
+    set.add(centro);
+    for (const i of set) {
+      this.alturaHex(i, chao, relevo);
+      this.grama.setColorAt(i, this.tmpC.copy(this.hexes[i].cor).lerp(CHAO_URBANO, 0.85));
+    }
+    this.terra.instanceMatrix.needsUpdate = this.grama.instanceMatrix.needsUpdate = true;
+    if (this.grama.instanceColor) this.grama.instanceColor.needsUpdate = true;
+    this.nivelados = [...set];
+    return { chao, dentro: (lat: number, lon: number) => set.has(maisPerto(lat, lon)) };
+  }
+
+  /** Devolve os hexes da cidade que saiu da tela à altura e à cor de antes. */
+  private restaurarCidade() {
+    if (!this.nivelados.length) return;
+    for (const i of this.nivelados) { this.alturaHex(i, this.hexes[i].h); this.grama.setColorAt(i, this.hexes[i].cor); }
+    this.nivelados = [];
+    this.terra.instanceMatrix.needsUpdate = this.grama.instanceMatrix.needsUpdate = true;
+    if (this.grama.instanceColor) this.grama.instanceColor.needsUpdate = true;
   }
 
   private criarPlantas() {
@@ -775,9 +834,11 @@ export class Mundo {
     // O alvo da câmera desce até o chão da cidade na tela (não da capital do estado: em outra cidade, a altitude é outra).
     const lugar = this.predios.lugarAtivo;
     if (lugar) {
-      alvo.y += (this.predios.centroChao - alvo.y) * 0.5;
-      // bem de perto, a câmera nunca desce abaixo do chão da cidade (entrava no degrau do hexágono)
-      const minimo = this.predios.centroChao + Math.max(0.0015, dist * 0.15);
+      // com o relevo real, o chão é o do morro sob o alvo e sob a câmera, não só o do centro da cidade
+      alvo.y += (this.predios.chaoEm(alvo.x, alvo.z) - alvo.y) * 0.5;
+      // bem de perto, a câmera nunca desce abaixo do chão (entrava no degrau do hexágono ou dentro do morro)
+      const chao = Math.max(this.predios.chaoEm(alvo.x, alvo.z), this.predios.chaoEm(this.camera.position.x, this.camera.position.z));
+      const minimo = chao + Math.max(0.0015, dist * 0.15);
       if (this.camera.position.y < minimo) this.camera.position.y = minimo;
     }
     if (uf !== this.ufVista) {

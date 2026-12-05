@@ -1,0 +1,4 @@
+{
+ "fonte": "AWS Terrain Tiles (Terrarium), zoom 10: SRTM, ETOPO1 e outros DEMs públicos (ver github.com/tilezen/joerd/blob/master/docs/attribution.md)",
+ "formato": "Int16 LE: meio-lado em 1e-4 grau, N, depois N x N altitudes em metros, do norte para o sul e do oeste para o leste"
+}
