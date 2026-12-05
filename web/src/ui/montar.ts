@@ -50,6 +50,15 @@ export class Montador {
     this.aoAplicar("sua");
   }
 
+  /** Aplica direto um atalho do Monte a sua (o método sugerido pelo teste de eixos). */
+  async aplicarAtalho(id: string) {
+    const a = ATALHOS.find((x) => x.id === id);
+    const u = await this.carregarUrna();
+    if (!a || !u) { this.abrir(); return; }
+    aplicar(this.r, u, { ...structuredClone(a.regra), id: "sua", nome: a.nome });
+    this.aoAplicar("sua");
+  }
+
   private carregarUrna() {
     return (this.urna ??= fetch(this.urlUrna).then((x) => (x.ok ? x.json() : null)).catch(() => null));
   }

@@ -3,6 +3,8 @@
 
 import { iconeEl } from "./icones";
 import { AFIRMACOES, EIXOS, ORDEM, ORDEM_CURTO, ORDEM_RESTO, pontuar, type Resposta } from "../sim/eixos";
+import { FIGURAS, IDEOLOGIAS, METODOS, maisProximos, type Metodo } from "../sim/ideologias";
+import { cardResultado, compartilhar } from "./compartilhar";
 
 const CHAVE = "plenario.teste12.v1";
 
@@ -45,7 +47,7 @@ export class Teste {
   /** Chamado quando a pessoa termina o teste (o perfil para votar continua daí). */
   aoConcluir: (() => void) | null = null;
 
-  constructor(private comoVoce: (alvo: Record<string, number>) => void) {
+  constructor(private comoVoce: (alvo: Record<string, number>) => void, private verMetodo?: (m: Metodo) => void) {
     this.raiz.setAttribute("role", "dialog");
     this.raiz.setAttribute("aria-modal", "true");
     this.raiz.setAttribute("aria-label", "Teste de 12 eixos");
@@ -181,6 +183,60 @@ export class Teste {
       lista.append(linha);
     }
     r.append(lista);
+
+    // Ideologias e método mais próximos: arquétipos públicos em sim/ideologias.ts, conta feita aqui no navegador.
+    const ideos = maisProximos(p, IDEOLOGIAS, 3);
+    const [metodo] = maisProximos(p, METODOS, 1);
+    const figs = maisProximos(p, FIGURAS, 3);
+    if (ideos.length) {
+      const bloco = el("div", "afinidades");
+      bloco.append(el("h4", "", "Ideologias mais perto de você"));
+      const ol = el("ol");
+      for (const a of ideos) {
+        const li = el("li");
+        const topo = el("div", "afinidade-topo");
+        topo.append(el("b", "", a.item.nome), el("span", "pct", `${a.afinidade}%`));
+        li.append(topo, el("span", "", a.item.descricao));
+        ol.append(li);
+      }
+      bloco.append(ol);
+      if (metodo) {
+        bloco.append(el("h4", "", "Seu jeito de decidir"));
+        const m = el("p", "");
+        m.append(el("b", "", metodo.item.nome), document.createTextNode(`: ${metodo.item.descricao}`));
+        bloco.append(m);
+        if (this.verMetodo) {
+          const ver = el("button", "link", `Ver o Brasil decidido por ${metodo.item.nome.toLowerCase()}`);
+          ver.onclick = () => { this.fechar(); this.verMetodo!(metodo.item); };
+          bloco.append(ver);
+        }
+      }
+      if (figs.length) {
+        bloco.append(el("h4", "", "Suas respostas lembram as de"));
+        const ul = el("ol", "figuras");
+        for (const f of figs) {
+          const li = el("li");
+          const topo = el("div", "afinidade-topo");
+          topo.append(el("b", "", `${f.item.nome} (${f.item.anos})`), el("span", "pct", `${f.afinidade}%`));
+          li.append(topo, el("span", "", f.item.descricao), el("small", "fonte", `Base: ${f.item.fonte}`));
+          ul.append(li);
+        }
+        bloco.append(ul);
+      }
+      bloco.append(el("p", "explica", "São arquétipos, não partidos: cada um fixa só os eixos que o definem. Os pensadores são figuras históricas, lidas pela obra citada. A porcentagem é a proximidade nesses eixos."));
+      r.append(bloco);
+    }
+    const comp = el("button", "compartilhar", "Compartilhar meu resultado");
+    const msgComp = el("p", "msg");
+    comp.onclick = async () => {
+      const nome = ideos[0]?.item.nome ?? null;
+      msgComp.textContent = await compartilhar({
+        imagem: cardResultado(p, nome, metodo?.item.nome ?? null, figs[0]?.item.nome ?? null), arquivo: "meu-resultado-12-eixos.png",
+        texto: nome ? `Deu ${nome} no teste de 12 eixos do Plenário Paralelo. E você?` : "Fiz o teste de 12 eixos do Plenário Paralelo. E você?",
+        url: `${location.origin}/#teste`,
+      });
+    };
+    r.append(comp, msgComp);
     const alvo = Object.fromEntries(Object.entries(p).filter(([, v]) => v !== null)) as Record<string, number>;
     const usar = el("button", "primario", "Ver o Brasil decidido por quem pensa como você");
     usar.disabled = Object.keys(alvo).length === 0;

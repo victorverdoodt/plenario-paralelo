@@ -50,6 +50,16 @@ e quem deve decidir. O site também precisava de atalhos do tipo "e se quem pens
   diferenças entre o agente e o resultado do teste, nos eixos definidos.
 - **Privacidade**: as respostas e o resultado ficam só no navegador (localStorage). Nada vai para o servidor, nem com
   login (ADR-4).
+- **Ideologias, jeito de decidir e pensadores**: o resultado mostra as 3 ideologias mais perto, o método de decisão
+  mais perto (ligado a uma aba ou a um atalho do Monte a sua) e os 3 pensadores e estadistas históricos mais perto
+  (`IDEOLOGIAS`, `METODOS` e `FIGURAS` em `web/src/sim/ideologias.ts`). Cada item fixa só os eixos que o definem; a
+  afinidade é 100 × (1 − d ÷ 2), com d a raiz da média dos quadrados das diferenças nesses eixos, e exige 2 eixos em
+  comum. As listas são equilibradas entre os dois lados da economia (teste em `ideologias.test.ts`). Pensadores são
+  só pessoas já falecidas, cada uma com a obra ou o ato público que embasa a posição; políticos vivos ou em atividade
+  ficam de fora, por neutralidade. A conta roda no navegador e nada vai ao servidor.
+- **Compartilhar**: o resultado e o voto viram uma imagem gerada no navegador (`web/src/ui/compartilhar.ts`), enviada
+  pelo compartilhamento do aparelho ou baixada. Só a pessoa decide compartilhar; o link do voto leva à proposição
+  (`?proposicao=`), sem identificar quem votou.
 
 ## Consequências
 

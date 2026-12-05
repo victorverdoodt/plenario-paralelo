@@ -102,6 +102,14 @@ async function iniciar() {
     gaveta.carregar().then(() => (wizardEmAndamento() ? gaveta.participacao.pedirPerfil() : gaveta.abrir("abertas")));
     if (entrou === "expirado") alertaSuave("O link expirou ou já foi usado. Peça outro.");
   }
+  // Link de voto compartilhado: abre a pauta e rola até a proposição.
+  const proposicao = new URLSearchParams(location.search).get("proposicao");
+  if (proposicao && !entrou) {
+    gaveta.carregar().then(() => {
+      gaveta.abrir("abertas");
+      document.getElementById(`p-${proposicao}`)?.scrollIntoView({ block: "start" });
+    });
+  }
 
   progresso(0.03, "Baixando a simulação…");
   const r = (await baixarComProgresso(urlDados(), (f) => progresso(0.05 + f * 0.6, "Baixando a simulação…"))) as Resultado;
@@ -183,7 +191,12 @@ async function iniciar() {
     if (card) projecoes.abrir(card.dataset.ind!);
   });
   if (location.hash === "#projecoes") projecoes.abrir();
-  const teste = new Teste((alvo) => montador.comoVoce(alvo));
+  const teste = new Teste((alvo) => montador.comoVoce(alvo), (m) => {
+    // Método do resultado do teste: uma aba fixa (direta ou o Congresso) ou um atalho do Monte a sua.
+    if (m.atalho) { montador.aplicarAtalho(m.atalho); return; }
+    const id = m.sociedade === "direta" ? "direta" : r.sociedades.find((s) => s.metodo === "indireta")?.id;
+    abas.querySelector<HTMLButtonElement>(`button[data-id="${id}"]`)?.click();
+  });
   const perfil = new Perfil(gaveta.participacao, teste);
   gaveta.participacao.pedirPerfil = () => perfil.abrir();
   $("#abrir-teste").onclick = () => perfil.abrir();
