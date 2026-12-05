@@ -25,7 +25,12 @@ const ano = (claim: any): number | null => {
   const t = claim?.mainsnak?.datavalue?.value?.time as string | undefined;
   return t ? Number(t.slice(1, 5)) : null;
 };
-const limpa = (html?: string) => (html ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+const limpa = (html?: string) => {
+  const t = (html ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  // O Commons às vezes repete o texto ("Unknown authorUnknown author").
+  const meio = t.length / 2;
+  return t.length % 2 === 0 && t.slice(0, meio) === t.slice(meio) ? t.slice(0, meio) : t;
+};
 
 const saida: object[] = [];
 for (const f of FIGURAS) {

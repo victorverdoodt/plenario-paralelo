@@ -14,15 +14,19 @@ const creditos: Record<string, unknown> = {};
 for (const il of lista) {
   const fonte = fontes.find((f) => f.id === il.id);
   if (!fonte?.aceita) throw new Error(`${il.id}: retrato de origem sem licença livre`);
-  const r = await fetch(il.url);
-  if (!r.ok) throw new Error(`${il.id}: ${r.status}`);
-  const svg = await vetorizar(Buffer.from(await r.arrayBuffer()));
-  writeFileSync(new URL(`${il.id}.svg`, destino), svg);
+  // Links da IA expiram em horas: o que já foi vetorizado não é baixado de novo, só tem os créditos refeitos.
+  const arq = new URL(`${il.id}.svg`, destino);
+  if (!existsSync(arq)) {
+    const r = await fetch(il.url);
+    if (!r.ok) throw new Error(`${il.id}: ${r.status}`);
+    const svg = await vetorizar(Buffer.from(await r.arrayBuffer()));
+    writeFileSync(arq, svg);
+    console.log(`${il.id}: ${Math.round(svg.length / 1024)} KB`);
+  }
   creditos[il.id] = {
     retrato: fonte.pagina, autor: fonte.autor, licenca: fonte.licenca, licencaUrl: fonte.licencaUrl,
     ilustracao: `Ilustração gerada por IA (${il.modelo}) a partir do retrato e vetorizada`,
-    compartilhaIgual: /sa/i.test(fonte.licenca),
+    compartilhaIgual: /by-sa/i.test(fonte.licenca),
   };
-  console.log(`${il.id}: ${Math.round(svg.length / 1024)} KB`);
 }
 writeFileSync(new URL("creditos.json", destino), JSON.stringify(creditos, null, 2) + "\n");
