@@ -8,12 +8,14 @@ import { rng, ruido } from "./aleatorio";
 import { hexReal, perdaReal, RIOS, RODOVIAS, ANOS_PERDA, type HexReal, type PerdaReal } from "../dados/malha";
 import * as P from "./pecas";
 import { TENDENCIA_ATUAL } from "../dados/prodes";
-import { PrediosReais, type Nivel } from "./predios";
+import { PrediosReais } from "./predios";
 import type { EstadoDia, Evento } from "../tipos";
 
 const RAIO_HEX = 0.3;
 const NIVEL_MAR = 0.04;
 const DEGRAU = 0.07;
+/** Canto noroeste da grade de hexes (linha 0, coluna 0). */
+const LAT0 = 5.5, LON0 = -74;
 
 // Paleta pastel do diorama.
 const GRAMA: Record<Bioma, string> = {
@@ -97,6 +99,9 @@ export class Mundo {
   private terra!: THREE.InstancedMesh;
   /** Hexes que a cidade na tela nivelou (voltam ao normal quando ela sai). */
   private nivelados: number[] = [];
+  private niveladosSet = new Set<number>();
+  /** Índice de cada hex pela linha e coluna da grade, para achar o hex de um ponto sem percorrer a lista. */
+  private grade = new Map<number, number>();
   private alturaPorChave = new Map<string, number>();
   private grama!: THREE.InstancedMesh;
   private plantas: Planta[] = [];
@@ -112,7 +117,11 @@ export class Mundo {
   /** Gente, carros e marcadores: somem já no nível da cidade, onde ficariam do tamanho de quarteirões. */
   private gente: THREE.Object3D[] = [];
   private predios!: PrediosReais;
-  private nivelVisto: Nivel = "longe";
+  /**
+   * Quanto da maquete aparece (1 inteira, 0 nada): diminui aos poucos entre as distâncias 14 e 5 perto de uma cidade.
+   * Antes, árvores, rios e rodovias do país inteiro sumiam de uma vez ao passar da distância 26, no meio do zoom.
+   */
+  private tamanhoMaquete = { value: 1 };
   private ufVista: Uf | null = null;
   private torres!: THREE.InstancedMesh;
   private materialJanelas!: THREE.MeshStandardMaterial;
@@ -158,6 +167,7 @@ export class Mundo {
   private tmpC = new THREE.Color();
   private quadroN = 0;
   private tAnterior = 0;
+  private dtZoom = 0.016;
 
   constructor(private container: HTMLElement) {
     this.renderer = new THREE.WebGLRenderer({ antialias: !this.leve, alpha: true, powerPreference: this.leve ? "low-power" : "default" });
@@ -215,8 +225,11 @@ export class Mundo {
     this.cena.add(this.grupoPinos);
     this.gente.push(this.grupoPinos);
     this.predios = new PrediosReais(import.meta.env.BASE_URL, (lat, lon) => this.alturaEm(lat, lon), this.leve, {
+      medir: (lat, lon, raio) => this.areaCidade(lat, lon, raio),
       nivelar: (lat, lon, raio, relevo) => this.nivelarCidade(lat, lon, raio, relevo),
       restaurar: () => this.restaurarCidade(),
+      // compila os shaders da cidade nova sem travar (o navegador compila em paralelo, quando sabe)
+      preparar: (o) => this.renderer.compileAsync(o, this.camera, this.cena).then(() => undefined),
     });
     this.cena.add(this.predios.grupo);
 
@@ -229,6 +242,21 @@ export class Mundo {
     this.renderer.setSize(w, h);
     this.camera.aspect = w / Math.max(1, h);
     this.camera.updateProjectionMatrix();
+  }
+
+  /**
+   * Uma peça da maquete que some de perto da cidade: as instanciadas (árvores, focos) encolhem até a base pelo shader,
+   * sem refazer as matrizes; as fitas (rios, rodovias) ficam transparentes.
+   */
+  private maquete(o: THREE.Mesh) {
+    this.miudezas.push(o);
+    // sempre transparentes (opacidade 1 até a cidade chegar): ligar a transparência só na hora troca o shader e trava
+    if (!(o instanceof THREE.InstancedMesh)) { (o.material as THREE.Material).transparent = true; return; }
+    const tamanho = this.tamanhoMaquete;
+    (o.material as THREE.Material).onBeforeCompile = (s) => {
+      s.uniforms.uTamanho = tamanho;
+      s.vertexShader = "uniform float uTamanho;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\ntransformed *= uTamanho;");
+    };
   }
 
   private alturaEm(lat: number, lon: number): number {
@@ -263,8 +291,8 @@ export class Mundo {
     const r = rng(7);
     let linha = 0;
     const vizinhos = [[0, larg], [0, -larg], [passoLat, larg / 2], [passoLat, -larg / 2], [-passoLat, larg / 2], [-passoLat, -larg / 2]];
-    for (let lat = 5.5; lat > -34; lat -= passoLat, linha++) {
-      for (let lon = -74 + (linha % 2 ? larg / 2 : 0); lon < -34; lon += larg) {
+    for (let lat = LAT0; lat > -34; lat -= passoLat, linha++) {
+      for (let lon = LON0 + (linha % 2 ? larg / 2 : 0); lon < -34; lon += larg) {
         if (!dentroDoBrasil(lat, lon)) continue;
         const praia = vizinhos.some(([a, b]) => !dentroDoBrasil(lat + a, lon + b));
         const [x, z] = projetar(lat, lon);
@@ -278,6 +306,7 @@ export class Mundo {
           cor.lerp(URBANO, Math.min(0.7, (real.urbano / 100) * 1.5));
           cor.lerp(AGUA_DOCE, Math.min(0.6, (real.agua + real.alagado) / 100));
         }
+        this.grade.set(linha * 4096 + Math.round((lon - LON0 - (linha % 2 ? larg / 2 : 0)) / larg), this.hexes.length);
         this.hexes.push({ lat, lon, x, z, h, uf: real?.uf ?? ufDoPonto(lat, lon), bioma, praia, cor, real, perda: praia ? null : perdaReal(lat, lon) });
         this.alturaPorChave.set(`${Math.round(lat / passoLat)}:${Math.round(lon / larg)}`, h);
       }
@@ -310,46 +339,73 @@ export class Mundo {
   }
 
   /**
-   * A cidade na tela ocupa os hexes que cobre: todos vão para a altura do hex do centro e ganham o tom de chão
-   * urbano. Devolve essa altura e quem está dentro (o ponto cujo hex mais próximo é um desses). Com `relevo`, a tampa
-   * desses hexes some e a cidade desenha por cima o relevo real contínuo, partindo dessa altura.
+   * O hex mais próximo do ponto, entre os índices de `perto`. Pela grade: o hex mais próximo de um ponto está numa das
+   * duas linhas vizinhas e, em cada uma, numa das duas colunas vizinhas. Se esse lugar da grade não tem hex (mar),
+   * procura na lista, como antes. Era sempre a lista: chamado para cada prédio e trecho de rua, pesava na montagem.
    */
-  private nivelarCidade(lat0: number, lon0: number, raio: number, relevo = false) {
-    this.restaurarCidade();
+  private hexMaisPerto(lat: number, lon: number, perto: number[]): number {
+    const larg = Math.sqrt(3) * RAIO_HEX, passoLat = 1.5 * RAIO_HEX;
+    const lf = (LAT0 - lat) / passoLat;
+    let melhorLat = 0, melhorLon = 0, chave = -1, menor = Infinity;
+    for (const linha of [Math.floor(lf), Math.floor(lf) + 1]) {
+      const desloc = linha % 2 ? larg / 2 : 0, cf = (lon - LON0 - desloc) / larg;
+      for (const col of [Math.floor(cf), Math.floor(cf) + 1]) {
+        const la = LAT0 - linha * passoLat, lo = LON0 + desloc + col * larg;
+        const d = (la - lat) ** 2 + (lo - lon) ** 2;
+        if (d < menor) { menor = d; melhorLat = la; melhorLon = lo; chave = linha * 4096 + col; }
+      }
+    }
+    const i = this.grade.get(chave);
+    if (i !== undefined && Math.abs(this.hexes[i].lat - melhorLat) < 1e-6 && Math.abs(this.hexes[i].lon - melhorLon) < 1e-6) return i;
+    let melhor = -1;
+    menor = Infinity;
+    for (const k of perto) {
+      const d = (this.hexes[k].lat - lat) ** 2 + (this.hexes[k].lon - lon) ** 2;
+      if (d < menor) { menor = d; melhor = k; }
+    }
+    return melhor;
+  }
+
+  /**
+   * Os hexes que a cidade cobre, sem mexer neles: a altura do hex do centro (o chão da cidade) e quem está dentro (o
+   * ponto cujo hex mais próximo é um desses). A cidade é montada com isso antes de entrar na tela.
+   */
+  private areaCidade(lat0: number, lon0: number, raio: number) {
     const margem = raio + 2 * RAIO_HEX;
     const perto = this.hexes.map((_, i) => i).filter((i) => Math.abs(this.hexes[i].lat - lat0) < margem && Math.abs(this.hexes[i].lon - lon0) < margem);
-    const maisPerto = (lat: number, lon: number) => {
-      let melhor = -1, menor = Infinity;
-      for (const i of perto) {
-        const d = (this.hexes[i].lat - lat) ** 2 + (this.hexes[i].lon - lon) ** 2;
-        if (d < menor) { menor = d; melhor = i; }
-      }
-      return melhor;
-    };
-    const centro = maisPerto(lat0, lon0);
-    if (centro < 0) return { chao: this.alturaEm(lat0, lon0), dentro: () => true };
-    const chao = this.hexes[centro].h;
+    const centro = this.hexMaisPerto(lat0, lon0, perto);
+    if (centro < 0) return { chao: this.alturaEm(lat0, lon0), dentro: () => true, hexes: [] as number[] };
     // os hexes cujo centro cai dentro do quadrado da cidade, com meia margem de hex (e sempre o do centro)
     const lim = raio + RAIO_HEX * 0.5;
     const set = new Set(perto.filter((i) => !this.hexes[i].praia && Math.abs(this.hexes[i].lat - lat0) <= lim && Math.abs(this.hexes[i].lon - lon0) <= lim));
     set.add(centro);
-    for (const i of set) {
-      this.alturaHex(i, chao, relevo);
-      this.grama.setColorAt(i, this.tmpC.copy(this.hexes[i].cor).lerp(CHAO_URBANO, 0.85));
-    }
+    return { chao: this.hexes[centro].h, dentro: (lat: number, lon: number) => set.has(this.hexMaisPerto(lat, lon, perto)), hexes: [...set] };
+  }
+
+  /**
+   * A cidade na tela ocupa os hexes que cobre: todos vão para a altura do hex do centro e ganham o tom de chão
+   * urbano. Com `relevo`, a tampa desses hexes some e a cidade desenha por cima o relevo real contínuo, partindo dessa
+   * altura. As árvores de maquete desses hexes saem junto.
+   */
+  private nivelarCidade(lat0: number, lon0: number, raio: number, relevo = false) {
+    this.restaurarCidade(false);
+    const area = this.areaCidade(lat0, lon0, raio);
+    for (const i of area.hexes) this.alturaHex(i, area.chao, relevo);
     this.terra.instanceMatrix.needsUpdate = this.grama.instanceMatrix.needsUpdate = true;
-    if (this.grama.instanceColor) this.grama.instanceColor.needsUpdate = true;
-    this.nivelados = [...set];
-    return { chao, dentro: (lat: number, lon: number) => set.has(maisPerto(lat, lon)) };
+    this.nivelados = area.hexes;
+    this.niveladosSet = new Set(area.hexes);
+    this.atualizarPlantas();
+    return area;
   }
 
   /** Devolve os hexes da cidade que saiu da tela à altura e à cor de antes. */
-  private restaurarCidade() {
+  private restaurarCidade(plantas = true) {
     if (!this.nivelados.length) return;
-    for (const i of this.nivelados) { this.alturaHex(i, this.hexes[i].h); this.grama.setColorAt(i, this.hexes[i].cor); }
+    for (const i of this.nivelados) this.alturaHex(i, this.hexes[i].h);
     this.nivelados = [];
+    this.niveladosSet = new Set();
     this.terra.instanceMatrix.needsUpdate = this.grama.instanceMatrix.needsUpdate = true;
-    if (this.grama.instanceColor) this.grama.instanceColor.needsUpdate = true;
+    if (plantas) this.atualizarPlantas();
   }
 
   private criarPlantas() {
@@ -397,7 +453,7 @@ export class Mundo {
         malha.setColorAt(j, p.cor);
       });
       this.cena.add(malha);
-      this.miudezas.push(malha);
+      this.maquete(malha);
       return malha;
     });
     this.atualizarPlantas();
@@ -412,9 +468,9 @@ export class Mundo {
       // Só a vegetação nativa some com o desmatamento; palmeiras de praia ficam. Onde há o dado real, some a fração
       // da floresta do hex que a perda projetada leva; sem ele, vale a densidade geral do meio ambiente.
       const h = this.hexes[p.hex];
-      const visivel = p.malha === 3 || (h.real && h.perda
+      const visivel = !this.niveladosSet.has(p.hex) && (p.malha === 3 || (h.real && h.perda
         ? p.limiar >= Math.min(1, (this.perdaFutura[p.hex] ?? 0) / Math.max(0.02, h.real.floresta / 100))
-        : p.limiar < this.densidadeFloresta);
+        : p.limiar < this.densidadeFloresta));
       malha.setMatrixAt(j, visivel ? p.matriz : this.tmp.makeScale(0, 0, 0));
       if (!visivel) perdidas.set(p.hex, (perdidas.get(p.hex) ?? 0) + 1);
     }
@@ -429,7 +485,9 @@ export class Mundo {
   private pintarGrama() {
     this.hexes.forEach((h, i) => {
       const c = this.camadaHex ? this.camadaHex[i] : this.camada?.get(h.uf);
-      if (c && !h.praia) this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(c, 0.85));
+      // o hex da cidade de perto fica com o chão urbano (antes, cada dia simulado repintava ele de grama)
+      if (this.niveladosSet.has(i)) this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(CHAO_URBANO, 0.85));
+      else if (c && !h.praia) this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(c, 0.85));
       else {
         const k = Math.min(1, (this.perdidas.get(i) ?? 0) / 3);
         this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(DESMATADO, h.praia ? 0 : k * 0.75));
@@ -447,7 +505,7 @@ export class Mundo {
     }
     this.focos = new THREE.InstancedMesh(P.fogo(), P.material({ emissive: new THREE.Color("#ff6a00"), emissiveIntensity: 0.6 }), this.focosPos.length);
     this.cena.add(this.focos);
-    this.miudezas.push(this.focos);
+    this.maquete(this.focos);
   }
 
   private criarCidades() {
@@ -534,7 +592,7 @@ export class Mundo {
     const fita = new THREE.Mesh(mergeGeometries(geos), mat);
     fita.receiveShadow = true;
     this.cena.add(fita);
-    this.miudezas.push(fita);
+    this.maquete(fita);
   }
 
   /** Pontos de um traçado [lat, lon] pousados no terreno, com pontos extras para acompanhar os degraus. */
@@ -569,7 +627,7 @@ export class Mundo {
     const fita = new THREE.Mesh(mergeGeometries(geos), mat);
     fita.receiveShadow = true;
     this.cena.add(fita);
-    this.miudezas.push(fita);
+    this.maquete(fita);
   }
 
   private criarVeiculos() {
@@ -826,32 +884,51 @@ export class Mundo {
     const alvo = this.controles.target;
     const dist = this.camera.position.distanceTo(alvo);
     this.predios.atualizar(dist, alvo.x, alvo.z);
-    const uf = this.predios.ufAtiva, nivel = this.predios.nivel;
+    // a UF cuja maquete dá lugar aos prédios é a da cidade já montada: enquanto a nova baixa, a maquete fica
+    const uf = this.predios.ufPronta;
     // Perto de uma capital dá para descer até a rua; longe delas, o zoom para na maquete.
-    this.controles.minDistance = uf ? 0.006 : 4;
-    const near = THREE.MathUtils.clamp(dist * 0.02, 0.0001, 1);
-    if (Math.abs(near - this.camera.near) / this.camera.near > 0.2) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
-    // O alvo da câmera desce até o chão da cidade na tela (não da capital do estado: em outra cidade, a altitude é outra).
-    const lugar = this.predios.lugarAtivo;
-    if (lugar) {
-      // com o relevo real, o chão é o do morro sob o alvo e sob a câmera, não só o do centro da cidade
-      alvo.y += (this.predios.chaoEm(alvo.x, alvo.z) - alvo.y) * 0.5;
-      // bem de perto, a câmera nunca desce abaixo do chão (entrava no degrau do hexágono ou dentro do morro)
-      const chao = Math.max(this.predios.chaoEm(alvo.x, alvo.z), this.predios.chaoEm(this.camera.position.x, this.camera.position.z));
-      const minimo = chao + Math.max(0.0015, dist * 0.15);
-      if (this.camera.position.y < minimo) this.camera.position.y = minimo;
-    }
+    this.controles.minDistance = this.predios.ufAtiva ? 0.006 : 4;
     if (uf !== this.ufVista) {
       this.ufVista = uf;
       this.atualizarCasas();
       this.atualizarTorres();
     }
-    if (nivel !== this.nivelVisto) {
-      this.nivelVisto = nivel;
-      // Árvores e casinhas de maquete saem já no nível cidade: perto delas, os prédios reais parecem minúsculos.
-      for (const o of this.miudezas) o.visible = nivel === "longe";
-      for (const o of this.gente) o.visible = nivel === "longe";
+  }
+
+  /**
+   * A câmera e a maquete acompanham o zoom a cada quadro, depois dos controles e antes de desenhar. Antes isso rodava a
+   * cada 4 quadros e antes dos controles: a câmera era empurrada para cima do chão, descia de novo com a inércia do
+   * zoom e tremia; o plano de corte próximo ficava 4 quadros atrasado.
+   */
+  private seguirZoom(dt: number) {
+    const alvo = this.controles.target, cam = this.camera.position;
+    const dist = cam.distanceTo(alvo);
+    const near = THREE.MathUtils.clamp(dist * 0.02, 0.0001, 1);
+    if (Math.abs(near - this.camera.near) / this.camera.near > 0.1) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
+    const lugar = this.predios.lugarAtivo;
+    if (lugar && this.predios.ufPronta) {
+      // O alvo desce até o chão da cidade na tela (o do morro sob ele, com o relevo real), aos poucos e levando a
+      // câmera junto, para o ângulo não mudar no caminho.
+      const dy = (this.predios.chaoEm(alvo.x, alvo.z) - alvo.y) * (1 - Math.exp(-dt * 9));
+      alvo.y += dy; cam.y += dy;
+      // bem de perto, a câmera nunca desce abaixo do chão (entrava no degrau do hexágono ou dentro do morro)
+      const chao = Math.max(this.predios.chaoEm(alvo.x, alvo.z), this.predios.chaoEm(cam.x, cam.z));
+      const minimo = chao + Math.max(0.0015, dist * 0.15);
+      if (cam.y < minimo) cam.y = minimo;
     }
+    // Árvores, rios e rodovias de maquete encolhem e somem aos poucos perto da cidade: perto deles, os prédios reais
+    // parecem minúsculos. Gente, carros e marcadores (pequenos) saem no meio do caminho.
+    const alvoTamanho = lugar ? THREE.MathUtils.smoothstep(dist, 5, 14) : 1;
+    const t = this.tamanhoMaquete;
+    // pelo tempo, não por quadro: some em uns 0,3 s também em máquina lenta
+    t.value += (alvoTamanho - t.value) * (1 - Math.exp(-dt * 12));
+    if (Math.abs(t.value - alvoTamanho) < 0.002) t.value = alvoTamanho;
+    for (const o of this.miudezas) {
+      o.visible = t.value > 0.01;
+      if (o instanceof THREE.InstancedMesh || !(o instanceof THREE.Mesh)) continue;
+      (o.material as THREE.MeshStandardMaterial).opacity = t.value;
+    }
+    for (const o of this.gente) o.visible = t.value > 0.5;
   }
 
   /** Nome do nível de detalhe e da cidade, para a legenda. */
@@ -865,7 +942,8 @@ export class Mundo {
     this.quadroN++;
     if (this.quadroN % 4 === 0) this.detalhePorZoom();
     // de perto, carros e pessoas reais andam pelas ruas da cidade (dt real, com teto para não pular quando a aba volta)
-    this.predios.quadro(Math.min(0.1, t - this.tAnterior));
+    this.dtZoom = Math.min(0.1, Math.max(0, t - this.tAnterior));
+    this.predios.quadro(this.dtZoom);
     this.tAnterior = t;
 
     // Dia e noite em 90 s, começando de manhã. A noite é lilás, não preta.
@@ -987,6 +1065,7 @@ export class Mundo {
       if (this.controles.target.distanceTo(this.alvoCamera) < 0.05) this.alvoCamera = null;
     }
     this.controles.update();
+    this.seguirZoom(this.dtZoom);
     this.renderer.render(this.cena, this.camera);
   }
 }
