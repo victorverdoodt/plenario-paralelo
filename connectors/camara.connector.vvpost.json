@@ -14,49 +14,85 @@
       "name": "Votações do período",
       "method": "GET",
       "path": "/votacoes",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Votações do Plenário num intervalo de datas (dataInicio, dataFim, idOrgao=180). Ponto de partida da rodada diária."
     },
     {
       "id": "votos",
       "name": "Votos de uma votação",
       "method": "GET",
       "path": "/votacoes/{id}/votos",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Voto nominal de cada deputado numa votação. Vira o placar real que o modelo tenta prever."
     },
     {
       "id": "orientacoes",
       "name": "Orientações de bancada",
       "method": "GET",
       "path": "/votacoes/{id}/orientacoes",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Orientação de cada bancada e do governo numa votação; entra no peso partidário do agente."
     },
     {
       "id": "proposicoes",
       "name": "Busca de proposições",
       "method": "GET",
       "path": "/proposicoes",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Busca de proposições por tipo, número e ano; usada para catalogar o que vai à pauta.",
+      "query": {
+        "siglaTipo": "PEC",
+        "itens": "1"
+      },
+      "scenarios": [
+        {
+          "id": "saude",
+          "name": "Fonte no ar",
+          "tags": [
+            "saude"
+          ],
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 200
+            },
+            {
+              "target": "responseTimeMs",
+              "operator": "lessThan",
+              "expected": 15000
+            },
+            {
+              "target": "body.dados",
+              "operator": "exists"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "proposicao",
       "name": "Uma proposição",
       "method": "GET",
       "path": "/proposicoes/{id}",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Ficha de uma proposição: ementa, autor, situação e link do inteiro teor."
     },
     {
       "id": "temas",
       "name": "Temas oficiais da proposição",
       "method": "GET",
       "path": "/proposicoes/{id}/temas",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Temas oficiais da Câmara (codTema) de uma proposição; config/tecnocracia.yaml liga cada tema às áreas profissionais."
     },
     {
       "id": "eventos",
       "name": "Pauta do Plenário",
       "method": "GET",
       "path": "/eventos",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Agenda de eventos (sessões do Plenário) para montar a pauta do dia."
     }
   ]
 }

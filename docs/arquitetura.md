@@ -22,7 +22,12 @@ O workflow `.github/workflows/diario.yml` roda às 06:00 de Brasília e, em orde
 
 1. Coleta em paralelo votações, atos, notícias, pauta e proposições (`camara`, `senado`, notícias por RSS).
 2. Cataloga com IA as notícias de ontem e as proposições em pauta (`gemini`, ou `anthropic`), às cegas (ADR-6).
-3. Completa os temas oficiais da Câmara (`camara/temas`), usados pela Tecnocracia por área.
+3. Completa os temas oficiais da Câmara (`camara/temas`), usados pela Tecnocracia por área: o arquivo
+   `config/tecnocracia.yaml` liga cada tema às áreas profissionais, e a proposição herda essas áreas. O passo é o comando `ingerir temas`, que grava `temas` no YAML da
+   proposição; o cenário aponta o mapa na chave `tecnocracia` de `dados` (`cenarios/base.yaml`).
+
+   {{> endpoint camara/temas}}
+
 4. Lista o que o cidadão pode votar (`out/abertas.json`).
 5. Exporta os votos da plataforma do D1, só agregados em grupos de 10 ou mais (ADR-4, `web/servidor/agregar.ts`).
 6. Calibra o cenário contra as séries reais (`ibge-sidra`).

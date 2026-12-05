@@ -14,7 +14,8 @@
       "name": "Gerar conteúdo",
       "method": "POST",
       "path": "/models/{modelo}:generateContent",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Classifica notícia ou proposição às cegas (sem saber o voto real), devolvendo JSON com eixos e temas."
     }
   ]
 }

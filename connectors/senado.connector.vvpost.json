@@ -14,7 +14,34 @@
       "name": "Votações do Plenário",
       "method": "GET",
       "path": "/plenario/lista/votacao/{data}",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Votações nominais do Plenário do Senado numa data (AAAAMMDD).",
+      "scenarios": [
+        {
+          "id": "saude",
+          "name": "Fonte no ar",
+          "tags": [
+            "saude"
+          ],
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 200
+            },
+            {
+              "target": "responseTimeMs",
+              "operator": "lessThan",
+              "expected": 15000
+            }
+          ],
+          "overrides": {
+            "pathParams": {
+              "data": "20241210"
+            }
+          }
+        }
+      ]
     }
   ]
 }

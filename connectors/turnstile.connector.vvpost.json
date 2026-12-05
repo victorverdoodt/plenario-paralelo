@@ -14,7 +14,8 @@
       "name": "Conferir o token",
       "method": "POST",
       "path": "/siteverify",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "description": "Confere o token anti-robô antes de mandar o link de login por e-mail."
     }
   ]
 }

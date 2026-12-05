@@ -15,7 +15,69 @@
       "method": "GET",
       "path": "/config",
       "description": "Quais logins estão ligados (google, email), a chave pública do Turnstile e o mínimo de votos do placar (10).",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "scenarios": [
+        {
+          "id": "responde",
+          "name": "Responde com a configuração",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 200
+            },
+            {
+              "target": "body.minimoPlacar",
+              "operator": "equals",
+              "expected": 10
+            },
+            {
+              "target": "body.google",
+              "operator": "exists"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "ok",
+          "name": "Produção hoje",
+          "status": 200,
+          "body": {
+            "google": true,
+            "email": false,
+            "turnstile": "0x4AAAAAAGgSwATPjQqQ0P3e",
+            "minimoPlacar": 10
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "google",
+              "email",
+              "minimoPlacar"
+            ],
+            "properties": {
+              "google": {
+                "type": "boolean"
+              },
+              "email": {
+                "type": "boolean"
+              },
+              "turnstile": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Chave pública (site key) do Turnstile"
+              },
+              "minimoPlacar": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "eu",
@@ -23,7 +85,115 @@
       "method": "GET",
       "path": "/eu",
       "description": "Sessão atual pelo cookie __Host-sessao: logado, os votos da pessoa e a situação do perfil (completo e o que falta). Sem sessão, logado=false.",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "scenarios": [
+        {
+          "id": "anonimo",
+          "name": "Sem cookie: não logado",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 200
+            },
+            {
+              "target": "body.logado",
+              "operator": "equals",
+              "expected": false
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "anonimo",
+          "name": "Sem sessão",
+          "status": 200,
+          "body": {
+            "logado": false,
+            "votos": {},
+            "perfil": null
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "logado",
+              "votos",
+              "perfil"
+            ],
+            "properties": {
+              "logado": {
+                "type": "boolean"
+              },
+              "votos": {
+                "type": "object",
+                "required": [],
+                "properties": {}
+              },
+              "perfil": {}
+            }
+          }
+        },
+        {
+          "id": "logado",
+          "name": "Com sessão e perfil completo",
+          "status": 200,
+          "body": {
+            "logado": true,
+            "votos": {
+              "PEC-34-2024": "sim"
+            },
+            "perfil": {
+              "completo": true,
+              "falta": []
+            }
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "logado",
+              "votos"
+            ],
+            "properties": {
+              "logado": {
+                "type": "boolean"
+              },
+              "votos": {
+                "type": "object",
+                "additionalProperties": {
+                  "enum": [
+                    "sim",
+                    "nao",
+                    "abstencao"
+                  ]
+                }
+              },
+              "perfil": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "properties": {
+                  "falta": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "consentimento",
+                        "dados",
+                        "teste",
+                        "matrizes",
+                        "conhecimento"
+                      ]
+                    },
+                    "description": "O que falta para poder votar (ADR-9)."
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "placar",
@@ -31,7 +201,94 @@
       "method": "GET",
       "path": "/placar",
       "description": "Contagem dos votos por proposição, só com 10 ou mais votos (ADR-4). Cache público de 60 s.",
-      "requiresAuth": false
+      "requiresAuth": false,
+      "scenarios": [
+        {
+          "id": "responde",
+          "name": "Responde agregado",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 200
+            },
+            {
+              "target": "body.minimo",
+              "operator": "equals",
+              "expected": 10
+            },
+            {
+              "target": "body.participantes",
+              "operator": "exists"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "ok",
+          "name": "Placar",
+          "status": 200,
+          "body": {
+            "minimo": 10,
+            "participantes": 12,
+            "proposicoes": {
+              "PEC-34-2024": {
+                "sim": 7,
+                "nao": 4,
+                "abstencao": 1,
+                "total": 12
+              },
+              "PL-2231-2019": {
+                "total": 3
+              }
+            }
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "minimo",
+              "participantes",
+              "proposicoes"
+            ],
+            "properties": {
+              "minimo": {
+                "type": "integer"
+              },
+              "participantes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "proposicoes": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "required": [
+                    "total"
+                  ],
+                  "properties": {
+                    "sim": {
+                      "type": "integer"
+                    },
+                    "nao": {
+                      "type": "integer"
+                    },
+                    "abstencao": {
+                      "type": "integer"
+                    },
+                    "total": {
+                      "type": "integer"
+                    },
+                    "pico": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "entrar-google",
@@ -44,6 +301,55 @@
         {
           "name": "destino",
           "description": "Caminho do site para voltar depois do login"
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "redireciona",
+          "name": "Redireciona para o Google",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 302
+            },
+            {
+              "target": "headers.location",
+              "operator": "contains",
+              "expected": "accounts.google.com"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "redireciona",
+          "name": "Redireciona para o Google",
+          "status": 302,
+          "body": null,
+          "headers": {
+            "Location": "https://accounts.google.com/o/oauth2/v2/auth?..."
+          }
+        },
+        {
+          "id": "desligado",
+          "name": "Google não configurado",
+          "status": 503,
+          "body": {
+            "erro": "login com Google ainda não configurado"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
         }
       ]
     },
@@ -62,6 +368,86 @@
         {
           "name": "state",
           "required": true
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "sem-state",
+          "name": "Sem state: login expirado",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 400
+            },
+            {
+              "target": "body.erro",
+              "operator": "contains",
+              "expected": "expirado"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "expirado",
+          "name": "State ausente ou diferente",
+          "status": 400,
+          "body": {
+            "erro": "login expirado; tente de novo"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        },
+        {
+          "id": "sem-email",
+          "name": "Conta sem e-mail verificado",
+          "status": 400,
+          "body": {
+            "erro": "conta do Google sem e-mail verificado"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        },
+        {
+          "id": "google-recusou",
+          "name": "Google recusou a troca do code",
+          "status": 502,
+          "body": {
+            "erro": "o Google recusou o login"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
         }
       ]
     },
@@ -94,7 +480,126 @@
           "turnstile"
         ],
         "additionalProperties": false
-      }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "Origin": "{{SITE_URL}}"
+      },
+      "scenarios": [
+        {
+          "id": "desligado",
+          "name": "Hoje: e-mail desligado",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 503
+            }
+          ]
+        },
+        {
+          "id": "sem-origem",
+          "name": "Sem Origin do site: recusado",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 403
+            },
+            {
+              "target": "body.erro",
+              "operator": "equals",
+              "expected": "origem inválida"
+            }
+          ],
+          "overrides": {
+            "headers": {
+              "Origin": null
+            }
+          }
+        }
+      ],
+      "examples": [
+        {
+          "id": "ok",
+          "name": "Link enviado",
+          "status": 200,
+          "body": {
+            "ok": true
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "ok"
+            ],
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        {
+          "id": "desligado",
+          "name": "Envio de e-mail não configurado",
+          "status": 503,
+          "body": {
+            "erro": "login por e-mail ainda não configurado"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        },
+        {
+          "id": "robo",
+          "name": "Turnstile falhou",
+          "status": 400,
+          "body": {
+            "erro": "confirmação anti-robô falhou"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        },
+        {
+          "id": "limite",
+          "name": "Mais de 3 links na hora",
+          "status": 429,
+          "body": {
+            "erro": "muitos pedidos; espere uma hora"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "entrar-email-volta",
@@ -109,6 +614,35 @@
           "required": true,
           "description": "Token do link"
         }
+      ],
+      "scenarios": [
+        {
+          "id": "invalido",
+          "name": "Token inválido: volta ao site",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 302
+            },
+            {
+              "target": "headers.location",
+              "operator": "contains",
+              "expected": "entrou=expirado"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "expirado",
+          "name": "Link inválido ou usado",
+          "status": 302,
+          "body": null,
+          "headers": {
+            "Location": "/?entrou=expirado"
+          }
+        }
       ]
     },
     {
@@ -117,7 +651,50 @@
       "method": "POST",
       "path": "/sair",
       "description": "Apaga a sessão no D1 e o cookie.",
-      "requiresAuth": true
+      "requiresAuth": true,
+      "headers": {
+        "Content-Type": "application/json",
+        "Origin": "{{SITE_URL}}"
+      },
+      "scenarios": [
+        {
+          "id": "sem-sessao",
+          "name": "Sem sessão: ok",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 200
+            },
+            {
+              "target": "body.ok",
+              "operator": "equals",
+              "expected": true
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "ok",
+          "name": "Saiu",
+          "status": 200,
+          "body": {
+            "ok": true
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "ok"
+            ],
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "votar",
@@ -151,7 +728,173 @@
           "voto"
         ],
         "additionalProperties": false
-      }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "Origin": "{{SITE_URL}}"
+      },
+      "scenarios": [
+        {
+          "id": "sem-sessao",
+          "name": "Sem sessão: 401",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 401
+            },
+            {
+              "target": "body.erro",
+              "operator": "equals",
+              "expected": "entre para votar"
+            }
+          ]
+        },
+        {
+          "id": "sem-origem",
+          "name": "Sem Origin do site: 403",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 403
+            },
+            {
+              "target": "body.erro",
+              "operator": "equals",
+              "expected": "origem inválida"
+            }
+          ],
+          "overrides": {
+            "headers": {
+              "Origin": null
+            }
+          }
+        }
+      ],
+      "examples": [
+        {
+          "id": "ok",
+          "name": "Voto registrado",
+          "status": 200,
+          "body": {
+            "ok": true,
+            "voto": "sim"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "ok",
+              "voto"
+            ],
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              },
+              "voto": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "id": "sem-sessao",
+          "name": "Sem sessão",
+          "status": 401,
+          "body": {
+            "erro": "entre para votar"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        },
+        {
+          "id": "perfil",
+          "name": "Perfil incompleto",
+          "status": 403,
+          "body": {
+            "erro": "complete seu perfil para votar",
+            "falta": [
+              "teste"
+            ]
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro",
+              "falta"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string"
+              },
+              "falta": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "consentimento",
+                    "dados",
+                    "teste",
+                    "matrizes",
+                    "conhecimento"
+                  ]
+                },
+                "description": "O que falta para poder votar (ADR-9)."
+              }
+            }
+          }
+        },
+        {
+          "id": "fechada",
+          "name": "Proposição fora de votação",
+          "status": 409,
+          "body": {
+            "erro": "esta proposição não está em votação"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        },
+        {
+          "id": "invalido",
+          "name": "Voto inválido",
+          "status": 400,
+          "body": {
+            "erro": "voto inválido"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "perfil",
@@ -283,7 +1026,137 @@
           "versao_conhecimento"
         ],
         "additionalProperties": false
-      }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "Origin": "{{SITE_URL}}"
+      },
+      "scenarios": [
+        {
+          "id": "sem-sessao",
+          "name": "Sem sessão: 401",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 401
+            },
+            {
+              "target": "body.erro",
+              "operator": "exists"
+            }
+          ],
+          "overrides": {
+            "body": {
+              "consentimento": true
+            }
+          }
+        }
+      ],
+      "examples": [
+        {
+          "id": "ok",
+          "name": "Perfil gravado",
+          "status": 200,
+          "body": {
+            "ok": true,
+            "perfil": {
+              "completo": true,
+              "falta": []
+            }
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "ok",
+              "perfil"
+            ],
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              },
+              "perfil": {
+                "type": "object",
+                "required": [
+                  "completo",
+                  "falta"
+                ],
+                "properties": {
+                  "completo": {
+                    "type": "boolean"
+                  },
+                  "falta": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sem-sessao",
+          "name": "Sem sessão",
+          "status": 401,
+          "body": {
+            "erro": "entre para continuar"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        },
+        {
+          "id": "sem-consentimento",
+          "name": "Sem consentimento",
+          "status": 400,
+          "body": {
+            "erro": "sem o seu consentimento o perfil não é guardado"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        },
+        {
+          "id": "versao",
+          "name": "Teste em versão antiga",
+          "status": 400,
+          "body": {
+            "erro": "teste em versão antiga: refaça o teste"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "apagar",
@@ -304,7 +1177,94 @@
         },
         "required": [],
         "additionalProperties": false
-      }
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "Origin": "{{SITE_URL}}"
+      },
+      "scenarios": [
+        {
+          "id": "sem-sessao",
+          "name": "Sem sessão: 401",
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 401
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "ok",
+          "name": "Perfil e votos apagados",
+          "status": 200,
+          "body": {
+            "ok": true,
+            "conta": false
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "ok",
+              "conta"
+            ],
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              },
+              "conta": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        {
+          "id": "conta",
+          "name": "Conta apagada",
+          "status": 200,
+          "body": {
+            "ok": true,
+            "conta": true
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "ok",
+              "conta"
+            ],
+            "properties": {
+              "ok": {
+                "type": "boolean"
+              },
+              "conta": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        {
+          "id": "sem-sessao",
+          "name": "Sem sessão",
+          "status": 401,
+          "body": {
+            "erro": "entre para continuar"
+          },
+          "schema": {
+            "type": "object",
+            "required": [
+              "erro"
+            ],
+            "properties": {
+              "erro": {
+                "type": "string",
+                "description": "Mensagem em português para mostrar à pessoa."
+              }
+            }
+          }
+        }
+      ]
     }
   ]
 }

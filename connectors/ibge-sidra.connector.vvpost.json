@@ -13,8 +13,41 @@
       "id": "tabela",
       "name": "Valores de uma tabela",
       "method": "GET",
-      "path": "/t/{tabela}",
-      "requiresAuth": false
+      "path": "/t/{tabela}/{nivel}/all/v/{variavel}/p/last",
+      "requiresAuth": false,
+      "description": "Valores de uma tabela do SIDRA por recorte territorial (n3 = UF, n6 = município), variável e período (p/last = último).",
+      "scenarios": [
+        {
+          "id": "saude",
+          "name": "Fonte no ar",
+          "tags": [
+            "saude"
+          ],
+          "assertions": [
+            {
+              "target": "status",
+              "operator": "equals",
+              "expected": 200
+            },
+            {
+              "target": "responseTimeMs",
+              "operator": "lessThan",
+              "expected": 15000
+            },
+            {
+              "target": "body",
+              "operator": "exists"
+            }
+          ],
+          "overrides": {
+            "pathParams": {
+              "tabela": "4709",
+              "nivel": "n3",
+              "variavel": "93"
+            }
+          }
+        }
+      ]
     }
   ]
 }
