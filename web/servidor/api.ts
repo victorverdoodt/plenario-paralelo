@@ -66,6 +66,7 @@ interface Contexto { req: Request; url: URL; env: Ambiente; rede: Rede; agora: D
 const ROTAS: [string, string, (c: Contexto) => Response | Promise<Response>][] = [
   ["GET", "/api/config", (c) => json(config(c.env))],
   ["GET", "/api/eu", (c) => eu(c.req, c.env, c.agora)],
+  ["GET", "/api/meus-dados", (c) => meusDados(c.req, c.env, c.agora)],
   ["GET", "/api/entrar/google", (c) => googleIr(c.url, c.env)],
   ["GET", "/api/entrar/google/volta", (c) => googleVolta(c.req, c.url, c.env, c.rede, c.agora)],
   ["POST", "/api/entrar/email", (c) => emailPedir(c.req, c.url, c.env, c.rede, c.agora)],
@@ -278,6 +279,25 @@ async function votar(req: Request, url: URL, env: Ambiente, rede: Rede, agora: D
  * conhecimento não travam o voto: vêm em "extras" quando faltam, e sem eles o voto entra nas sociedades
  * ponderadas com o peso mínimo (ADR-9).
  */
+/**
+ * Tudo o que o servidor guarda da pessoa logada (direito de acesso, LGPD art. 18): a conta sem a identidade (o HMAC
+ * não identifica ninguém e não serve à pessoa), o perfil em faixas e os votos. Só para a própria sessão.
+ */
+async function meusDados(req: Request, env: Ambiente, agora: Date) {
+  const id = await usuarioDaSessao(req, env, agora);
+  if (!id) throw new ErroHttp(401, "entre para ver seus dados");
+  const conta = await env.DB.prepare("SELECT metodo, criado_em FROM usuarios WHERE id = ?").bind(id).first<{ metodo: string; criado_em: string }>();
+  const p = await env.DB.prepare("SELECT uf, faixa_etaria, escolaridade, renda, area, eixos, versao_teste, raciocinio, versao_matrizes, " +
+    "conhecimento, versao_conhecimento, consentimento_em, atualizado_em FROM perfis WHERE usuario_id = ?").bind(id).first<Record<string, unknown>>();
+  const { results } = await env.DB.prepare("SELECT proposicao, voto, atualizado_em FROM votos WHERE usuario_id = ? ORDER BY atualizado_em DESC")
+    .bind(id).all<{ proposicao: string; voto: string; atualizado_em: string }>();
+  return json({
+    conta: { metodo: conta?.metodo ?? null, criadoEm: conta?.criado_em ?? null },
+    perfil: p ? { ...p, eixos: JSON.parse(String(p.eixos)) } : null,
+    votos: results.map((v) => ({ proposicao: v.proposicao, voto: v.voto, atualizadoEm: v.atualizado_em })),
+  });
+}
+
 async function situacaoPerfil(env: Ambiente, id: string) {
   const p = await env.DB.prepare("SELECT versao_teste, raciocinio, versao_matrizes, conhecimento, versao_conhecimento FROM perfis WHERE usuario_id = ?").bind(id)
     .first<{ versao_teste: number; raciocinio: string | null; versao_matrizes: number | null; conhecimento: string | null; versao_conhecimento: number | null }>();

@@ -5,7 +5,7 @@ import { EIXOS, faixa, NOME_FAIXA } from "../sim/eixos";
 import { NOME_FAIXA_RACIOCINIO } from "../sim/matrizes";
 import { VERSAO_CONHECIMENTO } from "../sim/conhecimento";
 import { AREAS } from "../sim/areas";
-import type { Participacao } from "./participacao";
+import type { MeusDados, Participacao } from "./participacao";
 import { lerResultado, type Teste } from "./teste";
 import { lerFaixaRaciocinio, TesteMatrizes } from "./matrizes";
 import { lerFaixaConhecimento, TesteConhecimento } from "./conhecimento";
@@ -103,7 +103,7 @@ export class Perfil {
       case "entrar": return this.p.logado;
       case "aceite": return this.e.aceite;
       case "dados": return ["uf", ...CAMPOS.map((c) => c.id)].every((k) => this.dados[k]);
-      case "eixos": return !!r && EIXOS.every((x) => r[x.id] !== undefined);
+      case "eixos": return (!!r && EIXOS.every((x) => r[x.id] !== undefined)) || !!this.eixosServidor;
       case "matrizes": return lerFaixaRaciocinio() !== null;
       case "conhecimento": return lerFaixaConhecimento() !== null;
       case "pronto": return !!this.p.perfil?.completo;
@@ -302,6 +302,55 @@ export class Perfil {
     }
   }
 
+  /** Faixas dos eixos guardadas no servidor, para atualizar o perfil num aparelho sem o resultado local. */
+  private eixosServidor: Record<string, string> | null = null;
+
+  /** O que está guardado no servidor (direito de acesso, LGPD): dados, eixos, testes, votos e o download em JSON. */
+  private guardado(md: MeusDados): HTMLElement {
+    const caixa = el("div", "guardado");
+    caixa.append(el("h4", "", "O que guardamos de você"));
+    const dl = el("dl", "resumo-perfil");
+    const linha = (k: string, v: string) => dl.append(el("dt", "", k), el("dd", "", v));
+    const p = md.perfil;
+    if (p) {
+      const nome = (id: string, v: string | null) => CAMPOS.find((x) => x.id === id)?.opcoes.find(([o]) => o === v)?.[1] ?? "—";
+      linha("Estado", p.uf);
+      linha("Idade", nome("faixa_etaria", p.faixa_etaria));
+      linha("Escolaridade", nome("escolaridade", p.escolaridade));
+      linha("Renda", nome("renda", p.renda));
+      linha("Área", nome("area", p.area));
+      linha("Eixos", EIXOS.map((x) => `${x.nome}: ${NOME_FAIXA[p.eixos[x.id]] ?? "centro"}`).join(" · "));
+      linha("Raciocínio", p.raciocinio ? `faixa ${NOME_FAIXA_RACIOCINIO[p.raciocinio as keyof typeof NOME_FAIXA_RACIOCINIO]}` : "não feito");
+      linha("Conhecimento", p.conhecimento ? `faixa ${NOME_FAIXA_RACIOCINIO[p.conhecimento as keyof typeof NOME_FAIXA_RACIOCINIO]}` : "não feito");
+      linha("Consentimento", data(p.consentimento_em));
+      linha("Atualizado", data(p.atualizado_em));
+    }
+    if (md.conta.criadoEm) linha("Conta", `desde ${data(md.conta.criadoEm)}, entrando por ${md.conta.metodo === "google" ? "Google" : "e-mail"}`);
+    caixa.append(dl, el("p", "explica", "Seu e-mail não fica guardado: a conta é um código aleatório. Só estas faixas e seus votos."));
+
+    caixa.append(el("h4", "", md.votos.length ? `Seus votos (${md.votos.length})` : "Você ainda não votou"));
+    if (md.votos.length) {
+      const ul = el("ul", "meus-votos");
+      const rot = { sim: "Sim", nao: "Não", abstencao: "Abstenção" } as const;
+      for (const v of md.votos) {
+        const li = el("li");
+        li.append(el("b", "voto-" + v.voto, rot[v.voto]), el("span", "", this.p.tituloDe(v.proposicao) ?? v.proposicao.replace(/^([A-Z]+)-(\d+)-(\d{4})$/, "$1 $2/$3")), el("small", "", data(v.atualizadoEm)));
+        ul.append(li);
+      }
+      caixa.append(ul);
+    }
+    const baixar = el("button", "link", "Baixar meus dados (JSON)");
+    baixar.onclick = () => {
+      const a = el("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(md, null, 2)], { type: "application/json" }));
+      a.download = "plenario-paralelo-meus-dados.json";
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+    caixa.append(baixar);
+    return caixa;
+  }
+
   private pronto(c: HTMLElement) {
     if (this.p.perfil?.completo) {
       c.append(el("h4", "", "Seu voto está liberado"), el("p", "", "Abra \"Em votação\" para ver o que está na pauta da Câmara e votar."));
@@ -339,6 +388,23 @@ export class Perfil {
     const con = lerFaixaConhecimento();
     if (con) linha("Conhecimento", `faixa ${NOME_FAIXA_RACIOCINIO[con]}`);
     c.append(resumo);
+    // Com perfil enviado, a fonte é o servidor: vale em qualquer aparelho e mostra o que de fato está guardado.
+    if (this.p.perfil?.completo) {
+      resumo.replaceChildren(el("dt", "", "Carregando…"));
+      this.p.meusDados().then((md) => {
+        if (!md?.perfil) { resumo.replaceChildren(); return; }
+        this.eixosServidor = md.perfil.eixos;
+        // O aceite já está registrado no servidor (consentimento_em); vale para atualizar de outro aparelho.
+        this.e.aceite = true;
+        // Preenche o formulário de "Atualizar" com o que está guardado, se este aparelho não tiver rascunho.
+        for (const k of ["uf", "faixa_etaria", "escolaridade", "renda", "area"] as const) {
+          const v = md.perfil[k];
+          if (!this.dados[k] && v) this.dados[k] = v;
+        }
+        resumo.replaceWith(this.guardado(md));
+        enviar.disabled = !OBRIGATORIOS.every((p) => this.feito(p));
+      });
+    }
 
     const msg = el("p", "msg");
     msg.setAttribute("aria-live", "polite");
@@ -367,9 +433,10 @@ export class Perfil {
   /** Manda o perfil: faixas dos dados e dos eixos e, se feitos, as dos testes opcionais. Devolve o erro, se houver. */
   private async enviar(): Promise<string | null> {
     const res = lerResultado();
-    if (!res) return "faça o teste de eixos antes";
+    if (!res && !this.eixosServidor) return "faça o teste de eixos antes";
     const rac = lerFaixaRaciocinio(), con = lerFaixaConhecimento();
-    const eixos = Object.fromEntries(EIXOS.map((x) => [x.id, faixa(res[x.id], x.faixas)]));
+    // Sem o resultado neste aparelho, reenvia as faixas que já estavam guardadas.
+    const eixos = res ? Object.fromEntries(EIXOS.map((x) => [x.id, faixa(res[x.id], x.faixas)])) : this.eixosServidor!;
     const erro = await this.p.enviarPerfil({
       consentimento: this.e.aceite, ...this.dados, eixos, versao_teste: this.p.perfil?.versaoTeste ?? 1,
       ...(rac ? { raciocinio: rac, versao_matrizes: this.p.perfil?.versaoMatrizes ?? 1 } : {}),
@@ -384,4 +451,9 @@ export class Perfil {
     this.teste.aoConcluir = () => { this.e.passo = "pronto"; this.abrir(); };
     this.teste.abrir();
   }
+}
+
+/** Data ISO → "05/12/2026". */
+function data(iso: string): string {
+  return new Date(iso).toLocaleDateString("pt-BR");
 }

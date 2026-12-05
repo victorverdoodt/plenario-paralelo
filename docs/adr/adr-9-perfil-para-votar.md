@@ -32,6 +32,7 @@ Opinião política é dado pessoal sensível na LGPD (art. 5º, II, e art. 11). 
 4. **Ligado só ao id aleatório** do usuário, nunca ao e-mail (que já não é guardado, ADR-4).
 5. **Nada sai sem agregação**: os mesmos 10 votos por célula do placar (ADR-4).
 6. **Apagar a qualquer momento**: `POST /api/apagar` remove o perfil e os votos. Com `conta: true`, remove também a conta e as sessões.
+7. **Ver o que está guardado**: `GET /api/meus-dados` devolve à própria pessoa o perfil em faixas, os votos com data e a conta (sem e-mail nem identidade), para o direito de acesso e a portabilidade (LGPD art. 18, II e V). O site mostra isso em Meu perfil, em qualquer aparelho, com download em JSON, e usa as faixas guardadas para atualizar o perfil num aparelho sem o resultado local do teste.
 7. **Versão dos testes** (`VERSAO_TESTE` e `VERSAO_MATRIZES`): se os itens mudarem, a versão sobe, e quem tem perfil antigo refaz o teste.
 
 ## Consequências
@@ -41,5 +42,5 @@ Opinião política é dado pessoal sensível na LGPD (art. 5º, II, e art. 11). 
 - Quem não faz os testes opcionais pesa pouco nas ponderadas. Isso é intencional, mas faz a ponderada refletir mais quem fez os testes.
 - O teste de matrizes tem 12 itens gerados por regras abertas (`web/src/sim/matrizes.ts`), com cortes de faixa provisórios (até 5, 6 a 9, 10 ou mais acertos) até haver dados para calibrar. Como as respostas ficam no navegador, dá para refazer até subir de faixa: a faixa serve para estudo, não como prova. O teste de conhecimento político (`web/src/sim/conhecimento.ts`) tem 12 perguntas factuais sobre as regras do jogo (Constituição, Congresso, orçamento, tributos), sem nomes, partidos nem conjuntura, cada uma com a fonte; o gabarito aparece no fim. Faixa em `web/migrations/0004_conhecimento.sql`.
 - A faixa de raciocínio está em `web/migrations/0003_raciocinio.sql`. Perfis anteriores ficam sem ela e continuam votando, com o peso mínimo nas ponderadas até fazerem o teste. Atualizar os dados sem mandar os testes mantém as faixas já guardadas.
-- O perfil chega por {{> endpoint plenario-api/perfil}}; sem ele completo, {{> endpoint plenario-api/votar}} responde 403 com a lista do que falta, e {{> endpoint plenario-api/apagar}} remove tudo.
+- O perfil chega por {{> endpoint plenario-api/perfil}}; sem ele completo, {{> endpoint plenario-api/votar}} responde 403 com a lista do que falta, {{> endpoint plenario-api/apagar}} remove tudo e {{> endpoint plenario-api/meus-dados}} mostra o que está guardado.
 - A tabela `perfis` está em `web/migrations/0002_perfis.sql`. A rodada diária aplica a migração (o token da Cloudflare precisa da permissão D1 Edit).
