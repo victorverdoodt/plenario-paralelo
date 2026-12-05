@@ -84,7 +84,7 @@ export class Gaveta {
       fetch(this.base + "series.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
     ]);
     this.abertas = a; this.indice = i; this.series = s;
-    this.participacao.iniciar(() => { if (this.aba === "abertas" && this.raiz.classList.contains("aberta")) this.desenharAbertas(); });
+    this.participacao.iniciar(() => { if (this.aba === "abertas" && this.raiz.classList.contains("aberta")) this.desenharAbertas(true); });
     return this.abertas.filter((x) => x.estado === "aberta").length;
   }
 
@@ -121,7 +121,13 @@ export class Gaveta {
   /** Abre a aba de votos já filtrada por uma proposição (clique numa lei da linha do tempo). */
   verProposicao(id: string) { this.abrir("votos", id); }
 
-  private desenharAbertas() {
+  /** Proposição em que a pessoa acabou de votar: o cartão dela mostra "Voto registrado!" e os botões de compartilhar. */
+  private recemVotado: string | null = null;
+  private rolarParaRecem = false;
+
+  /** `manterRolagem`: redesenho depois de um voto, sem a lista voltar ao topo. */
+  private desenharAbertas(manterRolagem = false) {
+    const rolagem = this.corpo.scrollTop;
     this.corpo.replaceChildren();
     const abertas = this.abertas.filter((a) => a.estado === "aberta");
     const encerradas = this.abertas.filter((a) => a.estado === "encerrada").slice(-10).reverse();
@@ -167,6 +173,65 @@ export class Gaveta {
       this.corpo.append(el("h3", "subtitulo", "Votadas recentemente"));
       for (const a of encerradas) this.corpo.append(this.cartao(a));
     }
+    if (manterRolagem) this.corpo.scrollTop = rolagem;
+    // Logo depois do voto, traz o "Voto registrado!" para a tela, sem pular o resto da lista.
+    if (this.rolarParaRecem) {
+      this.rolarParaRecem = false;
+      this.corpo.querySelector(".compartilhar-voto.recem")?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+  }
+
+  /** Abre a pauta e leva até uma proposição (link compartilhado), destacando o cartão. */
+  mostrarProposicao(id: string) {
+    this.abrir("abertas");
+    const c = document.getElementById(`p-${id}`);
+    if (!c) return;
+    c.scrollIntoView({ block: "start" });
+    c.classList.add("destacada");
+    setTimeout(() => c.classList.remove("destacada"), 4000);
+  }
+
+  /**
+   * Compartilhar o próprio voto: imagem pelo menu do aparelho, WhatsApp ou link copiado. É sempre escolha da pessoa;
+   * o link (/p/<id>) leva só à proposição e não diz quem votou nem como (ADR-4).
+   */
+  private compartilharVoto(a: Aberta, meu: Voto): HTMLElement {
+    const rot = { sim: "SIM", nao: "NÃO", abstencao: "ABSTENÇÃO" }[meu];
+    const url = `${location.origin}/p/${encodeURIComponent(a.id)}`;
+    const titulo = a.titulo ?? a.ementa ?? a.id;
+    let situacao: string, texto: string, chamada: string | null = null;
+    if (a.estado === "aberta") {
+      situacao = "A Câmara ainda vai votar.";
+      texto = `Votei ${rot} no ${a.sigla} antes dos deputados. E você?`;
+    } else {
+      const camara = a.aprovadaNaCamara ? "aprovou" : "rejeitou";
+      situacao = `Depois, a Câmara ${camara.toUpperCase()}.`;
+      texto = `Votei ${rot} no ${a.sigla}, e a Câmara ${camara}. E você, votaria como?`;
+      if (meu !== "abstencao" && a.aprovadaNaCamara !== null)
+        chamada = (meu === "sim") === a.aprovadaNaCamara ? "A Câmara decidiu como você." : "A Câmara decidiu diferente de você.";
+    }
+    const caixa = el("div", "compartilhar-voto" + (this.recemVotado === a.id ? " recem" : ""));
+    if (this.recemVotado === a.id) {
+      caixa.append(el("strong", "", "Voto registrado!"), el("p", "", "Chame mais gente para votar antes dos deputados."));
+    } else if (a.estado === "encerrada") {
+      const p = el("p", "resultado-voto");
+      p.append(el("b", "", `Você votou ${rot}.`), document.createTextNode(` A Câmara ${a.aprovadaNaCamara ? "aprovou" : "rejeitou"}.${chamada ? ` ${chamada}` : ""}`));
+      caixa.append(p);
+    }
+    const msg = el("p", "msg");
+    const botoes = el("div", "botoes-compartilhar");
+    const img = el("button", "compartilhar", "Compartilhar");
+    img.onclick = async () => { msg.textContent = await compartilhar({ imagem: cardVoto(`Votei ${rot}`, a.sigla, titulo, situacao), arquivo: `voto-${a.id}.png`, texto, url }); };
+    const zap = el("a", "botao-zap", "WhatsApp");
+    zap.href = `https://wa.me/?text=${encodeURIComponent(`${texto} ${url}`)}`;
+    zap.target = "_blank"; zap.rel = "noopener";
+    const copiar = el("button", "botao-link", "Copiar link");
+    copiar.onclick = async () => {
+      try { await navigator.clipboard.writeText(url); msg.textContent = "Link copiado."; } catch { msg.textContent = url; }
+    };
+    botoes.append(img, zap, copiar);
+    caixa.append(botoes, msg);
+    return caixa;
   }
 
   private cartao(a: Aberta): HTMLElement {
@@ -206,27 +271,17 @@ export class Gaveta {
         } else {
           b.onclick = async () => {
             if (!p.logado || !p.perfil?.completo) return p.pedirPerfil();
+            this.recemVotado = a.id;
+            this.rolarParaRecem = true;
             const erro = await p.votar(a.id, v);
-            if (erro) msg.textContent = erro;
+            if (erro) { this.recemVotado = null; this.rolarParaRecem = false; msg.textContent = erro; }
           };
         }
         votar.append(b);
       }
       if (meu) msg.textContent = "Seu voto pode ser trocado até a Câmara votar.";
-      let comp: HTMLButtonElement | null = null;
-      if (meu) {
-        // Compartilhar o próprio voto é escolha da pessoa; o link leva só à proposição.
-        comp = el("button", "compartilhar", "Compartilhar meu voto");
-        const rot = { sim: "SIM", nao: "NÃO", abstencao: "ABSTENÇÃO" }[meu];
-        comp.onclick = async () => {
-          msg.textContent = await compartilhar({
-            imagem: cardVoto(`Votei ${rot}`, a.sigla, a.titulo ?? a.ementa ?? a.id, "A Câmara ainda vai votar."), arquivo: `voto-${a.id}.png`,
-            texto: `Votei ${rot} no ${a.sigla} antes dos deputados. E você?`,
-            url: `${location.origin}/?proposicao=${encodeURIComponent(a.id)}`,
-          }) || msg.textContent;
-        };
-      }
-      else if (!p.disponivel) msg.textContent = "O voto abre com o login (em breve).";
+      const comp = meu ? this.compartilharVoto(a, meu) : null;
+      if (!meu && !p.disponivel) msg.textContent = "O voto abre com o login (em breve).";
       const pl = p.placar[a.id];
       const placar = el("div", "placar-popular");
       if (p.disponivel) {
@@ -252,12 +307,18 @@ export class Gaveta {
         if (av.nivel !== "faltam") placar.append(el("p", "nota-amostra", "Quem vota aqui escolheu participar; não é uma amostra sorteada da população."));
       }
       votar.append(msg);
-      if (comp) votar.append(comp);
-      c.append(votar, placar);
-    } else if (a.votacaoCamara) {
-      const b = el("button", "ver-votos", "Ver como cada deputado votou");
-      b.onclick = () => this.abrir("votos", a.votacaoCamara!);
-      c.append(b);
+      c.append(votar);
+      if (comp) c.append(comp);
+      c.append(placar);
+    } else {
+      // Já votada pela Câmara: quem votou aqui antes vê o próprio voto ao lado do resultado e pode compartilhar.
+      const meu = this.participacao.votos[a.id];
+      if (meu) c.append(this.compartilharVoto(a, meu));
+      if (a.votacaoCamara) {
+        const b = el("button", "ver-votos", "Ver como cada deputado votou");
+        b.onclick = () => this.abrir("votos", a.votacaoCamara!);
+        c.append(b);
+      }
     }
     if (a.fontes.length) {
       const f = el("div", "fontes");

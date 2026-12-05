@@ -718,3 +718,19 @@ button.compartilhar:hover { background: #ffc21a; }
 .teste .destaque button.compartilhar { margin-top: 12px; }
 .teste .destaque .msg { color: #fdf6e3; margin: 4px 0 0; font-size: 13px; }
 @media (max-width: 480px) { .teste .destaque-linhas { grid-template-columns: 1fr; } .teste .destaque-titulo strong { font-size: 22px; } }
+
+/* Compartilhar o próprio voto (cartões da pauta) */
+.compartilhar-voto { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+.compartilhar-voto.recem { background: #1f3a5f; color: #fdf6e3; border-radius: 12px; padding: 12px; box-shadow: inset 0 -3px 0 #ffcf4a; animation: surgir .25s ease-out; }
+.compartilhar-voto.recem strong { font-size: 16px; color: #ffcf4a; }
+.compartilhar-voto.recem p { margin: 0; font-size: 13px; }
+.compartilhar-voto .resultado-voto { margin: 0; font-size: 13px; }
+.compartilhar-voto .botoes-compartilhar { display: flex; gap: 6px; flex-wrap: wrap; }
+.compartilhar-voto .botoes-compartilhar > * { flex: 1 1 auto; text-align: center; padding: 8px 12px; border-radius: 10px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; border: 0; margin: 0; width: auto; }
+.proposta .compartilhar-voto button.compartilhar { margin: 0; font-size: 13.5px; padding: 8px 12px; }
+.compartilhar-voto .botao-zap { background: #1f7a4d; color: #fff; }
+.compartilhar-voto .botao-link { background: #e7e1cf; color: #1f3a5f; }
+.compartilhar-voto .msg { margin: 0; font-size: 12px; }
+.compartilhar-voto .msg:empty { display: none; }
+.proposta.destacada { box-shadow: 0 0 0 3px #ffcf4a; transition: box-shadow .4s; }
+@keyframes surgir { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
