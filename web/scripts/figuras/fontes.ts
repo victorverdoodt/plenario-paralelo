@@ -1,0 +1,50 @@
+// Etapa 1 do pipe de ilustrações dos pensadores (ADR-7): acha no Wikidata a pessoa certa (confere nascimento e morte
+// com `anos`), pega o retrato oficial (P18) no Wikimedia Commons e guarda URL, autor e licença. Só licença livre
+// (domínio público, CC0, CC BY, CC BY-SA) é aceita; o resto fica marcado e a figura segue sem imagem.
+// Roda no GitHub Actions (figuras.yml), porque precisa de internet. Saída: scripts/figuras/fontes.json.
+import { writeFileSync } from "node:fs";
+import { FIGURAS } from "../../src/sim/ideologias.ts";
+
+const UA = { "User-Agent": "figuras-pipeline/1.0 (retratos com licença livre)" };
+const LIVRE = /^(public domain|pd\b|pd-|cc0|cc[ -]by(-sa)?[ -]\d)/i;
+
+async function json(url: string): Promise<any> {
+  for (let t = 0; t < 3; t++) {
+    const r = await fetch(url, { headers: UA });
+    if (r.ok) return r.json();
+    await new Promise((ok) => setTimeout(ok, 1500 * (t + 1)));
+  }
+  throw new Error(`falhou: ${url}`);
+}
+const ano = (claim: any): number | null => {
+  const t = claim?.mainsnak?.datavalue?.value?.time as string | undefined;
+  return t ? Number(t.slice(1, 5)) : null;
+};
+const limpa = (html?: string) => (html ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+
+const saida = [];
+for (const f of FIGURAS) {
+  const [nasc, morte] = f.anos.split("–").map(Number);
+  const busca = await json(`https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=pt&uselang=pt&limit=7&search=${encodeURIComponent(f.nome)}`);
+  let achou: { qid: string; arquivo: string } | null = null;
+  for (const s of busca.search ?? []) {
+    const e = (await json(`https://www.wikidata.org/wiki/Special:EntityData/${s.id}.json`)).entities[s.id];
+    if (ano(e.claims?.P569?.[0]) !== nasc || ano(e.claims?.P570?.[0]) !== morte) continue;
+    const arquivo = e.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
+    if (arquivo) { achou = { qid: s.id, arquivo }; break; }
+  }
+  if (!achou) { saida.push({ id: f.id, aceita: false, motivo: "sem retrato no Wikidata" }); continue; }
+  const q = await json(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1024&titles=${encodeURIComponent("File:" + achou.arquivo)}`);
+  const info = (Object.values(q.query.pages)[0] as any).imageinfo?.[0];
+  const m = info?.extmetadata ?? {};
+  const licenca = limpa(m.LicenseShortName?.value);
+  const aceita = LIVRE.test(licenca);
+  saida.push({
+    id: f.id, qid: achou.qid, arquivo: achou.arquivo, aceita, licenca,
+    autor: limpa(m.Artist?.value) || "desconhecido", licencaUrl: m.LicenseUrl?.value ?? null,
+    pagina: info?.descriptionurl, url: info?.thumburl ?? info?.url,
+    ...(aceita ? {} : { motivo: "licença não livre" }),
+  });
+  console.log(`${f.id}: ${aceita ? "ok" : "recusada"} (${licenca || "?"})`);
+}
+writeFileSync(new URL("./fontes.json", import.meta.url), JSON.stringify(saida, null, 2) + "\n");
