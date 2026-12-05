@@ -1,3 +1,4 @@
+import { iconeEl } from "./icones";
 import type { EstadoDia, Evento, IndicadorInfo, Resultado } from "../tipos";
 import { data } from "../estado";
 
@@ -53,7 +54,10 @@ export function desenharIndicadores(alvo: HTMLElement, r: Resultado, socId: stri
     card.dataset.ind = ind.id;
     card.title = "Ver a projeção deste indicador";
     const cab = el("div", "cab");
-    cab.append(el("span", "nome", ind.nome), el("span", "valor", formatar(ind, v)));
+    const nome = el("span", "nome", ind.nome);
+    const ic = iconeEl(ind.id, 22);
+    if (ic) nome.prepend(ic);
+    cab.append(nome, el("span", "valor", formatar(ind, v)));
     const var_ = el("div", "variacao " + (melhor ? "bom" : pior ? "ruim" : ""),
       (delta >= 0 ? "▲ " : "▼ ") + formatar(ind, Math.abs(delta)) + " desde o início");
     const comp = el("div", "comparacao");

@@ -1,6 +1,7 @@
 // Teste de 12 eixos no site. As respostas ficam só neste navegador (localStorage). Para votar, só a faixa de cada
 // eixo (ex. "centro") vai para o servidor, e só com o consentimento da pessoa (ui/perfil.ts, ADR-9).
 
+import { iconeEl } from "./icones";
 import { AFIRMACOES, EIXOS, ORDEM, ORDEM_CURTO, ORDEM_RESTO, pontuar, type Resposta } from "../sim/eixos";
 
 const CHAVE = "plenario.teste12.v1";
@@ -162,7 +163,10 @@ export class Teste {
     for (const e of EIXOS) {
       const v = p[e.id];
       const linha = el("div", "eixo");
-      linha.append(el("span", "nome", e.nome));
+      const nome = el("span", "nome", e.nome);
+      const ic = iconeEl(e.id, 20);
+      if (ic) nome.prepend(ic);
+      linha.append(nome);
       const regua = el("div", "regua");
       regua.append(el("span", "polo", e.polos[0]));
       const trilho = el("div", "trilho");
