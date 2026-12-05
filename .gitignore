@@ -486,3 +486,5 @@ out/
 web/node_modules/
 web/dist/
 web/public/resultados/
+.vvpost/mcp-ai-environments.local.json
+.vvpost/mcp-review.local.json

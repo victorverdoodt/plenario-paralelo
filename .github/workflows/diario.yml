@@ -86,6 +86,10 @@ jobs:
           # as já votadas no plenário, das mais votadas para as menos: é o que dá decisões ao passado da linha do tempo
           $cli catalogar proposicoes --decididas --max "${DECIDIDAS:-10}" | tee -a catalogacao.txt
 
+      - name: Temas oficiais da Câmara nas proposições modeladas (Tecnocracia por área)
+        run: |
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- ingerir temas | tail -40
+
       - name: Lista o que o cidadão pode votar
         run: |
           dotnet run --project src/Plenario.Cli -c Release --no-build -- abertas --saida out/abertas.json

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "ibge-sidra",
+  "name": "IBGE SIDRA",
+  "version": "1.0.0",
+  "description": "Séries do IBGE (desocupação, produção industrial, safra, população) para calibração (src/Plenario.Ingest/Ibge.cs, Series.cs).",
+  "config": {
+    "baseUrl": "https://apisidra.ibge.gov.br",
+    "basePath": "/values"
+  },
+  "endpoints": [
+    {
+      "id": "tabela",
+      "name": "Valores de uma tabela",
+      "method": "GET",
+      "path": "/t/{tabela}",
+      "requiresAuth": false
+    }
+  ]
+}

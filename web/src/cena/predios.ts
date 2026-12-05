@@ -54,12 +54,17 @@ interface Agente { via: number; s: number; sentido: 1 | -1; vel: number; lado: n
 interface Via { pts: Float32Array; acum: Float32Array; total: number; classe: number }
 interface Vida { vias: Via[]; carros: THREE.InstancedMesh; pessoas: THREE.InstancedMesh; agCarros: Agente[]; agPessoas: Agente[] }
 
-/** Altitude real em volta do lugar (predios/t/<id>.bin): meio-lado do quadrado em graus, N, e N x N metros (norte→sul, oeste→leste). */
+/**
+ * Altitude real em volta do lugar (predios/t/<id>.bin): meio-lado do quadrado em graus, N, e N x N valores (norte→sul,
+ * oeste→leste). Valor >= 0 é terra (metros); valor < 0 é água (mar, rio, lago), com a superfície em (-valor - 1) metros.
+ */
 interface Relevo { r: number; n: number; m: Int16Array }
 
 /** Metros acima do ponto mais baixo da cidade em (lat, lon), interpolando a grade do relevo; 0 sem relevo. */
 type Elevacao = (lat: number, lon: number) => number;
 const PLANO: Elevacao = () => 0;
+/** Metros de um valor da grade de relevo, seja terra ou água. */
+const metros = (v: number) => (v < 0 ? -v - 1 : v);
 
 /** Faz o material somar à altura de cada vértice o atributo aElev (metros) vezes a escala vertical do momento. */
 function comRelevo(mat: THREE.Material, escala: { value: number }, relevo: { value: number }, instanciado = false) {
@@ -362,7 +367,7 @@ export class PrediosReais {
     const f = (t.n - 1) / (2 * t.r);
     const u = Math.min(t.n - 1.001, Math.max(0, (lon - (lon0 - t.r)) * f)), w = Math.min(t.n - 1.001, Math.max(0, ((lat0 + t.r) - lat) * f));
     const j = Math.floor(u), i = Math.floor(w), fu = u - j, fw = w - i, n = t.n;
-    const a = (k: number) => Math.max(0, t.m[k]);
+    const a = (k: number) => metros(t.m[k]);
     // a mesma interpolação dos dois triângulos da malha do chão (diagonal do nordeste ao sudoeste), para o que pousa
     // nele ficar exatamente na superfície desenhada, nem enterrado nem no ar
     const no = a(i * n + j), ne = a(i * n + j + 1), so = a((i + 1) * n + j), se = a((i + 1) * n + j + 1);
@@ -384,8 +389,8 @@ export class PrediosReais {
       const lat = lat0 + t.r - i * passo, lon = lon0 - t.r + j * passo, [x, z] = projetar(lat, lon), e = elev(lat, lon);
       pos.push(x, base, z); el.push(e);
       // um leve escurecido com a altura, para o morro aparecer mesmo de cima
-      // mar e baía (altitude zero ou abaixo no dado) ficam com cor de água
-      if (t.m[k] <= 0) c.copy(agua);
+      // mar, baía, rio e lago ficam com cor de água
+      if (t.m[k] < 0) c.copy(agua);
       else c.copy(urbano).lerp(alto, Math.min(1, e / 400)).offsetHSL(0, 0, (sorteio(i, j) - 0.5) * 0.02);
       cor.push(c.r, c.g, c.b);
       return (indice[k] = pos.length / 3 - 1);
@@ -466,7 +471,7 @@ export class PrediosReais {
       for (let i = 0; i < relevo.n; i++)
         for (let j = 0; j < relevo.n; j++) {
           const lat = lat0 + relevo.r - i * passo, lon = lon0 - relevo.r + j * passo;
-          if (dentro(lat, lon)) minimo = Math.min(minimo, Math.max(0, relevo.m[i * relevo.n + j]));
+          if (dentro(lat, lon)) minimo = Math.min(minimo, metros(relevo.m[i * relevo.n + j]));
         }
       if (Number.isFinite(minimo)) {
         elev = (lat, lon) => PrediosReais.altitude(relevo, lat0, lon0, lat, lon) - minimo;

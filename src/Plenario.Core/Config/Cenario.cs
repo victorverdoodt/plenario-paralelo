@@ -142,6 +142,8 @@ public sealed class DadosConfig
     /// <summary>Pauta do Plenário, para saber o que está aberto ao voto do cidadão.</summary>
     public string Pauta { get; set; } = "data/pauta";
     public string Series { get; set; } = "data/series";
+    /// <summary>Tema oficial da Câmara → áreas especialistas, para a Tecnocracia por área. Sem o arquivo, nenhuma área.</summary>
+    public string Tecnocracia { get; set; } = "config/tecnocracia.yaml";
 }
 
 public sealed class SaidaConfig

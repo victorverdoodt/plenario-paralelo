@@ -17,7 +17,7 @@ const PERFIL = {
 
 function banco(): Banco {
   const db = new DatabaseSync(":memory:");
-  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
+  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql", "0005_area.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
   return {
     prepare(sql: string): Stmt {
       let args: unknown[] = [];
@@ -85,7 +85,10 @@ test("link por e-mail entra, vota, troca o voto e o banco não guarda o e-mail",
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, eixos: { ...PERFIL.eixos, economica: "0.42" } }, c), env, rede)).status, 400);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, raciocinio: 9 }, c), env, rede)).status, 400); // só a faixa, nunca acertos
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, versao_matrizes: 0 }, c), env, rede)).status, 400);
-  assert.equal((await tratar(post("/api/perfil", PERFIL, c), env, rede)).status, 200);
+  assert.equal((await tratar(post("/api/perfil", { ...PERFIL, area: "astronauta" }, c), env, rede)).status, 400); // só a lista fechada
+  assert.equal((await tratar(post("/api/perfil", PERFIL, c), env, rede)).status, 200); // sem área (perfil antigo) ainda vale
+  assert.equal((await tratar(post("/api/perfil", { ...PERFIL, area: "saude" }, c), env, rede)).status, 200);
+  assert.equal((await env.DB.prepare("SELECT area FROM perfis").first<{ area: string }>())!.area, "saude");
 
   assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "sim" }, c), env, rede)).status, 200);
   assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "nao" }, c), env, rede)).status, 200);

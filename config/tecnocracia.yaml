@@ -1,0 +1,63 @@
+# Tecnocracia por área: quem é da área do tema da proposição tem o voto valendo mais.
+# Tabela pública e versionada: qualquer um pode conferir, discutir e propor mudanças (PR).
+#
+# - areas: a lista fechada da pergunta "área de atuação ou formação" do perfil (só a categoria, nunca empresa ou cargo).
+# - temas: o tema oficial da Câmara (GET /api/v2/proposicoes/{id}/temas; lista em /referencias/proposicoes/codTema)
+#   → as áreas que contam como especialistas nele. Tema sem área (ex.: homenagens) não dá peso extra a ninguém.
+#
+# Cuidados (aparecem também no texto do regime no site):
+# - a área é autodeclarada: não há como provar, então alguém pode mentir para pesar mais;
+# - peso para quem é da área também é peso para quem ganha com a lei (uma categoria votando o próprio piso salarial).
+#   Isso não é defeito do simulador: é justamente o tipo de efeito que ele mostra.
+
+areas:
+  saude: Saúde
+  educacao: Educação
+  direito: Direito e Justiça
+  economia: Economia, Finanças e Contabilidade
+  engenharia_ti: Engenharia e Tecnologia
+  ciencias: Ciências exatas e naturais
+  agro_ambiente: Agro e Meio ambiente
+  seguranca: Segurança pública e Defesa
+  adm_publica: Administração pública
+  industria: Indústria e Construção
+  comercio_servicos: Comércio, Serviços e Transporte
+  cultura_comunicacao: Cultura, Comunicação e Artes
+  humanas: Ciências humanas e sociais
+  estudante: Estudante
+  aposentado: Aposentado
+  outra: Outra ou prefiro não dizer
+
+temas:
+  Administração Pública: [adm_publica, direito]
+  Arte, Cultura e Religião: [cultura_comunicacao, humanas]
+  Comunicações: [cultura_comunicacao, engenharia_ti]
+  Esporte e Lazer: [educacao, saude]
+  Economia: [economia]
+  Cidades e Desenvolvimento Urbano: [engenharia_ti, adm_publica]
+  Direito Civil e Processual Civil: [direito]
+  Direito Penal e Processual Penal: [direito, seguranca]
+  Direitos Humanos e Minorias: [direito, humanas]
+  Educação: [educacao]
+  Meio Ambiente e Desenvolvimento Sustentável: [agro_ambiente, ciencias]
+  Estrutura Fundiária: [agro_ambiente, direito]
+  Previdência e Assistência Social: [economia, humanas, adm_publica]
+  Processo Legislativo e Atuação Parlamentar: [direito, adm_publica]
+  Energia, Recursos Hídricos e Minerais: [engenharia_ti, ciencias]
+  Relações Internacionais e Comércio Exterior: [economia, humanas]
+  Saúde: [saude]
+  Defesa e Segurança: [seguranca]
+  Trabalho e Emprego: [direito, economia]
+  Turismo: [comercio_servicos]
+  Viação, Transporte e Mobilidade: [engenharia_ti, comercio_servicos]
+  Ciência, Tecnologia e Inovação: [ciencias, engenharia_ti]
+  Agricultura, Pecuária, Pesca e Extrativismo: [agro_ambiente]
+  Indústria, Comércio e Serviços: [industria, comercio_servicos, economia]
+  Direito e Defesa do Consumidor: [direito, comercio_servicos]
+  Direito Constitucional: [direito]
+  Finanças Públicas e Orçamento: [economia, adm_publica]
+  Homenagens e Datas Comemorativas: []
+  Política, Partidos e Eleições: [humanas, direito]
+  Direito e Justiça: [direito]
+  Ciências Exatas e da Terra: [ciencias]
+  Ciências Sociais e Humanas: [humanas]

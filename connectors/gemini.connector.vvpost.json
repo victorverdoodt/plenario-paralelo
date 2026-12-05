@@ -1,0 +1,20 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "gemini",
+  "name": "Google Gemini API",
+  "version": "1.0.0",
+  "description": "Catalogação às cegas de notícias e proposições (ADR-6; src/Plenario.Ingest/Ia). Plano gratuito, 20 pedidos por dia.",
+  "config": {
+    "baseUrl": "https://generativelanguage.googleapis.com",
+    "basePath": "/v1beta"
+  },
+  "endpoints": [
+    {
+      "id": "gerar",
+      "name": "Gerar conteúdo",
+      "method": "POST",
+      "path": "/models/{modelo}:generateContent",
+      "requiresAuth": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "cloudflare-email",
+  "name": "Cloudflare Email Sending",
+  "version": "1.0.0",
+  "description": "Envio do link de login por e-mail.",
+  "config": {
+    "baseUrl": "https://api.cloudflare.com",
+    "basePath": "/client/v4"
+  },
+  "endpoints": [
+    {
+      "id": "enviar",
+      "name": "Enviar e-mail",
+      "method": "POST",
+      "path": "/accounts/{{CF_ACCOUNT_ID}}/email/sending/send",
+      "requiresAuth": false
+    }
+  ]
+}

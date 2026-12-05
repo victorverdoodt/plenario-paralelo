@@ -10,6 +10,8 @@ A única diferença entre eles é quem decide cada proposição votada no Congre
 
 Como tudo o mais é igual, qualquer diferença entre as sociedades vem só do método de decisão.
 
+{{> include docs/arquitetura.md}}
+
 {{> include docs/metodologia.md}}
 
 {{> include docs/calibracao.md}}

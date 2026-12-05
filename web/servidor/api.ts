@@ -11,6 +11,7 @@ import { EIXOS } from "../src/sim/eixos.ts";
 import { descartavel } from "./descartaveis.ts";
 import { VERSAO_MATRIZES } from "../src/sim/matrizes.ts";
 import { VERSAO_CONHECIMENTO } from "../src/sim/conhecimento.ts";
+import { AREAS } from "../src/sim/areas.ts";
 
 export interface Stmt {
   bind(...valores: unknown[]): Stmt;
@@ -50,30 +51,40 @@ export const OPCOES_PERFIL = {
   escolaridade: ["ate_fundamental", "medio", "superior"],
   renda: ["ate_meio", "meio_a_1", "1_a_2", "2_a_5", "mais_5", "nao_sei"],
 } as const;
+/** Área de atuação ou formação (src/sim/areas.ts e config/tecnocracia.yaml). Opcional: perfis antigos não têm. */
+export const AREAS_PERFIL = AREAS.map(([id]) => id);
 type CampoPerfil = keyof typeof OPCOES_PERFIL;
 export const FAIXAS_RACIOCINIO = ["inicial", "intermediaria", "avancada"] as const;
 
 type Rede = typeof fetch;
+interface Contexto { req: Request; url: URL; env: Ambiente; rede: Rede; agora: Date }
+
+/**
+ * As rotas da API, numa tabela (método, caminho, função). O VVPost lê esta tabela do código e confere contra o
+ * catálogo (connectors/plenario-api.connector.vvpost.json): rota nova sem documentação vira aviso no lint.
+ */
+const ROTAS: [string, string, (c: Contexto) => Response | Promise<Response>][] = [
+  ["GET", "/api/config", (c) => json(config(c.env))],
+  ["GET", "/api/eu", (c) => eu(c.req, c.env, c.agora)],
+  ["GET", "/api/entrar/google", (c) => googleIr(c.url, c.env)],
+  ["GET", "/api/entrar/google/volta", (c) => googleVolta(c.req, c.url, c.env, c.rede, c.agora)],
+  ["POST", "/api/entrar/email", (c) => emailPedir(c.req, c.url, c.env, c.rede, c.agora)],
+  ["GET", "/api/entrar/email/volta", (c) => emailVolta(c.url, c.env, c.agora)],
+  ["POST", "/api/sair", (c) => sair(c.req, c.env)],
+  ["POST", "/api/votar", (c) => votar(c.req, c.url, c.env, c.rede, c.agora)],
+  ["POST", "/api/perfil", (c) => gravarPerfil(c.req, c.env, c.agora)],
+  ["POST", "/api/apagar", (c) => apagar(c.req, c.env, c.agora)],
+  ["GET", "/api/placar", (c) => placar(c.env)],
+];
 
 export async function tratar(req: Request, env: Ambiente, rede: Rede = fetch, agora = new Date()): Promise<Response> {
   const url = new URL(req.url);
-  const rota = url.pathname.replace(/^\/api/, "").replace(/\/$/, "") || "/";
+  const caminho = url.pathname.replace(/\/$/, "") || "/";
   try {
     if (req.method === "POST" && !origemValida(req, url)) return json({ erro: "origem inválida" }, 403);
-    switch (`${req.method} ${rota}`) {
-      case "GET /config": return json(config(env));
-      case "GET /eu": return await eu(req, env, agora);
-      case "GET /entrar/google": return await googleIr(url, env);
-      case "GET /entrar/google/volta": return await googleVolta(req, url, env, rede, agora);
-      case "POST /entrar/email": return await emailPedir(req, url, env, rede, agora);
-      case "GET /entrar/email/volta": return await emailVolta(url, env, agora);
-      case "POST /sair": return await sair(req, env);
-      case "POST /votar": return await votar(req, url, env, rede, agora);
-      case "POST /perfil": return await gravarPerfil(req, env, agora);
-      case "POST /apagar": return await apagar(req, env, agora);
-      case "GET /placar": return await placar(env);
-      default: return json({ erro: "rota não encontrada" }, 404);
-    }
+    const achada = ROTAS.find(([metodo, rota]) => metodo === req.method && rota === caminho);
+    if (!achada) return json({ erro: "rota não encontrada" }, 404);
+    return await achada[2]({ req, url, env, rede, agora });
   } catch (e) {
     if (e instanceof ErroHttp) return json({ erro: e.message }, e.status);
     console.error(e);
@@ -286,6 +297,8 @@ async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
   if (!(FAIXAS_RACIOCINIO as readonly string[]).includes(String(b.raciocinio))) throw new ErroHttp(400, "faixa de raciocínio inválida");
   if (b.versao_conhecimento !== VERSAO_CONHECIMENTO) throw new ErroHttp(400, "teste de conhecimento em versão antiga: refaça o teste");
   if (!(FAIXAS_RACIOCINIO as readonly string[]).includes(String(b.conhecimento))) throw new ErroHttp(400, "faixa de conhecimento inválida");
+  const area = b.area === undefined || b.area === null || b.area === "" ? null : String(b.area);
+  if (area !== null && !AREAS_PERFIL.includes(area)) throw new ErroHttp(400, "campo inválido: area");
   // Só a faixa de cada eixo (3 opções), nunca as respostas nem o score.
   const eixos = (b.eixos ?? {}) as Record<string, unknown>;
   const limpo: Record<string, string> = {};
@@ -296,13 +309,13 @@ async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
   }
   const t = agora.toISOString();
   await env.DB.prepare(
-    "INSERT INTO perfis (usuario_id, uf, faixa_etaria, escolaridade, renda, eixos, versao_teste, raciocinio, versao_matrizes, conhecimento, versao_conhecimento, consentimento_em, atualizado_em) " +
-    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (usuario_id) DO UPDATE SET uf = excluded.uf, faixa_etaria = excluded.faixa_etaria, " +
+    "INSERT INTO perfis (usuario_id, uf, faixa_etaria, escolaridade, renda, eixos, versao_teste, raciocinio, versao_matrizes, conhecimento, versao_conhecimento, area, consentimento_em, atualizado_em) " +
+    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (usuario_id) DO UPDATE SET uf = excluded.uf, faixa_etaria = excluded.faixa_etaria, area = excluded.area, " +
     "escolaridade = excluded.escolaridade, renda = excluded.renda, eixos = excluded.eixos, versao_teste = excluded.versao_teste, " +
     "raciocinio = excluded.raciocinio, versao_matrizes = excluded.versao_matrizes, " +
     "conhecimento = excluded.conhecimento, versao_conhecimento = excluded.versao_conhecimento, " +
     "consentimento_em = excluded.consentimento_em, atualizado_em = excluded.atualizado_em")
-    .bind(id, b.uf, b.faixa_etaria, b.escolaridade, b.renda, JSON.stringify(limpo), VERSAO_TESTE, b.raciocinio, VERSAO_MATRIZES, b.conhecimento, VERSAO_CONHECIMENTO, t, t).run();
+    .bind(id, b.uf, b.faixa_etaria, b.escolaridade, b.renda, JSON.stringify(limpo), VERSAO_TESTE, b.raciocinio, VERSAO_MATRIZES, b.conhecimento, VERSAO_CONHECIMENTO, area, t, t).run();
   return json({ ok: true, perfil: await situacaoPerfil(env, id) });
 }
 

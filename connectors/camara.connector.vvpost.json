@@ -1,0 +1,62 @@
+{
+  "$schema": "https://vvpost.dev/schemas/v1/connector.json",
+  "id": "camara",
+  "name": "Câmara dos Deputados (Dados Abertos)",
+  "version": "1.0.0",
+  "description": "Votações, votos, orientações, pauta do Plenário, proposições e temas oficiais. Lido pela rodada diária (src/Plenario.Ingest/Camara.cs, CamaraPauta.cs).",
+  "config": {
+    "baseUrl": "https://dadosabertos.camara.leg.br",
+    "basePath": "/api/v2"
+  },
+  "endpoints": [
+    {
+      "id": "votacoes",
+      "name": "Votações do período",
+      "method": "GET",
+      "path": "/votacoes",
+      "requiresAuth": false
+    },
+    {
+      "id": "votos",
+      "name": "Votos de uma votação",
+      "method": "GET",
+      "path": "/votacoes/{id}/votos",
+      "requiresAuth": false
+    },
+    {
+      "id": "orientacoes",
+      "name": "Orientações de bancada",
+      "method": "GET",
+      "path": "/votacoes/{id}/orientacoes",
+      "requiresAuth": false
+    },
+    {
+      "id": "proposicoes",
+      "name": "Busca de proposições",
+      "method": "GET",
+      "path": "/proposicoes",
+      "requiresAuth": false
+    },
+    {
+      "id": "proposicao",
+      "name": "Uma proposição",
+      "method": "GET",
+      "path": "/proposicoes/{id}",
+      "requiresAuth": false
+    },
+    {
+      "id": "temas",
+      "name": "Temas oficiais da proposição",
+      "method": "GET",
+      "path": "/proposicoes/{id}/temas",
+      "requiresAuth": false
+    },
+    {
+      "id": "eventos",
+      "name": "Pauta do Plenário",
+      "method": "GET",
+      "path": "/eventos",
+      "requiresAuth": false
+    }
+  ]
+}

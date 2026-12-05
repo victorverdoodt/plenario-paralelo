@@ -21,7 +21,10 @@ Opinião política é dado pessoal sensível na LGPD (art. 5º, II, e art. 11). 
    - escolaridade (3);
    - renda domiciliar por pessoa em salários mínimos (5 faixas, mais "prefiro não dizer");
    - a faixa de cada eixo (3 por eixo);
-   - a faixa do teste de matrizes e a do teste de conhecimento (inicial, intermediária ou avançada).
+   - a faixa do teste de matrizes e a do teste de conhecimento (inicial, intermediária ou avançada);
+   - a área de atuação ou formação, numa lista fechada (`config/tecnocracia.yaml`), opcional para perfis antigos. Ela só
+     serve à Tecnocracia por área: o voto vale mais quando a área bate com o tema oficial da Câmara da proposição.
+     É autodeclarada, e é o primeiro atributo cortado na agregação (`0005_area`).
 
    As respostas, o score dos eixos e o número de acertos nas matrizes ficam no navegador.
 3. **Consentimento explícito** numa caixa própria, com a finalidade escrita: ponderar e corrigir os votos. Sem a caixa marcada, a API recusa o perfil (`consentimento_em` registra quando).

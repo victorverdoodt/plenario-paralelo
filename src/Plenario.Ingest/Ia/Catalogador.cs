@@ -461,6 +461,7 @@ public static class EscritorYaml
             ["posicao"] = p.Posicao,
             ["efeitos"] = Efeitos(p.Efeitos),
             ["locais"] = p.Locais,
+            ["temas"] = p.Temas,
             ["fonte"] = p.Fonte,
             ["fontes"] = Fontes(p.Fontes),
             ["status"] = p.Status,

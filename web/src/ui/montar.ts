@@ -2,11 +2,12 @@
 
 import { ATALHOS, ESPECTROS, aplicar, regraDe, type Regra, type Urna } from "../sim/sociedade";
 import { EIXOS, NOME_FAIXA } from "../sim/eixos";
+import { NOME_AREA } from "../sim/areas";
 import { lerResultado } from "./teste";
 import type { Resultado } from "../tipos";
 
 const NOMES: Record<string, string> = {
-  regiao: "Região", renda_quintil: "Renda", faixa_etaria: "Idade", escolaridade: "Escolaridade",
+  regiao: "Região", renda_quintil: "Renda", faixa_etaria: "Idade", escolaridade: "Escolaridade", area: "Área",
   ...Object.fromEntries(EIXOS.map((e) => [e.id === "economica" ? "espectro_economico" : "espectro_" + e.id, e.nome])),
 };
 const LARGURA_COMO_VOCE = 0.35;
@@ -16,6 +17,7 @@ const VALORES: Record<string, string> = {
   "16_29": "16 a 29", "30_44": "30 a 44", "45_59": "45 a 59", "60_mais": "60 ou mais",
   ate_fundamental: "Até fundamental", medio: "Médio", superior: "Superior",
   ...NOME_FAIXA,
+  ...NOME_AREA,
 };
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, texto?: string): HTMLElementTagNameMap[K] {

@@ -19,6 +19,7 @@ try
         "exportar-series" => ComandosDiarios.ExportarSeries(opcoes),
         "ingerir" when opcoes.Sub == "pauta" => await ComandosDiarios.Pauta(opcoes),
         "ingerir" when opcoes.Sub == "proposicoes" => await ComandosDiarios.Proposicoes(opcoes),
+        "ingerir" when opcoes.Sub == "temas" => await ComandosDiarios.Temas(opcoes),
         "ingerir" => await Comandos.Ingerir(opcoes),
         "catalogar" when opcoes.Sub == "choques" => await ComandosDiarios.CatalogarChoques(opcoes),
         "catalogar" when opcoes.Sub == "proposicoes" => await ComandosDiarios.CatalogarProposicoes(opcoes),
@@ -89,6 +90,8 @@ static class Comandos
                       IA transforma as notícias do dia em choques (precisa de ANTHROPIC_API_KEY).
             catalogar proposicoes [--max 15] [--seco]
                       IA cataloga às cegas as proposições em pauta que ainda não têm modelo.
+            ingerir   temas
+                      Temas oficiais da Câmara nas proposições modeladas que ainda não têm (Tecnocracia por área).
             abertas   [--saida out/abertas.json] [--cenario <arquivo> para usar as pastas de dados dele]
                       O que o cidadão pode votar agora: em pauta e ainda não votado na Câmara.
             exportar-votacoes [--saida out/votacoes] [--cenario <arquivo>]

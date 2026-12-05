@@ -4,6 +4,7 @@
 import { EIXOS, faixa, NOME_FAIXA } from "../sim/eixos";
 import { NOME_FAIXA_RACIOCINIO } from "../sim/matrizes";
 import { VERSAO_CONHECIMENTO } from "../sim/conhecimento";
+import { AREAS } from "../sim/areas";
 import type { Participacao } from "./participacao";
 import { lerResultado, type Teste } from "./teste";
 import { lerFaixaRaciocinio, TesteMatrizes } from "./matrizes";
@@ -16,6 +17,8 @@ const CAMPOS: { id: string; rotulo: string; opcoes: [string, string][] }[] = [
   { id: "renda", rotulo: "Renda da casa dividida pelo número de moradores", opcoes: [
     ["ate_meio", "Até ½ salário mínimo por pessoa"], ["meio_a_1", "De ½ a 1 salário mínimo"], ["1_a_2", "De 1 a 2 salários mínimos"],
     ["2_a_5", "De 2 a 5 salários mínimos"], ["mais_5", "Mais de 5 salários mínimos"], ["nao_sei", "Prefiro não dizer"]] },
+  // Tecnocracia por área: só a categoria (nunca empresa, cargo ou texto livre), autodeclarada
+  { id: "area", rotulo: "Área de atuação ou formação (na Tecnocracia por área, conta mais nos temas dela)", opcoes: AREAS },
 ];
 const CHAVE_RASCUNHO = "plenario.perfil.rascunho";
 const CHAVE_PASSO = "plenario.wizard";
@@ -288,6 +291,7 @@ export class Perfil {
     linha("Idade", nome("faixa_etaria"));
     linha("Escolaridade", nome("escolaridade"));
     linha("Renda", nome("renda"));
+    linha("Área", nome("area"));
     if (res) linha("Eixos", EIXOS.map((x) => `${x.nome}: ${NOME_FAIXA[faixa(res[x.id], x.faixas)] ?? "centro"}`).join(" · "));
     if (rac) linha("Raciocínio", `faixa ${NOME_FAIXA_RACIOCINIO[rac]}`);
     const con = lerFaixaConhecimento();

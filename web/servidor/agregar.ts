@@ -24,6 +24,8 @@ export interface CelulaD1 {
   escolaridade: string | null;
   raciocinio: string | null;
   conhecimento?: string | null;
+  /** Área de atuação ou formação (Tecnocracia por área); perfis antigos não têm. */
+  area?: string | null;
   /** 1 se a conta tinha menos de NOVA_DIAS quando votou. */
   nova?: number;
   n: number;
@@ -50,7 +52,7 @@ const QUINTIL: Record<string, string> = { ate_meio: "q1", meio_a_1: "q2", "1_a_2
 const SCORE_RACIOCINIO: Record<string, number> = { inicial: 0.21, intermediaria: 0.625, avancada: 0.917 };
 
 /** Ordem em que os atributos saem quando a célula é pequena: primeiro os que não entram na pós-estratificação. */
-const ORDEM_CORTE = ["faixa_etaria", "escolaridade", "score_conhecimento_politico", "score_raciocinio", "renda_quintil", "regiao"] as const;
+const ORDEM_CORTE = ["area", "faixa_etaria", "escolaridade", "score_conhecimento_politico", "score_raciocinio", "renda_quintil", "regiao"] as const;
 
 interface Grupo { atributos: Record<string, string>; scores: Record<string, number>; n: number; peso: number }
 
@@ -67,6 +69,7 @@ function deCelula(c: CelulaD1): Grupo {
   if (c.renda && QUINTIL[c.renda]) atributos.renda_quintil = QUINTIL[c.renda];
   if (c.faixa_etaria) atributos.faixa_etaria = c.faixa_etaria;
   if (c.escolaridade) atributos.escolaridade = c.escolaridade;
+  if (c.area) atributos.area = c.area;
   if (c.raciocinio && SCORE_RACIOCINIO[c.raciocinio] !== undefined) scores.score_raciocinio = SCORE_RACIOCINIO[c.raciocinio];
   // conhecimento usa os mesmos cortes de acertos (12 perguntas), então o mesmo centro de faixa
   if (c.conhecimento && SCORE_RACIOCINIO[c.conhecimento] !== undefined) scores.score_conhecimento_politico = SCORE_RACIOCINIO[c.conhecimento];
@@ -141,7 +144,7 @@ export function consulta(abertas: readonly { id: string; abertaDesde: string }[]
   const idade = "(julianday(v.atualizado_em) - julianday(u.criado_em))";
   return `WITH ${ab}
 SELECT v.proposicao AS proposicao, v.voto AS voto, p.uf AS uf, p.renda AS renda, p.faixa_etaria AS faixa_etaria,
-  p.escolaridade AS escolaridade, p.raciocinio AS raciocinio, p.conhecimento AS conhecimento,
+  p.escolaridade AS escolaridade, p.raciocinio AS raciocinio, p.conhecimento AS conhecimento, p.area AS area,
   CASE WHEN ${idade} < ${CONTAS.NOVA_DIAS} THEN 1 ELSE 0 END AS nova,
   COUNT(*) AS n,
   SUM(CASE WHEN ab.desde IS NOT NULL AND substr(u.criado_em, 1, 10) > ab.desde THEN 0.0 ELSE 1.0 END
@@ -150,7 +153,7 @@ SELECT v.proposicao AS proposicao, v.voto AS voto, p.uf AS uf, p.renda AS renda,
 FROM votos v JOIN usuarios u ON u.id = v.usuario_id
 LEFT JOIN perfis p ON p.usuario_id = v.usuario_id
 LEFT JOIN ab ON ab.prop = v.proposicao
-GROUP BY v.proposicao, v.voto, p.uf, p.renda, p.faixa_etaria, p.escolaridade, p.raciocinio, p.conhecimento, nova`;
+GROUP BY v.proposicao, v.voto, p.uf, p.renda, p.faixa_etaria, p.escolaridade, p.raciocinio, p.conhecimento, p.area, nova`;
 }
 
 /** A mesma consulta sem datas de abertura (para testes e uso manual). */
