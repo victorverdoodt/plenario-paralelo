@@ -8,13 +8,18 @@ import { FIGURAS } from "../../src/sim/ideologias.ts";
 const UA = { "User-Agent": "figuras-pipeline/1.0 (retratos com licença livre)" };
 const LIVRE = /^(public domain|pd\b|pd-|cc0|cc[ -]by(-sa)?[ -]\d)/i;
 
+const espera = (ms: number) => new Promise((ok) => setTimeout(ok, ms));
+// Uma chamada por vez, com folga entre elas; em 429/503 respeita o Retry-After.
 async function json(url: string): Promise<any> {
-  for (let t = 0; t < 3; t++) {
+  let ultimo = 0;
+  for (let t = 0; t < 6; t++) {
+    await espera(400);
     const r = await fetch(url, { headers: UA });
     if (r.ok) return r.json();
-    await new Promise((ok) => setTimeout(ok, 1500 * (t + 1)));
+    ultimo = r.status;
+    await espera(1000 * (Number(r.headers.get("retry-after")) || 5 * (t + 1)));
   }
-  throw new Error(`falhou: ${url}`);
+  throw new Error(`HTTP ${ultimo}: ${url}`);
 }
 const ano = (claim: any): number | null => {
   const t = claim?.mainsnak?.datavalue?.value?.time as string | undefined;
@@ -22,8 +27,13 @@ const ano = (claim: any): number | null => {
 };
 const limpa = (html?: string) => (html ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 
-const saida = [];
+const saida: object[] = [];
 for (const f of FIGURAS) {
+  try { saida.push(await buscar(f)); } catch (e) { saida.push({ id: f.id, aceita: false, motivo: String(e) }); console.log(`${f.id}: erro ${e}`); }
+}
+writeFileSync(new URL("./fontes.json", import.meta.url), JSON.stringify(saida, null, 2) + "\n");
+
+async function buscar(f: (typeof FIGURAS)[number]) {
   const [nasc, morte] = f.anos.split("–").map(Number);
   const busca = await json(`https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=pt&uselang=pt&limit=7&search=${encodeURIComponent(f.nome)}`);
   let achou: { qid: string; arquivo: string } | null = null;
@@ -33,18 +43,17 @@ for (const f of FIGURAS) {
     const arquivo = e.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
     if (arquivo) { achou = { qid: s.id, arquivo }; break; }
   }
-  if (!achou) { saida.push({ id: f.id, aceita: false, motivo: "sem retrato no Wikidata" }); continue; }
+  if (!achou) return { id: f.id, aceita: false, motivo: "sem retrato no Wikidata" };
   const q = await json(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1024&titles=${encodeURIComponent("File:" + achou.arquivo)}`);
   const info = (Object.values(q.query.pages)[0] as any).imageinfo?.[0];
   const m = info?.extmetadata ?? {};
   const licenca = limpa(m.LicenseShortName?.value);
   const aceita = LIVRE.test(licenca);
-  saida.push({
+  console.log(`${f.id}: ${aceita ? "ok" : "recusada"} (${licenca || "?"})`);
+  return {
     id: f.id, qid: achou.qid, arquivo: achou.arquivo, aceita, licenca,
     autor: limpa(m.Artist?.value) || "desconhecido", licencaUrl: m.LicenseUrl?.value ?? null,
     pagina: info?.descriptionurl, url: info?.thumburl ?? info?.url,
     ...(aceita ? {} : { motivo: "licença não livre" }),
-  });
-  console.log(`${f.id}: ${aceita ? "ok" : "recusada"} (${licenca || "?"})`);
+  };
 }
-writeFileSync(new URL("./fontes.json", import.meta.url), JSON.stringify(saida, null, 2) + "\n");
