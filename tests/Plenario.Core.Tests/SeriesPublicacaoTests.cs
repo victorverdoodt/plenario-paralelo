@@ -20,12 +20,12 @@ public class SeriesPublicacaoTests
     }
 
     [Fact]
-    public void As_tres_series_novas_estao_no_yaml_e_ligadas_aos_indicadores()
+    public void As_series_de_publicacao_estao_no_yaml_e_ligadas_aos_indicadores()
     {
         var raiz = AppContext.BaseDirectory;
         while (!File.Exists(Path.Combine(raiz, "data", "fontes", "series.yaml"))) raiz = Path.GetDirectoryName(raiz)!;
         var lista = ListaSeries.Carregar(Path.Combine(raiz, "data", "fontes", "series.yaml"));
-        foreach (var ind in new[] { "carga_tributaria", "produtividade", "burocracia" })
+        foreach (var ind in new[] { "carga_tributaria", "produtividade", "burocracia", "idh", "saneamento" })
         {
             var s = Assert.Single(lista.Series, x => x.Indicador == ind);
             Assert.Equal("publicacao", s.Fonte);
