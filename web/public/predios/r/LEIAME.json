@@ -1,0 +1,13 @@
+{
+ "fonte": "Overture Maps Foundation, buildings 2026-11-18.0 (ODbL; inclui © colaboradores do OpenStreetMap, Microsoft e Google)",
+ "formato": "Int16 little-endian, 6 valores por prédio",
+ "colunas": [
+  "dx_1e5_grau",
+  "dy_1e5_grau",
+  "comprimento_m",
+  "largura_m",
+  "angulo_graus",
+  "altura_m"
+ ],
+ "max_por_lugar": 20000
+}

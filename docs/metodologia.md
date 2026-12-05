@@ -145,6 +145,15 @@ por `scripts/geo/predios/ov_cidades.py` num raio que cresce com a população (0
 `web/public/predios/m/<código IBGE>.json`, com o índice em `indice.json`. A câmera mostra os prédios do lugar mais próximo
 do centro da tela, seja capital ou não.
 
+De perto (nível rua), cada lugar mostra **todos** os prédios do centro (raio de 0,015 grau nas capitais e 0,01 nas
+outras cidades, até 20 mil, os mais perto do centro primeiro), cada um com o retângulo orientado do contorno real
+(comprimento, largura e direção) e a altura do Overture ou, sem ela, andares x 3 m. Saem de
+`scripts/geo/predios/ov_rua.py` em `web/public/predios/r/<id>.bin` (Int16, 6 valores por prédio; ver `LEIAME.json`)
+e só são baixados quando a câmera chega perto. Nos níveis cidade e bairro, cada célula vira alguns prédios de tamanho
+e cor sorteados de forma estável: a posição da mancha urbana é real, o desenho dentro da célula não. Sem altura
+registrada, a altura é sorteada entre 1 e 4 andares. A cidade inteira assenta numa base plana na altura do degrau
+mais alto sob ela, porque o mapa é feito de hexágonos de ~33 km em degraus e uma cidade cobre vários deles.
+
 ### Desmatamento
 
 `web/src/dados/desmatamento.json`, gerado por `scripts/geo/gerar_desmatamento.py`, traz para cada hexágono a perda de
