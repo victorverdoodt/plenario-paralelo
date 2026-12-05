@@ -15,7 +15,7 @@ public sealed class IngestorCamara
     public IngestorCamara(ClienteHttp http) => _http = http;
 
     /// <summary>Quantas votações detalhar ao mesmo tempo (3 pedidos cada): rápido sem pesar na API da Câmara.</summary>
-    public int Paralelo { get; init; } = 5;
+    public int Paralelo { get; init; } = 3;
 
     /// <param name="conhecidas">Ids já gravados: não são detalhados de novo, a não ser que sejam de <paramref name="refazerDesde"/>
     /// em diante (votações recentes ainda podem ser corrigidas pela Câmara). Nulo = detalha todas.</param>
@@ -24,7 +24,7 @@ public sealed class IngestorCamara
     {
         var r = new List<Votacao>();
         using var vagas = new SemaphoreSlim(Math.Max(1, Paralelo));
-        int puladas = 0;
+        int puladas = 0, falhas = 0;
         // A API limita o intervalo de datas por consulta; vamos mês a mês.
         for (var ini = de; ini <= ate; ini = ini.AddMonths(1))
         {
@@ -54,6 +54,13 @@ public sealed class IngestorCamara
                         Console.Error.WriteLine($"aviso: votação {id} sem detalhe na API (404), pulada");
                         return null;
                     }
+                    catch (HttpRequestException ex)
+                    {
+                        // uma votação que falhou (mesmo depois de esperar) não derruba a coleta inteira: fica para a próxima rodada
+                        Interlocked.Increment(ref falhas);
+                        Console.Error.WriteLine($"aviso: votação {id} não baixou ({ex.Message}); fica para a próxima rodada");
+                        return null;
+                    }
                     finally { vagas.Release(); }
                 }).ToList();
                 foreach (var v in await Task.WhenAll(tarefas)) if (v is not null) r.Add(v);
@@ -61,6 +68,9 @@ public sealed class IngestorCamara
             }
         }
         if (puladas > 0) Console.WriteLine($"  {puladas} votações já gravadas não foram baixadas de novo");
+        if (falhas > 0) Console.WriteLine($"  {falhas} votações não baixaram e ficam para a próxima rodada");
+        // se quase nada veio, a API está fora: melhor falhar e avisar do que gravar um mês pela metade sem dizer nada
+        if (falhas > 0 && falhas > r.Count) throw new HttpRequestException($"a API da Câmara recusou {falhas} de {falhas + r.Count} votações");
         return r;
     }
 

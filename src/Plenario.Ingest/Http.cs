@@ -27,10 +27,14 @@ public sealed class ClienteHttp
             using var resp = await _http.SendAsync(req, ct);
             if (resp.IsSuccessStatusCode)
                 return await JsonDocument.ParseAsync(await resp.Content.ReadAsStreamAsync(ct), cancellationToken: ct);
-            bool temporario = resp.StatusCode is HttpStatusCode.TooManyRequests or >= HttpStatusCode.InternalServerError;
-            if (!temporario || tentativa >= 4)
+            bool excesso = resp.StatusCode == HttpStatusCode.TooManyRequests;
+            bool temporario = excesso || resp.StatusCode >= HttpStatusCode.InternalServerError;
+            // "Pedidos demais" (429) é a API pedindo calma: espera mais e tenta mais vezes, respeitando o Retry-After.
+            if (!temporario || tentativa >= (excesso ? 8 : 4))
                 throw new HttpRequestException($"GET {url} falhou: {(int)resp.StatusCode} {resp.ReasonPhrase}");
-            await Task.Delay(TimeSpan.FromSeconds(Math.Pow(2, tentativa)), ct);
+            var espera = resp.Headers.RetryAfter?.Delta
+                ?? TimeSpan.FromSeconds(Math.Min(60, Math.Pow(2, tentativa)) + Random.Shared.NextDouble() * (excesso ? 3 : 0.5));
+            await Task.Delay(espera, ct);
         }
     }
 }
