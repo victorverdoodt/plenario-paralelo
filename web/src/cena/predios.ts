@@ -114,7 +114,9 @@ export class PrediosReais {
   private ruas = new Map<string, Promise<Int16Array | null>>();
   private vias = new Map<string, Promise<Int16Array | null>>();
   private relevos = new Map<string, Promise<Relevo | null>>();
-  private materialVias = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide });
+  // a rua é desenhada um pouco à frente do chão (polygonOffset), para não sumir nele onde os dois quase se tocam
+  private materialVias = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide,
+    polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
   private materialChao = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.97, flatShading: true, side: THREE.DoubleSide });
   private cidade: Cidade | null = null;
   private carregando: string | null = null;
@@ -220,18 +222,24 @@ export class PrediosReais {
         const a = k + 2 + p * 2, b = a + 2;
         // trecho fora dos hexes da cidade fica de fora (a rua acaba na borda do hex, como os prédios)
         if (!dentro(lat0 + (v[a + 1] + v[b + 1]) / 2e5, lon0 + (v[a] + v[b]) / 2e5)) continue;
-        const [x1, z1] = projetar(lat0 + v[a + 1] / 1e5, lon0 + v[a] / 1e5);
-        const [x2, z2] = projetar(lat0 + v[b + 1] / 1e5, lon0 + v[b] / 1e5);
+        const [xa, za] = projetar(lat0 + v[a + 1] / 1e5, lon0 + v[a] / 1e5);
+        const [xb, zb] = projetar(lat0 + v[b + 1] / 1e5, lon0 + v[b] / 1e5);
+        // trecho longo vira pedaços de uns 60 m, cada um com a altura do terreno, para a rua acompanhar o morro
+        const partes = elev === PLANO ? 1 : Math.min(40, Math.max(1, Math.ceil(Math.hypot(xb - xa, zb - za) / (60 * METRO))));
+        for (let pp = 0; pp < partes; pp++) {
+        const x1 = xa + ((xb - xa) * pp) / partes, z1 = za + ((zb - za) * pp) / partes;
+        const x2 = xa + ((xb - xa) * (pp + 1)) / partes, z2 = za + ((zb - za) * (pp + 1)) / partes;
         const dx = x2 - x1, dz = z2 - z1, l = Math.hypot(dx, dz) || 1;
         // prolonga meia largura nas pontas para os trechos se emendarem sem buraco nas curvas
         const ex = (dx / l) * meia, ez = (dz / l) * meia, nx = -ez, nz = ex;
         const i0 = pos.length / 3;
         pos.push(x1 - ex + nx, yy, z1 - ez + nz, x1 - ex - nx, yy, z1 - ez - nz, x2 + ex + nx, yy, z2 + ez + nz, x2 + ex - nx, yy, z2 + ez - nz);
         // a rua sobe e desce com o morro (um pouco acima do chão, para não sumir dentro dele entre dois pontos da grade)
-        const e1 = elev(lat0 + v[a + 1] / 1e5, lon0 + v[a] / 1e5) + 0.6, e2 = elev(lat0 + v[b + 1] / 1e5, lon0 + v[b] / 1e5) + 0.6;
+        const e1 = elev(-z1 - 14, x1 - 52) + 1.5, e2 = elev(-z2 - 14, x2 - 52) + 1.5;
         el.push(e1, e1, e2, e2);
         for (let q = 0; q < 4; q++) cor.push(c.r, c.g, c.b);
         idx.push(i0, i0 + 2, i0 + 1, i0 + 1, i0 + 2, i0 + 3);
+        }
       }
       k += 2 + n * 2;
     }
@@ -355,7 +363,10 @@ export class PrediosReais {
     const u = Math.min(t.n - 1.001, Math.max(0, (lon - (lon0 - t.r)) * f)), w = Math.min(t.n - 1.001, Math.max(0, ((lat0 + t.r) - lat) * f));
     const j = Math.floor(u), i = Math.floor(w), fu = u - j, fw = w - i, n = t.n;
     const a = (k: number) => Math.max(0, t.m[k]);
-    return a(i * n + j) * (1 - fu) * (1 - fw) + a(i * n + j + 1) * fu * (1 - fw) + a((i + 1) * n + j) * (1 - fu) * fw + a((i + 1) * n + j + 1) * fu * fw;
+    // a mesma interpolação dos dois triângulos da malha do chão (diagonal do nordeste ao sudoeste), para o que pousa
+    // nele ficar exatamente na superfície desenhada, nem enterrado nem no ar
+    const no = a(i * n + j), ne = a(i * n + j + 1), so = a((i + 1) * n + j), se = a((i + 1) * n + j + 1);
+    return fu + fw <= 1 ? no + (ne - no) * fu + (so - no) * fw : se + (so - se) * (1 - fu) + (ne - se) * (1 - fw);
   }
 
   /**
