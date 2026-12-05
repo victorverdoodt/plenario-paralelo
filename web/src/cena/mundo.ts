@@ -773,7 +773,7 @@ export class Mundo {
     if (Math.abs(near - this.camera.near) / this.camera.near > 0.2) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
     // O alvo da câmera desce até o chão da cidade na tela (não da capital do estado: em outra cidade, a altitude é outra).
     const lugar = this.predios.lugarAtivo;
-    if (lugar) alvo.y += (this.alturaEm(lugar.lat, lugar.lon) - alvo.y) * 0.2;
+    if (lugar) alvo.y += (this.predios.centroChao - alvo.y) * 0.2;
     if (uf !== this.ufVista) {
       this.ufVista = uf;
       this.atualizarCasas();
