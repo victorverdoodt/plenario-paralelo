@@ -353,6 +353,22 @@ button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-v
   .teste .regua { grid-template-columns: 72px 1fr 72px; }
 }
 .so-menu { display: none; }
+/* No celular o menu esconde as ações, mas Votar e Participe, as duas entradas principais, ficam sempre à vista no topo. */
+.topo-celular { display: none; }
+@media (max-width: 980px) {
+  .topo-celular { display: block; padding: 8px 12px; white-space: nowrap; }
+  #votar-topo { margin-left: auto; }
+  #participe-topo ~ #menu { margin-left: 0; }
+  #acoes #abrir-teste, #acoes #abrir-abertas { display: none; }
+}
+/* Celular: marca e menu na primeira linha; Votar e Participe, lado a lado e largos, na segunda. */
+@media (max-width: 760px) {
+  #menu { order: 1; margin-left: auto; }
+  #participe-topo ~ #menu { margin-left: auto; }
+  .topo-celular { order: 2; flex: 1 1 40%; margin: 0; text-align: center; padding: 9px 10px; font-size: 15px; font-weight: 700; }
+  #votar-topo { margin-left: 0; background: #fff1c2; border-color: #ffcf4a; }
+  .abas { order: 3; }
+}
 @media (max-width: 980px) { #acoes .so-menu { display: block; } }
 
 /* Última consolidação e contagem para a próxima */
@@ -448,7 +464,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-v
   .ao-vivo .itens > .item:nth-child(even) { border-left: 0; }
 }
 @media (max-width: 760px) {
-  .ao-vivo { top: 104px; left: 8px; right: 8px; }
+  /* --fim-topo: onde o topo termina, medido no main.ts (o topo do celular tem altura variável). */
+  .ao-vivo { top: calc(var(--fim-topo, 96px) + 8px); left: 8px; right: 8px; }
   .ao-vivo .itens { border-radius: 12px; }
   .ao-vivo .item { padding: 6px 10px; }
   .selo-vivo small { display: none; }

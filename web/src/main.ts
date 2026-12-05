@@ -73,11 +73,16 @@ async function iniciar() {
   mostrarAtualizacao(baseDados());
   const gaveta = new Gaveta(baseDados());
   const gavetaPronta = gaveta.carregar();
-  gavetaPronta.then((n) => { $("#n-abertas").textContent = String(n); });
+  gavetaPronta.then((n) => { $("#n-abertas").textContent = String(n); $("#n-abertas-topo").textContent = String(n); });
   $("#abrir-abertas").onclick = () => gaveta.abrir("abertas");
+  $("#votar-topo").onclick = () => gaveta.abrir("abertas");
   $("#abrir-votos").onclick = () => gaveta.abrir("votos");
   $("#abrir-real").onclick = () => gaveta.abrir("real");
   // Menu do celular: as ações do topo viram uma lista que abre e fecha.
+  const topo = $("#topo");
+  const medirTopo = () => document.documentElement.style.setProperty("--fim-topo", `${Math.round(topo.getBoundingClientRect().bottom)}px`);
+  new ResizeObserver(medirTopo).observe(topo);
+  medirTopo();
   const menu = $("#menu"), acoes = $("#acoes");
   const fecharMenu = () => { acoes.classList.remove("aberto"); menu.setAttribute("aria-expanded", "false"); };
   menu.onclick = () => { const a = acoes.classList.toggle("aberto"); menu.setAttribute("aria-expanded", String(a)); };
@@ -179,6 +184,7 @@ async function iniciar() {
   const perfil = new Perfil(gaveta.participacao, teste);
   gaveta.participacao.pedirPerfil = () => perfil.abrir();
   $("#abrir-teste").onclick = () => perfil.abrir();
+  $("#participe-topo").onclick = () => perfil.abrir();
   if (location.hash === "#participar") perfil.abrir();
   if (location.hash === "#teste") teste.abrir();
 
