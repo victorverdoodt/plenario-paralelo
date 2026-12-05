@@ -20,9 +20,11 @@ pull request citando a fonte.
 | `divida_publica` | 76,1% do PIB | Banco Central, dívida bruta do governo geral, dez/24 ([BCB](https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202501_Texto_de_estatisticas_fiscais.pdf)) | verificado |
 | `servicos_publicos` | 50 | índice de referência | suposição |
 | `seguranca` | 59,4 | 100 − 2,5 × homicídios por 100 mil habitantes em 12 meses (Sinesp, mar/24 a fev/25: 16,3); ver "Calibração automática" | convenção calibrada |
-| `meio_ambiente` | 50 | índice de referência; candidato: desmatamento anual do PRODES (Inpe) | suposição |
-| `liberdades` | 70 | índice de referência; candidato: subíndice de liberdades civis do V-Dem | suposição |
+| `meio_ambiente` | 50 | índice de referência; a variação é calibrada pelos focos de queimada do satélite de referência (INPE), soma de 12 meses: +10% de focos = −1 ponto | convenção calibrada |
+| `liberdades` | 87,1 | V-Dem v16, índice de liberdades civis do Brasil em 2025 (0,871) × 100 ([Our World in Data](https://ourworldindata.org/grapher/civil-liberties-index-vdem?country=~BRA)) | verificado |
 | `idh` | 0,805 | PNUD, IBGE e FJP, Radar IDHM 2026: IDHM do Brasil em 2024, calculado com a PNAD Contínua ([PNUD](https://www.undp.org/pt/node/586216)) | verificado |
+| `educacao` | 5,0 | INEP, Ideb 2023 dos anos finais do fundamental, todas as redes; 5,3 em 2025 ([Agência Gov](https://agenciagov.ebc.com.br/noticias/202608/ideb-avanca-em-todas-as-etapas-da-educacao-basica)) | verificado |
+| `mortalidade_infantil` | 12,3 por mil | IBGE, Tábuas Completas de Mortalidade 2024 ([IBGE](https://biblioteca.ibge.gov.br/visualizacao/periodicos/3097/tcmb_2024.pdf)) | verificado |
 | `saneamento` | 62,3% | Ministério das Cidades, SINISA 2025: população total atendida por rede coletora de esgoto em 2024, IES0001 ([relatório](https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/RELATORIO_SINISA_ESGOTAMENTO_SANITARIO_2025.pdf), p. 20) | verificado |
 
 ## População

@@ -47,3 +47,25 @@ export async function buscarTempo(): Promise<TempoCapital[]> {
     dia: x.current.is_day === 1,
   }));
 }
+
+const URL_AR = "https://air-quality-api.open-meteo.com/v1/air-quality";
+
+/** Partículas finas (PM2,5, µg/m³) agora nas capitais, pelo modelo CAMS do Copernicus via Open-Meteo (sem chave). */
+export async function buscarAr(): Promise<Map<string, number>> {
+  const q = new URLSearchParams({
+    latitude: UFS.map((u) => u.capitalPos[0]).join(","),
+    longitude: UFS.map((u) => u.capitalPos[1]).join(","),
+    current: "pm2_5",
+    timezone: "America/Sao_Paulo",
+  });
+  const r = await fetch(`${URL_AR}?${q}`);
+  if (!r.ok) throw new Error(`Open-Meteo (ar) respondeu ${r.status}`);
+  const json = await r.json();
+  const lista = (Array.isArray(json) ? json : [json]) as { current?: Record<string, number | null> }[];
+  const m = new Map<string, number>();
+  lista.forEach((x, i) => {
+    const v = x.current?.pm2_5;
+    if (typeof v === "number" && Number.isFinite(v)) m.set(UFS[i].uf, v);
+  });
+  return m;
+}

@@ -31,6 +31,7 @@ export interface SerieReal {
 
 const GRUPO: Record<string, string> = {
   mercado: "Mercado", commodities: "Commodities", producao: "Produção", economia: "Economia", familias: "Famílias", violencia: "Violência", social: "Social",
+  meio_ambiente: "Meio ambiente", servicos: "Serviços públicos", instituicoes: "Instituições", infraestrutura: "Infraestrutura",
 };
 
 type Nominal = [nome: string, partido: string, uf: string, voto: string];

@@ -24,6 +24,18 @@ e seguir os termos da fonte original.
 | Carga tributária | `data/fontes/series.yaml` | Tesouro Nacional, Boletim da Carga Tributária Bruta | Publicação oficial: citar a fonte |
 | IDH | `data/fontes/series.yaml` | PNUD, IBGE e Fundação João Pinheiro, Radar IDHM 2026 | Publicação oficial: citar a fonte |
 | Saneamento (coleta de esgoto) | `data/fontes/series.yaml` | Ministério das Cidades, SINISA | Dados abertos governamentais: uso livre, com citação da fonte |
+| Focos de queimada e alertas do DETER | `data/series/` | INPE, Programa Queimadas e DETER (TerraBrasilis) | Dados abertos do INPE: gratuitos, citar a fonte |
+| Ideb (Brasil e UF) | `data/fontes/series.yaml`, `web/src/sim/impacto.ts` | INEP | Dados públicos do INEP: citar a fonte |
+| Mortalidade infantil e expectativa de vida | `data/fontes/series.yaml` | IBGE, Tábuas Completas de Mortalidade | Dados abertos do IBGE: uso livre, com citação da fonte |
+| Gini por UF | `data/series/`, `web/src/sim/impacto.ts` | IBGE, PNAD Contínua (SIDRA 7435) | Dados abertos do IBGE: uso livre, com citação da fonte |
+| Despesa dos estados por função | `data/series/` | Tesouro Nacional, Siconfi (DCA) | Dados abertos governamentais: uso livre, com citação da fonte |
+| Empregos formais (Novo Caged) | `data/series/` | Ministério do Trabalho, via SGS do Banco Central | Dados abertos governamentais: uso livre, com citação da fonte |
+| Liberdades civis e democracia liberal | `data/fontes/series.yaml` | V-Dem v16, via Our World in Data | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): derivados destes números seguem a mesma licença |
+| Índice de Percepção da Corrupção | `data/fontes/series.yaml` | Transparência Internacional | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): "Corruption Perceptions Index by Transparency International is licensed under CC BY 4.0" |
+| Emissões de gases de efeito estufa | `data/fontes/series.yaml` | Observatório do Clima, SEEG 13 | Sem licença explícita; o SEEG pede citação ("Fonte: SEEG, seeg.eco.br") |
+| Horas e interrupções sem energia (DEC, FEC) | `data/fontes/series.yaml` | ANEEL | Dados públicos: citar a fonte |
+| Acessos de banda larga fixa | `data/fontes/series.yaml` | Anatel | Dados abertos governamentais: citar a fonte |
+| Qualidade do ar agora | consultado pelo navegador | Open-Meteo Air Quality, modelo CAMS (Copernicus) | Atribuir CAMS e Open-Meteo; uso não comercial gratuito |
 | Produtividade do trabalho | `data/fontes/series.yaml` | FGV IBRE, Observatório da Produtividade | Números copiados das publicações, com citação. Não redistribuímos os relatórios |
 | Ibovespa | `data/series/` | Cotação via Yahoo Finance | Só para referência no site. A redistribuição em massa segue os termos do Yahoo |
 | Notícias | `data/noticias/` | Feeds RSS de Agência Brasil, Agência Câmara, Agência Senado, Folha e g1 | Guardamos só título, resumo curto e link. O texto e os direitos são de cada veículo |

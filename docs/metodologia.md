@@ -53,6 +53,24 @@ do desemprego, da inflação e dos serviços públicos. Os dois saem uma vez por
 SINISA substituiu, tem outra metodologia e fica de fora. Sem lei que os mexa, os dois ficam parados no valor de partida,
 igual em todas as sociedades.
 
+Mais dois indicadores medem serviços públicos de forma direta: `educacao` é o Ideb dos anos finais do fundamental (INEP,
+todas as redes: 5,0 em 2023 e 5,3 em 2025) e `mortalidade_infantil` vem das Tábuas Completas de Mortalidade do IBGE
+(12,3 por mil nascidos vivos em 2024). Pesam 3% e 2% no bem-estar, tirados dos serviços públicos e da renda. O Ideb sai
+a cada dois anos e as tábuas, todo fim de novembro; os dois entram como séries de publicação.
+
+O índice de liberdades (0 a 100) começa no índice de liberdades civis do V-Dem v16 para o Brasil em 2025 (0,871 × 100),
+e a série `vdem_liberdades_civis` o calibra quando houver pontos bastantes. O índice de meio ambiente (0 a 100) usa a
+mesma regra da segurança com outra série: os focos de queimada do satélite de referência do INPE, somados em 12 meses,
+entram como exógena relativa (+10% de focos = −1 ponto), e o calibrador usa a mesma soma como alvo. A escala é convenção
+do projeto; o PRODES continua só no ritmo do desmatamento do mapa.
+
+Outras séries ficam no site para conferir, sem entrar na simulação: o Ideb dos anos iniciais e do ensino médio, a
+expectativa de vida, os alertas do DETER na Amazônia e no Cerrado, as emissões do SEEG, o Gini anual do IBGE (que
+também é alvo do indicador `desigualdade`), o estoque de empregos formais do Novo Caged (SGS 28763), a despesa por
+habitante dos estados com saúde e educação (Siconfi, DCA Anexo I-E, despesas liquidadas), o Índice de Percepção da
+Corrupção, a democracia liberal do V-Dem, as horas sem energia (DEC e FEC da ANEEL) e os acessos de banda larga fixa
+(Anatel).
+
 O índice de segurança (0 a 100) é calibrado pelos homicídios dolosos do Sinesp: a soma dos últimos 12 meses vira taxa
 por 100 mil habitantes (213,4 milhões, estimativa do IBGE para 2025) e o índice é `100 − 2,5 × taxa`, ou seja, 0 com
 40 homicídios por 100 mil e 100 com nenhum. O valor inicial do cenário (59,4) é essa conta em fevereiro de 2025. A
@@ -119,7 +137,10 @@ A faixa "ao vivo", os balões e as camadas do mapa traduzem os indicadores nacio
 | Mortes violentas | Anuário Brasileiro de Segurança Pública 2025 (FBSP), taxa por 100 mil em 2024 (20,8 no Brasil, 44.127 mortes) | proporcional a (100 − índice de segurança) / (100 − valor inicial) |
 | Pobreza e extrema pobreza | IBGE, Síntese de Indicadores Sociais 2025, PNAD Contínua 2024, linhas de US$ 8,30 e US$ 3,00 por dia (PPC 2021): 26,6% e 4,8% no Brasil | elasticidade −1,5 à renda e +2 ao Gini (extrema: −2 e +3) |
 | Renda por pessoa | IBGE, rendimento domiciliar per capita 2025 (R$ 2.316 no Brasil) | proporcional ao rendimento médio do trabalho |
+| Desigualdade | IBGE, PNAD Contínua 2025, Gini do rendimento domiciliar per capita por UF (SIDRA 7435; 0,511 no Brasil) | proporcional ao Gini nacional da simulação |
+| Educação | INEP, Ideb 2025 dos anos finais por UF (5,3 no Brasil). O valor do Paraná (5,9) veio da imprensa e precisa ser conferido na planilha do INEP | proporcional ao indicador `educacao` |
 | Tempo agora | Open-Meteo (CC BY 4.0), consultada pelo navegador com as coordenadas fixas das 27 capitais | não entra na simulação, só no mapa |
+| Ar agora | Open-Meteo Air Quality, PM2,5 do modelo CAMS (Copernicus), nas mesmas coordenadas. É modelo global de ~45 km, não medição de estação | não entra na simulação, só no mapa |
 
 As elasticidades são **suposições** de visualização, na faixa da literatura de crescimento e pobreza (Bourguignon, 2003). Elas servem para mostrar a direção e a ordem de grandeza, não para prever o número exato. A população é a do Censo 2022.
 

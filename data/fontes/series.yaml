@@ -90,3 +90,79 @@ series:
       desde: "2023-01-01", verificada: true, pagina: "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/RELATORIO_SINISA_ESGOTAMENTO_SANITARIO_2025.pdf",
       nota: "Ministério das Cidades, SINISA (anual; o relatório de cada ano traz o ano anterior). 2023 do relatório SINISA 2024, p. 19; 2024 do SINISA 2025, p. 20. O SNIS, que o SINISA substituiu, tem outra metodologia e fica de fora. No mesmo relatório, 51,8% do esgoto gerado é tratado; a água por rede chega a 84,1% (SINISA 2025, água, p. 20).",
       valores: { "2023-12-31": 59.7, "2024-12-31": 62.3 } }
+  # --- meio ambiente ---
+  - { id: focos_queimadas, nome: "Focos de queimada por mês (satélite de referência)", unidade: focos, fonte: inpe-queimadas, codigo: Brasil, grupo: meio_ambiente,
+      desde: "2015-01-01", verificada: false,
+      nota: "INPE, Programa Queimadas: focos ativos detectados pelo satélite de referência (AQUA), o único comparável ano a ano. Anos fechados do arquivo anual Brasil_sat_ref; o ano corrente dos arquivos mensais, filtrando a referência. Na simulação entra a soma de 12 meses (ver exógenas em cenarios/base.yaml)." }
+  - { id: deter_amazonia, nome: "Área sob alerta de desmatamento na Amazônia (DETER, ago–jul)", unidade: km², fonte: publicacao, grupo: meio_ambiente,
+      desde: "2024-01-01", verificada: true, pagina: "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/desmatamento-na-amazonia-cai-3687-no-ultimo-ano",
+      nota: "INPE, DETER: soma dos avisos do ciclo de agosto a julho (valor no fim do ciclo). Não é a taxa oficial (essa é o PRODES): mostra a tendência entre uma taxa e outra. 2025/26 = 2.874,38 km², o menor desde 2016.",
+      valores: { "2025-07-31": 4495, "2026-07-31": 2874.38 } }
+  - { id: deter_cerrado, nome: "Área sob alerta de desmatamento no Cerrado (DETER, ago–jul)", unidade: km², fonte: publicacao, grupo: meio_ambiente,
+      desde: "2024-01-01", verificada: true, pagina: "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/desmatamento-na-amazonia-cai-3687-no-ultimo-ano",
+      nota: "INPE, DETER Cerrado, ciclo de agosto a julho: 5.119,46 km² em 2025/26, queda de 7,8% sobre o ciclo anterior (a matéria não dá o número dele).",
+      valores: { "2026-07-31": 5119.46 } }
+  - { id: emissoes_gee, nome: "Emissões brutas de gases de efeito estufa (SEEG)", unidade: MtCO2e, fonte: publicacao, grupo: meio_ambiente,
+      desde: "2020-01-01", verificada: true, pagina: "https://seeg.eco.br/wp-content/uploads/2026/03/SEEG13-relatorio-analitico-BR.pdf",
+      nota: "Observatório do Clima, SEEG 13 (anual, CO2e GWP-AR5). Mudança de uso da terra (desmatamento) caiu de 1.341 para 906 MtCO2e entre 2023 e 2024. Citar: SEEG, seeg.eco.br.",
+      valores: { "2023-12-31": 2576, "2024-12-31": 2145 } }
+  # --- educação e saúde ---
+  - { id: ideb_anos_iniciais, nome: "Ideb, anos iniciais do fundamental (todas as redes)", unidade: "0 a 10", fonte: publicacao, grupo: social,
+      desde: "2021-01-01", verificada: true, pagina: "https://agenciagov.ebc.com.br/noticias/202608/ideb-avanca-em-todas-as-etapas-da-educacao-basica",
+      nota: "INEP, Ideb (a cada 2 anos; o de 2025 saiu em 5/8/2026). Rede pública em 2025: 6,1.",
+      valores: { "2023-12-31": 6.0, "2025-12-31": 6.3 } }
+  - { id: ideb_anos_finais, nome: "Ideb, anos finais do fundamental (todas as redes)", unidade: "0 a 10", fonte: publicacao, grupo: social, indicador: educacao,
+      desde: "2021-01-01", verificada: true, pagina: "https://agenciagov.ebc.com.br/noticias/202608/ideb-avanca-em-todas-as-etapas-da-educacao-basica",
+      nota: "INEP, Ideb (a cada 2 anos). É a etapa que mede o indicador educacao da simulação. Rede pública em 2025: 5,0.",
+      valores: { "2023-12-31": 5.0, "2025-12-31": 5.3 } }
+  - { id: ideb_ensino_medio, nome: "Ideb, ensino médio (todas as redes)", unidade: "0 a 10", fonte: publicacao, grupo: social,
+      desde: "2021-01-01", verificada: true, pagina: "https://agenciagov.ebc.com.br/noticias/202608/ideb-avanca-em-todas-as-etapas-da-educacao-basica",
+      nota: "INEP, Ideb (a cada 2 anos). Rede pública em 2025: 4,3.",
+      valores: { "2023-12-31": 4.3, "2025-12-31": 4.5 } }
+  - { id: mortalidade_infantil, nome: "Mortalidade infantil (por mil nascidos vivos)", unidade: por mil, fonte: publicacao, grupo: social, indicador: mortalidade_infantil,
+      desde: "2000-01-01", verificada: true, pagina: "https://biblioteca.ibge.gov.br/visualizacao/periodicos/3097/tcmb_2024.pdf",
+      nota: "IBGE, Tábuas Completas de Mortalidade 2024 (anual, sai no fim de novembro). Por estado só existe nas projeções; por município, no SIM e no SINASC do DATASUS.",
+      valores: { "2000-12-31": 28.1, "2010-12-31": 15.0, "2019-12-31": 12.1, "2020-12-31": 11.4, "2021-12-31": 12.2, "2022-12-31": 12.4, "2023-12-31": 12.5, "2024-12-31": 12.3 } }
+  - { id: expectativa_vida, nome: "Expectativa de vida ao nascer", unidade: anos, fonte: publicacao, grupo: social,
+      desde: "2010-01-01", verificada: true, pagina: "https://biblioteca.ibge.gov.br/visualizacao/periodicos/3097/tcmb_2024.pdf",
+      nota: "IBGE, Tábuas Completas de Mortalidade (2024: 73,3 anos para homens e 79,9 para mulheres). 2010 do Anuário Estatístico 2024, tabela 2.1.3.3.",
+      valores: { "2010-12-31": 74.4, "2023-12-31": 76.4, "2024-12-31": 76.6 } }
+  - { id: gini_brasil, nome: "Índice de Gini do rendimento domiciliar per capita", unidade: índice, fonte: sidra, codigo: "/t/7435/n1/all/v/10681/p/all",
+      grupo: social, indicador: desigualdade, desde: "2012-01-01", verificada: true,
+      nota: "IBGE, PNAD Contínua anual (rendimento de todas as fontes), tabela 7435 do SIDRA: 0,504 em 2024 e 0,511 em 2025. O mapa usa a mesma tabela por UF." }
+  - { id: despesa_saude_estados, nome: "Despesa dos estados com saúde por habitante", unidade: R$, fonte: siconfi-dca, codigo: "10 - Saúde", grupo: servicos,
+      desde: "2018-01-01", verificada: false,
+      nota: "Tesouro Nacional, Siconfi: DCA Anexo I-E (despesa por função), despesas liquidadas, soma dos 27 estados dividida pela população que o Siconfi informa. Anual; o ano só entra quando os 27 entregaram." }
+  - { id: despesa_educacao_estados, nome: "Despesa dos estados com educação por habitante", unidade: R$, fonte: siconfi-dca, codigo: "12 - Educação", grupo: servicos,
+      desde: "2018-01-01", verificada: false,
+      nota: "Tesouro Nacional, Siconfi: DCA Anexo I-E, despesas liquidadas na função 12 (Educação), soma dos 27 estados por habitante." }
+  # --- emprego ---
+  - { id: caged_estoque, nome: "Empregos formais (estoque do Novo Caged)", unidade: empregos, fonte: bcb-sgs, codigo: "28763", grupo: economia, desde: "2020-01-01", verificada: true,
+      nota: "Ministério do Trabalho, Novo Caged, via SGS do Banco Central (mensal): 48,36 milhões em set/2026. Por município, nos microdados do PDET." }
+  # --- instituições e infraestrutura ---
+  - { id: vdem_liberdades_civis, nome: "Liberdades civis (V-Dem)", unidade: "0 a 1", fonte: publicacao, grupo: instituicoes,
+      desde: "2020-01-01", verificada: true, pagina: "https://ourworldindata.org/grapher/civil-liberties-index-vdem?country=~BRA",
+      nota: "V-Dem v16 (março de 2026), índice de liberdades civis (v2x_civlib), via Our World in Data. Licença CC BY-SA 4.0. Calibra o índice liberdades (0 a 100 = 100 × este valor).",
+      calibra: { indicador: liberdades, janela_meses: 1, populacao: 1, por: 1, base: 0, fator: 100 },
+      valores: { "2025-12-31": 0.871 } }
+  - { id: vdem_democracia_liberal, nome: "Democracia liberal (V-Dem)", unidade: "0 a 1", fonte: publicacao, grupo: instituicoes,
+      desde: "2020-01-01", verificada: true, pagina: "https://ourworldindata.org/grapher/liberal-democracy-index?country=~BRA",
+      nota: "V-Dem v16, índice de democracia liberal (v2x_libdem), via Our World in Data. Licença CC BY-SA 4.0. Só informação.",
+      valores: { "2025-12-31": 0.704 } }
+  - { id: ipc_corrupcao, nome: "Índice de Percepção da Corrupção (Transparência Internacional)", unidade: "0 a 100", fonte: publicacao, grupo: instituicoes,
+      desde: "2012-01-01", verificada: true, pagina: "https://ourworldindata.org/grapher/corruption-perceptions-index?country=~BRA",
+      nota: "Transparência Internacional, IPC (anual, CC BY 4.0). Mede percepção, não corrupção; notas comparáveis só desde 2012. 2025: 35 pontos, 107º de 182 (divulgado em 10/2/2026).",
+      valores: { "2012-12-31": 43, "2013-12-31": 42, "2014-12-31": 43, "2015-12-31": 38, "2016-12-31": 40, "2017-12-31": 37, "2018-12-31": 35, "2019-12-31": 35,
+                 "2020-12-31": 38, "2021-12-31": 38, "2022-12-31": 38, "2023-12-31": 36, "2024-12-31": 34, "2025-12-31": 35 } }
+  - { id: energia_dec, nome: "Horas sem energia por consumidor no ano (DEC)", unidade: horas, fonte: publicacao, grupo: infraestrutura,
+      desde: "2020-01-01", verificada: true, pagina: "https://agenciainfra.com/blog/frequencia-de-interrupcoes-de-energia-caiu-em-2025-diz-aneel-veja-ranking/",
+      nota: "ANEEL, indicadores de continuidade das distribuidoras (anual): 10 h 14 min em 2024 e 9 h 18 min em 2025.",
+      valores: { "2024-12-31": 10.23, "2025-12-31": 9.3 } }
+  - { id: energia_fec, nome: "Interrupções de energia por consumidor no ano (FEC)", unidade: vezes, fonte: publicacao, grupo: infraestrutura,
+      desde: "2020-01-01", verificada: true, pagina: "https://agenciainfra.com/blog/frequencia-de-interrupcoes-de-energia-caiu-em-2025-diz-aneel-veja-ranking/",
+      nota: "ANEEL, indicadores de continuidade das distribuidoras (anual).",
+      valores: { "2024-12-31": 4.89, "2025-12-31": 4.66 } }
+  - { id: banda_larga, nome: "Acessos de banda larga fixa", unidade: milhões, fonte: publicacao, grupo: infraestrutura,
+      desde: "2020-01-01", verificada: true, pagina: "https://agenciagov.ebc.com.br/noticias/202602/acesso-a-banda-larga-fixa-cresceu-2-7-em-dezembro-de-2025-em-comparacao-ao-mesmo-periodo-do-ano-anterior-segundo-anatel",
+      nota: "Anatel, painel de acessos (mensal). Dez/2024 e dez/2025 da Agência Gov; out/2026 do Teletime, com os dados da Anatel.",
+      valores: { "2024-12-31": 52.5, "2025-12-31": 53.9, "2026-10-31": 57.12 } }
