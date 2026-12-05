@@ -1,11 +1,15 @@
 // Teste de 12 eixos no site. As respostas ficam só neste navegador (localStorage). Para votar, só a faixa de cada
 // eixo (ex. "centro") vai para o servidor, e só com o consentimento da pessoa (ui/perfil.ts, ADR-9).
 
-import { AFIRMACOES, EIXOS, ORDEM, pontuar, type Resposta } from "../sim/eixos";
+import { AFIRMACOES, EIXOS, ORDEM, ORDEM_CURTO, ORDEM_RESTO, pontuar, type Resposta } from "../sim/eixos";
 
 const CHAVE = "plenario.teste12.v1";
 
-interface Salvo { respostas: Resposta[]; atual: number; concluido?: string }
+/** curto: 36 afirmações; completo: 60; resto: as 24 que faltam a quem fez o curto. Salvo antigo, sem modo, é completo. */
+type Modo = "curto" | "completo" | "resto";
+interface Salvo { respostas: Resposta[]; atual: number; concluido?: string; modo?: Modo }
+
+const ORDENS: Record<Modo, number[]> = { curto: ORDEM_CURTO, completo: ORDEM, resto: ORDEM_RESTO };
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, texto?: string): HTMLElementTagNameMap[K] {
   const e = document.createElement(tag);
@@ -62,6 +66,14 @@ export class Teste {
     else this.inicio();
   }
 
+  private get ordem() { return ORDENS[this.s.modo ?? "completo"]; }
+
+  private comecar(modo: Modo) {
+    this.s = { respostas: AFIRMACOES.map(() => null), atual: 0, modo };
+    gravar(this.s);
+    this.pergunta();
+  }
+
   fechar() { this.raiz.classList.remove("aberta"); this.fundo.classList.remove("aberta"); }
 
   private cabecalho(titulo: string) {
@@ -78,31 +90,37 @@ export class Teste {
     const r = this.raiz;
     r.replaceChildren(this.cabecalho("Teste de 12 eixos"));
     r.append(
-      el("p", "", "São 60 afirmações sobre temas do Brasil, cerca de 8 minutos. Para cada uma, diga o quanto concorda. O resultado mostra onde você fica em 12 eixos, de economia a quem deve decidir."),
+      el("p", "", "Afirmações sobre temas do Brasil: para cada uma, diga o quanto concorda. O resultado mostra onde você fica em 12 eixos, de economia a quem deve decidir."),
       el("p", "explica", "Nenhum polo é o certo, e os nomes dos polos não dão nota a ninguém. As respostas ficam só neste navegador: nada é enviado ao servidor, nem com login."),
     );
-    const ir = el("button", "primario", "Começar");
-    ir.onclick = () => this.pergunta();
-    r.append(ir);
-    ir.focus();
+    const escolha = el("div", "escolha-teste");
+    const opcao = (modo: Modo, titulo: string, detalhe: string) => {
+      const b = el("button", "opcao-teste");
+      b.append(el("strong", "", titulo), el("span", "", detalhe));
+      b.onclick = () => this.comecar(modo);
+      escolha.append(b);
+    };
+    opcao("curto", "Curto", "36 afirmações, cerca de 5 minutos. Dá a faixa de cada eixo; dá para completar depois.");
+    opcao("completo", "Completo, mais preciso", "60 afirmações, cerca de 8 minutos. Cinco por eixo em vez de três: o resultado erra menos.");
+    r.append(escolha);
   }
 
   private pergunta() {
-    const k = this.s.atual;
-    if (k >= ORDEM.length) { this.concluir(); return; }
-    const a = AFIRMACOES[ORDEM[k]];
+    const k = this.s.atual, ordem = this.ordem;
+    if (k >= ordem.length) { this.concluir(); return; }
+    const a = AFIRMACOES[ordem[k]];
     const r = this.raiz;
     r.replaceChildren(this.cabecalho("Teste de 12 eixos"));
     const prog = el("div", "progresso");
     const barra = el("i");
-    barra.style.width = `${(k / ORDEM.length) * 100}%`;
+    barra.style.width = `${(k / ordem.length) * 100}%`;
     prog.append(barra);
-    r.append(prog, el("p", "contador", `${k + 1} de ${ORDEM.length}`));
+    r.append(prog, el("p", "contador", `${k + 1} de ${ordem.length}`));
     const q = el("div", "pergunta");
     q.append(el("p", "afirmacao", a.texto));
     const ops = el("div", "opcoes");
     OPCOES.forEach(([v, rot], i) => {
-      const b = el("button", "opcao" + (this.s.respostas[ORDEM[k]] === v ? " marcada" : ""));
+      const b = el("button", "opcao" + (this.s.respostas[ordem[k]] === v ? " marcada" : ""));
       b.append(el("kbd", "", String(i + 1)), document.createTextNode(rot));
       b.onclick = () => this.responder(v);
       ops.append(b);
@@ -120,7 +138,7 @@ export class Teste {
   }
 
   private responder(v: Resposta) {
-    this.s.respostas[ORDEM[this.s.atual]] = v;
+    this.s.respostas[this.ordem[this.s.atual]] = v;
     this.s.atual++;
     gravar(this.s);
     this.pergunta();
@@ -128,6 +146,7 @@ export class Teste {
 
   private concluir() {
     this.s.concluido = new Date().toISOString().slice(0, 10);
+    if (this.s.modo === "resto") this.s.modo = "completo";
     gravar(this.s);
     this.resultado();
     if (this.aoConcluir) { const f = this.aoConcluir; this.aoConcluir = null; this.fechar(); f(); }
@@ -138,6 +157,7 @@ export class Teste {
     const r = this.raiz;
     r.replaceChildren(this.cabecalho("Seu resultado"));
     r.append(el("p", "explica", "Cada barra vai de um polo ao outro. O ponto marca onde você ficou; eixos com menos de 3 respostas ficam em branco."));
+    if (this.s.modo === "curto") r.append(el("p", "explica", "Você fez o teste curto, com 3 afirmações por eixo. Completando as outras 24, o resultado fica mais preciso."));
     const lista = el("div", "eixos");
     for (const e of EIXOS) {
       const v = p[e.id];
@@ -162,8 +182,13 @@ export class Teste {
     usar.disabled = Object.keys(alvo).length === 0;
     usar.onclick = () => { this.fechar(); this.comoVoce(alvo); };
     const acoes = el("div", "pe");
+    if (this.s.modo === "curto") {
+      const completar = el("button", "link", "Completar o teste (mais 24)");
+      completar.onclick = () => { this.s = { ...this.s, atual: 0, concluido: undefined, modo: "resto" }; gravar(this.s); this.pergunta(); };
+      acoes.append(completar);
+    }
     const refazer = el("button", "link", "Refazer o teste");
-    refazer.onclick = () => { this.s = { respostas: AFIRMACOES.map(() => null), atual: 0 }; gravar(this.s); this.pergunta(); };
+    refazer.onclick = () => { this.s = { respostas: AFIRMACOES.map(() => null), atual: 0 }; gravar(this.s); this.inicio(); };
     const apagar = el("button", "link", "Apagar minhas respostas");
     apagar.onclick = () => { gravar(null); this.s = { respostas: AFIRMACOES.map(() => null), atual: 0 }; this.inicio(); };
     acoes.append(refazer, apagar);

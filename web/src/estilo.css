@@ -325,6 +325,12 @@ table.nominais td { padding: 3px 4px; border-bottom: 1px solid rgba(60, 70, 90, 
 .teste .opcoes { display: flex; flex-direction: column; gap: 8px; }
 .teste .opcao { display: flex; align-items: center; gap: 10px; text-align: left; padding: 11px 14px; border: 1px solid var(--borda); border-radius: 12px; background: #fff; font: inherit; font-size: 14px; cursor: pointer; color: var(--texto); }
 .teste .opcao:hover { background: #fff7d6; border-color: #ffcf4a; }
+.teste .escolha-teste { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+@media (max-width: 520px) { .teste .escolha-teste { grid-template-columns: 1fr; } }
+.teste .opcao-teste { display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border: 1px solid var(--borda); border-radius: 14px; background: #fff; font: inherit; cursor: pointer; color: var(--texto); }
+.teste .opcao-teste strong { font-size: 16px; }
+.teste .opcao-teste span { font-size: 13px; color: var(--apagado); line-height: 1.4; }
+.teste .opcao-teste:hover { background: #fff7d6; border-color: #ffcf4a; }
 .teste .opcao.marcada { background: #fff1c2; border-color: #ffcf4a; font-weight: 600; }
 .teste kbd { font: 11px ui-monospace, monospace; color: var(--apagado); border: 1px solid var(--borda); border-radius: 5px; padding: 1px 5px; }
 .teste .eixos { display: flex; flex-direction: column; gap: 10px; margin: 12px 0 4px; }

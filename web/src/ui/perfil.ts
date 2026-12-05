@@ -265,8 +265,8 @@ export class Perfil {
       c.append(refazer);
     } else {
       c.append(
-        el("p", "", "60 afirmações sobre economia, costumes, segurança, ambiente e mais. Você diz o quanto concorda com cada uma."),
-        el("p", "explica", "Cerca de 8 minutos. Não tem resposta certa. Dá para parar e continuar depois."),
+        el("p", "", "Afirmações sobre economia, costumes, segurança, ambiente e mais. Você diz o quanto concorda com cada uma."),
+        el("p", "explica", "Você escolhe: curto (36, cerca de 5 minutos) ou completo (60, cerca de 8 minutos, mais preciso). Não tem resposta certa. Dá para parar e continuar depois."),
       );
       const ir = el("button", "entrar", "Fazer o teste de eixos");
       ir.onclick = () => this.irParaTeste();
