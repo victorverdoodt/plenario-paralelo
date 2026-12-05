@@ -60,7 +60,7 @@ export class TesteConhecimento {
     topo.append(el("span", "", `Pergunta ${i + 1} de ${PERGUNTAS.length}`));
     const barra = el("div", "barra");
     const cheio = el("i");
-    cheio.style.width = `${(i / PERGUNTAS.length) * 100}%`;
+    cheio.style.width = `${((i + 1) / PERGUNTAS.length) * 100}%`;
     barra.append(cheio);
     topo.append(barra);
     c.append(topo, el("p", "pergunta-conhecimento", p.texto));

@@ -113,7 +113,7 @@ export class Teste {
     r.replaceChildren(this.cabecalho("Teste de 12 eixos"));
     const prog = el("div", "progresso");
     const barra = el("i");
-    barra.style.width = `${(k / ordem.length) * 100}%`;
+    barra.style.width = `${((k + 1) / ordem.length) * 100}%`;
     prog.append(barra);
     r.append(prog, el("p", "contador", `${k + 1} de ${ordem.length}`));
     const q = el("div", "pergunta");
