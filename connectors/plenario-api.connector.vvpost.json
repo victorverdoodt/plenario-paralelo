@@ -145,7 +145,10 @@
             },
             "perfil": {
               "completo": true,
-              "falta": []
+              "falta": [],
+              "extras": [
+                "matrizes"
+              ]
             }
           },
           "schema": {
@@ -181,12 +184,21 @@
                       "enum": [
                         "consentimento",
                         "dados",
-                        "teste",
+                        "teste"
+                      ]
+                    },
+                    "description": "O que falta para poder votar (ADR-9)."
+                  },
+                  "extras": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
                         "matrizes",
                         "conhecimento"
                       ]
                     },
-                    "description": "O que falta para poder votar (ADR-9)."
+                    "description": "Testes opcionais que faltam; sem eles o voto entra nas ponderadas com o peso mínimo (ADR-9)."
                   }
                 }
               }
@@ -701,7 +713,7 @@
       "name": "Votar",
       "method": "POST",
       "path": "/votar",
-      "description": "Voto numa proposição aberta (out/abertas.json). Exige perfil completo: sem ele, 403 com a lista do que falta. Dá para trocar o voto até a Câmara votar.",
+      "description": "Voto numa proposição aberta (out/abertas.json). Exige o perfil mínimo (aceite, dados e teste de eixos): sem ele, 403 com a lista do que falta. Dá para trocar o voto até a Câmara votar.",
       "requiresAuth": true,
       "body": {
         "proposicao": "PL-1-2026",
@@ -901,7 +913,7 @@
       "name": "Gravar o perfil",
       "method": "POST",
       "path": "/perfil",
-      "description": "Perfil para votar (ADR-9): só faixas, com consentimento explícito (LGPD art. 11). Área de atuação opcional (Tecnocracia por área).",
+      "description": "Perfil para votar (ADR-9): só faixas, com consentimento explícito (LGPD art. 11). Área de atuação opcional (Tecnocracia por área). Matrizes e conhecimento são opcionais (ADR-9): quando vêm, entram na versão atual; quando não vêm, as faixas já guardadas ficam.",
       "requiresAuth": true,
       "body": {
         "consentimento": true,
@@ -1019,11 +1031,7 @@
           "escolaridade",
           "renda",
           "eixos",
-          "versao_teste",
-          "raciocinio",
-          "versao_matrizes",
-          "conhecimento",
-          "versao_conhecimento"
+          "versao_teste"
         ],
         "additionalProperties": false
       },

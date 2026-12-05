@@ -23,10 +23,14 @@ const CAMPOS: { id: string; rotulo: string; opcoes: [string, string][] }[] = [
 const CHAVE_RASCUNHO = "plenario.perfil.rascunho";
 const CHAVE_PASSO = "plenario.wizard";
 
-const PASSOS = ["porque", "entrar", "aceite", "dados", "eixos", "matrizes", "conhecimento", "pronto"] as const;
+// Perfil mínimo para votar (ADR-9): até "pronto". Matrizes e conhecimento vêm depois, opcionais: dão o peso nas
+// sociedades ponderadas.
+const PASSOS = ["porque", "entrar", "aceite", "dados", "eixos", "pronto", "matrizes", "conhecimento"] as const;
 type Passo = (typeof PASSOS)[number];
+const OBRIGATORIOS: Passo[] = ["entrar", "aceite", "dados", "eixos"];
+const I_PRONTO = PASSOS.indexOf("pronto");
 const NOME_PASSO: Record<Passo, string> = {
-  porque: "Por quê", entrar: "Entrar", aceite: "Aceite", dados: "Seus dados", eixos: "Eixos", matrizes: "Matrizes", conhecimento: "Conhecimento", pronto: "Pronto",
+  porque: "Por quê", entrar: "Entrar", aceite: "Aceite", dados: "Seus dados", eixos: "Eixos", pronto: "Votar", matrizes: "Matrizes (opcional)", conhecimento: "Conhecimento (opcional)",
 };
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, texto?: string): HTMLElementTagNameMap[K] {
@@ -107,7 +111,7 @@ export class Perfil {
   }
 
   private primeiroPendente(): Passo {
-    return PASSOS.slice(1).find((p) => !this.feito(p)) ?? "pronto";
+    return OBRIGATORIOS.find((p) => !this.feito(p)) ?? "pronto";
   }
 
   private ir(passo: Passo) {
@@ -137,7 +141,8 @@ export class Perfil {
       b.title = NOME_PASSO[p];
       b.setAttribute("aria-label", `Passo ${i + 1}: ${NOME_PASSO[p]}`);
       if (i === atual) b.setAttribute("aria-current", "step");
-      const liberado = PASSOS.slice(0, i).every((q) => this.feito(q));
+      // Até "pronto", libera quando os obrigatórios antes estão feitos; os opcionais, depois do perfil enviado.
+      const liberado = PASSOS.slice(0, Math.min(i, I_PRONTO)).every((q) => this.feito(q)) && (i <= I_PRONTO || this.feito("pronto"));
       b.disabled = !liberado;
       b.onclick = () => this.ir(p);
       li.append(b, el("span", "", NOME_PASSO[p]));
@@ -153,7 +158,15 @@ export class Perfil {
     voltar.onclick = () => this.ir(PASSOS[atual - 1]);
     const seguir = el("button", "entrar", "Continuar");
     seguir.disabled = !this.feito(this.e.passo);
-    seguir.onclick = () => this.ir(PASSOS[atual + 1]);
+    // Ao sair de um teste opcional, a faixa nova vai para o perfil; do último, volta ao resumo.
+    seguir.onclick = async () => {
+      if (atual > I_PRONTO && this.p.perfil?.completo) {
+        seguir.disabled = true;
+        const erro = await this.enviar();
+        if (erro) { seguir.disabled = false; seguir.textContent = erro; return; }
+      }
+      this.ir(PASSOS.at(atual + 1) ?? "pronto");
+    };
     pe.append(voltar, seguir);
 
     switch (this.e.passo) {
@@ -176,7 +189,7 @@ export class Perfil {
     );
     const lista = el("ul", "porque-lista");
     for (const [t, d] of [
-      ["Os testes são o ponto central", "A comparação só vale se a gente souber quem está votando. Os testes de eixos e de matrizes dizem onde cada voto fica no mapa político e quanto ele pesa na sociedade ponderada."],
+      ["Os testes são o ponto central", "A comparação só vale se a gente souber quem está votando. O teste de eixos diz onde cada voto fica no mapa político; os testes opcionais dizem quanto ele pesa na sociedade ponderada."],
       ["Seus dados em faixas", "Estado, faixa de idade, escolaridade e renda servem para corrigir a amostra: quem entra aqui não é sorteado, e sem isso o resultado mostraria só quem participa."],
       ["Privado de verdade", "Nada sai ligado ao seu e-mail. Só vão faixas, somadas com pelo menos 10 pessoas. Você apaga tudo quando quiser."],
     ]) {
@@ -190,8 +203,8 @@ export class Perfil {
       ["Entrar e aceitar", "Login com Google ou e-mail e o termo de uso dos dados", "2 min"],
       ["Seus dados", "Estado, idade, escolaridade, renda e área, só em faixas", "2 min"],
       ["Teste de eixos", "Onde você fica em 12 temas. Curto (36 afirmações) ou completo (60), você escolhe", "5 ou 8 min"],
-      ["Teste de matrizes", "Raciocínio com figuras, do fácil ao difícil, sem cronômetro", "8 min"],
-      ["Teste de conhecimento", "12 perguntas sobre as regras do jogo político", "4 min"],
+      ["Opcional: teste de matrizes", "Raciocínio com figuras, do fácil ao difícil. Dá peso ao seu voto nas sociedades ponderadas", "8 min"],
+      ["Opcional: teste de conhecimento", "12 perguntas sobre as regras do jogo político. Também dá peso nas ponderadas", "4 min"],
     ]) {
       const li = el("li");
       const txt = el("div");
@@ -199,7 +212,7 @@ export class Perfil {
       li.append(txt, el("span", "tempo-etapa", min));
       etapas.append(li);
     }
-    c.append(etapas, el("p", "explica", "No total, uns 20 minutos com o teste curto ou 25 com o completo. Dá para parar e continuar depois: o que você fez fica guardado neste navegador."));
+    c.append(etapas, el("p", "explica", "Depois do teste de eixos seu voto já está liberado: uns 10 minutos com o teste curto. Os testes opcionais ficam para quando quiser. Dá para parar e continuar depois: o que você fez fica guardado neste navegador."));
     seguir.textContent = "Começar";
   }
 
@@ -291,10 +304,24 @@ export class Perfil {
 
   private pronto(c: HTMLElement) {
     if (this.p.perfil?.completo) {
-      c.append(el("h4", "", "Você está participando"), el("p", "", "Seu voto está liberado. Abra \"Em votação\" para ver o que está na pauta da Câmara."));
+      c.append(el("h4", "", "Seu voto está liberado"), el("p", "", "Abra \"Em votação\" para ver o que está na pauta da Câmara e votar."));
+      const extras = (["matrizes", "conhecimento"] as const).filter((p) => !this.feito(p));
+      if (extras.length) {
+        const nivel = el("div", "subir-nivel");
+        nivel.append(
+          el("h4", "", "Suba de nível (opcional)"),
+          el("p", "", "Os testes de matrizes (uns 8 minutos) e de conhecimento político (uns 4 minutos) dão peso ao seu voto nas sociedades ponderadas. Sem eles, seu voto conta igual na Direta e com o peso mínimo nas ponderadas."),
+        );
+        for (const p of extras) {
+          const b = el("button", "link", p === "matrizes" ? "Fazer o teste de matrizes (8 min)" : "Fazer o teste de conhecimento (4 min)");
+          b.onclick = () => this.ir(p);
+          nivel.append(b);
+        }
+        c.append(nivel);
+      }
     } else {
       c.append(el("h4", "", "Revise e envie"));
-      const pendentes = PASSOS.slice(1, -1).filter((p) => !this.feito(p));
+      const pendentes = OBRIGATORIOS.filter((p) => !this.feito(p));
       if (pendentes.length) c.append(el("p", "aviso", `Falta: ${pendentes.map((p) => NOME_PASSO[p]).join(", ")}.`));
     }
     const res = lerResultado();
@@ -315,19 +342,13 @@ export class Perfil {
 
     const msg = el("p", "msg");
     msg.setAttribute("aria-live", "polite");
-    const pronto = PASSOS.slice(1, -1).every((p) => this.feito(p));
+    const pronto = OBRIGATORIOS.every((p) => this.feito(p));
     const enviar = el("button", "entrar", this.p.perfil?.completo ? "Atualizar meu perfil" : "Enviar e liberar meu voto");
     enviar.disabled = !pronto;
     enviar.onclick = async () => {
-      if (!res || !rac || !con) return;
       enviar.disabled = true;
-      const eixos = Object.fromEntries(EIXOS.map((x) => [x.id, faixa(res[x.id], x.faixas)]));
-      const erro = await this.p.enviarPerfil({
-        consentimento: this.e.aceite, ...this.dados, eixos, raciocinio: rac, conhecimento: con, versao_conhecimento: this.p.perfil?.versaoConhecimento ?? VERSAO_CONHECIMENTO,
-        versao_teste: this.p.perfil?.versaoTeste ?? 1, versao_matrizes: this.p.perfil?.versaoMatrizes ?? 1,
-      });
+      const erro = await this.enviar();
       if (erro) { msg.textContent = erro; enviar.disabled = false; return; }
-      try { localStorage.removeItem(CHAVE_RASCUNHO); } catch { /* modo privado */ }
       this.desenhar();
     };
     c.append(enviar, msg);
@@ -343,9 +364,24 @@ export class Perfil {
     }
   }
 
+  /** Manda o perfil: faixas dos dados e dos eixos e, se feitos, as dos testes opcionais. Devolve o erro, se houver. */
+  private async enviar(): Promise<string | null> {
+    const res = lerResultado();
+    if (!res) return "faça o teste de eixos antes";
+    const rac = lerFaixaRaciocinio(), con = lerFaixaConhecimento();
+    const eixos = Object.fromEntries(EIXOS.map((x) => [x.id, faixa(res[x.id], x.faixas)]));
+    const erro = await this.p.enviarPerfil({
+      consentimento: this.e.aceite, ...this.dados, eixos, versao_teste: this.p.perfil?.versaoTeste ?? 1,
+      ...(rac ? { raciocinio: rac, versao_matrizes: this.p.perfil?.versaoMatrizes ?? 1 } : {}),
+      ...(con ? { conhecimento: con, versao_conhecimento: this.p.perfil?.versaoConhecimento ?? VERSAO_CONHECIMENTO } : {}),
+    });
+    if (!erro) try { localStorage.removeItem(CHAVE_RASCUNHO); } catch { /* modo privado */ }
+    return erro;
+  }
+
   private irParaTeste() {
     this.fechar();
-    this.teste.aoConcluir = () => { this.e.passo = "matrizes"; this.abrir(); };
+    this.teste.aoConcluir = () => { this.e.passo = "pronto"; this.abrir(); };
     this.teste.abrir();
   }
 }

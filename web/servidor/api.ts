@@ -258,7 +258,7 @@ async function votar(req: Request, url: URL, env: Ambiente, rede: Rede, agora: D
   const id = await usuarioDaSessao(req, env, agora);
   if (!id) throw new ErroHttp(401, "entre para votar");
   const { proposicao, voto } = await lerJson<{ proposicao?: string; voto?: string }>(req);
-  // A trava fica aqui, não só no botão: sem perfil completo (dados e teste na versão atual), o voto não entra.
+  // A trava fica aqui, não só no botão: sem perfil mínimo (aceite, dados e teste de eixos na versão atual), o voto não entra.
   const situacao = await situacaoPerfil(env, id);
   if (situacao.falta.length) return json({ erro: "complete seu perfil para votar", falta: situacao.falta }, 403);
   if (!proposicao || !VOTOS.includes(voto as (typeof VOTOS)[number])) throw new ErroHttp(400, "voto inválido");
@@ -273,16 +273,20 @@ async function votar(req: Request, url: URL, env: Ambiente, rede: Rede, agora: D
 
 // ---------- perfil (ADR-9) ----------
 
-/** O que falta para votar: "consentimento", "dados", "teste" (eixos) ou "matrizes" (ausente ou em versão antiga). */
+/**
+ * O que falta para votar: "consentimento", "dados" ou "teste" (eixos ausente ou em versão antiga). Matrizes e
+ * conhecimento não travam o voto: vêm em "extras" quando faltam, e sem eles o voto entra nas sociedades
+ * ponderadas com o peso mínimo (ADR-9).
+ */
 async function situacaoPerfil(env: Ambiente, id: string) {
   const p = await env.DB.prepare("SELECT versao_teste, raciocinio, versao_matrizes, conhecimento, versao_conhecimento FROM perfis WHERE usuario_id = ?").bind(id)
     .first<{ versao_teste: number; raciocinio: string | null; versao_matrizes: number | null; conhecimento: string | null; versao_conhecimento: number | null }>();
-  const falta = !p ? ["consentimento", "dados", "teste", "matrizes", "conhecimento"] : [
-    ...(p.versao_teste < VERSAO_TESTE ? ["teste"] : []),
-    ...(!p.raciocinio || (p.versao_matrizes ?? 0) < VERSAO_MATRIZES ? ["matrizes"] : []),
-    ...(!p.conhecimento || (p.versao_conhecimento ?? 0) < VERSAO_CONHECIMENTO ? ["conhecimento"] : []),
+  const falta = !p ? ["consentimento", "dados", "teste"] : p.versao_teste < VERSAO_TESTE ? ["teste"] : [];
+  const extras = [
+    ...(!p?.raciocinio || (p.versao_matrizes ?? 0) < VERSAO_MATRIZES ? ["matrizes"] : []),
+    ...(!p?.conhecimento || (p.versao_conhecimento ?? 0) < VERSAO_CONHECIMENTO ? ["conhecimento"] : []),
   ];
-  return { completo: falta.length === 0, falta, versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES, versaoConhecimento: VERSAO_CONHECIMENTO };
+  return { completo: falta.length === 0, falta, extras, versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES, versaoConhecimento: VERSAO_CONHECIMENTO };
 }
 
 async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
@@ -293,10 +297,18 @@ async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
   for (const campo of Object.keys(OPCOES_PERFIL) as CampoPerfil[])
     if (!(OPCOES_PERFIL[campo] as readonly string[]).includes(String(b[campo]))) throw new ErroHttp(400, `campo inválido: ${campo}`);
   if (b.versao_teste !== VERSAO_TESTE) throw new ErroHttp(400, "teste em versão antiga: refaça o teste");
-  if (b.versao_matrizes !== VERSAO_MATRIZES) throw new ErroHttp(400, "teste de matrizes em versão antiga: refaça o teste");
-  if (!(FAIXAS_RACIOCINIO as readonly string[]).includes(String(b.raciocinio))) throw new ErroHttp(400, "faixa de raciocínio inválida");
-  if (b.versao_conhecimento !== VERSAO_CONHECIMENTO) throw new ErroHttp(400, "teste de conhecimento em versão antiga: refaça o teste");
-  if (!(FAIXAS_RACIOCINIO as readonly string[]).includes(String(b.conhecimento))) throw new ErroHttp(400, "faixa de conhecimento inválida");
+  // Matrizes e conhecimento são opcionais; quando vêm, valem só na versão atual e numa faixa conhecida.
+  const vazio = (v: unknown) => v === undefined || v === null || v === "";
+  const raciocinio = vazio(b.raciocinio) ? null : String(b.raciocinio);
+  if (raciocinio !== null) {
+    if (b.versao_matrizes !== VERSAO_MATRIZES) throw new ErroHttp(400, "teste de matrizes em versão antiga: refaça o teste");
+    if (!(FAIXAS_RACIOCINIO as readonly string[]).includes(raciocinio)) throw new ErroHttp(400, "faixa de raciocínio inválida");
+  }
+  const conhecimento = vazio(b.conhecimento) ? null : String(b.conhecimento);
+  if (conhecimento !== null) {
+    if (b.versao_conhecimento !== VERSAO_CONHECIMENTO) throw new ErroHttp(400, "teste de conhecimento em versão antiga: refaça o teste");
+    if (!(FAIXAS_RACIOCINIO as readonly string[]).includes(conhecimento)) throw new ErroHttp(400, "faixa de conhecimento inválida");
+  }
   const area = b.area === undefined || b.area === null || b.area === "" ? null : String(b.area);
   if (area !== null && !AREAS_PERFIL.includes(area)) throw new ErroHttp(400, "campo inválido: area");
   // Só a faixa de cada eixo (3 opções), nunca as respostas nem o score.
@@ -312,10 +324,11 @@ async function gravarPerfil(req: Request, env: Ambiente, agora: Date) {
     "INSERT INTO perfis (usuario_id, uf, faixa_etaria, escolaridade, renda, eixos, versao_teste, raciocinio, versao_matrizes, conhecimento, versao_conhecimento, area, consentimento_em, atualizado_em) " +
     "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (usuario_id) DO UPDATE SET uf = excluded.uf, faixa_etaria = excluded.faixa_etaria, area = excluded.area, " +
     "escolaridade = excluded.escolaridade, renda = excluded.renda, eixos = excluded.eixos, versao_teste = excluded.versao_teste, " +
-    "raciocinio = excluded.raciocinio, versao_matrizes = excluded.versao_matrizes, " +
-    "conhecimento = excluded.conhecimento, versao_conhecimento = excluded.versao_conhecimento, " +
+    // Sem faixa nova, a que já estava guardada fica (quem atualiza os dados não perde os testes).
+    "raciocinio = COALESCE(excluded.raciocinio, raciocinio), versao_matrizes = CASE WHEN excluded.raciocinio IS NULL THEN versao_matrizes ELSE excluded.versao_matrizes END, " +
+    "conhecimento = COALESCE(excluded.conhecimento, conhecimento), versao_conhecimento = CASE WHEN excluded.conhecimento IS NULL THEN versao_conhecimento ELSE excluded.versao_conhecimento END, " +
     "consentimento_em = excluded.consentimento_em, atualizado_em = excluded.atualizado_em")
-    .bind(id, b.uf, b.faixa_etaria, b.escolaridade, b.renda, JSON.stringify(limpo), VERSAO_TESTE, b.raciocinio, VERSAO_MATRIZES, b.conhecimento, VERSAO_CONHECIMENTO, area, t, t).run();
+    .bind(id, b.uf, b.faixa_etaria, b.escolaridade, b.renda, JSON.stringify(limpo), VERSAO_TESTE, raciocinio, raciocinio === null ? null : VERSAO_MATRIZES, conhecimento, conhecimento === null ? null : VERSAO_CONHECIMENTO, area, t, t).run();
   return json({ ok: true, perfil: await situacaoPerfil(env, id) });
 }
 
