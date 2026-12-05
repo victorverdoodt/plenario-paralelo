@@ -79,14 +79,22 @@ test("link por e-mail entra, vota, troca o voto e o banco não guarda o e-mail",
   // Sem perfil, o voto é recusado e a API diz o que falta.
   const semPerfil = await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "sim" }, c), env, rede);
   assert.equal(semPerfil.status, 403);
-  assert.deepEqual((await semPerfil.json()).falta, ["consentimento", "dados", "teste", "matrizes", "conhecimento"]);
+  assert.deepEqual((await semPerfil.json()).falta, ["consentimento", "dados", "teste"]);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, consentimento: false }, c), env, rede)).status, 400);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, uf: "XX" }, c), env, rede)).status, 400);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, eixos: { ...PERFIL.eixos, economica: "0.42" } }, c), env, rede)).status, 400);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, raciocinio: 9 }, c), env, rede)).status, 400); // só a faixa, nunca acertos
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, versao_matrizes: 0 }, c), env, rede)).status, 400);
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, area: "astronauta" }, c), env, rede)).status, 400); // só a lista fechada
+  // Perfil mínimo (ADR-9): sem matrizes nem conhecimento já libera o voto, e eles aparecem como extras.
+  const minimo = { ...PERFIL, raciocinio: undefined, versao_matrizes: undefined, conhecimento: undefined, versao_conhecimento: undefined };
+  const rMin = await (await tratar(post("/api/perfil", minimo, c), env, rede)).json();
+  assert.deepEqual([rMin.perfil.completo, rMin.perfil.extras], [true, ["matrizes", "conhecimento"]]);
+  assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "sim" }, c), env, rede)).status, 200);
   assert.equal((await tratar(post("/api/perfil", PERFIL, c), env, rede)).status, 200); // sem área (perfil antigo) ainda vale
+  // Atualizar os dados sem mandar os testes não apaga as faixas guardadas.
+  await tratar(post("/api/perfil", minimo, c), env, rede);
+  assert.deepEqual({ ...(await env.DB.prepare("SELECT raciocinio, conhecimento FROM perfis").first()) }, { raciocinio: "intermediaria", conhecimento: "avancada" });
   assert.equal((await tratar(post("/api/perfil", { ...PERFIL, area: "saude" }, c), env, rede)).status, 200);
   assert.equal((await env.DB.prepare("SELECT area FROM perfis").first<{ area: string }>())!.area, "saude");
 
@@ -95,7 +103,7 @@ test("link por e-mail entra, vota, troca o voto e o banco não guarda o e-mail",
   assert.equal((await tratar(post("/api/votar", { proposicao: "PL-2-2025", voto: "sim" }, c), env, rede)).status, 409);
   assert.equal((await tratar(post("/api/votar", { proposicao: "PL-1-2026", voto: "talvez" }, c), env, rede)).status, 400);
   const eu = await (await tratar(get("/api/eu", c), env, rede)).json();
-  assert.deepEqual(eu, { logado: true, votos: { "PL-1-2026": "nao" }, perfil: { completo: true, falta: [], versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES, versaoConhecimento: VERSAO_CONHECIMENTO } });
+  assert.deepEqual(eu, { logado: true, votos: { "PL-1-2026": "nao" }, perfil: { completo: true, falta: [], extras: [], versaoTeste: VERSAO_TESTE, versaoMatrizes: VERSAO_MATRIZES, versaoConhecimento: VERSAO_CONHECIMENTO } });
   // O perfil guarda só faixas.
   const p = await env.DB.prepare("SELECT eixos FROM perfis").first<{ eixos: string }>();
   assert.ok(Object.values(JSON.parse(p!.eixos)).every((f) => typeof f === "string" && !/\d/.test(f as string)));
