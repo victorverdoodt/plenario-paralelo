@@ -66,4 +66,6 @@ Nenhum dado individual entra neste repositório. Veja [ADR 4](docs/adr/adr-4-tra
 
 ## Licença
 
-MIT.
+O código está sob a [licença MIT](LICENSE). Os dados de terceiros (prédios do OpenStreetMap/Overture sob ODbL,
+relevo do Copernicus, séries do Banco Central e do IBGE, votações da Câmara e do Senado etc.) seguem a licença de
+cada fonte. A lista completa, com atribuição, está em [DADOS-LICENCAS.md](DADOS-LICENCAS.md).
