@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3946-2021
+titulo: 'PL 3946/2021: Regulamenta o exercício da profissão de doula'
+ementa: Dispõe sobre o exercício da profissão de doula.
+resumo: O projeto de lei estabelece regras e critérios para o reconhecimento e o exercício profissional da atividade de doula no Brasil. A proposta define as atribuições dessas profissionais no acompanhamento, orientação e apoio físico e emocional a gestantes, parturientes e puérperas durante a gravidez, o trabalho de parto e o pós-parto. Também busca assegurar condições para a atuação dessas trabalhadoras em serviços de saúde públicos e privados, diferenciando seu papel daquele exercido por profissionais da área médica e de enfermagem.
+argumentos_favor:
+- Defensores da proposta afirmam que a regulamentação garante segurança jurídica e reconhecimento profissional às doulas, valorizando uma atividade voltada ao parto humanizado e ao bem-estar materno.
+- Apoiadores destacam que a definição clara de atribuições evita conflitos com equipes de saúde e assegura o direito das gestantes ao acompanhamento contínuo em hospitais e maternidades.
+- Argumenta-se que a formalização da profissão estabelece padrões mínimos de qualificação e conduta, elevando a qualidade do suporte oferecido às mulheres durante a gestação e o puerpério.
+argumentos_contra:
+- Críticos apontam que a regulamentação cria exigências burocráticas e reservas de mercado que podem dificultar o ingresso de novas trabalhadoras na atividade e encarecer o serviço para as famílias.
+- Opositores avaliam que a atuação de uma profissão regulamentada sem formação clínica obrigatória nas salas de parto pode gerar sobreposição de funções e interferências nos protocolos médicos e de enfermagem.
+- Argumenta-se que o livre exercício profissional já permite o trabalho das doulas sem a necessidade de lei específica que imponha critérios rígidos ou custos operacionais adicionais aos estabelecimentos de saúde.
+posicao:
+  economica: -0.3
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Saúde
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3946/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318547
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2151754
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0a2c29ba4100c638881d88cb26bd4dca0062e7144a4ac05c565f772ddf1c4aff
+  gerado_em: 2026-12-06T16:57:23Z
+  confianca: media
+  ajustes: []

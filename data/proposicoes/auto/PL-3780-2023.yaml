@@ -1,0 +1,47 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3780-2023
+titulo: 'PL 3780/2023: Altera o Código Penal para aumentar penas de crimes contra o patrimônio e tipificar novas condutas'
+ementa: >-
+  Altera o Decreto-Lei nº 2.848, de 07 de dezembro de 1940 – Código Penal, para aumentar as penas cominadas aos crimes de furto e roubo.
+
+
+
+  NOVA EMENTA: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a fim de majorar as penas previstas para os crimes de furto, roubo, receptação, receptação de animal e interrupção ou perturbação de serviço telegráfico, telefônico, informático, telemático ou de informação de utilidade pública, bem como para tipificar os crimes de recepção de animal doméstico e de fraude bancária.
+resumo: O projeto de lei altera o Código Penal para aumentar as penas aplicadas aos crimes de furto, roubo, receptação e receptação de animal. A proposta também eleva a punição para a interrupção ou perturbação de serviços de comunicação, informática e utilidade pública. Além disso, cria novos tipos penais específicos para a receptação de animal doméstico e para a fraude bancária.
+argumentos_favor:
+- Defensores do endurecimento penal sustentam que penas maiores aumentam o efeito dissuasório da lei, desestimulando a prática e a reincidência em crimes patrimoniais e digitais.
+- Apoiadores apontam que a tipificação específica da fraude bancária e a maior punição à interrupção de serviços essenciais atualizam a legislação diante de modalidades criminosas mais frequentes.
+- Proponentes argumentam que punições mais severas para receptação atacam a cadeia econômica que sustenta furtos e roubos, incluindo crimes envolvendo animais domésticos e de produção.
+argumentos_contra:
+- Críticos da medida afirmam que o aumento de penas tem eficácia limitada na redução da criminalidade quando não acompanhado de prevenção social e investigação policial.
+- Especialistas em sistema prisional alertam que penas mais longas tendem a ampliar a superlotação carcerária e os custos do Estado sem garantir maior segurança pública.
+- Opositores argumentam que a criação de novos tipos penais específicos pode gerar sobreposição com crimes já previstos no Código Penal, causando insegurança jurídica e desproporcionalidade nas penas.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.7
+efeitos:
+- indicador: seguranca
+  tipo: absoluto
+  valor: 0.3
+  defasagem_dias: 180
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3780/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376169
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2307331
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1b5f54b4edb958070b014383ea436564555ddc817048977730989e27f2c909d9
+  gerado_em: 2026-12-06T16:57:23Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3880-2024
+titulo: 'PL 3880/2024: Altera a Lei Maria da Penha para incluir a violência vicária entre as formas de violência contra a mulher'
+ementa: Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para incluir a violência vicária dentre as definições de violência doméstica e familiar contra a mulher de que trata o respectivo art. 7º.
+resumo: O projeto altera o artigo 7º da Lei nº 11.340/2006 (Lei Maria da Penha) para incluir a violência vicária entre as modalidades de violência doméstica e familiar contra a mulher. A medida reconhece legalmente as agressões ou danos cometidos contra filhos, dependentes ou parentes da mulher com a intenção de atingi-la emocional ou psicologicamente. Com a inclusão, essas condutas passam a fundamentar de forma explícita a aplicação de medidas protetivas e instrumentos previstos na lei.
+argumentos_favor:
+- Defensores afirmam que a mudança preenche uma lacuna legal ao reconhecer que agressores frequentemente utilizam filhos, dependentes ou parentes para ferir e coagir a mulher.
+- A previsão expressa na Lei Maria da Penha orienta delegacias, Ministério Público e juízes, facilitando a concessão de medidas protetivas de urgência.
+- O reconhecimento desse tipo de abuso reforça a proteção integral de crianças, adolescentes e dependentes expostos a conflitos usados como instrumento de violência doméstica.
+argumentos_contra:
+- Críticos apontam que danos contra filhos ou familiares já podem ser enquadrados como violência psicológica na própria Lei Maria da Penha e punidos pelo Código Penal e pelo Estatuto da Criança e do Adolescente.
+- Há preocupação de que a criação de uma nova categoria legal ampla gere insegurança jurídica e estimule acusações estratégicas em disputas de guarda no direito de família.
+- Opositores argumentam que ampliar definições no texto da lei não resolve a falta de estrutura de atendimento e fiscalização, podendo sobrecarregar o sistema de justiça sem ganho efetivo.
+posicao:
+  social: -0.3
+  seguranca: 0.2
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3880/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462009
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2484097
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0b6c48202bfaf11cf107f3241ef153bb4f5a9868e2397c25a61245bc18db2586
+  gerado_em: 2026-12-06T16:57:23Z
+  confianca: media
+  ajustes: []
