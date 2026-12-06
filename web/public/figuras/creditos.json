@@ -22,5 +22,29 @@
     "licencaUrl": null,
     "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
     "compartilhaIgual": false
+  },
+  "smith": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:AdamSmith.jpg",
+    "autor": "Etching created by Cadell and Davies (1811), John Horsburgh (1828) or R.C. Bell (1872).",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  },
+  "rousseau": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg",
+    "autor": "Maurice Quentin de La Tour",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  },
+  "hayek": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg",
+    "autor": "The original uploader was DickClarkMises at English Wikipedia.",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": true
   }
 }
