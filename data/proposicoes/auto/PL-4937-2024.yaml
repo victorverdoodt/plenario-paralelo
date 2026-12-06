@@ -1,0 +1,49 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4937-2024
+titulo: 'PL 4937/2024: Institui o Compromisso Nacional Criança Alfabetizada e cria instâncias de coordenação educacional'
+ementa: Dispõe sobre o Compromisso Nacional Criança Alfabetizada (Compromisso).
+resumo: O projeto de lei institui o Compromisso Nacional Criança Alfabetizada, estabelecendo diretrizes para a atuação do poder público na garantia do direito à alfabetização infantil. A proposta também cria o Comitê Estratégico Nacional do Compromisso e o Fórum Nacional do Compromisso como instâncias de articulação e acompanhamento da política educacional.
+argumentos_favor:
+- Defensores da proposta afirmam que consolidar o compromisso em lei garante continuidade à política de alfabetização infantil independentemente de mudanças de governo.
+- Apoiadores destacam que a criação de instâncias como o comitê estratégico e o fórum nacional fortalece a coordenação federativa e organiza diretrizes comuns para o setor.
+- Argumenta-se que priorizar legalmente a alfabetização na idade adequada reduz defasagens precoces de aprendizagem e melhora o desempenho escolar futuro dos estudantes.
+argumentos_contra:
+- Críticos apontam que a criação de novos comitês e fóruns amplia a estrutura administrativa sem assegurar, por si só, recursos financeiros adicionais para as escolas.
+- Opositores questionam se o estabelecimento de diretrizes nacionais padronizadas pode limitar a autonomia pedagógica de estados e municípios diante de realidades locais diversas.
+- Avalia-se que ações semelhantes já podem ser executadas por normas vigentes e programas existentes, tornando a instituição de uma nova lei potencialmente redundante.
+posicao:
+  distribuicao: -0.2
+  federacao: -0.3
+  orcamento: -0.2
+efeitos:
+- indicador: educacao
+  tipo: absoluto
+  valor: 0.05
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4937/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487987
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869790
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: febaabad07648c1be0a449e3c1ac289c9e28148813fca9520d59313cf19c1d0c
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,55 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-383-2017
+titulo: 'PEC 383/2017: Altera a Constituição para garantir percentual mínimo de recursos da União ao SUAS'
+ementa: Altera a Constituição Federal para garantir recursos mínimos para o financiamento do Sistema Único de Assistência Social (SUAS)
+resumo: A Proposta de Emenda à Constituição altera o texto constitucional para estabelecer uma vinculação mínima de recursos públicos destinados ao Sistema Único de Assistência Social (SUAS). Pela mudança, a União passa a ser obrigada a aplicar anualmente um percentual mínimo de sua receita corrente líquida em ações e serviços socioassistenciais. O objetivo da medida é assegurar estabilidade e previsibilidade no financiamento federal da rede de proteção social.
+argumentos_favor:
+- Assegura estabilidade e previsibilidade orçamentária para a assistência social, evitando cortes de verbas em períodos de crise econômica quando a demanda por proteção aumenta.
+- Garante a continuidade dos repasses federais a estados e municípios, fortalecendo o funcionamento de equipamentos públicos como os CRAS e os CREAS no atendimento a famílias vulneráveis.
+- Equipara a proteção orçamentária do SUAS à de áreas como saúde e educação, consolidando a assistência social como política de Estado voltada à redução da pobreza.
+argumentos_contra:
+- Aumenta a rigidez do orçamento federal ao criar mais uma despesa obrigatória vinculada à receita, reduzindo a margem do Congresso e do governo para definir prioridades anuais.
+- Pressiona as contas públicas ao impedir ajustes nessa rubrica em cenários de queda de arrecadação, elevando o risco de aumento da dívida pública ou da carga tributária.
+- Vinculações constitucionais engessam a gestão fiscal e asseguram um volume mínimo de gastos independentemente de avaliações de eficiência, resultados ou focalização.
+posicao:
+  economica: -0.3
+  distribuicao: -0.6
+  orcamento: -0.8
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.4
+  defasagem_dias: 180
+  duracao_dias: 730
+  persistente: true
+- indicador: desigualdade
+  tipo: absoluto
+  valor: -0.002
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.3
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 383/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2162116
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1620954
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f764942de1651043d8b8b506c370420291088c89eca038e83155e86dc490e01f
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1625-2026
+titulo: 'PL 1625/2026: Tipifica como crime elevar sem justa causa o preço de combustíveis e bens de utilidade pública'
+ementa: Altera a Lei nº 8.137, de 27 de dezembro de 1990, para tipificar a conduta de elevar, sem justa causa, o preço dos bens de utilidade pública de que trata o art. 1º, § 1º, da Lei nº 9.847, de 26 de outubro de 1999, e dá outras providências.
+resumo: O projeto altera a Lei dos Crimes contra a Ordem Tributária, Econômica e contra as Relações de Consumo para incluir a elevação de preços sem justa causa de combustíveis e outros bens de utilidade pública previstos na Lei nº 9.847/1999. A proposta transforma em conduta criminal o aumento considerado injustificado no setor de abastecimento nacional de combustíveis. O texto também prevê o agravamento das penalidades aplicáveis a esse tipo de infração nas relações de consumo.
+argumentos_favor:
+- Segundo defensores da medida, a tipificação penal coíbe aumentos abusivos e especulativos em itens essenciais como os combustíveis, protegendo o consumidor e a economia popular contra práticas oportunistas.
+- Argumenta-se que sanções criminais mais severas funcionam como desestímulo efetivo para que distribuidores e revendedores repassem altas injustificadas em momentos de crise ou choque de oferta.
+- Apoiadores destacam que a lei reforça a fiscalização sobre um setor considerado de utilidade pública, garantindo maior previsibilidade de custos para o transporte de cargas e passageiros.
+argumentos_contra:
+- Críticos apontam que o conceito de justa causa é vago e subjetivo para o Direito Penal, gerando insegurança jurídica para empresas que operam com margens variáveis e custos voláteis.
+- Opositores afirmam que o controle punitivo sobre preços interfere na livre iniciativa e pode provocar distorções de mercado, como retração de investimentos ou risco de desabastecimento regional.
+- Sustenta-se que eventual abuso de poder econômico ou formação de cartel já possui instrumentos específicos de apuração na esfera administrativa e concorrencial, sem necessidade de expansão penal.
+posicao:
+  economica: -0.6
+  liberdades: 0.2
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Direito Penal e Processual Penal
+- Economia
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1625/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613731
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3109125
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3c1e26bacbd4fe98ff2727f00d095af577ff62a3f97ec61369ee602fd9c29b3b
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: baixa
+  ajustes: []

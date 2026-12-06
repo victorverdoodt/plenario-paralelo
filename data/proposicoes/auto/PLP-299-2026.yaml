@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-299-2026
+titulo: 'PLP 299/2026: Altera leis fiscais e financeiras para criar instrumentos de gestão do Executivo federal'
+ementa: Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de dezembro de 2020, a Lei Complementar nº?235, de 27 de agosto de 2026, a Lei Complementar nº?224, de 26 de dezembro de 2025, a Lei nº?11.540, de 12 de novembro de 2007, e a Lei nº?9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.
+resumo: O projeto de lei complementar altera quatro leis complementares e duas leis ordinárias relacionadas ao regime fiscal, a transferências federativas, a fundos públicos e à compensação previdenciária. Segundo a ementa, a proposta confere ao Poder Executivo federal novos instrumentos de gestão. O objetivo declarado é garantir a estabilidade macroeconômica do País e criar condições para o desenvolvimento socioeconômico.
+argumentos_favor:
+- Defensores apontam que ampliar os instrumentos de gestão do Executivo permite ajustar a execução fiscal com mais agilidade diante de oscilações econômicas.
+- Argumenta-se que a integração entre regras fiscais, fundos e compensações financeiras fortalece a previsibilidade e a estabilidade macroeconômica.
+- Apoiadores sustentam que mecanismos modernos de gestão ajudam a conciliar a responsabilidade fiscal com a manutenção de condições para o crescimento.
+argumentos_contra:
+- Críticos alertam que conceder novos instrumentos de gestão ao Executivo pode ampliar a discricionariedade e reduzir o controle do Legislativo sobre o orçamento.
+- Argumenta-se que alterações em regras fiscais e fundos específicos podem gerar insegurança jurídica e flexibilizar limites de gastos públicos.
+- Opositores apontam que mudanças simultâneas em normas de compensação financeira podem afetar a previsibilidade de receitas de estados e municípios.
+posicao:
+  federacao: -0.2
+  orcamento: 0.2
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 299/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655570
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199234
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 10bd78ccc60cd413548404a5d294ce08653a948e4796e40d3f6a82faf2e04085
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: baixa
+  ajustes: []

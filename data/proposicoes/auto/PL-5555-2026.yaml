@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5555-2026
+titulo: 'PL 5555/2026: Autoriza o porte de arma de fogo para oficiais de justiça'
+ementa: Altera a redação do inciso VII, do art. 6º, da Lei nº 10.826, de 2003, autorizando o porte de arma para os Oficiais de Justiça.
+resumo: O projeto altera o Estatuto do Desarmamento (Lei nº 10.826 de 2003) para incluir os oficiais de justiça entre as categorias com autorização legal para portar arma de fogo. A legislação vigente restringe o porte funcional a integrantes das forças de segurança, magistrados, membros do Ministério Público e casos específicos previstos em norma própria. A proposta equipara os oficiais de justiça a esses agentes públicos no exercício de diligências externas.
+argumentos_favor:
+- Defensores da proposta afirmam que oficiais de justiça atuam frequentemente sozinhos em áreas de risco e cumprem mandados sensíveis, ficando expostos a agressões e ameaças.
+- Argumenta-se que o porte funcional atua como meio de autodefesa e dissuasão, reduzindo a vulnerabilidade dos servidores durante o cumprimento de ordens judiciais.
+- Sustenta-se ainda que a medida evita atrasos na prestação jurisdicional ao diminuir a dependência de escolta policial para diligências urgentes.
+argumentos_contra:
+- Críticos da medida apontam que oficiais de justiça não recebem treinamento policial contínuo, o que pode elevar o risco de acidentes ou escalada de violência em abordagens civis.
+- Argumenta-se que a proteção em diligências de risco deve ser realizada por forças policiais especializadas, sem transferir a responsabilidade do uso da força armada ao servidor do Judiciário.
+- Sustenta-se também que ampliar as exceções ao Estatuto do Desarmamento aumenta a circulação de armas em espaços públicos e enfraquece a política de controle de armamentos.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5555/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=289361
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=314116
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3aff3e5b1b27520cf35d638c6761b988ce94d6d2e14a5fa9cf1650409ce11425
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: media
+  ajustes: []

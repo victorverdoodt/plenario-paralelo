@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-287-2024
+titulo: 'PL 287/2024: Institui estratégia nacional de controle e avaliação da qualidade da assistência privada à saúde'
+ementa: Dispõe sobre a Estratégia Nacional de Controle e Avaliação da Qualidade da Assistência à Saúde prestada pela Iniciativa Privada, e altera a Lei nº 9.782, de 26 de janeiro de 1999 (Lei do Sistema Nacional de Vigilância Sanitária).
+resumo: A proposta cria a Estratégia Nacional de Controle e Avaliação da Qualidade da Assistência à Saúde prestada pela Iniciativa Privada, estabelecendo diretrizes para acompanhar e fiscalizar o atendimento na rede privada. Além disso, altera a Lei do Sistema Nacional de Vigilância Sanitária (Lei nº 9.782/1999) para prever penalidades em caso de descumprimento das normas dessa estratégia.
+argumentos_favor:
+- Defensores da proposta afirmam que o monitoramento padronizado e a fiscalização mais rigorosa elevam a segurança dos pacientes e reduzem falhas no atendimento prestado por hospitais e clínicas privadas.
+- Apoiadores destacam que a definição de diretrizes nacionais e de penalidades na vigilância sanitária amplia a transparência sobre a qualidade dos serviços e protege os usuários contra práticas inadequadas.
+- Para os proponentes, a estratégia estimula a melhoria contínua da rede privada ao alinhar a prestação de serviços particulares a parâmetros sanitários e assistenciais definidos pelo poder público.
+argumentos_contra:
+- Críticos da medida sustentam que novas exigências regulatórias e sanções elevam os custos operacionais e administrativos dos estabelecimentos, podendo resultar em repasse de preços aos pacientes e planos de saúde.
+- Opositores apontam que a rede privada já se submete a normas da Anvisa, da ANS e dos conselhos profissionais, de modo que uma nova estratégia pode gerar sobreposição de fiscalizações e insegurança jurídica.
+- Representantes do setor avaliam que a ampliação do controle estatal sobre os processos assistenciais pode engessar a gestão clínica e dificultar o funcionamento de clínicas e hospitais de menor porte.
+posicao:
+  economica: -0.4
+  federacao: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direito e Defesa do Consumidor
+- Indústria, Comércio e Serviços
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 287/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589671
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055407
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 74187296747cabb1f7482e1551105782b39268a6ff47ba41289329b8783eff7a
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: media
+  ajustes: []

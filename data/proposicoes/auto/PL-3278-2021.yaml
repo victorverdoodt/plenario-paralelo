@@ -1,0 +1,43 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3278-2021
+titulo: 'PL 3278/2021: Institui o marco legal do transporte público coletivo urbano e altera leis de mobilidade e Cide-Combustíveis'
+ementa: Institui o marco legal do transporte público coletivo urbano e altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), a Lei nº 10.336, de 19 de dezembro de 2001, a Lei nº 10.636, de 30 de dezembro de 2002, e a Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade Urbana).
+resumo: A proposta estabelece um marco regulatório específico para organizar a prestação e a gestão do transporte público coletivo urbano no país. Para isso, altera o Estatuto da Cidade, a Lei da Política Nacional de Mobilidade Urbana e as leis que regulam a arrecadação e a aplicação da Cide-Combustíveis. O projeto busca atualizar as diretrizes legais de financiamento, planejamento e operação dos sistemas de transporte nas cidades.
+argumentos_favor:
+- Defensores da medida argumentam que um marco legal unificado aumenta a segurança jurídica para contratos de concessão e atrai investimentos para o setor.
+- Apoiadores apontam que a revisão das normas da Cide-Combustíveis e de mobilidade urbana pode ampliar fontes de financiamento e aliviar o custo da tarifa para os usuários.
+- Proponentes sustentam que a atualização legislativa favorece a integração metropolitana e incentiva a modernização da frota e a eficiência dos serviços.
+argumentos_contra:
+- Críticos da proposta alertam que alterações na destinação da Cide-Combustíveis podem gerar impacto fiscal ou reduzir recursos antes direcionados a outras políticas de infraestrutura.
+- Opositores manifestam preocupação de que o novo marco regulatório amplie garantias econômicas às empresas operadoras sem assegurar contrapartidas proporcionais de transparência e qualidade.
+- Especialistas contrários observam que a criação de diretrizes nacionais detalhadas pode limitar a autonomia de municípios e estados para adaptar o transporte às realidades locais.
+posicao:
+  ambiente: -0.2
+  federacao: -0.2
+  orcamento: -0.2
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.5
+  defasagem_dias: 365
+  duracao_dias: 730
+  persistente: true
+locais: []
+temas:
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3278/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481715
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2846546
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ca245ed9a0e11f9acb3476cff69e1d96edf2f99547c785368926b9dadfd89065
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: baixa
+  ajustes: []

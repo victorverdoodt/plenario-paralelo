@@ -1,0 +1,57 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-114-2026
+titulo: 'PLP 114/2026: Estabelece regras para renúncias de receita diante de choques internacionais de energia'
+ementa: Dispõe sobre regras para renúncias de receita com o objetivo de mitigar os impactos econômicos causados pelo choque no mercado internacional de energia decorrente do conflito no Oriente Médio.
+resumo: A proposta define critérios e regras para a concessão de renúncias de receita tributária pela União com o objetivo de reduzir os impactos econômicos de altas nos preços internacionais de energia. A medida se aplica especificamente a choques no mercado energético decorrentes de conflitos armados no Oriente Médio. Busca-se criar um marco normativo previsível para desonerações temporárias ligadas ao setor de energia e petróleo.
+argumentos_favor:
+- Segundo defensores da proposta, regras claras para renúncias fiscais permitem agir com rapidez para conter a escalada dos preços de combustíveis e energia em momentos de crise externa.
+- A medida ajuda a proteger o poder de compra das famílias e a competitividade dos setores produtivos brasileiros, evitando que choques geopolíticos se transformem em inflação persistente.
+- Estabelecer critérios prévios em lei complementar oferece maior segurança jurídica e previsibilidade tanto para o setor produtivo quanto para a gestão das contas públicas.
+argumentos_contra:
+- Críticos apontam que renúncias de receita reduzem a arrecadação federal em momentos de instabilidade, podendo pressionar o equilíbrio fiscal e elevar a dívida pública.
+- O alívio tributário sobre fontes de energia fóssil pode beneficiar proporcionalmente mais os consumidores de maior renda e reduzir incentivos para a transição para matrizes energéticas limpas.
+- A flexibilização de regras fiscais por meio de desonerações corre o risco de gerar distorções econômicas e abrir precedentes para novos gastos tributários sem compensação adequada.
+posicao:
+  economica: -0.2
+  ambiente: 0.2
+  orcamento: -0.4
+efeitos:
+- indicador: inflacao
+  tipo: absoluto
+  valor: -0.25
+  defasagem_dias: 30
+  duracao_dias: 365
+  persistente: false
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: -0.15
+  defasagem_dias: 30
+  duracao_dias: 365
+  persistente: false
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.15
+  defasagem_dias: 60
+  duracao_dias: 365
+  persistente: false
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 114/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618177
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3117630
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0472d8175b989f91ab10d7af25ccc8590d69d19a8886ce3e643c40ab0e8a8ff6
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: baixa
+  ajustes: []

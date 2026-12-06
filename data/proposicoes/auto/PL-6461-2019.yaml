@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6461-2019
+titulo: 'PL 6461/2019: Institui o Estatuto do Aprendiz e altera regras sobre contratos de aprendizagem na CLT'
+ementa: Institui o Estatuto do Aprendiz e dá outras providências.
+resumo: A proposta cria o Estatuto do Aprendiz para unificar as normas da aprendizagem profissional no país, revogando a atual Lei da Aprendizagem e dispositivos da Consolidação das Leis do Trabalho (CLT). O texto trata do contrato de aprendizagem, da cota obrigatória, da jornada de trabalho e da formação técnico-profissional com emissão de certificado. Também disciplina direitos e garantias dos aprendizes, como FGTS, férias, vale-transporte e estabilidade provisória para gestantes.
+argumentos_favor:
+- Reunir as normas da aprendizagem em um estatuto único traz maior segurança jurídica para empresas, entidades formadoras e jovens trabalhadores.
+- A previsão expressa de direitos como FGTS, férias, vale-transporte e estabilidade à gestante assegura proteção social adequada no início da vida profissional.
+- A regulamentação da formação técnico-profissional metódica com certificação fortalece a qualificação da mão de obra e facilita a inserção no mercado formal.
+argumentos_contra:
+- A criação de um estatuto com regras rígidas de contrato, jornada e benefícios pode elevar custos e desestimular a contratação de aprendizes pelas empresas.
+- A revogação de dispositivos consolidados da CLT e da Lei da Aprendizagem atual pode gerar incertezas jurídicas durante o período de transição normativa.
+- A exigência de cotas obrigatórias e procedimentos padronizados pode dificultar a adaptação dos programas de aprendizagem às realidades de pequenos negócios.
+posicao:
+  economica: -0.2
+  distribuicao: -0.2
+efeitos: []
+locais: []
+temas:
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6461/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2234260
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1847157
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 654a448f02a228a15ea5ca49e665ac8ad5523ad23db100fcaca9171e4f6473de
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: baixa
+  ajustes: []

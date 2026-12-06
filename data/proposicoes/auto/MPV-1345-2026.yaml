@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1345-2026
+titulo: 'MPV 1345/2026: Altera normas do sistema de apoio e garantia ao crédito à exportação'
+ementa: Altera a Lei nº 9.818, de 23 de agosto de 1999, e a Lei nº 12.712, de 30 de agosto de 2012, para fortalecer e modernizar o sistema brasileiro de apoio oficial ao crédito à exportação.
+resumo: A proposta modifica as leis do Fundo de Garantia à Exportação (FGE) e do Seguro de Crédito à Exportação (SCE) para atualizar o funcionamento do apoio público às exportações brasileiras. O texto estabelece novas diretrizes de atuação envolvendo a Câmara de Comércio Exterior (CAMEX), o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e outras instituições financeiras. Também busca facilitar o acesso de micro, pequenas e médias empresas exportadoras a financiamentos com cobertura contra riscos comerciais, políticos e extraordinários.
+argumentos_favor:
+- Defensores da proposta afirmam que a atualização do FGE e do seguro de crédito aumenta a competitividade das empresas brasileiras no exterior ao oferecer condições de financiamento próximas às de concorrentes internacionais.
+- A facilitação do acesso de micro, pequenas e médias empresas às garantias de exportação contribui para ampliar a base de exportadores e diversificar a inserção do país no comércio global.
+- A integração operacional entre CAMEX, BNDES e instituições financeiras permite maior agilidade na cobertura de riscos comerciais, políticos e extraordinários em cenários de instabilidade externa.
+argumentos_contra:
+- Críticos da medida apontam que a ampliação de garantias estatais contra riscos comerciais e políticos aumenta a exposição do orçamento público a eventuais perdas e inadimplências do setor privado.
+- O fortalecimento de mecanismos públicos de apoio creditício via FGE e BNDES pode gerar distorções competitivas ao privilegiar segmentos exportadores em comparação a outros setores da economia doméstica.
+- A adoção de medida provisória para alterar regras de fundos garantidores e de governança comercial limita a análise prévia e o debate detalhado sobre impactos fiscais no Congresso Nacional.
+posicao:
+  economica: -0.5
+  mundo: -0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Economia
+- Indústria, Comércio e Serviços
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1345/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611652
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106422
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1e52d6db9f01e5a8b52351eaff6e4f080c194c8c531ddbde51fa9d1647f5612a
+  gerado_em: 2026-12-06T09:19:20Z
+  confianca: baixa
+  ajustes: []
