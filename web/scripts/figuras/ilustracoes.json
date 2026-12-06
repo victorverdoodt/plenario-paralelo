@@ -13,5 +13,20 @@
     "id": "furtado",
     "url": "https://elevenlabsusercontent.com/database/workspace/998e99ffcbdb4c1f9d5a9ac603fefac7/content_generation/sLWLlyGoo0h2xFpXHnZu/sYGhg0YI5NTME8kqJbOh/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-5-sunburst_Turn%20this%20portr_2026-12-05T14%3A36%3A46.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-5-sunburst_Turn%2520this%2520portr_2026-12-05T14%253A36%253A46.png&Expires=1796490000&KeyName=assets-cdn-key-1&Signature=YCBD4Ic2wJ9ZTPIpTqMtADSRyuc=",
     "modelo": "gpt-image-2.5-sunburst"
+  },
+  {
+    "id": "smith",
+    "url": "https://elevenlabsusercontent.com/database/workspace/998e99ffcbdb4c1f9d5a9ac603fefac7/content_generation/kYRfroN4ohHKMcDYzU6o/8dM5N4P9pSaop7qzLkO2/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-5-sunburst_Turn%20this%20portr_2026-12-06T14%3A44%3A33.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-5-sunburst_Turn%2520this%2520portr_2026-12-06T14%253A44%253A33.png&Expires=1796576400&KeyName=assets-cdn-key-1&Signature=1JGEMDMO6qyAVQoIZhPtwaaZQ9Y=",
+    "modelo": "gpt-image-2.5-sunburst"
+  },
+  {
+    "id": "rousseau",
+    "url": "https://elevenlabsusercontent.com/database/workspace/998e99ffcbdb4c1f9d5a9ac603fefac7/content_generation/X3PHwSgHQVbdVnpmHzsL/0Lzswmrqru7PuVKXfrG5/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-5-sunburst_Turn%20this%20portr_2026-12-06T14%3A44%3A32.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-5-sunburst_Turn%2520this%2520portr_2026-12-06T14%253A44%253A32.png&Expires=1796576400&KeyName=assets-cdn-key-1&Signature=JZ1EwjD_jMzX4fX8Zzx20JNifho=",
+    "modelo": "gpt-image-2.5-sunburst"
+  },
+  {
+    "id": "hayek",
+    "url": "https://elevenlabsusercontent.com/database/workspace/998e99ffcbdb4c1f9d5a9ac603fefac7/content_generation/0FsWOgdm07XngTnEAk0W/WRF2HDvDALHVTItGJ8eG/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-5-sunburst_Turn%20this%20portr_2026-12-06T14%3A44%3A40.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-5-sunburst_Turn%2520this%2520portr_2026-12-06T14%253A44%253A40.png&Expires=1796576400&KeyName=assets-cdn-key-1&Signature=XZQISrjIKQWjqfps1keS0oWmbPM=",
+    "modelo": "gpt-image-2.5-sunburst"
   }
 ]
