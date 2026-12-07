@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4306-2020
+titulo: 'PL 4306/2020: Dá a crianças vítimas de violência o direito de apagar dados da internet'
+ementa: Altera a Lei 13.431, de 4 de abril de 2017, que estabelece o sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência, para prever o direito da criança ou adolescente de pleitear a exclusão de informações pessoais de sites de pesquisa ou de notícias que possam causar-lhe constrangimentos ou danos psicológicos e dá outras providências.
+resumo: O projeto altera a lei de proteção a crianças e adolescentes vítimas ou testemunhas de violência para garantir o direito de pedir a exclusão de informações pessoais em sites de busca e de notícias que possam causar constrangimento ou dano.
+argumentos_favor:
+- Defensores afirmam que a exposição na internet prolonga o sofrimento das vítimas.
+- Apoiadores argumentam que a proteção da criança prevalece sobre o interesse em manter a informação.
+argumentos_contra:
+- Críticos afirmam que a remoção de notícias pode ser usada para apagar informações de interesse público.
+- Opositores argumentam que a medida impõe obrigações difíceis a buscadores e veículos.
+posicao:
+  liberdades: -0.1
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4306/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260784
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1925285
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 550397d729d4336a364e61988181e4399eba482fa4cee4cd8d795824e696fd85
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

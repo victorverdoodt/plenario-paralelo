@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4381-2023
+titulo: 'PL 4381/2023: Define atendimento policial a mulheres indígenas vítimas de violência'
+ementa: Regulamenta sobre procedimentos a serem adotados pelas delegacias de polícia e demais órgãos responsáveis para o atendimento de mulheres indígenas vítimas de violências, nas hipóteses de medidas protetivas de urgência previstas na Lei n.º 11.340/2006 e Decreto 11.431/2023.
+resumo: O projeto regulamenta procedimentos das delegacias e outros órgãos no atendimento a mulheres indígenas vítimas de violência, nas medidas protetivas da Lei Maria da Penha, com respeito à língua e à cultura.
+argumentos_favor:
+- Defensores afirmam que mulheres indígenas enfrentam barreiras de língua e distância para denunciar.
+- Apoiadores argumentam que o atendimento adequado aumenta a proteção.
+argumentos_contra:
+- Críticos afirmam que as delegacias não têm estrutura para cumprir as exigências.
+- Opositores argumentam que o tema poderia ser tratado por norma administrativa.
+posicao:
+  social: -0.1
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4381/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386490
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2325670
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ec6e17f68aee547d35ec010f1712c596691cd027e30703ae48c64ce9091624db
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

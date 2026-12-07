@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria política nacional de testagem molecular do HPV",
+  "resumo": "O projeto institui a Política Nacional de Diagnóstico e Combate do HPV, com o uso do teste molecular de DNA do vírus no rastreamento do câncer do colo do útero.",
+  "argumentos_favor": [
+    "Defensores afirmam que o teste molecular detecta o risco mais cedo que o Papanicolau.",
+    "Apoiadores argumentam que o rastreamento eficaz salva vidas e reduz custos de tratamento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

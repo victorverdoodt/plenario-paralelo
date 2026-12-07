@@ -1,0 +1,29 @@
+{
+  "titulo": "Estende o prazo de pagamento de restos a pagar de 2024",
+  "resumo": "O projeto estende o prazo para liquidação de restos a pagar não processados previstos na Lei de Diretrizes Orçamentárias de 2024, evitando o cancelamento de despesas empenhadas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a prorrogação evita a paralisação de obras e convênios em andamento.",
+    "Apoiadores argumentam que municípios dependem desses recursos para concluir projetos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que restos a pagar acumulados comprometem o orçamento dos anos seguintes.",
+    "Opositores argumentam que a prorrogação preserva emendas parlamentares sem transparência."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

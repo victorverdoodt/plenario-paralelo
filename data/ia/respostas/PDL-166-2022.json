@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de cooperação policial nas fronteiras do Mercosul",
+  "resumo": "O projeto aprova acordo de cooperação policial aplicável aos espaços fronteiriços entre os países do Mercosul, com troca de informações e operações coordenadas.",
+  "argumentos_favor": [
+    "Defensores afirmam que o crime organizado atua nos dois lados da fronteira.",
+    "Apoiadores argumentam que a cooperação acelera a resposta policial."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

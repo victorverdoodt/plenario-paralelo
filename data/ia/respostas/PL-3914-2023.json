@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o crime de violência patrimonial contra crianças e adolescentes",
+  "resumo": "O projeto acrescenta ao ECA o crime de violência patrimonial contra criança e adolescente, como a apropriação ou destruição de bens, documentos e recursos que lhes pertencem.",
+  "argumentos_favor": [
+    "Defensores afirmam que responsáveis se apropriam de pensões e bens de crianças sem punição.",
+    "Apoiadores argumentam que o crime específico protege o patrimônio de quem não pode se defender."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de crimes novos caso a caso fragmenta a legislação penal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

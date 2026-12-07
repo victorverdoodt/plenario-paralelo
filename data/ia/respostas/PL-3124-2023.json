@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria programa de apoio a mães atípicas",
+  "resumo": "O projeto institui o programa Cuidando de Quem Cuida, de atenção e orientação a mães de crianças com deficiência ou transtornos, e cria centros especializados de proteção a essas mães.",
+  "argumentos_favor": [
+    "Defensores afirmam que mães atípicas enfrentam sobrecarga e abandono.",
+    "Apoiadores argumentam que o cuidado com quem cuida melhora a vida das crianças."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": -0.1,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

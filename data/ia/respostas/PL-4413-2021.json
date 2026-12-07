@@ -1,0 +1,29 @@
+{
+  "titulo": "Regula a organização dos conselhos de enfermagem",
+  "resumo": "O projeto dispõe sobre a organização e o funcionamento do Conselho Federal e dos conselhos regionais de enfermagem, com regras de eleição, competências e gestão.",
+  "argumentos_favor": [
+    "Defensores afirmam que a lei atual, dos anos 1970, está desatualizada.",
+    "Apoiadores argumentam que regras claras dão transparência às eleições dos conselhos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei pode concentrar poder no conselho federal.",
+    "Opositores argumentam que a categoria deveria ser mais ouvida."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

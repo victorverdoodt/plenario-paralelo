@@ -1,0 +1,29 @@
+{
+  "titulo": "Regulamenta a profissão de alpinista industrial",
+  "resumo": "O projeto regulamenta a profissão de alpinismo industrial, trabalho em altura com cordas, com requisitos de formação e segurança.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regulamentação reduz acidentes em atividade de alto risco.",
+    "Apoiadores argumentam que a categoria precisa de reconhecimento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a regulamentação cria barreiras de entrada.",
+    "Opositores argumentam que normas de segurança já tratam do trabalho em altura."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

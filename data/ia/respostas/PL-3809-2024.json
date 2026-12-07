@@ -1,0 +1,29 @@
+{
+  "titulo": "Dá prioridade de atendimento a pacientes com câncer",
+  "resumo": "O projeto altera a Política Nacional de Prevenção e Controle do Câncer para dar prioridade a pacientes com câncer na marcação de consultas, exames e tratamentos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a demora no atendimento reduz as chances de cura.",
+    "Apoiadores argumentam que o câncer exige tratamento rápido."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que prioridades legais se multiplicam e deslocam outros pacientes graves.",
+    "Opositores argumentam que a fila é causada por falta de oferta, não de prioridade."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

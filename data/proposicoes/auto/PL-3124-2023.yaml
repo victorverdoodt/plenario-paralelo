@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3124-2023
+titulo: 'PL 3124/2023: Cria programa de apoio a mães atípicas'
+ementa: Institui diretrizes, estratégias e ações para o Programa de Atenção e Orientação às Mães Atípicas “Cuidando de Quem Cuida” e institui os Centros Especializados de Proteção Especial às Mães Atípicas e dá outras providências.
+resumo: O projeto institui o programa Cuidando de Quem Cuida, de atenção e orientação a mães de crianças com deficiência ou transtornos, e cria centros especializados de proteção a essas mães.
+argumentos_favor:
+- Defensores afirmam que mães atípicas enfrentam sobrecarga e abandono.
+- Apoiadores argumentam que o cuidado com quem cuida melhora a vida das crianças.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos.
+- Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas.
+posicao:
+  social: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3124/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2369957
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2289907
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: af94b4d44a8623f70f0e2a5a9f284235228252716cd84d5b6b660ec3dbcdd6f3
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

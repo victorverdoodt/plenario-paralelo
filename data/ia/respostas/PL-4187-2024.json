@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Dia Nacional da Axé Music",
+  "resumo": "O projeto institui 17 de fevereiro como Dia Nacional da Axé Music.",
+  "argumentos_favor": [
+    "Defensores afirmam que a data reconhece um gênero musical importante da cultura baiana.",
+    "Apoiadores argumentam que a homenagem valoriza a economia da música."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

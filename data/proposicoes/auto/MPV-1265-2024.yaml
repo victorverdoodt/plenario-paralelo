@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1265-2024
+titulo: 'MPV 1265/2024: Abre crédito extraordinário de R$ 383 milhões para a Integração Regional'
+ementa: Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 383.000.000,00, para o fim que especifica.
+resumo: A medida provisória abre crédito extraordinário de R$ 383 milhões em favor do Ministério da Integração e do Desenvolvimento Regional.
+argumentos_favor:
+- Defensores afirmam que o crédito atende a situações urgentes, como desastres.
+- Apoiadores argumentam que o valor é pequeno diante do orçamento federal.
+argumentos_contra:
+- Críticos afirmam que créditos extraordinários ficam fora das regras fiscais.
+- Opositores argumentam que o instrumento é usado para despesas previsíveis.
+posicao:
+  orcamento: 0.1
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1265/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462212
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2485038
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 417daf85b82299dd3bb8746423d58fa1d10762b7141cbb56db5b7b9350b723cc
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

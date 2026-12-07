@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-266-2023
+titulo: 'PDL 266/2023: Aprova o Acordo Internacional do Café de 2022'
+ementa: Aprova o texto do Acordo Internacional do Café de 2022, assinado na 134ª Sessão do Conselho Internacional do Café, em 7 de outubro de 2022.
+resumo: O projeto aprova o Acordo Internacional do Café de 2022, que regula a Organização Internacional do Café e a cooperação entre países produtores e consumidores.
+argumentos_favor:
+- Defensores afirmam que o Brasil, maior produtor mundial, precisa estar na organização.
+- Apoiadores argumentam que o acordo promove sustentabilidade e renda dos produtores.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Indústria, Comércio e Serviços
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 266/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380384
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314070
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3483321efcd794e9a6059ee47c67f85bd86870253c17ea6d5808ec4131ac782c
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

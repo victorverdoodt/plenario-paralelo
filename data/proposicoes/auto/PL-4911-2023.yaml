@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4911-2023
+titulo: 'PL 4911/2023: Regulamenta a profissão de alpinista industrial'
+ementa: Regulamenta a Profissão de Alpinismo Industrial e dá outras providências
+resumo: O projeto regulamenta a profissão de alpinismo industrial, trabalho em altura com cordas, com requisitos de formação e segurança.
+argumentos_favor:
+- Defensores afirmam que a regulamentação reduz acidentes em atividade de alto risco.
+- Apoiadores argumentam que a categoria precisa de reconhecimento.
+argumentos_contra:
+- Críticos afirmam que a regulamentação cria barreiras de entrada.
+- Opositores argumentam que normas de segurança já tratam do trabalho em altura.
+posicao:
+  economica: -0.2
+efeitos: []
+locais: []
+temas:
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4911/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394688
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2342448
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5b45a84cf55d2330a0eb009ac2fd165b228deaf5967ab001d920dc34191f86fb
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

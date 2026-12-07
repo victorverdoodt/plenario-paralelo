@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-92-2023
+titulo: 'PRC 92/2023: Cria a Medalha do Mérito Evangélico na Câmara'
+ementa: Institui, no âmbito da Câmara dos Deputados, a Medalha do Mérito Evangélico Daniel Berg e Gunnar Vingren.
+resumo: O projeto de resolução institui na Câmara a Medalha do Mérito Evangélico Daniel Berg e Gunnar Vingren, em homenagem aos fundadores da Assembleia de Deus no Brasil.
+argumentos_favor:
+- Defensores afirmam que a medalha reconhece a contribuição das igrejas evangélicas ao país.
+- Apoiadores argumentam que outras tradições já recebem homenagens semelhantes.
+argumentos_contra:
+- Críticos afirmam que honrarias religiosas no Parlamento conflitam com o Estado laico.
+- Opositores argumentam que a medalha favorece uma denominação específica.
+posicao:
+  religiao: 0.5
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 92/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372861
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2297656
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f4fe210c26993018173a2294e82ed2767503feaedd021888fac5273920d3b7fd
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

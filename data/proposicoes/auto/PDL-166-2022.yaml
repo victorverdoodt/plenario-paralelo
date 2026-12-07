@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-166-2022
+titulo: 'PDL 166/2022: Aprova acordo de cooperação policial nas fronteiras do Mercosul'
+ementa: Aprova o texto do Acordo de Cooperação Policial Aplicável aos Espaços Fronteiriços entre os Estados Partes do Mercosul, celebrado em Bento Gonçalves, em 5 de dezembro de 2019.
+resumo: O projeto aprova acordo de cooperação policial aplicável aos espaços fronteiriços entre os países do Mercosul, com troca de informações e operações coordenadas.
+argumentos_favor:
+- Defensores afirmam que o crime organizado atua nos dois lados da fronteira.
+- Apoiadores argumentam que a cooperação acelera a resposta policial.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  seguranca: 0.2
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 166/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324987
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2176813
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 57a88b2ec388bfee6f5ee54c9198808bdb24c164fa358249c87849ee881e5964
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

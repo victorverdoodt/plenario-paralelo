@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova decisão do Conselho do Mercado Comum do Mercosul de 2019",
+  "resumo": "O projeto aprova a Decisão nº 07/2019 do Conselho do Mercado Comum do Mercosul.",
+  "argumentos_favor": [
+    "Defensores afirmam que a incorporação de normas do bloco mantém a integração regional.",
+    "Apoiadores argumentam que o Brasil já aprovou a decisão no âmbito do bloco."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o crime de manipulação de imagens por inteligência artificial",
+  "resumo": "O projeto altera o Código Penal e a Lei das Eleições para criar o crime de manipulação digital de imagens por inteligência artificial e agravar a pena quando a vítima for mulher ou candidata em período eleitoral.",
+  "argumentos_favor": [
+    "Defensores afirmam que montagens com IA, como falsos nus, causam danos graves às vítimas.",
+    "Apoiadores argumentam que deepfakes ameaçam a integridade das eleições."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a definição ampla pode atingir sátira e humor.",
+    "Opositores argumentam que a criminalização pode ser usada contra críticos de políticos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.2,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

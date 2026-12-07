@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova protocolo de controle de exportação de produtos de defesa com a Suécia",
+  "resumo": "O projeto aprova protocolo entre Brasil e Suécia sobre controle de exportação de produtos de defesa, ligado à cooperação no programa dos caças Gripen.",
+  "argumentos_favor": [
+    "Defensores afirmam que o protocolo dá segurança ao programa Gripen e à indústria nacional.",
+    "Apoiadores argumentam que facilita a exportação conjunta de produtos de defesa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a Suécia passa a ter influência sobre exportações brasileiras de defesa.",
+    "Opositores argumentam que acordos de defesa têm pouca transparência."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

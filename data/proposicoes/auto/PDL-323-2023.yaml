@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-323-2023
+titulo: 'PDL 323/2023: Aprova o protocolo da OIT contra o trabalho forçado'
+ementa: Aprova o texto do Protocolo Facultativo à Convenção nº 29 da Organização Internacional do Trabalho (OIT) sobre o Trabalho Forçado ou Obrigatório, adotado em Genebra, em 28 de maio de 2014.
+resumo: O projeto aprova o Protocolo de 2014 à Convenção 29 da Organização Internacional do Trabalho, que reforça a prevenção, a proteção das vítimas e a reparação nos casos de trabalho forçado.
+argumentos_favor:
+- Defensores afirmam que o protocolo reforça o combate ao trabalho escravo no Brasil.
+- Apoiadores argumentam que a adesão melhora a imagem dos produtos brasileiros no exterior.
+argumentos_contra:
+- Críticos afirmam que o conceito de trabalho análogo à escravidão é amplo e gera insegurança jurídica.
+- Opositores argumentam que o país já tem leis suficientes.
+posicao:
+  economica: -0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Relações Internacionais e Comércio Exterior
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 323/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388012
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2328765
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 21cf1de5f7badeb2de7c20afc1e3a88005f92c9cd5afd5796c5abb6a4a5ee0ab
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

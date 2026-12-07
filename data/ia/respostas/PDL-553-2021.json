@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova tratado de cooperação jurídica civil com a Ucrânia",
+  "resumo": "O projeto aprova tratado de assistência jurídica mútua em matéria civil entre Brasil e Ucrânia, que facilita citações, provas e reconhecimento de decisões.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tratado agiliza processos que envolvem cidadãos dos dois países.",
+    "Apoiadores argumentam que facilita casos de família e herança."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

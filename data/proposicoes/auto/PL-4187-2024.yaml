@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4187-2024
+titulo: 'PL 4187/2024: Cria o Dia Nacional da Axé Music'
+ementa: Institui o dia 17 de fevereiro como Dia Nacional da Axé Music.
+resumo: O projeto institui 17 de fevereiro como Dia Nacional da Axé Music.
+argumentos_favor:
+- Defensores afirmam que a data reconhece um gênero musical importante da cultura baiana.
+- Apoiadores argumentam que a homenagem valoriza a economia da música.
+argumentos_contra:
+- Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4187/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466108
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2803391
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5e51d96921d323212764e1fe0c5d234dc37b57f98f3951e46386ed2d42b3e7ef
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

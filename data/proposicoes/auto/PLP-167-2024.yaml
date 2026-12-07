@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-167-2024
+titulo: 'PLP 167/2024: Permite a empresas do Simples recuperar resíduo tributário de exportações'
+ementa: Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir apuração de crédito a microempresas e empresas de pequeno porte optantes pelo Simples Nacional, na hipótese de devolução total ou parcial de resíduo tributário remanescente na cadeia de produção de bens exportados.
+resumo: O projeto altera a lei do Simples Nacional para permitir que micro e pequenas empresas exportadoras apurem crédito na devolução de resíduo tributário remanescente na cadeia de produção de bens exportados.
+argumentos_favor:
+- Defensores afirmam que a medida evita exportar tributos e torna as pequenas empresas mais competitivas.
+- Apoiadores argumentam que grandes exportadores já têm mecanismos parecidos.
+argumentos_contra:
+- Críticos apontam que o crédito reduz a arrecadação.
+- Opositores argumentam que o Simples já é um regime favorecido.
+posicao:
+  economica: 0.3
+  mundo: -0.1
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 167/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463712
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2488442
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 46dd756fff0f1eddedd75a265769548b692a7c98ff0fa00be9554b148880b26c
+  gerado_em: 2026-12-07T22:37:54Z
+  confianca: alta
+  ajustes: []

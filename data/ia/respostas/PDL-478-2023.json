@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova as Emendas de Manila à convenção sobre formação de marítimos",
+  "resumo": "O projeto aprova o texto atualizado da Convenção STCW, sobre padrões de formação, certificação e serviço de quarto de marítimos, conforme as Emendas de Manila de 2010 da Organização Marítima Internacional.",
+  "argumentos_favor": [
+    "Defensores afirmam que as emendas atualizam a formação dos marítimos à tecnologia atual.",
+    "Apoiadores argumentam que a adesão mantém o reconhecimento internacional dos certificados brasileiros."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}
