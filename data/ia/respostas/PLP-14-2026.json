@@ -1,0 +1,29 @@
+{
+  "titulo": "Reduz PIS e Cofins da indústria química e petroquímica",
+  "resumo": "O projeto reduz as alíquotas de PIS/Pasep e Cofins sobre a indústria química e petroquímica e cria um programa especial de sustentabilidade do setor, alterando a Lei do Bem e a lei do PIS/Cofins de importação.",
+  "argumentos_favor": [
+    "Defensores afirmam que a indústria química enfrenta concorrência de importados e corre risco de fechar fábricas.",
+    "Apoiadores argumentam que o setor é base de várias cadeias produtivas e gera empregos qualificados."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a renúncia fiscal beneficia um setor específico às custas do orçamento.",
+    "Opositores argumentam que incentivos setoriais distorcem a concorrência."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

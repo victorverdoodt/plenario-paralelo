@@ -1,0 +1,31 @@
+{
+  "titulo": "Reconhece a Poesia do Pajeú, em Pernambuco, como manifestação da cultura nacional",
+  "resumo": "O projeto reconhece a Poesia do Pajeú, expressão cultural da região do Pajeú, em Pernambuco, como manifestação da cultura nacional.",
+  "argumentos_favor": [
+    "Defensores afirmam que a tradição poética do Pajeú é patrimônio da cultura sertaneja.",
+    "Apoiadores argumentam que o reconhecimento ajuda a preservar a tradição."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas, títulos e reconhecimentos tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "PE"
+  ],
+  "confianca": "alta"
+}

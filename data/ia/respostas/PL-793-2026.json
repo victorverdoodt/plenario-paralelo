@@ -1,0 +1,31 @@
+{
+  "titulo": "Antecipa benefícios e prevê auxílio emergencial para a população da Zona da Mata mineira em calamidade",
+  "resumo": "O projeto estabelece medida excepcional de proteção social para a Zona da Mata de Minas Gerais, em calamidade pública por eventos climáticos. Prevê auxílio emergencial e antecipação do pagamento de benefícios como o BPC e o auxílio-doença.",
+  "argumentos_favor": [
+    "Defensores afirmam que famílias atingidas precisam de renda imediata para sobreviver e reconstruir.",
+    "Apoiadores argumentam que antecipar benefícios já devidos tem custo fiscal baixo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que auxílios aprovados por lei para cada desastre criam tratamento desigual entre regiões.",
+    "Opositores argumentam que o tema deveria ser tratado por regras gerais de calamidade."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "MG"
+  ],
+  "confianca": "alta"
+}

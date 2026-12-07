@@ -1,0 +1,46 @@
+{
+  "titulo": "Reduz em pelo menos 10% os benefícios fiscais, financeiros e de crédito da União",
+  "resumo": "O projeto altera o Regime Fiscal Sustentável para reduzir em, no mínimo, 10% os benefícios federais de natureza tributária, financeira e creditícia e restringir a criação de novos benefícios.",
+  "argumentos_favor": [
+    "Defensores afirmam que os benefícios fiscais custam centenas de bilhões por ano e muitos não têm resultado comprovado.",
+    "Apoiadores argumentam que cortar privilégios é mais justo do que aumentar impostos para todos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o corte linear atinge setores e regiões que dependem dos incentivos para gerar empregos.",
+    "Opositores argumentam que a redução de benefícios equivale a aumento de carga tributária."
+  ],
+  "posicao": {
+    "economica": 0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.6
+  },
+  "efeitos": [
+    {
+      "indicador": "carga_tributaria",
+      "tipo": "absoluto",
+      "valor": 0.2,
+      "defasagem_dias": 90,
+      "duracao_dias": 1095,
+      "persistente": true
+    },
+    {
+      "indicador": "divida_publica",
+      "tipo": "absoluto",
+      "valor": -0.2,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

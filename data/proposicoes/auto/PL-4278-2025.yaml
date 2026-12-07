@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4278-2025
+titulo: 'PL 4278/2025: Cria cargos de desembargador no Tribunal Regional Federal da 5ª Região'
+ementa: Dispõe sobre a composição e criação de cargos do Tribunal Regional Federal da 5° Região.
+resumo: O projeto altera a composição do Tribunal Regional Federal da 5ª Região, que abrange estados do Nordeste, e cria cargos de desembargador e outros cargos correspondentes.
+argumentos_favor:
+- Defensores afirmam que o tribunal tem muitos processos por desembargador e o julgamento é lento.
+- Apoiadores argumentam que a ampliação melhora o acesso à Justiça no Nordeste.
+argumentos_contra:
+- Críticos afirmam que a criação de cargos aumenta o gasto com pessoal do Judiciário e do Ministério Público.
+- Opositores argumentam que a produtividade poderia aumentar com tecnologia, sem novos cargos.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais:
+- AL
+- CE
+- PB
+- PE
+- RN
+- SE
+temas:
+- Direito e Justiça
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4278/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2554285
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2987629
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3beab168fce9bc35401a5f885fad62d8ae25588e55b2663ae7af5094512ae7d0
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

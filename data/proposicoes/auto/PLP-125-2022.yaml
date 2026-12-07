@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-125-2022
+titulo: 'PLP 125/2022: Cria o Código de Defesa do Contribuinte'
+ementa: Institui o Código de Defesa do Contribuinte.
+resumo: O projeto institui o Código de Defesa do Contribuinte, com direitos e garantias na relação com o fisco, e altera leis tributárias e penais. Trata de temas como cobrança, processo administrativo, sanções e o tratamento do devedor contumaz.
+argumentos_favor:
+- Defensores afirmam que o contribuinte enfrenta um fisco com muito poder e precisa de garantias claras.
+- Apoiadores argumentam que regras previsíveis reduzem litígios e melhoram o ambiente de negócios.
+argumentos_contra:
+- Críticos afirmam que algumas garantias podem dificultar a cobrança de grandes devedores.
+- Opositores argumentam que mudanças amplas na lei tributária podem reduzir a arrecadação.
+posicao:
+  economica: 0.3
+  liberdades: -0.2
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 125/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2559194
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2996469
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 22574186e69f90e1caf1b89e64635d54dbefbfc8c5ea13e34c5fd3b28be692d8
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: media
+  ajustes: []

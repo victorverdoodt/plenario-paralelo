@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6132-2025
+titulo: 'PL 6132/2025: Cria a Universidade Federal Indígena, com sede em Brasília'
+ementa: Cria a Universidade Federal Indígena.
+resumo: O projeto cria a Universidade Federal Indígena, autarquia ligada ao Ministério da Educação com sede em Brasília, voltada a ensino, pesquisa e extensão em diálogo com conhecimentos tradicionais, línguas e culturas indígenas, com ingresso por critérios próprios.
+argumentos_favor:
+- Defensores afirmam que os povos indígenas precisam de uma universidade que respeite suas línguas e saberes.
+- Apoiadores argumentam que a instituição forma profissionais indígenas para saúde, educação e gestão territorial.
+argumentos_contra:
+- Críticos afirmam que a nova universidade cria despesas permanentes e que as federais existentes poderiam ampliar o acesso.
+- Opositores argumentam que uma universidade separada pode isolar estudantes indígenas.
+posicao:
+  distribuicao: -0.3
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6132/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591970
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3058412
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 00c397b829c9d2082a341b2aae7038e8f1b0e69eabe1af5f05d9378642e73a43
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

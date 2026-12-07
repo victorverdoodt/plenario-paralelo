@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Dia Nacional das Mulheres na Construção Civil",
+  "resumo": "O projeto institui o Dia Nacional das Mulheres na Construção Civil, em 25 de março. A data é comemorativa.",
+  "argumentos_favor": [
+    "Defensores afirmam que a data dá visibilidade às mulheres num setor majoritariamente masculino.",
+    "Apoiadores argumentam que o reconhecimento estimula a entrada de mais mulheres na área."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas, títulos e reconhecimentos tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

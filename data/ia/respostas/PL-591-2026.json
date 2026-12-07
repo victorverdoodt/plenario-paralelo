@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria no CNJ departamento para acompanhar decisões de tribunais internacionais de direitos humanos",
+  "resumo": "O projeto cria, no Conselho Nacional de Justiça, o Departamento de Monitoramento e Fiscalização das Decisões dos Sistemas Internacionais de Direitos Humanos, para acompanhar o cumprimento de condenações ao Brasil e promover o controle de convencionalidade.",
+  "argumentos_favor": [
+    "Defensores afirmam que o Brasil tem condenações internacionais não cumpridas e precisa de acompanhamento.",
+    "Apoiadores argumentam que o departamento ajuda a prevenir novas condenações."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o departamento cria estrutura e gasto para funções que o CNJ já pode exercer.",
+    "Opositores argumentam que decisões internacionais não devem se sobrepor ao Judiciário nacional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5672-2025
+titulo: 'PL 5672/2025: Transfere simbolicamente a sede do governo federal para Salvador todo 2 de julho'
+ementa: Dispõe sobre a transferência simbólica temporária da sede do Governo Federal para o município de Salvador, no Estado da Bahia, na data de 2 de julho de cada ano, e dá outras providências
+resumo: O projeto determina a transferência simbólica e temporária da sede do governo federal para Salvador, na Bahia, todo dia 2 de julho, data que marca a independência do Brasil na Bahia.
+argumentos_favor:
+- Defensores afirmam que a medida reconhece o papel da Bahia na consolidação da independência.
+- Apoiadores argumentam que a transferência simbólica valoriza a história regional.
+argumentos_contra:
+- Críticos afirmam que deslocar o governo, mesmo simbolicamente, gera custos.
+- Opositores argumentam que a medida tem pouco efeito prático.
+posicao: {}
+efeitos: []
+locais:
+- BA
+temas:
+- Administração Pública
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5672/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581652
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3039677
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c8ba5604778adc75dc111c7d6f8377e976a6fe101861ac4040997aa6d1404493
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

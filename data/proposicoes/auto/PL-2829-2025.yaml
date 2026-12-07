@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2829-2025
+titulo: 'PL 2829/2025: Reestrutura o plano de carreira dos servidores do Tribunal de Contas da União'
+ementa: Altera dispositivos da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências . Revoga expressamente a Lei 11.854/2008.
+resumo: O projeto altera a lei do quadro de pessoal e do plano de carreira do Tribunal de Contas da União, mudando regras de cargos, funções comissionadas, competências e vencimentos.
+argumentos_favor:
+- Defensores afirmam que a carreira precisa ser atualizada para manter auditores qualificados.
+- Apoiadores argumentam que um TCU forte fiscaliza melhor o gasto público.
+argumentos_contra:
+- Críticos afirmam que a criação de cargos aumenta o gasto com pessoal do Judiciário e do Ministério Público.
+- Opositores argumentam que a produtividade poderia aumentar com tecnologia, sem novos cargos.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2829/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2524984
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2934251
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 73858e52d10a1097822e03ad1e4514ed95effd44b7cef347d3ae415075233c35
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: media
+  ajustes: []

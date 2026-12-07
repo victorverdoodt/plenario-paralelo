@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-727-2026
+titulo: 'PL 727/2026: Permite que mulheres comprem e portem spray de pimenta para defesa pessoal'
+ementa: Dispõe sobre a comercialização, a aquisição, a posse e o porte de aerossol de extratos vegetais por mulheres para fins de defesa pessoal, estabelece penalidades pelo uso indevido e altera a Lei nº 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento).
+resumo: O projeto regula a venda, compra, posse e porte de aerossol de extratos vegetais, como o spray de pimenta, por mulheres para defesa pessoal. Estabelece penalidades pelo uso indevido e altera o Estatuto do Desarmamento.
+argumentos_favor:
+- Defensores afirmam que o spray é um meio não letal que dá às mulheres uma chance de se defender de agressões.
+- Apoiadores argumentam que a regra tira da ilegalidade um produto já usado.
+argumentos_contra:
+- Críticos afirmam que o spray pode ser usado contra a própria vítima ou em agressões e brigas.
+- Opositores argumentam que restringir o direito a mulheres cria tratamento desigual e não resolve a violência.
+posicao:
+  liberdades: -0.3
+  seguranca: 0.1
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 727/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604314
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3087302
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e2b2c115c7dfed3787117a9a4278e84fa97263556e54819991234293b6294e9b
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

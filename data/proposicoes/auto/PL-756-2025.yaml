@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-756-2025
+titulo: 'PL 756/2025: Reconhece Campina Grande (PB) como a cidade com maior encontro de famílias cristãs no Carnaval'
+ementa: Institui e reconhece o município de Campina Grande, no Estado da Paraíba, como a cidade que reúne o maior número de famílias cristãs no período do Carnaval no Brasil, em razão de eventos cristãos.
+resumo: O projeto reconhece o município de Campina Grande, na Paraíba, como a cidade que reúne o maior número de famílias cristãs durante o Carnaval, por causa de eventos religiosos.
+argumentos_favor:
+- Defensores afirmam que os eventos cristãos no Carnaval atraem muitos visitantes e movimentam o turismo.
+- Apoiadores argumentam que o reconhecimento valoriza a tradição local.
+argumentos_contra:
+- Críticos afirmam que o Estado laico não deveria conceder títulos ligados a uma religião.
+- Opositores argumentam que o tema é local e não precisa de lei federal.
+posicao:
+  religiao: 0.3
+efeitos: []
+locais:
+- PB
+temas:
+- Arte, Cultura e Religião
+- Homenagens e Datas Comemorativas
+- Turismo
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 756/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485911
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2863174
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b2ed70b576b155408756a0ebcc96aa2e3af7b4fd576481cc0cd2ecd1de3a9fbd
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

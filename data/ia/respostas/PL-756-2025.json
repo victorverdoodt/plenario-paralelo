@@ -1,0 +1,31 @@
+{
+  "titulo": "Reconhece Campina Grande (PB) como a cidade com maior encontro de famílias cristãs no Carnaval",
+  "resumo": "O projeto reconhece o município de Campina Grande, na Paraíba, como a cidade que reúne o maior número de famílias cristãs durante o Carnaval, por causa de eventos religiosos.",
+  "argumentos_favor": [
+    "Defensores afirmam que os eventos cristãos no Carnaval atraem muitos visitantes e movimentam o turismo.",
+    "Apoiadores argumentam que o reconhecimento valoriza a tradição local."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o Estado laico não deveria conceder títulos ligados a uma religião.",
+    "Opositores argumentam que o tema é local e não precisa de lei federal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0.3,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "PB"
+  ],
+  "confianca": "alta"
+}

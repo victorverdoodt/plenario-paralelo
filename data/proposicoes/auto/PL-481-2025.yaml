@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-481-2025
+titulo: 'PL 481/2025: Obriga campanhas permanentes sobre violência doméstica contra a mulher'
+ementa: Dispõe sobre a obrigatoriedade de campanhas informativas e educativas permanentes sobre Violência Doméstica e Familiar contra a Mulher, nos termos da Lei nº 11.340, de 2006 (Lei Maria da Penha), e dá outras providências.
+resumo: O projeto torna obrigatórias campanhas informativas e educativas permanentes sobre violência doméstica e familiar contra a mulher, incluindo misoginia e feminicídio, e acrescenta dispositivo à Lei Maria da Penha.
+argumentos_favor:
+- Defensores afirmam que a informação ajuda vítimas a reconhecer a violência e buscar ajuda.
+- Apoiadores argumentam que campanhas permanentes mudam comportamentos ao longo do tempo.
+argumentos_contra:
+- Críticos afirmam que campanhas e placas têm efeito limitado sem serviços e recursos para atender a população.
+- Opositores argumentam que a obrigação gera custos para órgãos públicos e empresas.
+posicao:
+  seguranca: -0.2
+efeitos: []
+locais: []
+temas:
+- Comunicações
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 481/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484092
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2855966
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 696999c164ec02f4aa31b1036aa1f8f8b127d083feec08def933a25dc1819197
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

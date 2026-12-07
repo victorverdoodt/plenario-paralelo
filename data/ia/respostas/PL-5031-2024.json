@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria regras e comitê de cooperação para atender vítimas e famílias de acidentes aéreos",
+  "resumo": "O projeto define princípios, diretrizes e um comitê de cooperação entre instituições públicas e privadas para o atendimento a vítimas e familiares de vítimas de acidentes aéreos.",
+  "argumentos_favor": [
+    "Defensores afirmam que famílias de vítimas ficam sem informação e apoio nos primeiros dias após acidentes.",
+    "Apoiadores argumentam que a coordenação entre órgãos e companhias agiliza a resposta."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o comitê cria mais uma estrutura burocrática.",
+    "Opositores argumentam que as regras da aviação civil já tratam da assistência às famílias."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

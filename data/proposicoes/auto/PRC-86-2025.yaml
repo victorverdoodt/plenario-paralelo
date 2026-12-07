@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-86-2025
+titulo: 'PRC 86/2025: Declara a perda do mandato de um deputado por quebra de decoro parlamentar'
+ementa: Declara a perda do mandato do Deputado GLAUBER BRAGA. por procedimento incompatível com o decoro parlamentar.
+resumo: O projeto de resolução declara a perda do mandato de um deputado federal por procedimento incompatível com o decoro parlamentar, conforme parecer do Conselho de Ética.
+argumentos_favor:
+- Defensores afirmam que a cassação é a resposta adequada à conduta incompatível com o mandato.
+- Apoiadores argumentam que a Câmara precisa preservar sua credibilidade.
+argumentos_contra:
+- Críticos afirmam que a cassação substitui a vontade dos eleitores e pode ter motivação política.
+- Opositores argumentam que a punição é desproporcional à conduta.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 86/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595686
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3065558
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 246f2f7edd6baef8636fbf17a011af92d9ca9eea26f8911d6871fec012b0c88e
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

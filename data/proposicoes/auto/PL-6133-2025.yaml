@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6133-2025
+titulo: 'PL 6133/2025: Cria a Universidade Federal do Esporte'
+ementa: Cria a Universidade Federal do Esporte.
+resumo: O projeto cria a Universidade Federal do Esporte, autarquia ligada ao Ministério da Educação, voltada a ensino, pesquisa e extensão em ciências do esporte e educação física, com ações de igualdade de gênero e racial no esporte.
+argumentos_favor:
+- Defensores afirmam que o país precisa de formação e pesquisa de excelência em esporte.
+- Apoiadores argumentam que a universidade amplia o acesso gratuito à educação superior.
+argumentos_contra:
+- Críticos afirmam que criar uma universidade temática aumenta despesas quando as federais existentes têm falta de recursos.
+- Opositores argumentam que cursos de educação física já existem em muitas universidades públicas.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Educação
+- Esporte e Lazer
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6133/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591974
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3058416
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8012f6dcb065c013c177a5e576f56fffadc21e38c79a5d0556f2de28905c6215
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

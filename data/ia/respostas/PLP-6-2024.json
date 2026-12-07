@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria procedimento simplificado de desmembramento de municípios para resolver conflitos de limites",
+  "resumo": "O projeto disciplina um processo simplificado de desmembramento de municípios, com o fim exclusivo de resolver conflitos territoriais entre eles.",
+  "argumentos_favor": [
+    "Defensores afirmam que conflitos de limites deixam moradores sem saber a qual município pertencem.",
+    "Apoiadores argumentam que o procedimento simples resolve casos travados há décadas."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que a regra pode ser usada para mudanças territoriais motivadas por arrecadação.",
+    "Opositores argumentam que alterações territoriais exigem consulta ampla à população."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

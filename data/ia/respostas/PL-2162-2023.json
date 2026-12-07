@@ -1,0 +1,29 @@
+{
+  "titulo": "Concede anistia aos participantes de manifestações políticas desde 30 de outubro de 2022",
+  "resumo": "O projeto concede anistia a participantes e apoiadores de manifestações de motivação política ou eleitoral ocorridas a partir de 30 de outubro de 2022, extinguindo a punibilidade dos crimes relacionados. Abrange os processos sobre os atos de 8 de janeiro de 2023.",
+  "argumentos_favor": [
+    "Defensores afirmam que muitos participantes receberam penas desproporcionais e que a anistia promove a pacificação do país.",
+    "Apoiadores argumentam que a anistia tem tradição na história brasileira como forma de superar conflitos políticos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a anistia deixa sem punição ataques às instituições democráticas e estimula novas tentativas.",
+    "Opositores argumentam que o Congresso não deve anular condenações do Judiciário por crimes contra o Estado de Direito."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.3,
+    "seguranca": -0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

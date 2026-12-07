@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria cargos efetivos, em comissão e funções no Conselho Nacional de Justiça",
+  "resumo": "O projeto cria cargos efetivos, cargos em comissão e funções comissionadas no quadro de pessoal do Conselho Nacional de Justiça.",
+  "argumentos_favor": [
+    "Defensores afirmam que o CNJ ganhou novas atribuições e precisa de pessoal.",
+    "Apoiadores argumentam que um CNJ estruturado fiscaliza melhor o Judiciário."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de cargos aumenta o gasto com pessoal do Judiciário e do Ministério Público.",
+    "Opositores argumentam que a produtividade poderia aumentar com tecnologia, sem novos cargos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

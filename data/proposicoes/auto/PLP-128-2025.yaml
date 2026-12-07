@@ -1,0 +1,47 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-128-2025
+titulo: 'PLP 128/2025: Reduz em pelo menos 10% os benefícios fiscais, financeiros e de crédito da União'
+ementa: Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para reduzir os benefícios federais de natureza tributária, financeira e creditícia em, no mínimo, 10% (dez por cento).
+resumo: O projeto altera o Regime Fiscal Sustentável para reduzir em, no mínimo, 10% os benefícios federais de natureza tributária, financeira e creditícia e restringir a criação de novos benefícios.
+argumentos_favor:
+- Defensores afirmam que os benefícios fiscais custam centenas de bilhões por ano e muitos não têm resultado comprovado.
+- Apoiadores argumentam que cortar privilégios é mais justo do que aumentar impostos para todos.
+argumentos_contra:
+- Críticos afirmam que o corte linear atinge setores e regiões que dependem dos incentivos para gerar empregos.
+- Opositores argumentam que a redução de benefícios equivale a aumento de carga tributária.
+posicao:
+  economica: 0.1
+  orcamento: 0.6
+efeitos:
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 90
+  duracao_dias: 1095
+  persistente: true
+- indicador: divida_publica
+  tipo: absoluto
+  valor: -0.2
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 128/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2926623
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 99425fdb79fff87868483d84f9212ed1f8b746db15622c5209466d70ca9d7cbd
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: baixa
+  ajustes: []

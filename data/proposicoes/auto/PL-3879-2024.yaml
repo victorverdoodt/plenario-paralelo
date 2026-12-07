@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3879-2024
+titulo: 'PL 3879/2024: Muda o nome dos cargos da polícia institucional do Ministério Público da União'
+ementa: Altera a Lei nº 13.316, de 20 de julho de 2016, que dispõe sobre as carreiras dos servidores do Ministério Público da União e as carreiras dos servidores do Conselho Nacional do Ministério Público.
+resumo: O projeto altera a lei das carreiras do Ministério Público da União para mudar a nomenclatura dos cargos da polícia institucional, para inspetor e agente de polícia institucional.
+argumentos_favor:
+- Defensores afirmam que o novo nome reflete as atribuições de segurança exercidas pelos servidores.
+- Apoiadores argumentam que a mudança não tem custo.
+argumentos_contra:
+- Críticos afirmam que a mudança de nome pode servir de base para pedidos de equiparação salarial com policiais.
+- Opositores argumentam que o tema tem pouca relevância.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3879/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462004
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2484078
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c91801f34e727b1c19b6babee79f5217c2c40a824ddd242ba7d6cab10fcfc67e
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

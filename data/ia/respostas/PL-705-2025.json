@@ -1,0 +1,29 @@
+{
+  "titulo": "Obriga unidades de saúde materno-infantil a afixar placas sobre amamentação e doação de leite",
+  "resumo": "O projeto obriga as unidades de saúde materno-infantil a afixar placas sobre a importância da amamentação exclusiva até o sexto mês, a possibilidade de doar leite materno e a localização dos bancos de leite.",
+  "argumentos_favor": [
+    "Defensores afirmam que a amamentação reduz doenças e mortes de bebês e que a informação estimula a doação de leite.",
+    "Apoiadores argumentam que o custo de uma placa é baixo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que campanhas e placas têm efeito limitado sem serviços e recursos para atender a população.",
+    "Opositores argumentam que a obrigação gera custos para órgãos públicos e empresas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Proíbe divulgar a imagem de vítimas de crimes ou acidentes",
+  "resumo": "O projeto altera o Código Civil para proteger a imagem de vítimas de crime ou acidente, proibindo sua divulgação.",
+  "argumentos_favor": [
+    "Defensores afirmam que a exposição de vítimas em redes sociais e na imprensa agrava o sofrimento das famílias.",
+    "Apoiadores argumentam que a dignidade da vítima deve prevalecer sobre a curiosidade do público."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a proibição ampla pode restringir o trabalho jornalístico e o interesse público.",
+    "Opositores argumentam que o Código Civil já protege a imagem e permite indenização por abusos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Universidade Federal Indígena, com sede em Brasília",
+  "resumo": "O projeto cria a Universidade Federal Indígena, autarquia ligada ao Ministério da Educação com sede em Brasília, voltada a ensino, pesquisa e extensão em diálogo com conhecimentos tradicionais, línguas e culturas indígenas, com ingresso por critérios próprios.",
+  "argumentos_favor": [
+    "Defensores afirmam que os povos indígenas precisam de uma universidade que respeite suas línguas e saberes.",
+    "Apoiadores argumentam que a instituição forma profissionais indígenas para saúde, educação e gestão territorial."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova universidade cria despesas permanentes e que as federais existentes poderiam ampliar o acesso.",
+    "Opositores argumentam que uma universidade separada pode isolar estudantes indígenas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,31 @@
+{
+  "titulo": "Transfere simbolicamente a sede do governo federal para Salvador todo 2 de julho",
+  "resumo": "O projeto determina a transferência simbólica e temporária da sede do governo federal para Salvador, na Bahia, todo dia 2 de julho, data que marca a independência do Brasil na Bahia.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida reconhece o papel da Bahia na consolidação da independência.",
+    "Apoiadores argumentam que a transferência simbólica valoriza a história regional."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que deslocar o governo, mesmo simbolicamente, gera custos.",
+    "Opositores argumentam que a medida tem pouco efeito prático."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "BA"
+  ],
+  "confianca": "alta"
+}

@@ -1,0 +1,36 @@
+{
+  "titulo": "Cria cargos de desembargador no Tribunal Regional Federal da 5ª Região",
+  "resumo": "O projeto altera a composição do Tribunal Regional Federal da 5ª Região, que abrange estados do Nordeste, e cria cargos de desembargador e outros cargos correspondentes.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tribunal tem muitos processos por desembargador e o julgamento é lento.",
+    "Apoiadores argumentam que a ampliação melhora o acesso à Justiça no Nordeste."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de cargos aumenta o gasto com pessoal do Judiciário e do Ministério Público.",
+    "Opositores argumentam que a produtividade poderia aumentar com tecnologia, sem novos cargos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "AL",
+    "CE",
+    "PB",
+    "PE",
+    "RN",
+    "SE"
+  ],
+  "confianca": "alta"
+}

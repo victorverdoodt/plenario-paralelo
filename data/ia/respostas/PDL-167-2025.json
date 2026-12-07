@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o protocolo internacional de responsabilidade civil por poluição por óleo no mar",
+  "resumo": "O projeto aprova o Protocolo de 1992 à Convenção Internacional sobre Responsabilidade Civil por Danos Causados por Poluição por Óleo e suas emendas de 2000. O protocolo eleva os limites de indenização a cargo dos donos de navios petroleiros em caso de vazamento.",
+  "argumentos_favor": [
+    "Defensores afirmam que o protocolo garante indenizações maiores às vítimas de vazamentos de óleo.",
+    "Apoiadores argumentam que a adesão alinha o Brasil às regras seguidas pela maioria dos países com costa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que os limites de responsabilidade podem ser menores que o dano real de grandes vazamentos.",
+    "Opositores argumentam que a adesão pode encarecer o transporte marítimo de petróleo."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.3,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}
