@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1291-2025
+titulo: 'MPV 1291/2025: Amplia os usos do Fundo Social do pré-sal para financiar programas socioeconômicos'
+ementa: Altera a Lei nº 12.351, de 22 de dezembro de 2010, para aperfeiçoar os mecanismos disponíveis ao Fundo Social para enfrentar os desafios socioeconômicos do País.
+resumo: A medida altera a lei do pré-sal para mudar a gestão e a aplicação dos recursos do Fundo Social, formado com receitas do petróleo. O conselho do fundo ganha novos mecanismos para alocar recursos em programas voltados a desafios socioeconômicos do país.
+argumentos_favor:
+- Defensores afirmam que os recursos do petróleo devem financiar políticas sociais e de desenvolvimento agora.
+- Apoiadores argumentam que a mudança dá mais flexibilidade para usar um fundo que tinha recursos parados.
+argumentos_contra:
+- Críticos afirmam que o fundo foi criado como poupança para as próximas gerações e não deve ser usado para gasto corrente.
+- Opositores argumentam que a medida abre espaço para gastos fora das regras fiscais e para uso político dos recursos.
+posicao:
+  economica: -0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1291/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485960
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868074
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 80dba649277bc92d72e7a5b132722bbd8fb5d1cc1e368ee4de1aaa211e241df8
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

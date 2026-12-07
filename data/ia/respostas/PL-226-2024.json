@@ -1,0 +1,29 @@
+{
+  "titulo": "Amplia hipóteses de prisão preventiva e a coleta de DNA de presos em flagrante",
+  "resumo": "O projeto altera o Código de Processo Penal para definir circunstâncias que recomendam converter a prisão em flagrante em preventiva e critérios de periculosidade, inclusive na audiência de custódia. Também prevê a coleta de material genético de presos por crimes violentos, sexuais ou ligados a organizações criminosas.",
+  "argumentos_favor": [
+    "Defensores afirmam que critérios claros evitam a soltura de presos perigosos logo após a audiência de custódia.",
+    "Apoiadores argumentam que o banco de perfis genéticos ajuda a esclarecer crimes e identificar reincidentes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medida amplia a prisão antes do julgamento e agrava a superlotação dos presídios.",
+    "Opositores argumentam que coletar DNA de quem ainda não foi condenado fere a presunção de inocência e a privacidade."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.4,
+    "seguranca": 0.6,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

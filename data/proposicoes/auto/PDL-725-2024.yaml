@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-725-2024
+titulo: 'PDL 725/2024: Aprova a apreciação das versões atualizadas da Política e da Estratégia Nacional de Defesa'
+ementa: Aprova o Relatório da Comissão Mista de Controle da Atividade de Inteligência como apreciação, pelo Congresso Nacional, dos textos da Política Nacional de Defesa, da Estratégia Nacional de Defesa e o Livro Branco de Defesa Nacional atualizados, encaminhados em cumprimento ao disposto na Lei Complementar n.º 97, de 9 de junho de 1999, alterada pela Lei Complementar n° 136, de 25 de agosto de 2010.
+resumo: O projeto aprova o relatório da comissão mista de controle da atividade de inteligência sobre a Política Nacional de Defesa, a Estratégia Nacional de Defesa e o Livro Branco de Defesa Nacional atualizados. É a apreciação desses documentos pelo Congresso, como prevê a lei.
+argumentos_favor:
+- Defensores afirmam que a análise do Congresso dá legitimidade democrática ao planejamento da defesa.
+- Apoiadores argumentam que os documentos atualizados orientam investimentos e prioridades das Forças Armadas.
+argumentos_contra:
+- Críticos afirmam que a apreciação é formal e não altera o conteúdo definido pelo Executivo.
+- Opositores argumentam que os documentos deveriam ser debatidos de forma mais ampla antes da aprovação.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 725/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481257
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2845351
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2a5508dee868934b41b97b0a8161f3d9cd20c47096bf286c242b0cd8e6c260e4
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: alta
+  ajustes: []

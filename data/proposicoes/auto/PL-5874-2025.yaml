@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5874-2025
+titulo: 'PL 5874/2025: Cria cargos efetivos no Ministério da Educação e no Ministério da Gestão'
+ementa: Cria cargos de provimento efetivo no âmbito do Ministério da Educação e do Ministério da Gestão e da Inovação em Serviços Públicos.
+resumo: O projeto cria cargos de provimento efetivo no Ministério da Educação, como professores e técnicos para a rede federal, e no Ministério da Gestão e da Inovação em Serviços Públicos, para carreiras de análise técnica.
+argumentos_favor:
+- Defensores afirmam que a rede federal de ensino e os ministérios precisam de pessoal para funcionar.
+- Apoiadores argumentam que concursos repõem servidores aposentados e reduzem a dependência de terceirizados.
+argumentos_contra:
+- Críticos afirmam que criar cargos aumenta a despesa permanente com pessoal.
+- Opositores argumentam que o governo deveria priorizar a eficiência antes de ampliar o quadro.
+posicao:
+  economica: -0.1
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Educação
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5874/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2585316
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3047681
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: dc8c1208c67f7f6810027917b60dd616973223c6ddd34e5338065171dee1b3e5
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

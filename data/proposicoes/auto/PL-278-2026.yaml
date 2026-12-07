@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-278-2026
+titulo: 'PL 278/2026: Cria regime especial de tributação para atrair datacenters ao Brasil'
+ementa: Altera a Lei nº 11.196, de 21 de novembro de 2005, para instituir o Regime Especial de Tributação para Serviços de Datacenter – REDATA, e a Lei nº 15.211, de 17 de setembro de 2025.
+resumo: O projeto cria o REDATA, regime especial que suspende ou isenta PIS/Cofins, IPI e Imposto de Importação na compra de equipamentos de tecnologia para datacenters. Em contrapartida, as empresas devem investir em pesquisa e desenvolvimento e cumprir requisitos de sustentabilidade. Também destina multas do Estatuto Digital da Criança e do Adolescente a um fundo da infância.
+argumentos_favor:
+- Defensores afirmam que o incentivo atrai investimentos em infraestrutura digital que hoje vão para outros países.
+- Apoiadores argumentam que o Brasil tem energia renovável abundante e pode ser polo de datacenters.
+argumentos_contra:
+- Críticos apontam que a renúncia fiscal beneficia grandes empresas de tecnologia estrangeiras.
+- Opositores alertam que datacenters consomem muita energia e água, com impacto ambiental local.
+posicao:
+  ambiente: 0.1
+  mundo: -0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Ciência, Tecnologia e Inovação
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 278/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600838
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078531
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b502b6141a05d96333e501bd14a8a7a0c41e5a7f71461c89fabc1c1ad199bade
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: baixa
+  ajustes: []

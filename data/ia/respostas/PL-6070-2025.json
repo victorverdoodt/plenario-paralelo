@@ -1,0 +1,29 @@
+{
+  "titulo": "Altera o plano de carreira dos servidores do Senado",
+  "resumo": "O projeto modifica o plano de carreira dos servidores do Senado Federal. Muda regras de ingresso, gratificações de representação e de desempenho, licenças e funções comissionadas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a atualização moderniza a gestão de pessoal do Senado.",
+    "Apoiadores argumentam que a mudança corrige distorções entre cargos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que alterações em gratificações tendem a aumentar o gasto com uma elite do funcionalismo.",
+    "Opositores argumentam que o Legislativo legisla em causa própria ao mudar a carreira de seus servidores."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

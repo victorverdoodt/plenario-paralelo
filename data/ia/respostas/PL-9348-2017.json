@@ -1,0 +1,29 @@
+{
+  "titulo": "Obriga operadoras e redes sociais a enviar alerta imediato de desaparecimento de criança",
+  "resumo": "O projeto altera o ECA para obrigar empresas de telefonia e redes sociais a divulgar alerta imediato em caso de desaparecimento de criança ou adolescente, no modelo do Alerta Amber.",
+  "argumentos_favor": [
+    "Defensores afirmam que as primeiras horas são decisivas para encontrar uma criança desaparecida.",
+    "Apoiadores argumentam que a estrutura de telefonia e redes sociais alcança muitas pessoas rapidamente e de graça para o Estado."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que alertas em excesso fazem a população ignorá-los.",
+    "Opositores argumentam que a obrigação gera custo para as empresas e precisa de critérios para evitar falsos alertas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": -0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

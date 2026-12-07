@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite renegociar, quitar com desconto e anistiar dívidas de crédito rural",
+  "resumo": "O projeto trata da liquidação, anistia, renegociação e desconto de dívidas de crédito rural de agricultores, pecuaristas e pescadores, especialmente as afetadas por seca, estiagem e calamidades. Altera regras de refinanciamento e dos fundos constitucionais, como o do Nordeste.",
+  "argumentos_favor": [
+    "Defensores afirmam que produtores atingidos por secas e desastres não têm como pagar e precisam de alívio para continuar produzindo.",
+    "Apoiadores argumentam que a renegociação evita a perda de terras e o êxodo rural de pequenos produtores."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que anistias repetidas estimulam a inadimplência de quem poderia pagar.",
+    "Opositores apontam que o custo recai sobre os fundos públicos e o Tesouro."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.5
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

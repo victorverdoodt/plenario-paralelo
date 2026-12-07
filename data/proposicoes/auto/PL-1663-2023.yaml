@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1663-2023
+titulo: 'PL 1663/2023: Revoga dispositivos antigos da CLT sobre controle estatal de sindicatos e outros temas obsoletos'
+ementa: Revoga dispositivos da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.
+resumo: O projeto revoga dispositivos da CLT considerados obsoletos ou incompatíveis com a Constituição de 1988. Entre eles, regras que permitiam ao Ministério do Trabalho intervir em sindicatos, destituir diretorias e controlar eleições sindicais, além de normas sobre juízes classistas e proporção de empregados estrangeiros.
+argumentos_favor:
+- Defensores afirmam que a limpeza da CLT dá segurança jurídica ao retirar regras que já não são aplicadas.
+- Apoiadores argumentam que os dispositivos de intervenção em sindicatos ferem a liberdade sindical garantida pela Constituição.
+argumentos_contra:
+- Críticos alertam que revogações em bloco podem eliminar proteções ainda úteis sem debate específico.
+- Opositores argumentam que alguns dispositivos ainda servem de referência em decisões judiciais.
+posicao:
+  liberdades: -0.2
+efeitos: []
+locais: []
+temas:
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1663/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355104
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2256013
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f0708588c62b9b18f5f18793efe1b5614ae3d488ef36461c2f88a510e43fe7f6
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

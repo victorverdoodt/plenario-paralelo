@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1284-2024
+titulo: 'MPV 1284/2024: Abre crédito extraordinário de R$ 357 milhões para ações após o desastre no Rio Grande do Sul'
+ementa: Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento, Indústria, Comércio e Serviços; do Desenvolvimento Agrário e Agricultura Familiar; da Integração e do Desenvolvimento Regional; do Desenvolvimento e Assistência Social, Família e Combate à Fome; e das Cidades; e de Operações Oficiais de Crédito, no valor de R$ 357.443.320,00, para os fins que especifica.
+resumo: A medida abre crédito extraordinário de cerca de R$ 357 milhões para ministérios e operações oficiais de crédito. Os recursos vão para ações de resposta e recuperação da calamidade pública causada pelas enchentes no Rio Grande do Sul.
+argumentos_favor:
+- Defensores afirmam que a população e as empresas atingidas precisam de ajuda rápida para se recuperar.
+- Apoiadores argumentam que a calamidade é imprevisível e justifica gasto fora do orçamento normal.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle sobre o gasto.
+- Opositores argumentam que parte das ações poderia ser atendida remanejando recursos já existentes.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais:
+- RS
+temas:
+- Cidades e Desenvolvimento Urbano
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1284/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481870
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2848983
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ebbbdb569c0b11adb396f026d9d134e0c459640caa39ada73ec75c9afb5545fe
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

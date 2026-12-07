@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna mais rápidos os processos de presos em flagrante e amplia a prisão cautelar em crimes violentos",
+  "resumo": "O projeto altera o Código de Processo Penal para dar mais celeridade aos processos que começam com prisão em flagrante. Também muda os critérios da prisão cautelar nos crimes cometidos com violência ou grave ameaça.",
+  "argumentos_favor": [
+    "Defensores afirmam que processos mais rápidos reduzem a impunidade e a sensação de insegurança.",
+    "Apoiadores argumentam que autores de crimes violentos não devem responder em liberdade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que ampliar a prisão cautelar aumenta o número de presos sem condenação.",
+    "Opositores argumentam que a pressa no processo pode prejudicar o direito de defesa."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.3,
+    "seguranca": 0.5,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

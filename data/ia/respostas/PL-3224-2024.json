@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria campanha nacional de uso consciente de jogos, redes sociais e tecnologia digital",
+  "resumo": "O projeto institui a Campanha Nacional de Utilização Consciente da Tecnologia Digital. A campanha incentiva o uso responsável de jogos eletrônicos, redes sociais e programas conectados à internet, com atenção a crianças e adolescentes.",
+  "argumentos_favor": [
+    "Defensores afirmam que o uso excessivo de telas prejudica a saúde de crianças e adolescentes e exige conscientização.",
+    "Apoiadores argumentam que campanhas educativas são uma forma de baixo custo de proteger os jovens."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que campanhas têm efeito limitado e não mudam o desenho dos produtos digitais.",
+    "Opositores argumentam que cabe às famílias, e não ao Estado, orientar o uso da tecnologia."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

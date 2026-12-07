@@ -1,0 +1,29 @@
+{
+  "titulo": "Autoriza a criação da Fundação Caixa para apoiar projetos sociais",
+  "resumo": "O projeto autoriza a criação da Fundação Caixa, entidade privada sem fins lucrativos ligada à Caixa Econômica Federal. A fundação apoiaria projetos de educação, cultura, saúde, assistência social, esporte, ciência e educação financeira.",
+  "argumentos_favor": [
+    "Defensores afirmam que a fundação organiza e dá transparência aos investimentos sociais da Caixa.",
+    "Apoiadores argumentam que outros bancos públicos já têm fundações semelhantes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a fundação pode desviar recursos do banco de sua atividade principal.",
+    "Opositores alertam para o risco de uso político na escolha dos projetos apoiados."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

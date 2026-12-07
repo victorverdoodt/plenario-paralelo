@@ -1,0 +1,29 @@
+{
+  "titulo": "Regula os serviços de streaming e cria contribuição e cota para produção audiovisual nacional",
+  "resumo": "O projeto regula a oferta de conteúdo audiovisual por demanda, como os serviços de streaming. Prevê a cobrança da Condecine dessas plataformas, regras de destaque e oferta de conteúdo brasileiro, classificação indicativa e penalidades.",
+  "argumentos_favor": [
+    "Defensores afirmam que as plataformas faturam no Brasil e devem contribuir para o audiovisual nacional, como a TV paga já contribui.",
+    "Apoiadores argumentam que a cota e o destaque de conteúdo local fortalecem a produção e a cultura brasileiras."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova contribuição será repassada ao preço das assinaturas.",
+    "Opositores argumentam que cotas de conteúdo interferem na escolha do consumidor e afastam investimentos."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

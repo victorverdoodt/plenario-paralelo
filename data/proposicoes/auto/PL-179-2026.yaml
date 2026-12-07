@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-179-2026
+titulo: 'PL 179/2026: Reestrutura a carreira e a remuneração dos servidores da Câmara com base em desempenho'
+ementa: Dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados, sobre a reestruturação da remuneração com base em critérios de desempenho, competências, metas, resultados, qualificação, crescimento profissional e dedicação contínua e dá outras providências.
+resumo: O projeto reestrutura a carreira legislativa da Câmara dos Deputados. Extingue a gratificação de representação, cria uma gratificação de desempenho e alinhamento estratégico, aumenta o vencimento básico e muda regras de adicionais e licença compensatória.
+argumentos_favor:
+- Defensores afirmam que ligar parte da remuneração a metas e resultados melhora a gestão da Câmara.
+- Apoiadores argumentam que a carreira precisava ser modernizada para reter servidores qualificados.
+argumentos_contra:
+- Críticos afirmam que a reestruturação aumenta o gasto com servidores que já estão entre os mais bem pagos.
+- Opositores argumentam que gratificações de desempenho no setor público costumam ser pagas a quase todos, sem avaliação real.
+posicao:
+  distribuicao: 0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 179/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600426
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077770
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2065f6dae3688d015ddfa0a5061d01b72dc666acfefb50d244d0ca313ca12d86
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

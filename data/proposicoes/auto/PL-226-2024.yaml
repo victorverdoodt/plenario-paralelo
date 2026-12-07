@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-226-2024
+titulo: 'PL 226/2024: Amplia hipóteses de prisão preventiva e a coleta de DNA de presos em flagrante'
+ementa: Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre as circunstâncias que recomendam a conversão da prisão em flagrante em preventiva, sobre a coleta de material biológico para obtenção e armazenamento do perfil genético do custodiado e sobre os critérios para aferição da periculosidade do agente para concessão de prisão preventiva, inclusive quando da audiência de custódia.
+resumo: O projeto altera o Código de Processo Penal para definir circunstâncias que recomendam converter a prisão em flagrante em preventiva e critérios de periculosidade, inclusive na audiência de custódia. Também prevê a coleta de material genético de presos por crimes violentos, sexuais ou ligados a organizações criminosas.
+argumentos_favor:
+- Defensores afirmam que critérios claros evitam a soltura de presos perigosos logo após a audiência de custódia.
+- Apoiadores argumentam que o banco de perfis genéticos ajuda a esclarecer crimes e identificar reincidentes.
+argumentos_contra:
+- Críticos afirmam que a medida amplia a prisão antes do julgamento e agrava a superlotação dos presídios.
+- Opositores argumentam que coletar DNA de quem ainda não foi condenado fere a presunção de inocência e a privacidade.
+posicao:
+  liberdades: 0.4
+  seguranca: 0.6
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 226/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456284
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2472055
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c7f4b7c60dd0f7721b1f96c28a24a9fe6045081296aeeaae1b4f93047fae5ecd
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

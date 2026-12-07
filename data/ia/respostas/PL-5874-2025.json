@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria cargos efetivos no Ministério da Educação e no Ministério da Gestão",
+  "resumo": "O projeto cria cargos de provimento efetivo no Ministério da Educação, como professores e técnicos para a rede federal, e no Ministério da Gestão e da Inovação em Serviços Públicos, para carreiras de análise técnica.",
+  "argumentos_favor": [
+    "Defensores afirmam que a rede federal de ensino e os ministérios precisam de pessoal para funcionar.",
+    "Apoiadores argumentam que concursos repõem servidores aposentados e reduzem a dependência de terceirizados."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que criar cargos aumenta a despesa permanente com pessoal.",
+    "Opositores argumentam que o governo deveria priorizar a eficiência antes de ampliar o quadro."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

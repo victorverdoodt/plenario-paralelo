@@ -1,0 +1,29 @@
+{
+  "titulo": "Regulamenta e amplia a licença-paternidade na CLT",
+  "resumo": "O projeto acrescenta artigos à CLT para regulamentar a licença-paternidade prevista na Constituição. Define o período da licença e seus critérios, garante estabilidade contra demissão sem justa causa e estende o direito a pais adotivos.",
+  "argumentos_favor": [
+    "Defensores afirmam que uma licença mais longa permite ao pai participar dos primeiros cuidados com o filho e divide melhor as tarefas com a mãe.",
+    "Apoiadores argumentam que a medida reduz a discriminação contra mulheres no mercado de trabalho."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a licença maior aumenta o custo para empregadores, especialmente pequenas empresas.",
+    "Opositores argumentam que a duração deveria ser negociada entre empregado e empresa."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": -0.3,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

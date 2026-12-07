@@ -1,0 +1,29 @@
+{
+  "titulo": "Amplia as atribuições da Polícia Legislativa da Câmara e altera as regras do cargo",
+  "resumo": "O projeto de resolução altera as normas do Departamento de Polícia Legislativa da Câmara dos Deputados. Amplia as atividades típicas da polícia legislativa e muda regras do concurso e de cargos e funções do policial legislativo.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mudança dá segurança jurídica à atuação da polícia legislativa.",
+    "Apoiadores argumentam que a Câmara precisa de segurança adequada para parlamentares e visitantes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a ampliação de atribuições pode sobrepor funções das polícias regulares.",
+    "Opositores argumentam que a mudança pode aumentar o gasto com pessoal da Câmara."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

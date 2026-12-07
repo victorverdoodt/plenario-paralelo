@@ -1,0 +1,29 @@
+{
+  "titulo": "Facilita o registro da transferência de imóveis entre concessionárias de energia",
+  "resumo": "O projeto trata do registro da transmissão direta, por venda, de imóveis ligados à exploração do serviço de energia elétrica entre empresas delegatárias. Também ajusta o cálculo da compensação financeira pelo uso de recursos hídricos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida dá segurança jurídica a trocas de concessões e reduz custos cartoriais.",
+    "Apoiadores argumentam que simplificar o registro facilita investimentos no setor elétrico."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança no cálculo da compensação pode reduzir receitas de estados e municípios.",
+    "Opositores argumentam que regras especiais de registro favorecem um setor específico."
+  ],
+  "posicao": {
+    "economica": 0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

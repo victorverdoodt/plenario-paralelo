@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria sistema de proteção social e aposentadoria especial para agentes comunitários de saúde e de endemias",
+  "resumo": "A proposta altera a Constituição para criar um sistema de proteção social e valorização dos agentes comunitários de saúde e de combate às endemias. Prevê aposentadoria especial, apoio financeiro da União para o piso salarial e a formação e atribui ao gestor local do SUS a responsabilidade pela regularidade do vínculo de trabalho.",
+  "argumentos_favor": [
+    "Defensores afirmam que esses profissionais trabalham em condições de desgaste e risco e merecem regras próprias de aposentadoria.",
+    "Apoiadores argumentam que vínculos regulares e formação melhoram a atenção básica à saúde."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a aposentadoria especial aumenta o custo da previdência dos municípios.",
+    "Opositores argumentam que criar regras para uma categoria na Constituição abre precedente para outras."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": -0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.4
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

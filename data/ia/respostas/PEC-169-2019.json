@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite acumular um cargo público de professor com outro cargo de qualquer natureza",
+  "resumo": "A proposta altera o artigo 37 da Constituição para permitir que um servidor acumule, com remuneração, um cargo de professor com outro cargo público de qualquer natureza, desde que haja compatibilidade de horários.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida amplia a oferta de professores ao permitir que profissionais de outras áreas também lecionem.",
+    "Apoiadores argumentam que servidores com formação podem contribuir com a educação sem abrir mão do cargo atual."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a acumulação pode comprometer a dedicação a um dos cargos.",
+    "Opositores argumentam que a mudança aumenta o gasto com pessoal e abre brechas para supersalários."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

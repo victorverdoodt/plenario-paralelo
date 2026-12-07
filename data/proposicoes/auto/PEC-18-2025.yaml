@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-18-2025
+titulo: 'PEC 18/2025: Reorganiza na Constituição as competências da União, estados e municípios em segurança pública'
+ementa: Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.
+resumo: A proposta altera a Constituição para dar à União competência de definir a política nacional de segurança pública e o Sistema Único de Segurança Pública. Cria a Polícia Viária Federal, inclui as guardas municipais entre os órgãos de segurança e amplia a atuação da Polícia Federal contra crimes ambientais, organizações criminosas e milícias.
+argumentos_favor:
+- Defensores afirmam que o crime organizado atua em todo o país e exige coordenação nacional e regras comuns.
+- Apoiadores argumentam que a medida fortalece a Polícia Federal e integra as forças de segurança.
+argumentos_contra:
+- Críticos afirmam que a proposta concentra poder na União e reduz a autonomia dos estados sobre suas polícias.
+- Opositores argumentam que mudar a Constituição não resolve a falta de recursos e de efetivo nas polícias.
+posicao:
+  seguranca: 0.2
+  federacao: -0.4
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 18/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500080
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891161
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4b555fc1fc0922593ed872d77bf73ef7e36a3ea917925525440339c33a32f684
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: baixa
+  ajustes: []

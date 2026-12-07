@@ -1,0 +1,29 @@
+{
+  "titulo": "Tipifica o desaparecimento forçado de pessoa como crime hediondo",
+  "resumo": "O projeto inclui no Código Penal o crime de desaparecimento forçado de pessoa, quando agentes do Estado ou grupos com seu apoio privam alguém de liberdade e ocultam seu paradeiro. O crime passa a ser hediondo, com redução de pena para quem colaborar na localização da vítima.",
+  "argumentos_favor": [
+    "Defensores afirmam que o Brasil assumiu compromissos internacionais de tipificar esse crime e ainda não o fez.",
+    "Apoiadores argumentam que a lei protege cidadãos contra abusos de agentes do Estado e de milícias."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que condutas parecidas já são punidas como sequestro e ocultação de cadáver.",
+    "Opositores alertam que a definição pode ser usada contra policiais em operações legítimas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.3,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.1,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

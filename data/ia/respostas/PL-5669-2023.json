@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria política nacional de prevenção e combate à violência nas escolas",
+  "resumo": "O projeto institui a Política de Prevenção e Combate à Violência em Âmbito Escolar (Prever). Integra educação, saúde, assistência social e segurança, prevê monitoramento de redes sociais para identificar ameaças, ações contra bullying e saúde mental, recursos do Fundo Nacional de Segurança Pública e pensão especial a vítimas de ataques em escolas.",
+  "argumentos_favor": [
+    "Defensores afirmam que os ataques a escolas exigem uma política integrada de prevenção e resposta.",
+    "Apoiadores argumentam que unir saúde mental, assistência e segurança permite identificar riscos antes da violência."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que o monitoramento de redes sociais de crianças e adolescentes ameaça a privacidade.",
+    "Opositores argumentam que a política cria muitas obrigações sem fonte de recursos clara."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": -0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

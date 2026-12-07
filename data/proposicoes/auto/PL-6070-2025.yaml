@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6070-2025
+titulo: 'PL 6070/2025: Altera o plano de carreira dos servidores do Senado'
+ementa: Altera a Lei nº 12.300, de 28 de julho de 2010, para modificar o Plano de Carreira dos Servidores do Senado Federal, e dá outras providências.
+resumo: O projeto modifica o plano de carreira dos servidores do Senado Federal. Muda regras de ingresso, gratificações de representação e de desempenho, licenças e funções comissionadas.
+argumentos_favor:
+- Defensores afirmam que a atualização moderniza a gestão de pessoal do Senado.
+- Apoiadores argumentam que a mudança corrige distorções entre cargos.
+argumentos_contra:
+- Críticos afirmam que alterações em gratificações tendem a aumentar o gasto com uma elite do funcionalismo.
+- Opositores argumentam que o Legislativo legisla em causa própria ao mudar a carreira de seus servidores.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6070/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2593628
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3062408
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 69add8f891756147ad9bd2000199e319753366d176975bb7e1344d2bd1f3271a
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

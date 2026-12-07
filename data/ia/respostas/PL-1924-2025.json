@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Estratégia de Desenvolvimento Infantil para crianças de 0 a 5 anos",
+  "resumo": "O projeto institui a Estratégia de Desenvolvimento Infantil (EDI 0-5), voltada à primeira infância. Organiza a colaboração entre União, estados e municípios para ampliar e qualificar o atendimento em creches e pré-escolas.",
+  "argumentos_favor": [
+    "Defensores afirmam que investir na primeira infância é a forma mais eficiente de reduzir desigualdades no longo prazo.",
+    "Apoiadores argumentam que a falta de vagas em creches prejudica principalmente as mães que precisam trabalhar."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a estratégia cria metas para municípios sem garantir os recursos para cumpri-las.",
+    "Opositores argumentam que já existem programas para a primeira infância e que a nova lei sobrepõe estruturas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": -0.1,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

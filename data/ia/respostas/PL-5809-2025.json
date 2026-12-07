@@ -1,0 +1,29 @@
+{
+  "titulo": "Endurece as penas para tráfico de animais silvestres e comércio ilegal de peixes ornamentais",
+  "resumo": "O projeto altera a Lei de Crimes Ambientais para tipificar como crime a venda, exportação, aquisição e guarda de animais silvestres quando feitas de forma permanente, em grande escala ou internacional. Também tipifica o comércio de peixes ornamentais sem autorização e aumenta penas em certas circunstâncias.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tráfico de animais é uma das maiores ameaças à fauna brasileira e precisa de pena proporcional.",
+    "Apoiadores argumentam que a lei mira o tráfico organizado, sem atingir quem tem um animal isolado."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o comércio de peixes ornamentais envolve comunidades ribeirinhas que podem ser criminalizadas.",
+    "Opositores argumentam que o problema é a falta de fiscalização, não a falta de tipos penais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": -0.4,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

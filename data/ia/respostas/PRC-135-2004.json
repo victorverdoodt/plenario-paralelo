@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Grupo Parlamentar Internacional do Café na Câmara",
+  "resumo": "O projeto de resolução institui na Câmara dos Deputados o Grupo Parlamentar Internacional do Café, voltado a promover a cafeicultura e as relações com outros países produtores e consumidores.",
+  "argumentos_favor": [
+    "Defensores afirmam que o café é um dos principais produtos de exportação e merece atuação parlamentar específica.",
+    "Apoiadores argumentam que o grupo facilita o diálogo com parlamentos de outros países."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que grupos parlamentares têm pouco efeito prático.",
+    "Opositores argumentam que a medida favorece um setor específico."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

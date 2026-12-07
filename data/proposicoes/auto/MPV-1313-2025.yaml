@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1313-2025
+titulo: 'MPV 1313/2025: Transforma o Auxílio Gás em Gás do Povo, com entrega gratuita do botijão a famílias de baixa renda'
+ementa: Altera a Lei nº 14.237, de 19 de novembro de 2021, para modificar a denominação do Auxílio Gás dos Brasileiros para Auxílio Gás do Povo e criar nova modalidade de operacionalização do auxílio.
+resumo: 'A medida renomeia o Auxílio Gás dos Brasileiros para Auxílio Gás do Povo e cria uma nova modalidade: em vez de dinheiro, a família de baixa renda inscrita no CadÚnico recebe o botijão de gás gratuitamente. O benefício é pago preferencialmente à mulher responsável pela família.'
+argumentos_favor:
+- Defensores afirmam que a entrega do botijão garante que o benefício seja usado para cozinhar e protege famílias da troca por lenha e álcool.
+- Apoiadores argumentam que o gás pesa no orçamento das famílias pobres e que o programa amplia o alcance do auxílio.
+argumentos_contra:
+- Críticos apontam que o programa aumenta o gasto público num momento de aperto fiscal.
+- Opositores argumentam que o pagamento em espécie dá mais liberdade às famílias e que a entrega do produto cria custos e intermediários.
+posicao:
+  distribuicao: -0.4
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Energia, Recursos Hídricos e Minerais
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1313/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557414
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055033
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4af1f4dbfe554c2d091631fba7ac27a0aaf82303d8eeece146ff1a2f58734cc3
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Transforma o Auxílio Gás em Gás do Povo, com entrega gratuita do botijão a famílias de baixa renda",
+  "resumo": "A medida renomeia o Auxílio Gás dos Brasileiros para Auxílio Gás do Povo e cria uma nova modalidade: em vez de dinheiro, a família de baixa renda inscrita no CadÚnico recebe o botijão de gás gratuitamente. O benefício é pago preferencialmente à mulher responsável pela família.",
+  "argumentos_favor": [
+    "Defensores afirmam que a entrega do botijão garante que o benefício seja usado para cozinhar e protege famílias da troca por lenha e álcool.",
+    "Apoiadores argumentam que o gás pesa no orçamento das famílias pobres e que o programa amplia o alcance do auxílio."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o programa aumenta o gasto público num momento de aperto fiscal.",
+    "Opositores argumentam que o pagamento em espécie dá mais liberdade às famílias e que a entrega do produto cria custos e intermediários."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.4,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1308-2025
+titulo: 'MPV 1308/2025: Cria a Licença Ambiental Especial para empreendimentos considerados estratégicos'
+ementa: Dispõe sobre o licenciamento ambiental especial, visando à consecução eficiente e eficaz de atividades e empreendimentos estratégicos, nos termos que especifica.
+resumo: A medida cria a Licença Ambiental Especial, um procedimento de licenciamento para atividades e empreendimentos definidos como estratégicos. Estabelece diretrizes, requisitos e prioridade na análise, mantendo exigências como estudo e relatório de impacto ambiental.
+argumentos_favor:
+- Defensores afirmam que obras estratégicas de energia e infraestrutura ficam anos paradas no licenciamento e que a prioridade destrava investimentos.
+- Apoiadores argumentam que o procedimento especial mantém o estudo de impacto e só torna a análise mais rápida.
+argumentos_contra:
+- Críticos afirmam que acelerar o licenciamento de grandes obras aumenta o risco de danos ambientais e sociais.
+- Opositores argumentam que a definição de empreendimento estratégico por decisão política enfraquece a análise técnica.
+posicao:
+  ambiente: 0.6
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: -0.3
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Administração Pública
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1308/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541991
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2969817
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3f607f7b329d8e3a253c9e4ad1c61a05b7cae112168442d29e749c4978ae2a87
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: baixa
+  ajustes: []
