@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3181-2025
+titulo: 'PL 3181/2025: Cria funções comissionadas no Superior Tribunal de Justiça'
+ementa: Dispõe sobre a criação de funções comissionadas no Quadro de Pessoal do Superior Tribunal de Justiça.
+resumo: O projeto cria funções comissionadas no quadro de pessoal do Superior Tribunal de Justiça.
+argumentos_favor:
+- Defensores afirmam que o tribunal precisa de estrutura para o volume de processos.
+- Apoiadores argumentam que funções comissionadas são preenchidas por servidores já concursados.
+argumentos_contra:
+- Críticos afirmam que a criação de funções comissionadas aumenta o gasto com pessoal.
+- Opositores argumentam que o momento fiscal pede contenção de despesas.
+posicao:
+  orcamento: 0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3181/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2530336
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2946817
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e6e27596383e5ad436f8246047d3039780e5d34730701a5d209240d64a55bdc4
+  gerado_em: 2026-12-07T22:35:02Z
+  confianca: alta
+  ajustes: []

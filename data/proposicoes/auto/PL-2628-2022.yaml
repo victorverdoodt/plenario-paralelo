@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2628-2022
+titulo: 'PL 2628/2022: Cria regras de proteção de crianças e adolescentes nos ambientes digitais'
+ementa: Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais.
+resumo: O projeto cria regras para proteger crianças e adolescentes em plataformas digitais, com verificação de idade, supervisão parental, configuração padrão protetiva, restrição de publicidade e de caixas de recompensa e obrigações de prevenção a conteúdo nocivo, sob fiscalização de autoridade administrativa.
+argumentos_favor:
+- Defensores afirmam que as plataformas expõem crianças a abuso, conteúdo nocivo e práticas viciantes.
+- Apoiadores argumentam que a responsabilidade não pode ficar só com as famílias.
+argumentos_contra:
+- Críticos afirmam que a verificação de idade ameaça a privacidade de todos os usuários.
+- Opositores argumentam que a fiscalização por autoridade administrativa pode levar a censura de conteúdo.
+posicao:
+  economica: -0.3
+  social: 0.2
+  liberdades: -0.2
+efeitos: []
+locais: []
+temas:
+- Ciência, Tecnologia e Inovação
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2628/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477340
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2837130
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 08b14725c1b6ccf269c1152139eb02e91b8f24d6c18acfaf0bad2fa6469c0bd1
+  gerado_em: 2026-12-07T22:35:02Z
+  confianca: media
+  ajustes: []

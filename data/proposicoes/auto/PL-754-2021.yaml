@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-754-2021
+titulo: 'PL 754/2021: Perdoa tributos de APAEs e entidades que abrigam idosos e pessoas com deficiência'
+ementa: Estabelece isenção, anistia e remissão de créditos tributários de responsabilidade de APAEs, Associações Pestalozzi e demais entidades beneficentes de assistência social que abriguem idosos e pessoas com deficiência.
+resumo: O projeto concede isenção, anistia e remissão de créditos tributários devidos por APAEs, Associações Pestalozzi e demais entidades beneficentes que abrigam idosos e pessoas com deficiência.
+argumentos_favor:
+- Defensores afirmam que essas entidades prestam serviço que o Estado não oferece.
+- Apoiadores argumentam que dívidas tributárias ameaçam fechar instituições essenciais.
+argumentos_contra:
+- Críticos apontam que o perdão de dívidas incentiva a inadimplência e reduz a arrecadação.
+- Opositores argumentam que a renúncia não teve estimativa de impacto.
+posicao:
+  distribuicao: -0.2
+  orcamento: 0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 754/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2273166
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1971932
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 25c7750bf3a68ec16734428b71b66e8ca9aa5e545b1d01c6ecbc6a73494a4e1a
+  gerado_em: 2026-12-07T22:35:02Z
+  confianca: alta
+  ajustes: []

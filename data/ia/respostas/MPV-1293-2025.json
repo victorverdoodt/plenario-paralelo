@@ -1,0 +1,29 @@
+{
+  "titulo": "Reajusta os soldos dos militares das Forças Armadas",
+  "resumo": "A medida provisória altera a lei de reestruturação da carreira militar para reajustar os soldos dos militares das Forças Armadas.",
+  "argumentos_favor": [
+    "Defensores afirmam que o reajuste repõe perdas com a inflação.",
+    "Apoiadores argumentam que a carreira militar tem restrições que justificam a remuneração."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o reajuste pesa nas contas em momento de ajuste fiscal.",
+    "Opositores argumentam que militares tiveram tratamento mais favorável que outros servidores na reforma da previdência."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.3
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

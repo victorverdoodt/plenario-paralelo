@@ -1,0 +1,29 @@
+{
+  "titulo": "Obriga o uso de água do mar em descargas sanitárias em cidades litorâneas",
+  "resumo": "O projeto altera a lei do saneamento básico para obrigar o uso de água do mar em equipamentos sanitários nas cidades litorâneas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida economiza água potável em cidades com escassez.",
+    "Apoiadores argumentam que o modelo já funciona em outras cidades do mundo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a água salgada exige redes separadas e corrói tubulações.",
+    "Opositores argumentam que o custo de adaptação é alto para municípios e moradores."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

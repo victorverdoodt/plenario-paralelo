@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2692-2025
+titulo: 'PL 2692/2025: Atualiza a tabela mensal do Imposto de Renda'
+ementa: Altera os valores da tabela progressiva mensal do Imposto sobre a Renda da Pessoa Física de que trata o art. 1º da Lei nº 11.482, de 31 de maio de 2007.
+resumo: O projeto altera os valores da tabela progressiva mensal do Imposto de Renda da Pessoa Física, para ampliar a faixa de isenção.
+argumentos_favor:
+- Defensores afirmam que a correção evita que a inflação aumente o imposto de quem ganha pouco.
+- Apoiadores argumentam que a medida acompanha o aumento do salário mínimo.
+argumentos_contra:
+- Críticos apontam que a correção reduz a arrecadação.
+- Opositores argumentam que a correção parcial mantém a defasagem acumulada da tabela.
+posicao:
+  economica: 0.1
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2692/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520069
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2925435
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ac7a34c255ebda33f1eb9821b9e3f0efcef9c6d8615bc02ef9f027a507b1c4d9
+  gerado_em: 2026-12-07T22:35:02Z
+  confianca: media
+  ajustes: []

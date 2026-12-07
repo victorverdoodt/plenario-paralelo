@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui cooperativas solares na garantia de crédito do FGO",
+  "resumo": "O projeto permite que cooperativas de geração de energia solar usem a garantia do Fundo de Garantia de Operações em operações de crédito, nas condições que especifica.",
+  "argumentos_favor": [
+    "Defensores afirmam que a garantia facilita o crédito para a geração distribuída de energia limpa.",
+    "Apoiadores argumentam que cooperativas permitem a pequenos consumidores participar da energia solar."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o fundo garantidor foi criado para pequenas empresas e não deve ser desviado.",
+    "Opositores argumentam que a geração distribuída já recebe subsídios pagos pelos demais consumidores."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

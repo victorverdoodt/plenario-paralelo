@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-7108-2017
+titulo: 'PL 7108/2017: Obriga o uso de água do mar em descargas sanitárias em cidades litorâneas'
+ementa: Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, para obrigar à utilização da água do mar em equipamentos sanitários nas cidades litorâneas.
+resumo: O projeto altera a lei do saneamento básico para obrigar o uso de água do mar em equipamentos sanitários nas cidades litorâneas.
+argumentos_favor:
+- Defensores afirmam que a medida economiza água potável em cidades com escassez.
+- Apoiadores argumentam que o modelo já funciona em outras cidades do mundo.
+argumentos_contra:
+- Críticos afirmam que a água salgada exige redes separadas e corrói tubulações.
+- Opositores argumentam que o custo de adaptação é alto para municípios e moradores.
+posicao:
+  economica: -0.2
+  ambiente: 0.2
+efeitos: []
+locais: []
+temas:
+- Energia, Recursos Hídricos e Minerais
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 7108/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2125467
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1533376
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: cb2599e2cee469dadd254be8b73d2aa2a55ef8f0f0d966a2fcf9f5686127dcd3
+  gerado_em: 2026-12-07T22:35:02Z
+  confianca: media
+  ajustes: []

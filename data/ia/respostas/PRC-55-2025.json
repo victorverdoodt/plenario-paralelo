@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Grupo Parlamentar Brasil - Vaticano",
+  "resumo": "O projeto de resolução cria na Câmara dos Deputados o Grupo Parlamentar Brasil - Vaticano, para promover o relacionamento com a Santa Sé.",
+  "argumentos_favor": [
+    "Defensores afirmam que o grupo aproxima os parlamentos e abre canais de diálogo.",
+    "Apoiadores argumentam que a diplomacia parlamentar ajuda comércio e cooperação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que grupos parlamentares têm pouco efeito prático.",
+    "Opositores argumentam que a multiplicação de grupos dispersa a atuação da Casa."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.1,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

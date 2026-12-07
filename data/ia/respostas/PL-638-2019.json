@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui a economia do cuidado nas contas nacionais",
+  "resumo": "O projeto determina a inclusão do trabalho de cuidado não remunerado, como o doméstico e o de cuidar de crianças e idosos, no sistema de contas nacionais, para orientar políticas públicas.",
+  "argumentos_favor": [
+    "Defensores afirmam que o trabalho de cuidado, feito principalmente por mulheres, é invisível nas estatísticas.",
+    "Apoiadores argumentam que medir o cuidado orienta políticas de creche e assistência."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medição é metodologicamente difícil e cara.",
+    "Opositores argumentam que a definição de estatísticas cabe ao IBGE, não ao Congresso."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": -0.2,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-236-2005
+titulo: 'PRC 236/2005: Cria o Grupo Parlamentar Brasil - República Democrática do Congo'
+ementa: Dispõe sobre a criação do Grupo Parlamentar Brasil - República Democrática do Congo.
+resumo: O projeto de resolução cria na Câmara dos Deputados o Grupo Parlamentar Brasil - República Democrática do Congo, para promover o relacionamento entre os parlamentos dos dois países.
+argumentos_favor:
+- Defensores afirmam que o grupo aproxima os parlamentos e abre canais de diálogo.
+- Apoiadores argumentam que a diplomacia parlamentar ajuda comércio e cooperação.
+argumentos_contra:
+- Críticos afirmam que grupos parlamentares têm pouco efeito prático.
+- Opositores argumentam que a multiplicação de grupos dispersa a atuação da Casa.
+posicao:
+  mundo: -0.1
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 236/2005 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=285284
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=305721
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: dad6362dbb11338b04c7385156d105bac7f6d1b59df0112850e40eb89df78a17
+  gerado_em: 2026-12-07T22:35:02Z
+  confianca: alta
+  ajustes: []

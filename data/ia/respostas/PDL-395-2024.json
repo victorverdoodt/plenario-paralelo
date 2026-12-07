@@ -1,0 +1,38 @@
+{
+  "titulo": "Aprova o acordo de comércio eletrônico do Mercosul",
+  "resumo": "O projeto aprova o Acordo sobre Comércio Eletrônico do Mercosul, que harmoniza regras sobre contratos e assinaturas eletrônicos, proteção do consumidor online e fluxo de dados entre os países do bloco.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo facilita vendas online entre os países do bloco.",
+    "Apoiadores argumentam que regras comuns dão segurança a consumidores e empresas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "produtividade",
+      "tipo": "relativo",
+      "valor": 0.001,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

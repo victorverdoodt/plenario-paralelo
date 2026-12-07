@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui o assédio sexual no Código Penal Militar",
+  "resumo": "O projeto acrescenta ao Código Penal Militar o crime de assédio sexual.",
+  "argumentos_favor": [
+    "Defensores afirmam que a lacuna deixa sem punição adequada casos dentro das Forças Armadas.",
+    "Apoiadores argumentam que a hierarquia militar torna as vítimas mais vulneráveis."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o crime já poderia ser punido pela legislação comum.",
+    "Opositores argumentam que a criação de tipos penais caso a caso fragmenta a lei."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

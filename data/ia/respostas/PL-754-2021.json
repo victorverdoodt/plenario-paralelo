@@ -1,0 +1,29 @@
+{
+  "titulo": "Perdoa tributos de APAEs e entidades que abrigam idosos e pessoas com deficiência",
+  "resumo": "O projeto concede isenção, anistia e remissão de créditos tributários devidos por APAEs, Associações Pestalozzi e demais entidades beneficentes que abrigam idosos e pessoas com deficiência.",
+  "argumentos_favor": [
+    "Defensores afirmam que essas entidades prestam serviço que o Estado não oferece.",
+    "Apoiadores argumentam que dívidas tributárias ameaçam fechar instituições essenciais."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o perdão de dívidas incentiva a inadimplência e reduz a arrecadação.",
+    "Opositores argumentam que a renúncia não teve estimativa de impacto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

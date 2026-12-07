@@ -1,0 +1,29 @@
+{
+  "titulo": "Proíbe testes de cosméticos em animais",
+  "resumo": "O projeto proíbe o uso de animais em ensino, pesquisa e testes de substâncias para cosméticos de uso humano, e aumenta as multas por violações da lei de uso científico de animais.",
+  "argumentos_favor": [
+    "Defensores afirmam que existem métodos alternativos que tornam os testes em animais desnecessários.",
+    "Apoiadores argumentam que a medida alinha o Brasil a mercados como a União Europeia."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a proibição pode atrasar o lançamento de produtos.",
+    "Opositores argumentam que métodos alternativos ainda não cobrem todos os testes de segurança."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.3,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

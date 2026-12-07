@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1707-2024
+titulo: 'PL 1707/2024: Inclui cooperativas solares na garantia de crédito do FGO'
+ementa: Altera a Lei nº 12.087, de 11 de novembro de 2009, para incluir cooperativas solares entre as entidades elegíveis para a garantia de risco às operações de crédito do Fundo de Garantia de Operações - FGO, nas condições que especifica.
+resumo: O projeto permite que cooperativas de geração de energia solar usem a garantia do Fundo de Garantia de Operações em operações de crédito, nas condições que especifica.
+argumentos_favor:
+- Defensores afirmam que a garantia facilita o crédito para a geração distribuída de energia limpa.
+- Apoiadores argumentam que cooperativas permitem a pequenos consumidores participar da energia solar.
+argumentos_contra:
+- Críticos afirmam que o fundo garantidor foi criado para pequenas empresas e não deve ser desviado.
+- Opositores argumentam que a geração distribuída já recebe subsídios pagos pelos demais consumidores.
+posicao:
+  economica: -0.1
+  ambiente: 0.2
+efeitos: []
+locais: []
+temas:
+- Energia, Recursos Hídricos e Minerais
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1707/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432423
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2420850
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3a3b5e6e4b864d79962e301482a5d7553651fa319fd7c081bcc53cd08b013491
+  gerado_em: 2026-12-07T22:35:02Z
+  confianca: alta
+  ajustes: []

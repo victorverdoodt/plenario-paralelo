@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria estratégia de incentivo à indústria nacional da saúde",
+  "resumo": "O projeto institui a Estratégia Nacional de Saúde para incentivar indústrias nacionais que produzam insumos, medicamentos e equipamentos essenciais e a pesquisa nessa área, com o objetivo de reduzir a dependência de importações.",
+  "argumentos_favor": [
+    "Defensores afirmam que a pandemia mostrou o risco de depender de importações em saúde.",
+    "Apoiadores argumentam que a política gera emprego e tecnologia no país."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que incentivos à produção nacional encarecem produtos e protegem empresas pouco competitivas.",
+    "Opositores argumentam que a política gera renúncia fiscal sem metas claras."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}
