@@ -310,7 +310,7 @@ export class Teste {
 }
 
 /** Retrato ilustrado da figura, se já houver um (pipe em web/scripts/figuras); `null` enquanto não houver. */
-async function retratoDe(f: Figura): Promise<{ img: HTMLImageElement; credito: CreditoFigura } | null> {
+export async function retratoDe(f: Figura): Promise<{ img: HTMLImageElement; credito: CreditoFigura } | null> {
   const c = (await creditosFiguras())[f.id];
   if (!c) return null;
   const img = el("img", "retrato");
