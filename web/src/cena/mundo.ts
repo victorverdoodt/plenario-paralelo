@@ -341,9 +341,9 @@ export class Mundo {
   /**
    * O hex mais próximo do ponto, entre os índices de `perto`. Pela grade: o hex mais próximo de um ponto está numa das
    * duas linhas vizinhas e, em cada uma, numa das duas colunas vizinhas. Se esse lugar da grade não tem hex (mar),
-   * procura na lista, como antes. Era sempre a lista: chamado para cada prédio e trecho de rua, pesava na montagem.
+   * procura na lista, como antes (ou, com `estrito`, devolve -1: é mar, fora do mapa). Era sempre a lista: chamado para cada prédio e trecho de rua, pesava na montagem.
    */
-  private hexMaisPerto(lat: number, lon: number, perto: number[]): number {
+  private hexMaisPerto(lat: number, lon: number, perto: number[], estrito = false): number {
     const larg = Math.sqrt(3) * RAIO_HEX, passoLat = 1.5 * RAIO_HEX;
     const lf = (LAT0 - lat) / passoLat;
     let melhorLat = 0, melhorLon = 0, chave = -1, menor = Infinity;
@@ -357,6 +357,8 @@ export class Mundo {
     }
     const i = this.grade.get(chave);
     if (i !== undefined && Math.abs(this.hexes[i].lat - melhorLat) < 1e-6 && Math.abs(this.hexes[i].lon - melhorLon) < 1e-6) return i;
+    // estrito: o ponto cai num lugar da grade sem hex (o mar além da costa do mapa) e não é de hex nenhum
+    if (estrito) return -1;
     let melhor = -1;
     menor = Infinity;
     for (const k of perto) {
@@ -379,7 +381,7 @@ export class Mundo {
     const lim = raio + RAIO_HEX * 0.5;
     const set = new Set(perto.filter((i) => !this.hexes[i].praia && Math.abs(this.hexes[i].lat - lat0) <= lim && Math.abs(this.hexes[i].lon - lon0) <= lim));
     set.add(centro);
-    return { chao: this.hexes[centro].h, dentro: (lat: number, lon: number) => set.has(this.hexMaisPerto(lat, lon, perto)), hexes: [...set],
+    return { chao: this.hexes[centro].h, dentro: (lat: number, lon: number) => set.has(this.hexMaisPerto(lat, lon, perto, true)), hexes: [...set],
       // a cor de grama do hex sob o ponto, para o chão de relevo da cidade continuar o mapa em volta
       cor: (lat: number, lon: number) => { const i = this.hexMaisPerto(lat, lon, perto); return i < 0 ? null : this.hexes[i].cor; } };
   }
