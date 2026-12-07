@@ -11,7 +11,7 @@ argumentos_contra:
 - Opositores argumentam que a política depende de logística que o texto não financia.
 posicao:
   distribuicao: -0.2
-  ambiente: 0.1
+  ambiente: -0.1
 efeitos: []
 locais: []
 temas:
@@ -33,6 +33,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 199f8c8e3c34f07029e474fb4111ca1f0d3ba19acf37753758c2c5ea98d0ce9c
-  gerado_em: 2026-12-07T22:33:24Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: media
   ajustes: []

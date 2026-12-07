@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que o endurecimento aumenta a superlotação carcerária, que fortalece as próprias facções.
 - Opositores argumentam que regras processuais mais duras podem atingir garantias de defesa.
 posicao:
-  liberdades: -0.2
+  liberdades: 0.2
   seguranca: 0.6
 efeitos: []
 locais: []
@@ -31,6 +31,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 3891bcc71cbf8a2aac55b3507d6ef9701ddafc7df852384890d79b07906e66a1
-  gerado_em: 2026-12-07T22:33:24Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: media
   ajustes: []

@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que as regras podem limitar a pesca e a pesquisa.
 - Opositores argumentam que a governança global reduz a autonomia dos países.
 posicao:
-  ambiente: 0.4
+  ambiente: -0.4
   mundo: -0.4
 efeitos: []
 locais: []
@@ -30,6 +30,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 0a5493cfd47b4ffc12b0d12505a982256e25b2b541da4e5b0e8fdc8d716fed39
-  gerado_em: 2026-12-07T22:33:24Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: alta
   ajustes: []

@@ -16,12 +16,12 @@
     "liberdades": 0,
     "seguranca": 0,
     "ambiente": 0,
-    "federacao": 0.2,
+    "federacao": -0.2,
     "mundo": 0,
     "religiao": 0,
     "mudanca": 0,
     "decisao": 0,
-    "orcamento": 0.3
+    "orcamento": -0.3
   },
   "efeitos": [],
   "locais": [],

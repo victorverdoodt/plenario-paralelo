@@ -11,8 +11,8 @@ argumentos_contra:
 - Opositores argumentam que a União impõe gasto sem oferecer a fonte de recursos.
 posicao:
   distribuicao: -0.3
-  federacao: 0.2
-  orcamento: 0.3
+  federacao: -0.2
+  orcamento: -0.3
 efeitos: []
 locais: []
 temas:
@@ -32,6 +32,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 84e6b1da06b75c77a822e083ae675249bf50b9661626777e4866708e6c5054bf
-  gerado_em: 2026-12-07T22:33:24Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: media
   ajustes: []

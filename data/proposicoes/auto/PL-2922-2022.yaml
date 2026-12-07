@@ -11,7 +11,7 @@ argumentos_contra:
 - Opositores argumentam que exigências técnicas nacionais encarecem os aparelhos.
 posicao:
   economica: -0.1
-  liberdades: -0.1
+  liberdades: 0.1
   seguranca: 0.2
 efeitos: []
 locais: []
@@ -32,6 +32,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 96606d68110a1c439b53e553dcd4fd36dc2512522e8afb60fc48fda885cf65a9
-  gerado_em: 2026-12-07T22:36:28Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: alta
   ajustes: []

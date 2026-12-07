@@ -27,6 +27,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 2b47e90e93bce83ccdd965417373a8b9fe80d819fe5ff26e1e6170bdb3640721
-  gerado_em: 2026-12-07T22:35:02Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: baixa
   ajustes: []

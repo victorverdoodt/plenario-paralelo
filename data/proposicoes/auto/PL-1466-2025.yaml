@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que o aumento do gasto com pessoal pressiona as contas públicas.
 - Opositores argumentam que o projeto deveria vir acompanhado de reforma administrativa.
 posicao:
-  orcamento: 0.5
+  orcamento: -0.5
 efeitos: []
 locais: []
 temas:
@@ -28,6 +28,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: b567d6846ff143600854585c73025d1fca90f6b41a99269acdf6694fdf11abd3
-  gerado_em: 2026-12-07T22:36:28Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: alta
   ajustes: []

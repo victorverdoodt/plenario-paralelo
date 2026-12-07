@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que créditos extraordinários ficam fora das regras fiscais.
 - Opositores argumentam que o instrumento é usado para despesas previsíveis.
 posicao:
-  orcamento: 0.1
+  orcamento: -0.1
 efeitos: []
 locais: []
 temas:
@@ -30,6 +30,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: b97214d0a7ece7265840cd1df871a8dc3cdd4466b35de843128ab6b9e0f9e982
-  gerado_em: 2026-12-07T22:35:02Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: alta
   ajustes: []

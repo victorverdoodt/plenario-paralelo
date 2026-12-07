@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que fundos próprios fogem do controle do orçamento geral.
 - Opositores argumentam que a medida amplia privilégios de uma carreira já bem remunerada.
 posicao:
-  orcamento: 0.2
+  orcamento: -0.2
 efeitos: []
 locais: []
 temas:
@@ -31,6 +31,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: a08b9f9aa3801961637508a5b588b4d1890728dc6282a24142a44195b04a16fd
-  gerado_em: 2026-12-07T22:35:02Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: media
   ajustes: []

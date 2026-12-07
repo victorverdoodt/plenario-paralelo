@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que a flexibilização de regras aeronáuticas pode reduzir a segurança.
 - Opositores argumentam que a prevenção é mais importante que a resposta.
 posicao:
-  ambiente: 0.3
+  ambiente: -0.3
 efeitos: []
 locais: []
 temas:
@@ -31,6 +31,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: a8248d486f98c013dbe99aaf0458b836c5de84a2715900036f04257cb339c34c
-  gerado_em: 2026-12-07T22:36:28Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: media
   ajustes: []

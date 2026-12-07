@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que novos órgãos aumentam cargos e gastos da Câmara.
 - Opositores argumentam que a medida serve para distribuir espaços de poder.
 posicao:
-  orcamento: 0.1
+  orcamento: -0.1
 efeitos: []
 locais: []
 temas:
@@ -29,6 +29,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 7d8896b14d6cbdefe7353e17441b16b1e24bcda5868c00bb02b2f3334c2cf462
-  gerado_em: 2026-12-07T22:36:28Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: baixa
   ajustes: []

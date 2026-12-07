@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que certificações voluntárias podem servir de propaganda sem fiscalização real.
 - Opositores argumentam que a mineração de lítio no Vale do Jequitinhonha já causa danos que o selo não resolve.
 posicao:
-  ambiente: 0.2
+  ambiente: -0.2
 efeitos: []
 locais: []
 temas:
@@ -29,6 +29,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: abc085c19e3a1896cdf42c20f1392f9434a8510b8a422be0ebf022ef23d31e4b
-  gerado_em: 2026-12-07T22:36:28Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: alta
   ajustes: []

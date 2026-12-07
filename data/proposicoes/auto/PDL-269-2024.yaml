@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que acordos desse tipo têm efeito prático limitado.
 - Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
 posicao:
-  ambiente: 0.1
+  ambiente: -0.1
   mundo: -0.3
 efeitos: []
 locais: []
@@ -31,6 +31,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 36e00ca594f599c88e8e29b8858d9404f0d651450c3811b41afef3010f710b62
-  gerado_em: 2026-12-07T22:33:24Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: alta
   ajustes: []

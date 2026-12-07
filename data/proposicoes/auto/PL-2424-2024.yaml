@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que a lei de diretrizes muda pouco sem recursos.
 - Opositores argumentam que o tema já cabe nos programas existentes.
 posicao:
-  ambiente: 0.2
+  ambiente: -0.2
 efeitos: []
 locais: []
 temas:
@@ -30,6 +30,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 7be7eff51417a54b6a817aa2f3f3298a30bbedd018a3d6e5ad5318c510dd76b5
-  gerado_em: 2026-12-07T22:33:24Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: alta
   ajustes: []

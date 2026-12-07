@@ -10,7 +10,7 @@ argumentos_contra:
 - Críticos afirmam que a nova obrigação para estados e municípios não vem acompanhada de recursos.
 - Opositores argumentam que leis de princípios e diretrizes mudam pouco a prática das políticas públicas.
 posicao:
-  orcamento: 0.1
+  orcamento: -0.1
 efeitos:
 - indicador: educacao
   tipo: absoluto
@@ -34,6 +34,6 @@ auditoria:
   prompt: prompts/catalogar-proposicao.md
   prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
   entrada_sha256: 2ffb54dcc6efd9edf006e1d3cca5ccded080dc2253375df1ba54e31dff0f938c
-  gerado_em: 2026-12-07T22:33:24Z
+  gerado_em: 2026-12-07T22:39:02Z
   confianca: baixa
   ajustes: []
