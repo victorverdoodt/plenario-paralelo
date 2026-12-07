@@ -1,0 +1,29 @@
+{
+  "titulo": "Altera a lei das Sociedades Anônimas do Futebol para reforçar governança e proteger clubes e atletas",
+  "resumo": "O projeto altera a lei da Sociedade Anônima do Futebol para aperfeiçoar a governança, dar segurança a investidores e preservar direitos dos clubes, dos profissionais e dos atletas em formação.",
+  "argumentos_favor": [
+    "Defensores afirmam que regras de governança protegem a torcida e os clubes de gestões irresponsáveis de investidores.",
+    "Apoiadores argumentam que a segurança jurídica atrai mais investimento ao futebol."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que novas exigências podem afastar investidores.",
+    "Opositores argumentam que a lei recente ainda precisa de tempo antes de ser alterada."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

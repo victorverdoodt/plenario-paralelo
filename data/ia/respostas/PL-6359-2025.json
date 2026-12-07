@@ -1,0 +1,32 @@
+{
+  "titulo": "Cria varas federais no Amazonas e em Mato Grosso do Sul",
+  "resumo": "O projeto cria duas varas federais no Amazonas, em Tefé e Humaitá, e seis em Mato Grosso do Sul, com os cargos de juízes e servidores correspondentes.",
+  "argumentos_favor": [
+    "Defensores afirmam que as novas varas aproximam a Justiça Federal de regiões de fronteira e do interior.",
+    "Apoiadores argumentam que crimes ambientais e de fronteira exigem presença da Justiça Federal."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de varas aumenta o gasto do Judiciário.",
+    "Opositores argumentam que o processo eletrônico reduz a necessidade de novas unidades."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "AM",
+    "MS"
+  ],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Dia Nacional do Concessionário de Veículos",
+  "resumo": "O projeto institui o Dia Nacional do Concessionário de Veículos Automotores de Via Terrestre, em março. A data é comemorativa.",
+  "argumentos_favor": [
+    "Defensores afirmam que o setor gera muitos empregos e merece reconhecimento.",
+    "Apoiadores argumentam que a data dá visibilidade ao comércio de veículos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas, títulos e prêmios comemorativos tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

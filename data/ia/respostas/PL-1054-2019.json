@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante a gestantes e puérperas remarcar o teste físico em concursos públicos federais",
+  "resumo": "O projeto regula a realização de testes de aptidão física por candidatas gestantes ou em fase de puerpério em concursos públicos federais, garantindo a possibilidade de fazer a prova em outra data sem perder a vaga.",
+  "argumentos_favor": [
+    "Defensores afirmam que a gravidez não pode eliminar uma candidata de um concurso.",
+    "Apoiadores argumentam que a regra uniformiza um entendimento já aceito pelos tribunais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a remarcação atrasa a conclusão dos concursos e a nomeação dos aprovados.",
+    "Opositores argumentam que a regra deveria definir prazos máximos para evitar adiamentos longos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": -0.1,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite que membros da Mesa da Câmara participem de lideranças e comissões",
+  "resumo": "O projeto de resolução altera o Regimento Interno da Câmara para permitir que membros efetivos da Mesa Diretora façam parte de lideranças partidárias e de comissões permanentes e temporárias.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra atual afasta parlamentares experientes do trabalho das comissões.",
+    "Apoiadores argumentam que a mudança aproveita melhor os deputados."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança concentra poder em quem já controla a Mesa.",
+    "Opositores argumentam que a separação entre a Mesa e as comissões garante equilíbrio interno."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

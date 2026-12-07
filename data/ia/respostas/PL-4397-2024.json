@@ -1,0 +1,29 @@
+{
+  "titulo": "Proíbe condomínios de vetar o aluguel de salas comerciais a partidos políticos",
+  "resumo": "O projeto altera o Código Civil e a lei de condomínios para proibir que convenções condominiais restrinjam a locação de imóveis comerciais a partidos políticos.",
+  "argumentos_favor": [
+    "Defensores afirmam que partidos são parte da vida democrática e não podem ser discriminados na locação.",
+    "Apoiadores argumentam que vetos a partidos costumam ter motivação política."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei interfere na autonomia dos condôminos para decidir o uso do prédio.",
+    "Opositores argumentam que sedes partidárias podem gerar movimentação e conflitos no condomínio."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

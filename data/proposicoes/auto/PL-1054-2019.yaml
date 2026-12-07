@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1054-2019
+titulo: 'PL 1054/2019: Garante a gestantes e puérperas remarcar o teste físico em concursos públicos federais'
+ementa: Regula a realização de testes de aptidão física por candidata gestante ou em fase puerperal em concurso público para provimento de cargos e empregos públicos da administração pública direta e indireta de todos os Poderes da União.
+resumo: O projeto regula a realização de testes de aptidão física por candidatas gestantes ou em fase de puerpério em concursos públicos federais, garantindo a possibilidade de fazer a prova em outra data sem perder a vaga.
+argumentos_favor:
+- Defensores afirmam que a gravidez não pode eliminar uma candidata de um concurso.
+- Apoiadores argumentam que a regra uniformiza um entendimento já aceito pelos tribunais.
+argumentos_contra:
+- Críticos afirmam que a remarcação atrasa a conclusão dos concursos e a nomeação dos aprovados.
+- Opositores argumentam que a regra deveria definir prazos máximos para evitar adiamentos longos.
+posicao:
+  distribuicao: -0.1
+  social: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1054/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405705
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2362570
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d481ed4ae88da79e3126d92ea29be7a152cae6ff173a799b5c9f87466728397e
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

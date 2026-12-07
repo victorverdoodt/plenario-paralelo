@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4820-2023
+titulo: 'PL 4820/2023: Cria pensão especial para pessoas com epidermólise bolhosa'
+ementa: Institui PENSÃO ESPECIAL destinada ao portador da doença EPIDERMÓLISE BOLHOSA.
+resumo: O projeto institui pensão especial paga pela União a pessoas com epidermólise bolhosa, doença genética rara que causa bolhas e feridas na pele.
+argumentos_favor:
+- Defensores afirmam que a doença exige cuidados caros e contínuos que as famílias não conseguem pagar.
+- Apoiadores argumentam que o número de beneficiários é pequeno e o custo, baixo.
+argumentos_contra:
+- Críticos afirmam que criar pensões por doença específica é injusto com pessoas com outras doenças graves.
+- Opositores argumentam que o caminho adequado é ampliar o tratamento pelo SUS e o BPC.
+posicao:
+  distribuicao: -0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Previdência e Assistência Social
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4820/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2392934
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2339142
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4c60d5b51b9a1acb36e57d52d31055aa41f96a5c2267ea9649dfdde066d2e611
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

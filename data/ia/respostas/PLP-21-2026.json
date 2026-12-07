@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria regime especial que unifica a tributação federal de clubes esportivos associativos",
+  "resumo": "O projeto institui o Regime Especial de Tributação para Associações Desportivas (RETAD), que unifica em pagamento mensal IRPJ, CSLL, PIS e Cofins sobre as receitas de clubes esportivos sem fins lucrativos. Também altera a lei das Sociedades Anônimas do Futebol.",
+  "argumentos_favor": [
+    "Defensores afirmam que o regime simplifica a tributação e dá isonomia entre clubes associativos e SAFs.",
+    "Apoiadores argumentam que a regra traz segurança jurídica a clubes com dívidas tributárias."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o regime pode reduzir a arrecadação sobre receitas milionárias do futebol.",
+    "Opositores argumentam que clubes que movimentam grandes valores deveriam pagar como empresas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

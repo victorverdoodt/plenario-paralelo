@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4295-2025
+titulo: 'PL 4295/2025: Aumenta a pena de estupro de vulnerável com lesão grave no Código Penal Militar'
+ementa: Insere o § 4º no art. 232 do Decreto-Lei nº 1.001, de 21 de outubro de 1969 (Código Penal Militar), para aumentar a pena do crime de estupro de vulnerável quando da conduta resultar lesão corporal de natureza grave.
+resumo: O projeto altera o Código Penal Militar para aumentar a pena do estupro de vulnerável quando resultar em lesão corporal grave, alinhando-o ao Código Penal comum.
+argumentos_favor:
+- Defensores afirmam que o Código Penal Militar está desatualizado em relação ao comum nesses crimes.
+- Apoiadores argumentam que não pode haver pena menor por o crime ser julgado na justiça militar.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sobre a criminalidade sem investigação e fiscalização.
+- Opositores argumentam que leis penais aprovadas caso a caso tornam o sistema de penas desproporcional.
+posicao:
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4295/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2554555
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2988104
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 835cf6a3a948561b21f1fa1e0d0efcaa0a1956a1ab175faa880954a5567a0ad3
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

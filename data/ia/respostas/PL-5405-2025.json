@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Dia da Autoestima da Mulher Brasileira",
+  "resumo": "O projeto institui o dia 21 de setembro como Dia da Autoestima da Mulher Brasileira. A data é comemorativa.",
+  "argumentos_favor": [
+    "Defensores afirmam que a data estimula ações de valorização e saúde mental das mulheres.",
+    "Apoiadores argumentam que campanhas simbólicas podem ter efeito positivo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas, títulos e prêmios comemorativos tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

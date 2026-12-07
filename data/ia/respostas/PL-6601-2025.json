@@ -1,0 +1,29 @@
+{
+  "titulo": "Regulamenta a profissão de trabalhador em refeições coletivas",
+  "resumo": "O projeto regulamenta a profissão de trabalhador em refeições coletivas, em cozinhas industriais públicas e privadas. Trata de piso salarial, jornada, intervalos e adicionais de insalubridade e periculosidade.",
+  "argumentos_favor": [
+    "Defensores afirmam que esses trabalhadores enfrentam calor, ritmo intenso e riscos e precisam de direitos específicos.",
+    "Apoiadores argumentam que a regulamentação valoriza a categoria."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que pisos e adicionais por lei elevam custos e podem reduzir empregos formais.",
+    "Opositores argumentam que esses temas deveriam ser negociados em convenção coletiva."
+  ],
+  "posicao": {
+    "economica": -0.4,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite renovação automática da CNH para bons condutores e limita o preço dos exames",
+  "resumo": "A medida altera o Código de Trânsito para permitir a renovação automática da carteira de habilitação de condutores sem infrações, inscritos no Registro Nacional Positivo de Condutores. Também autoriza o Contran a fixar valor máximo para os exames médico e psicológico e trata do documento digital.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida reduz burocracia e custo para milhões de motoristas sem infrações.",
+    "Apoiadores argumentam que o teto no preço dos exames combate abusos e a informalidade."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que a renovação sem exame médico pode manter ao volante pessoas com problemas de saúde.",
+    "Opositores argumentam que o teto de preço pode reduzir a qualidade dos exames."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

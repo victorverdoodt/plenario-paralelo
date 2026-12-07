@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui bolsistas de iniciação científica e recrutas como segurados obrigatórios da Previdência",
+  "resumo": "O projeto altera a lei de benefícios da Previdência para incluir como segurados obrigatórios do Regime Geral os bolsistas de iniciação científica, estudantes de escolas técnicas federais e quem presta serviço militar obrigatório.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tempo de bolsa e de serviço militar deve contar para a aposentadoria e garantir proteção previdenciária.",
+    "Apoiadores argumentam que a medida protege jovens em caso de acidente ou doença."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a contribuição reduz o valor líquido das bolsas.",
+    "Opositores argumentam que a medida cria despesa futura para a Previdência."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

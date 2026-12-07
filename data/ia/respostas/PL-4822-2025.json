@@ -1,0 +1,29 @@
+{
+  "titulo": "Limita a cobrança de multas de partidos ao órgão partidário que cometeu a infração",
+  "resumo": "O projeto altera a Lei dos Partidos Políticos para estabelecer que cada órgão partidário, nacional, estadual ou municipal, responde só pelas próprias sanções financeiras. Proíbe descontar do Fundo Partidário de um órgão as multas de outro e regulamenta parcelamento e fiscalização.",
+  "argumentos_favor": [
+    "Defensores afirmam que é injusto o diretório nacional pagar por irregularidades de um diretório municipal.",
+    "Apoiadores argumentam que a regra segue decisão do Supremo sobre responsabilidade individual dos órgãos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medida facilita que partidos deixem de pagar multas, concentrando-as em órgãos sem recursos.",
+    "Opositores argumentam que os partidos legislam em benefício próprio ao aliviar suas punições."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

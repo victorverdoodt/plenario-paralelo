@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de coprodução cinematográfica entre Brasil e China",
+  "resumo": "O projeto aprova o acordo de coprodução cinematográfica entre Brasil e China, de 2017. Filmes coproduzidos passam a ser tratados como nacionais nos dois países, com acesso aos mercados e incentivos.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo abre o grande mercado chinês ao cinema brasileiro.",
+    "Apoiadores argumentam que a coprodução amplia financiamento e intercâmbio cultural."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que as regras de censura do mercado chinês podem influenciar o conteúdo das coproduções.",
+    "Opositores argumentam que o impacto prático para o cinema brasileiro é incerto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

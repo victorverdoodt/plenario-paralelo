@@ -1,0 +1,29 @@
+{
+  "titulo": "Regulamenta a idade de aposentadoria compulsória do empregado público",
+  "resumo": "O projeto regulamenta o dispositivo da Constituição que trata da aposentadoria de empregados de empresas públicas e sociedades de economia mista, definindo a idade em que o vínculo se encerra.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra dá segurança jurídica a estatais e empregados.",
+    "Apoiadores argumentam que a renovação de quadros nas estatais é necessária."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a aposentadoria compulsória pode afastar profissionais experientes ainda produtivos.",
+    "Opositores argumentam que a regra pode gerar ações judiciais de quem se sentir prejudicado."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

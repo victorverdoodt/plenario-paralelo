@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1327-2025
+titulo: 'MPV 1327/2025: Permite renovação automática da CNH para bons condutores e limita o preço dos exames'
+ementa: Altera a Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro.
+resumo: A medida altera o Código de Trânsito para permitir a renovação automática da carteira de habilitação de condutores sem infrações, inscritos no Registro Nacional Positivo de Condutores. Também autoriza o Contran a fixar valor máximo para os exames médico e psicológico e trata do documento digital.
+argumentos_favor:
+- Defensores afirmam que a medida reduz burocracia e custo para milhões de motoristas sem infrações.
+- Apoiadores argumentam que o teto no preço dos exames combate abusos e a informalidade.
+argumentos_contra:
+- Críticos alertam que a renovação sem exame médico pode manter ao volante pessoas com problemas de saúde.
+- Opositores argumentam que o teto de preço pode reduzir a qualidade dos exames.
+posicao:
+  economica: 0.2
+  liberdades: -0.1
+efeitos: []
+locais: []
+temas:
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1327/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595101
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075203
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7c206afdec4f65ed139fdcf211f54bd21e3ec1eeda38ae56d942380b1ff5dc55
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

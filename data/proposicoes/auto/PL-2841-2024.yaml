@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2841-2024
+titulo: 'PL 2841/2024: Cria programa nacional para adaptar escolas a desastres e mudanças do clima'
+ementa: Institui o Programa Nacional de Fomento às Escolas Resilientes e dá outras providências.
+resumo: O projeto institui o Programa Nacional de Fomento às Escolas Resilientes, para adaptar instituições de ensino às mudanças climáticas e a desastres ambientais.
+argumentos_favor:
+- Defensores afirmam que enchentes e ondas de calor têm fechado escolas e prejudicado o aprendizado.
+- Apoiadores argumentam que escolas preparadas também servem de abrigo em emergências.
+argumentos_contra:
+- Críticos afirmam que o programa cria metas sem recursos garantidos.
+- Opositores argumentam que a manutenção básica das escolas deveria vir antes.
+posicao:
+  ambiente: -0.2
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Defesa e Segurança
+- Educação
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2841/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448730
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2453819
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0edb277e919121d69a26e281f74f6ee22bf9a8033cf4b6bea739b6dcbb6c8bd9
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

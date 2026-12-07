@@ -1,0 +1,36 @@
+{
+  "titulo": "Considera o custo amazônico no repasse de recursos da merenda escolar",
+  "resumo": "O projeto altera a lei da alimentação escolar para que o cálculo dos repasses por aluno considere o custo amazônico, mais alto, nas matrículas da região amazônica.",
+  "argumentos_favor": [
+    "Defensores afirmam que alimentos custam muito mais na Amazônia por causa da logística e que o repasse igual prejudica os alunos da região.",
+    "Apoiadores argumentam que a medida reduz desigualdades regionais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento para uma região pode reduzir recursos de outras se o total não crescer.",
+    "Opositores argumentam que a definição de custo amazônico precisa de critérios objetivos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0.1,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "AM",
+    "PA",
+    "AC",
+    "RO",
+    "RR",
+    "AP"
+  ],
+  "confianca": "alta"
+}

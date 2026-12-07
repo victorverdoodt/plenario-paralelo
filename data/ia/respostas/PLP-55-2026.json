@@ -1,0 +1,29 @@
+{
+  "titulo": "Define condições para isenção de ISS em serviços ligados à Copa do Mundo Feminina de 2027",
+  "resumo": "O projeto estabelece condições para que municípios concedam isenção do ISS a serviços relacionados à organização e à realização da Copa do Mundo Feminina da FIFA de 2027.",
+  "argumentos_favor": [
+    "Defensores afirmam que a isenção é exigência para sediar o evento, que traz turismo e visibilidade.",
+    "Apoiadores argumentam que o benefício é temporário e limitado ao evento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que isenções a grandes eventos beneficiam a FIFA e seus parceiros com dinheiro público.",
+    "Opositores argumentam que a perda de arrecadação recai sobre os municípios-sede."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Endurece o combate à pornografia infantil feita com inteligência artificial e uso de ocultação de IP",
+  "resumo": "O projeto cria medidas de repressão a crimes de pornografia envolvendo crianças e adolescentes praticados com inteligência artificial e técnicas de ocultação de endereço IP. Altera o ECA, o Código de Processo Penal, a Lei de Execução Penal, a Lei dos Crimes Hediondos e a Lei das Organizações Criminosas para endurecer o tratamento penal.",
+  "argumentos_favor": [
+    "Defensores afirmam que a inteligência artificial criou novas formas de produzir e espalhar abuso infantil e a lei precisa acompanhar.",
+    "Apoiadores argumentam que ferramentas de anonimato dificultam investigações e justificam regras específicas."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que restrições a técnicas de anonimato podem atingir usuários legítimos e a privacidade de todos.",
+    "Opositores argumentam que muitas condutas já são crime e o problema é a capacidade de investigação."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.3,
+    "seguranca": 0.6,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

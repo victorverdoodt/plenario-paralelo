@@ -1,0 +1,29 @@
+{
+  "titulo": "Manda para presídios federais de segurança máxima os acusados de matar agentes de segurança",
+  "resumo": "O projeto altera a lei dos presídios federais para incluir em estabelecimentos de segurança máxima presos, provisórios ou condenados, por homicídio qualificado contra agentes de segurança pública ou seus familiares. Também ajusta regras do regime disciplinar diferenciado na Lei de Execução Penal.",
+  "argumentos_favor": [
+    "Defensores afirmam que quem mata policial costuma ser ligado a facções e precisa ser isolado.",
+    "Apoiadores argumentam que a medida protege os agentes de segurança e desestimula ataques."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que os presídios federais têm vagas limitadas e devem ser reservados a líderes de facções.",
+    "Opositores argumentam que enviar presos provisórios ao regime mais duro antecipa a punição."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0.5,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

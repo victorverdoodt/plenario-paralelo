@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-109-2025
+titulo: 'PLP 109/2025: Dá à ANP acesso a informações fiscais das empresas do setor de combustíveis'
+ementa: Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos do art. 145, § 1º, da Constituição Federal.
+resumo: O projeto permite que a Agência Nacional do Petróleo acesse informações fiscais dos agentes regulados para fiscalizar e regular o setor de combustíveis, como prevê a Constituição.
+argumentos_favor:
+- Defensores afirmam que o cruzamento de dados fiscais ajuda a combater sonegação, adulteração e a presença do crime organizado no setor.
+- Apoiadores argumentam que a ANP precisa de informações para regular um setor com fraudes bilionárias.
+argumentos_contra:
+- Críticos afirmam que o compartilhamento de dados fiscais amplia riscos ao sigilo das empresas.
+- Opositores argumentam que a fiscalização tributária já cabe à Receita Federal.
+posicao:
+  liberdades: 0.1
+  seguranca: 0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Energia, Recursos Hídricos e Minerais
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 109/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503998
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2898282
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: febabcb92d6e2550784d04f254a7476b580b9c11d23ffdccae80f45a3a3c33c5
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

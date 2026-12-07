@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5878-2025
+titulo: 'PL 5878/2025: Cria a Rota Turística Religiosa do Cariri, no Ceará'
+ementa: Cria a Rota Turística Religiosa do Cariri – Juazeiro do Norte, Crato, Barbalha e Santana do Cariri.
+resumo: O projeto cria a Rota Turística Religiosa do Cariri, que reúne Juazeiro do Norte, Crato, Barbalha e Santana do Cariri, no Ceará, para valorizar o patrimônio religioso e o turismo.
+argumentos_favor:
+- Defensores afirmam que a região recebe milhões de romeiros e o turismo religioso movimenta a economia local.
+- Apoiadores argumentam que a rota oficial facilita a divulgação e o investimento.
+argumentos_contra:
+- Críticos afirmam que o Estado laico não deveria promover rotas ligadas a uma religião.
+- Opositores argumentam que o tema é local e não precisa de lei federal.
+posicao:
+  religiao: 0.2
+efeitos: []
+locais:
+- CE
+temas:
+- Arte, Cultura e Religião
+- Turismo
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5878/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2585361
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3047874
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e08189da0b3839ec6b2ae97f6bcd7e9174abf63d261e5042f3aabc2f76cf8035
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

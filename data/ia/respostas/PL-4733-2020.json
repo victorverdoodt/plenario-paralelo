@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui a economia criativa entre os beneficiários dos fundos constitucionais do Norte, Nordeste e Centro-Oeste",
+  "resumo": "O projeto altera a lei dos fundos constitucionais para incluir empreendimentos da economia criativa, como cultura, design e tecnologia, entre os beneficiários de financiamento do FNO, FNE e FCO.",
+  "argumentos_favor": [
+    "Defensores afirmam que a economia criativa gera renda e empregos nas regiões menos desenvolvidas.",
+    "Apoiadores argumentam que o setor tem dificuldade de acesso ao crédito tradicional."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que ampliar beneficiários dilui recursos já disputados.",
+    "Opositores argumentam que o risco de crédito no setor é alto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

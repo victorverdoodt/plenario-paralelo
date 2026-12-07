@@ -1,0 +1,29 @@
+{
+  "titulo": "Prevê medidas para reduzir atropelamentos de animais silvestres em rodovias e ferrovias",
+  "resumo": "O projeto prevê medidas para a circulação segura de animais silvestres, com planejamento de passagens de fauna na construção de estradas, fiscalização e educação ambiental, para reduzir acidentes com pessoas e animais.",
+  "argumentos_favor": [
+    "Defensores afirmam que milhões de animais morrem nas estradas e os acidentes também matam motoristas.",
+    "Apoiadores argumentam que passagens de fauna são baratas quando previstas no projeto da obra."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as exigências encarecem e atrasam obras de infraestrutura.",
+    "Opositores argumentam que o licenciamento ambiental já pode exigir essas medidas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.3,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

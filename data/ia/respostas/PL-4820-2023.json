@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria pensão especial para pessoas com epidermólise bolhosa",
+  "resumo": "O projeto institui pensão especial paga pela União a pessoas com epidermólise bolhosa, doença genética rara que causa bolhas e feridas na pele.",
+  "argumentos_favor": [
+    "Defensores afirmam que a doença exige cuidados caros e contínuos que as famílias não conseguem pagar.",
+    "Apoiadores argumentam que o número de beneficiários é pequeno e o custo, baixo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que criar pensões por doença específica é injusto com pessoas com outras doenças graves.",
+    "Opositores argumentam que o caminho adequado é ampliar o tratamento pelo SUS e o BPC."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Limita a jornada de policiais e bombeiros militares a 144 horas por mês, com hora extra paga",
+  "resumo": "O projeto altera a norma de organização das polícias e corpos de bombeiros militares para garantir carga horária de 144 horas mensais, pagamento de horas extras e remuneração em dobro nos feriados.",
+  "argumentos_favor": [
+    "Defensores afirmam que jornadas excessivas causam adoecimento e riscos para policiais e para a população.",
+    "Apoiadores argumentam que os militares estaduais não têm direitos básicos garantidos a outros trabalhadores."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a regra federal impõe custo elevado aos estados, que pagam essas corporações.",
+    "Opositores alertam que limitar a jornada sem aumentar efetivo pode reduzir o policiamento nas ruas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": -0.3,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.3
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,31 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2391-2026
+titulo: 'PL 2391/2026: Regulamenta a idade de aposentadoria compulsória do empregado público'
+ementa: Dispõe sobre a idade para a aposentadoria do empregado público, regulamentando o § 16 do art. 201 da Constituição Federal e dá outras providências.
+resumo: O projeto regulamenta o dispositivo da Constituição que trata da aposentadoria de empregados de empresas públicas e sociedades de economia mista, definindo a idade em que o vínculo se encerra.
+argumentos_favor:
+- Defensores afirmam que a regra dá segurança jurídica a estatais e empregados.
+- Apoiadores argumentam que a renovação de quadros nas estatais é necessária.
+argumentos_contra:
+- Críticos afirmam que a aposentadoria compulsória pode afastar profissionais experientes ainda produtivos.
+- Opositores argumentam que a regra pode gerar ações judiciais de quem se sentir prejudicado.
+posicao: {}
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2391/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624727
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3129427
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: febbaf233f9b2b0c53063140f3e192d4745e9d4c38854d1571585686a5768d54
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

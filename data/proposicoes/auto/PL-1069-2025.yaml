@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1069-2025
+titulo: 'PL 1069/2025: Cria cadastro nacional de clubes punidos por racismo no futebol'
+ementa: Cria o Cadastro Nacional de Equipes de Futebol e Entidades de Administração do Esporte que tenham sofrido punições decorrentes da prática de racismo (Lista Suja do Racismo no Futebol) durante a realização de partidas de futebol.
+resumo: O projeto cria o Cadastro Nacional de Equipes de Futebol e entidades esportivas punidas pela justiça desportiva por racismo em partidas, conhecido como Lista Suja do Racismo no Futebol.
+argumentos_favor:
+- Defensores afirmam que expor os clubes punidos pressiona dirigentes e torcidas a combater o racismo.
+- Apoiadores argumentam que a lista dá transparência a decisões que hoje passam despercebidas.
+argumentos_contra:
+- Críticos afirmam que punir o clube pela conduta de parte da torcida é injusto.
+- Opositores argumentam que a lista pode afetar patrocínios de forma desproporcional.
+posicao:
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Esporte e Lazer
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1069/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487399
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868721
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c3f64584d750315ed59fcb883fac6191da6cfaa92b17aca237dfddf198fe5aff
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

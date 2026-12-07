@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6894-2013
+titulo: 'PL 6894/2013: Inclui bolsistas de iniciação científica e recrutas como segurados obrigatórios da Previdência'
+ementa: Dispõe sobre a vinculação de bolsistas de iniciação científica para ensino superior e médio, estudantes de escolas técnicas federais e prestadores de serviço militar obrigatório, ao Regime Geral de Previdência Social e dá outras providências.
+resumo: O projeto altera a lei de benefícios da Previdência para incluir como segurados obrigatórios do Regime Geral os bolsistas de iniciação científica, estudantes de escolas técnicas federais e quem presta serviço militar obrigatório.
+argumentos_favor:
+- Defensores afirmam que o tempo de bolsa e de serviço militar deve contar para a aposentadoria e garantir proteção previdenciária.
+- Apoiadores argumentam que a medida protege jovens em caso de acidente ou doença.
+argumentos_contra:
+- Críticos afirmam que a contribuição reduz o valor líquido das bolsas.
+- Opositores argumentam que a medida cria despesa futura para a Previdência.
+posicao:
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Previdência e Assistência Social
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6894/2013 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=603333
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1207105
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b16b235c4ef3d237cb8a75ebe1e56242c6edc86e4af7763c2ee9e54563a6180a
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3066-2025
+titulo: 'PL 3066/2025: Endurece o combate à pornografia infantil feita com inteligência artificial e uso de ocultação de IP'
+ementa: Institui medidas de enfrentamento e repressão aos crimes de pornografia de crianças e adolescentes relacionados ao uso de inteligência artificial e de técnicas de mascaramento de endereço de IP empregadas para viabilizar a prática de crimes relacionados à pornografia infantil na internet, altera a Lei nº 8.069/90 (Estatuto da Criança e do Adolescente), o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos) e a Lei nº 12.850/2013 (Lei das Organizações Criminosas) para recrudescer o tratamento penal aos criminosos sexuais.
+resumo: O projeto cria medidas de repressão a crimes de pornografia envolvendo crianças e adolescentes praticados com inteligência artificial e técnicas de ocultação de endereço IP. Altera o ECA, o Código de Processo Penal, a Lei de Execução Penal, a Lei dos Crimes Hediondos e a Lei das Organizações Criminosas para endurecer o tratamento penal.
+argumentos_favor:
+- Defensores afirmam que a inteligência artificial criou novas formas de produzir e espalhar abuso infantil e a lei precisa acompanhar.
+- Apoiadores argumentam que ferramentas de anonimato dificultam investigações e justificam regras específicas.
+argumentos_contra:
+- Críticos alertam que restrições a técnicas de anonimato podem atingir usuários legítimos e a privacidade de todos.
+- Opositores argumentam que muitas condutas já são crime e o problema é a capacidade de investigação.
+posicao:
+  liberdades: 0.3
+  seguranca: 0.6
+efeitos: []
+locais: []
+temas:
+- Comunicações
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3066/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2528433
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2941974
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: da573de6aeaf9567fad37a28d064c38fd7ed2865e1adf7d13559006009c29e20
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

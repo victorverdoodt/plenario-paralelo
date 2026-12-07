@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2978-2023
+titulo: 'PL 2978/2023: Altera a lei das Sociedades Anônimas do Futebol para reforçar governança e proteger clubes e atletas'
+ementa: Altera a Lei nº 14.193, de 6 de agosto de 2021, a fim de aperfeiçoar a governança das Sociedades Anônimas do Futebol, resguardar os investidores e preservar os direitos dos clubes, dos profissionais do futebol e dos atletas em formação.
+resumo: O projeto altera a lei da Sociedade Anônima do Futebol para aperfeiçoar a governança, dar segurança a investidores e preservar direitos dos clubes, dos profissionais e dos atletas em formação.
+argumentos_favor:
+- Defensores afirmam que regras de governança protegem a torcida e os clubes de gestões irresponsáveis de investidores.
+- Apoiadores argumentam que a segurança jurídica atrai mais investimento ao futebol.
+argumentos_contra:
+- Críticos afirmam que novas exigências podem afastar investidores.
+- Opositores argumentam que a lei recente ainda precisa de tempo antes de ser alterada.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Esporte e Lazer
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2978/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439777
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2435462
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b0e952b325ac8612dec5d8dc39918ac0e2357ab67e0c47d0ed384b064e064c2e
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []
