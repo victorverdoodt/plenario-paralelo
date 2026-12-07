@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna hediondo o crime de adulterar alimentos com risco à vida",
+  "resumo": "O projeto inclui na Lei dos Crimes Hediondos a adulteração de alimentos com acréscimo de substâncias que causem risco de morte.",
+  "argumentos_favor": [
+    "Defensores afirmam que envenenar ou adulterar alimentos põe em risco a vida de muitas pessoas.",
+    "Apoiadores argumentam que casos recentes mostraram a gravidade da conduta."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

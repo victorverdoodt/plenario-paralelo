@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante no SUS exames genéticos para mulheres com predisposição a câncer de mama e ovário",
+  "resumo": "O projeto altera a lei de prevenção dos cânceres de mama e colo do útero para assegurar, no SUS, exames de detecção de mutações genéticas em mulheres com indicação médica de predisposição a câncer de mama e ovário.",
+  "argumentos_favor": [
+    "Defensores afirmam que o exame permite prevenir o câncer em mulheres de alto risco.",
+    "Apoiadores argumentam que o teste já é acessível na rede privada e deve chegar ao SUS."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos, profissionais e equipamentos.",
+    "Opositores argumentam que protocolos clínicos deveriam ser definidos por normas técnicas, não por lei."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui a prevenção do câncer colorretal na atenção integral à saúde do homem",
+  "resumo": "O projeto altera a lei do programa de controle do câncer de próstata para incluir ações de prevenção, detecção e tratamento do câncer colorretal na atenção integral à saúde do homem no SUS.",
+  "argumentos_favor": [
+    "Defensores afirmam que o câncer colorretal é comum e tem alta chance de cura quando detectado cedo.",
+    "Apoiadores argumentam que homens procuram pouco o sistema de saúde e precisam de ações específicas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos, profissionais e equipamentos.",
+    "Opositores argumentam que protocolos clínicos deveriam ser definidos por normas técnicas, não por lei."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

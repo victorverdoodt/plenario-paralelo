@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-302-2017
+titulo: 'PEC 302/2017: Define na Constituição os tribunais de contas como órgãos permanentes e essenciais'
+ementa: Altera o § 1º do art. 31 e o art. 75 da Constituição Federal para estabelecer os Tribunais de Contas como órgãos permanentes e essenciais ao controle externo da administração pública.
+resumo: A proposta altera a Constituição para estabelecer os tribunais de contas como órgãos permanentes e essenciais ao controle externo da administração pública, impedindo sua extinção, inclusive dos tribunais de contas municipais.
+argumentos_favor:
+- Defensores afirmam que a medida protege a fiscalização do gasto público contra pressões políticas.
+- Apoiadores argumentam que extinguir tribunais de contas enfraquece o combate à corrupção.
+argumentos_contra:
+- Críticos afirmam que a proposta impede estados de reorganizar estruturas caras e às vezes ineficientes.
+- Opositores argumentam que tribunais de contas municipais são raros e custosos.
+posicao:
+  federacao: -0.2
+  decisao: 0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 302/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2122682
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1522482
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 73433f0d832c1be9f6237a4f814c74b04d647eddb34ed2b29d5dac2fb01e3c08
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Semana Nacional de Atenção à Saúde do Homem",
+  "resumo": "O projeto institui a Semana Nacional de Atenção à Saúde do Homem, em novembro, com ações de prevenção e promoção da saúde.",
+  "argumentos_favor": [
+    "Defensores afirmam que homens procuram pouco os serviços de saúde e morrem mais cedo de doenças evitáveis.",
+    "Apoiadores argumentam que a semana concentra campanhas de prevenção."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas, títulos e semanas comemorativas tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

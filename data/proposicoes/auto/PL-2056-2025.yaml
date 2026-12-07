@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2056-2025
+titulo: 'PL 2056/2025: Destina imóveis tomados do crime em favelas e periferias a usos sociais e cria programa de justiça restaurativa'
+ementa: Dispõe sobre a destinação de bens imóveis de origem ilícita, localizados em áreas de favelas e periferias, recuperados pelo Poder Público, para fins sociais, culturais, esportivos e de fortalecimento institucional do Estado, institui o Programa Justiça Restaurativa Territorial, e dá outras providências.
+resumo: O projeto prevê que imóveis de origem ilícita recuperados pelo poder público em favelas e periferias sejam destinados a fins sociais, culturais, esportivos e de presença do Estado. Também institui o Programa Justiça Restaurativa Territorial.
+argumentos_favor:
+- Defensores afirmam que transformar imóveis do crime em equipamentos públicos devolve o território à comunidade.
+- Apoiadores argumentam que a presença do Estado com serviços enfraquece o domínio de facções.
+argumentos_contra:
+- Críticos afirmam que a destinação local pode atrasar a venda dos bens e a reparação de vítimas.
+- Opositores alertam que equipamentos em áreas dominadas pelo crime podem ser capturados por ele.
+posicao:
+  distribuicao: -0.2
+  seguranca: -0.3
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Direito e Justiça
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2056/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503426
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2897199
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 316a088dbb0e8ca8b03badedb8b0f5c59c146b19ab440a9eec65cedf4e1fc968
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []

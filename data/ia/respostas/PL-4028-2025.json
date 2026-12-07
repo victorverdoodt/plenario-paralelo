@@ -1,0 +1,29 @@
+{
+  "titulo": "Dá atenção especial a crianças com deficiência na prevenção da violência nas escolas",
+  "resumo": "O projeto altera a lei de proteção de crianças e adolescentes contra a violência em escolas para dar atenção especial à prevenção e ao combate à violência contra estudantes com deficiência.",
+  "argumentos_favor": [
+    "Defensores afirmam que estudantes com deficiência são mais vulneráveis a violência e bullying.",
+    "Apoiadores argumentam que a medida reforça a educação inclusiva."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei acrescenta pouco às regras existentes.",
+    "Opositores argumentam que as escolas não têm profissionais suficientes para cumprir as obrigações."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

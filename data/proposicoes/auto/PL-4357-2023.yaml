@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4357-2023
+titulo: 'PL 4357/2023: Impede a desapropriação para reforma agrária de propriedades produtivas mesmo sem função social'
+ementa: Altera o art. 2º da Lei nº 8.629, de 25 de fevereiro de 1993.
+resumo: O projeto altera a Lei da Reforma Agrária para impedir a desapropriação por interesse social de propriedades produtivas, mesmo quando descumprirem outros requisitos da função social, como os ambientais e trabalhistas.
+argumentos_favor:
+- Defensores afirmam que a medida dá segurança jurídica a quem produz e evita invasões.
+- Apoiadores argumentam que a Constituição já protege a propriedade produtiva da desapropriação.
+argumentos_contra:
+- Críticos afirmam que a mudança permite que propriedades com trabalho escravo ou crime ambiental escapem da desapropriação.
+- Opositores argumentam que a função social da propriedade inclui obrigações além da produtividade.
+posicao:
+  economica: 0.4
+  distribuicao: 0.3
+  ambiente: 0.2
+efeitos: []
+locais: []
+temas:
+- Estrutura Fundiária
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4357/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386051
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2324747
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ee714bcd0e2ee6e30fd15eec3cb564f2a22496f12589e9f3df3655f37b32fe55
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []

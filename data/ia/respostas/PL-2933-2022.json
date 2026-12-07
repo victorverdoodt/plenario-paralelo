@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta a pena da mineração ilegal quando financiada ou praticada em terra indígena",
+  "resumo": "O projeto altera a Lei de Crimes Ambientais para criar causas de aumento de pena no crime de extração mineral sem autorização quando houver financiamento do crime ou quando ocorrer em terras indígenas.",
+  "argumentos_favor": [
+    "Defensores afirmam que o garimpo ilegal em terras indígenas causa crises humanitárias e precisa de punição mais dura.",
+    "Apoiadores argumentam que punir o financiador atinge quem lucra com a atividade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": -0.4,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

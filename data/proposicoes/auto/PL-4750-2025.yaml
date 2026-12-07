@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4750-2025
+titulo: 'PL 4750/2025: Reajusta o vencimento básico dos servidores do Judiciário da União'
+ementa: Altera a Lei n° 11.416, de 15 de dezembro de 2006, que dispõe sobre as Carreiras dos Servidores do Poder Judiciário da União.
+resumo: O projeto altera a lei das carreiras do Poder Judiciário da União para reajustar o vencimento básico dos servidores.
+argumentos_favor:
+- Defensores afirmam que o reajuste repõe perdas salariais pela inflação.
+- Apoiadores argumentam que salários competitivos mantêm servidores qualificados.
+argumentos_contra:
+- Críticos afirmam que mudanças nas carreiras do Judiciário aumentam o gasto com servidores já bem remunerados.
+- Opositores argumentam que o momento fiscal pede contenção de despesas com pessoal.
+posicao:
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4750/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564274
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3007128
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e558a67604d735799af25b6e98c88c77dc0abde027a8daf1441d251b335dd569
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

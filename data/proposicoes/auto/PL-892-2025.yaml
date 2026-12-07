@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-892-2025
+titulo: 'PL 892/2025: Cria programa de sustentabilidade da indústria química com redução de PIS e Cofins'
+ementa: Institui o Programa Especial de Sustentabilidade da Indústria Química - PRESIQ e dá outras providências.
+resumo: O projeto institui o Programa Especial de Sustentabilidade da Indústria Química (Presiq), com redução de alíquotas de PIS/Pasep e Cofins para a indústria química e petroquímica, condicionada a investimentos e modernização.
+argumentos_favor:
+- Defensores afirmam que a indústria química enfrenta concorrência desleal de importados e precisa de apoio para não fechar fábricas.
+- Apoiadores argumentam que exigir contrapartidas de investimento garante retorno à sociedade.
+argumentos_contra:
+- Críticos apontam que a renúncia fiscal reduz a arrecadação sem avaliação periódica de resultados.
+- Opositores argumentam que benefícios setoriais distorcem a concorrência.
+posicao:
+  economica: -0.1
+  mundo: 0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 892/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486461
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2865057
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0238eb041700d4213394675b321465afefc9941394f26132cfd76ef021ec2e56
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []

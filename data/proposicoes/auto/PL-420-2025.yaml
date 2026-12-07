@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-420-2025
+titulo: 'PL 420/2025: Cria programa nacional de infraestruturas sustentáveis e resilientes com selo e acesso ao Fundo Clima'
+ementa: Institui o Programa Nacional de Infraestruturas Sustentáveis e Resilientes – PNISR, cria o Selo de Sustentabilidade e Resiliência da Infraestrutura e dá outras providências.
+resumo: O projeto institui o Programa Nacional de Infraestruturas Sustentáveis e Resilientes, cria um selo de sustentabilidade e resiliência e define critérios para que empreendimentos certificados recebam recursos do Fundo Nacional sobre Mudança do Clima.
+argumentos_favor:
+- Defensores afirmam que obras preparadas para eventos extremos evitam perdas maiores no futuro.
+- Apoiadores argumentam que o selo orienta investimentos públicos e privados.
+argumentos_contra:
+- Críticos afirmam que o selo cria burocracia e pode encarecer obras.
+- Opositores argumentam que o Fundo Clima tem recursos limitados para mais uma finalidade.
+posicao:
+  ambiente: -0.3
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Indústria, Comércio e Serviços
+- Meio Ambiente e Desenvolvimento Sustentável
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 420/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483863
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2854749
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 22631aee0106986e97698934860957e7002ba76aa44b562d457fc309df96cdcc
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

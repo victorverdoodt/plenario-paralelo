@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4635-2024
+titulo: 'PL 4635/2024: Prorroga até 2030 a isenção de taxas de telecomunicações para dispositivos de internet das coisas'
+ementa: Altera a Lei no 14.108, de 16 de dezembro de 2020, prorrogando até 31 de dezembro de 2030 os benefícios tributários relativos às Taxas de Fiscalização de Instalação e Funcionamento, à Contribuição para o Fomento da Radiodifusão Pública e à Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine) incidentes sobre as estações de telecomunicações que integrem sistemas de comunicação máquina a máquina.
+resumo: O projeto prorroga até 31 de dezembro de 2030 a isenção das taxas de fiscalização, da contribuição para a radiodifusão pública e da Condecine sobre estações de telecomunicação de sistemas máquina a máquina, a chamada internet das coisas.
+argumentos_favor:
+- Defensores afirmam que a isenção viabiliza a expansão de sensores e dispositivos conectados na indústria e no agro.
+- Apoiadores argumentam que cobrar taxas por dispositivo tornaria a tecnologia inviável.
+argumentos_contra:
+- Críticos apontam que a renúncia fiscal reduz a arrecadação sem avaliação periódica de resultados.
+- Opositores argumentam que benefícios setoriais distorcem a concorrência.
+posicao:
+  economica: 0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Comunicações
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4635/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474069
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2830657
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: dc0e2abb5df9ea1f2e044e8f46a5f81163e3caf99a745e400345abee5fb6917a
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

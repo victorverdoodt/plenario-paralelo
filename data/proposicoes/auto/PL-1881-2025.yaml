@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1881-2025
+titulo: 'PL 1881/2025: Cria fundo para fortalecer a Defensoria Pública da União'
+ementa: Encaminho para apreciação do Congresso Nacional o Projeto de Lei , que visa a instituir o Fundo de Fortalecimento do Acesso à Justiça. Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União (FDPU), acompanhado da sua respectiva justificação.
+resumo: O projeto institui o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União, com regras de composição, gestão e fontes de recursos.
+argumentos_favor:
+- Defensores afirmam que a Defensoria da União está ausente em muitas cidades e a população pobre fica sem acesso à Justiça.
+- Apoiadores argumentam que o fundo garante recursos estáveis para expandir o atendimento.
+argumentos_contra:
+- Críticos afirmam que fundos vinculados reduzem o controle do orçamento.
+- Opositores argumentam que a expansão da Defensoria deveria disputar recursos no orçamento como os demais órgãos.
+posicao:
+  distribuicao: -0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direito e Justiça
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1881/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500510
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3021293
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9f76e87cfc1217e939898b20b4f61fbcbbf300a30537b1b259de7ad741087233
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []

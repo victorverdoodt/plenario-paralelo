@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-359-2024
+titulo: 'PDL 359/2024: Aprova protocolo que atualiza a convenção internacional sobre grandes exposições'
+ementa: Aprova o texto do Protocolo, de 30 de novembro de 1972, para Alterar a Convenção Assinada em Paris em 22 de novembro de 1928 sobre Exposições Internacionais, por sua vez alterado pelas Emendas de 24 de junho de 1982 e de 31 de maio de 1988.
+resumo: O projeto aprova o protocolo de 1972, e emendas posteriores, que altera a Convenção de Paris de 1928 sobre Exposições Internacionais, que regula eventos como as exposições universais.
+argumentos_favor:
+- Defensores afirmam que a adesão permite ao Brasil candidatar-se a sediar exposições internacionais.
+- Apoiadores argumentam que esses eventos atraem turismo e investimentos.
+argumentos_contra:
+- Críticos afirmam que sediar grandes exposições tem alto custo público.
+- Opositores argumentam que o impacto prático da adesão é pequeno.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 359/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462204
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2484555
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7266198fed99f04e0cf758ae0fd29634edeb0f256bab25451a8f71f0c7457fbf
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

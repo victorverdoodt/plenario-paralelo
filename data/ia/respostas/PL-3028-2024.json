@@ -1,0 +1,29 @@
+{
+  "titulo": "Isenta de imposto de renda os prêmios de atletas que representam o Brasil em torneios internacionais",
+  "resumo": "O projeto altera a lei do imposto de renda para isentar os valores recebidos por atletas brasileiros como premiação em competições internacionais em que representem oficialmente o país.",
+  "argumentos_favor": [
+    "Defensores afirmam que atletas investem anos de esforço e muitos não têm patrocínio.",
+    "Apoiadores argumentam que a medida valoriza quem representa o Brasil."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a renúncia fiscal reduz a arrecadação sem avaliação periódica de resultados.",
+    "Opositores argumentam que benefícios setoriais distorcem a concorrência."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

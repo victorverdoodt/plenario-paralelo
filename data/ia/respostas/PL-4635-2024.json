@@ -1,0 +1,29 @@
+{
+  "titulo": "Prorroga até 2030 a isenção de taxas de telecomunicações para dispositivos de internet das coisas",
+  "resumo": "O projeto prorroga até 31 de dezembro de 2030 a isenção das taxas de fiscalização, da contribuição para a radiodifusão pública e da Condecine sobre estações de telecomunicação de sistemas máquina a máquina, a chamada internet das coisas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a isenção viabiliza a expansão de sensores e dispositivos conectados na indústria e no agro.",
+    "Apoiadores argumentam que cobrar taxas por dispositivo tornaria a tecnologia inviável."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a renúncia fiscal reduz a arrecadação sem avaliação periódica de resultados.",
+    "Opositores argumentam que benefícios setoriais distorcem a concorrência."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

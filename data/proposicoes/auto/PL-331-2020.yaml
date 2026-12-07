@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-331-2020
+titulo: 'PL 331/2020: Autoriza a doação de dois helicópteros ao Paraguai para combater o crime na fronteira'
+ementa: Autoriza o Poder Executivo federal a doar duas aeronaves de asas rotativas à República do Paraguai.
+resumo: O projeto autoriza o Poder Executivo a doar duas aeronaves de asas rotativas à República do Paraguai, para cooperação policial no combate ao crime na fronteira.
+argumentos_favor:
+- Defensores afirmam que o crime na fronteira com o Paraguai abastece o tráfico de drogas e armas no Brasil.
+- Apoiadores argumentam que fortalecer a polícia paraguaia beneficia a segurança brasileira.
+argumentos_contra:
+- Críticos afirmam que as aeronaves poderiam reforçar as próprias forças brasileiras.
+- Opositores argumentam que não há garantia de uso adequado dos equipamentos doados.
+posicao:
+  seguranca: 0.1
+  mundo: -0.2
+efeitos: []
+locais:
+- MS
+- PR
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 331/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2237596
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1858696
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f482822c807690f654e5a8fbc035d0689d3350dfd89e6d5bc367db49cd5c6017
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

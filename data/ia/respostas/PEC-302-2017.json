@@ -1,0 +1,29 @@
+{
+  "titulo": "Define na Constituição os tribunais de contas como órgãos permanentes e essenciais",
+  "resumo": "A proposta altera a Constituição para estabelecer os tribunais de contas como órgãos permanentes e essenciais ao controle externo da administração pública, impedindo sua extinção, inclusive dos tribunais de contas municipais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida protege a fiscalização do gasto público contra pressões políticas.",
+    "Apoiadores argumentam que extinguir tribunais de contas enfraquece o combate à corrupção."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a proposta impede estados de reorganizar estruturas caras e às vezes ineficientes.",
+    "Opositores argumentam que tribunais de contas municipais são raros e custosos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": -0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0.2,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

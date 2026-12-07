@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1305-2025
+titulo: 'MPV 1305/2025: Isenta taxistas da taxa de verificação do taxímetro'
+ementa: Dispõe sobre a isenção da cobrança da taxa de verificação inicial e subsequente de taxímetro.
+resumo: A medida altera a lei do taxista para isentar a cobrança da taxa de verificação inicial e periódica do taxímetro, feita pelo Inmetro.
+argumentos_favor:
+- Defensores afirmam que a isenção alivia os custos de uma categoria que enfrenta a concorrência dos aplicativos.
+- Apoiadores argumentam que o valor é pequeno para o governo e relevante para o taxista.
+argumentos_contra:
+- Críticos afirmam que a taxa financia a fiscalização que protege o passageiro de taxímetros adulterados.
+- Opositores argumentam que a isenção para uma categoria abre precedente para outras.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Trabalho e Emprego
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1305/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2536009
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2959263
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1682e5478d2b973ce726c83dd4394f28ef46ce10f30d25903aacb3b8c1a48f5c
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

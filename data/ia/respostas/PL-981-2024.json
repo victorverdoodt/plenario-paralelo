@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui o cadastro de pessoas com deficiência nos sistemas de informação em saúde",
+  "resumo": "O projeto altera a Lei Orgânica da Saúde para prever o cadastramento das pessoas com deficiência nos sistemas nacionais de informação em saúde, para orientar políticas e atendimento especializado.",
+  "argumentos_favor": [
+    "Defensores afirmam que faltam dados confiáveis sobre pessoas com deficiência para planejar o atendimento.",
+    "Apoiadores argumentam que o cadastro facilita o acesso a serviços especializados."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam para riscos de privacidade no registro de informações sensíveis.",
+    "Opositores argumentam que o cadastro gera trabalho extra para as equipes de saúde."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

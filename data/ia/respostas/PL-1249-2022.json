@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante licença de três dias por mês a mulheres com sintomas menstruais graves",
+  "resumo": "O projeto altera a CLT para garantir às trabalhadoras que comprovem sintomas graves associados ao fluxo menstrual o direito de faltar três dias consecutivos por mês sem prejuízo do salário.",
+  "argumentos_favor": [
+    "Defensores afirmam que doenças como a endometriose causam dor incapacitante e as mulheres não devem perder salário por isso.",
+    "Apoiadores argumentam que a regra reconhece um problema de saúde comum e ignorado."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a licença pode aumentar a discriminação na contratação de mulheres.",
+    "Opositores argumentam que o atestado médico já cobre ausências por doença."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

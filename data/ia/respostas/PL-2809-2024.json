@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui a educação para reação a desastres climáticos nas políticas ambientais e do clima",
+  "resumo": "O projeto altera as leis do Fundo Nacional do Meio Ambiente, da Política Nacional de Educação Ambiental e da Política Nacional sobre Mudança do Clima para prever educação e capacitação da população para reagir a desastres climáticos.",
+  "argumentos_favor": [
+    "Defensores afirmam que saber agir em enchentes e deslizamentos salva vidas.",
+    "Apoiadores argumentam que a preparação da população reduz danos dos desastres."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medida cria obrigações sem recursos adicionais.",
+    "Opositores argumentam que o tema já cabe à defesa civil."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

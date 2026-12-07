@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-980-2024
+titulo: 'PL 980/2024: Inclui atendimento a pessoas com deficiência na formação de policiais e agentes de defesa civil'
+ementa: Acrescenta o art. 87-A à Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para dispor sobre a inclusão de "abordagens e atendimentos às pessoas com deficiência baseados nos direitos humanos" nos cursos de formação e de aperfeiçoamento dos integrantes dos órgãos de  segurança pública e defesa civil, previstos no art. 144 da Constituição Federal.
+resumo: O projeto altera o Estatuto da Pessoa com Deficiência para incluir abordagens e atendimentos baseados em direitos humanos às pessoas com deficiência nos cursos de formação e aperfeiçoamento dos órgãos de segurança pública e de defesa civil.
+argumentos_favor:
+- Defensores afirmam que abordagens policiais inadequadas a pessoas com deficiência têm causado tragédias.
+- Apoiadores argumentam que a capacitação melhora o atendimento em emergências.
+argumentos_contra:
+- Críticos afirmam que a lei federal interfere nos currículos das academias estaduais.
+- Opositores argumentam que o tema poderia ser tratado por normas internas.
+posicao:
+  seguranca: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 980/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423650
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400720
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 13cbd0aa28a79016376060a19c926120e55e5e3181c1fa1bd79a196321ce2528
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

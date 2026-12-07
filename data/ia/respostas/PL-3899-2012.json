@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a política nacional de produção e consumo sustentáveis com crédito de IPI para reciclados",
+  "resumo": "O projeto institui a Política Nacional de Estímulo à Produção e ao Consumo Sustentáveis, com incentivo à redução do uso de água, energia e recursos naturais e à reciclagem. Prevê crédito presumido de IPI para produtos feitos com resíduos recuperados e selos de certificação.",
+  "argumentos_favor": [
+    "Defensores afirmam que incentivos econômicos aceleram a reciclagem e a eficiência no uso de recursos.",
+    "Apoiadores argumentam que o selo orienta o consumidor a escolher produtos sustentáveis."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a renúncia fiscal reduz a arrecadação sem avaliação periódica de resultados.",
+    "Opositores argumentam que benefícios setoriais distorcem a concorrência."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.4,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

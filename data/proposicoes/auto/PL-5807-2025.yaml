@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5807-2025
+titulo: 'PL 5807/2025: Torna hediondo o crime de adulterar alimentos com risco à vida'
+ementa: Inclui inciso VIII na Lei dos Crimes Hediondos, Lei nº 8.072, de 25 de julho 1990, classificando como crime hediondo a adulteração de alimentos como especifica.
+resumo: O projeto inclui na Lei dos Crimes Hediondos a adulteração de alimentos com acréscimo de substâncias que causem risco de morte.
+argumentos_favor:
+- Defensores afirmam que envenenar ou adulterar alimentos põe em risco a vida de muitas pessoas.
+- Apoiadores argumentam que casos recentes mostraram a gravidade da conduta.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional.
+posicao:
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direito e Defesa do Consumidor
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5807/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=374450
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=518137
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d14c750e40991cfc1a098cbea998f8a70245ba074643e92a373d5df930ce9a57
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

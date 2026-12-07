@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3899-2012
+titulo: 'PL 3899/2012: Cria a política nacional de produção e consumo sustentáveis com crédito de IPI para reciclados'
+ementa: Institui a Política Nacional de Estímulo à Produção e ao Consumo Sustentáveis.
+resumo: O projeto institui a Política Nacional de Estímulo à Produção e ao Consumo Sustentáveis, com incentivo à redução do uso de água, energia e recursos naturais e à reciclagem. Prevê crédito presumido de IPI para produtos feitos com resíduos recuperados e selos de certificação.
+argumentos_favor:
+- Defensores afirmam que incentivos econômicos aceleram a reciclagem e a eficiência no uso de recursos.
+- Apoiadores argumentam que o selo orienta o consumidor a escolher produtos sustentáveis.
+argumentos_contra:
+- Críticos apontam que a renúncia fiscal reduz a arrecadação sem avaliação periódica de resultados.
+- Opositores argumentam que benefícios setoriais distorcem a concorrência.
+posicao:
+  ambiente: -0.4
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3899/2012 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=545304
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=994092
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1d337e9d65026167b38d300df8ab5dfdfc23d66a11125fb179ae7319b046d928
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []
