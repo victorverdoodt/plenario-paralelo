@@ -734,3 +734,21 @@ button.compartilhar:hover { background: #ffc21a; }
 .compartilhar-voto .msg:empty { display: none; }
 .proposta.destacada { box-shadow: 0 0 0 3px #ffcf4a; transition: box-shadow .4s; }
 @keyframes surgir { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+/* Link para o código no GitHub: ícone redondo no topo em telas largas; no celular, ícone ao lado do menu e linha com texto dentro dele. */
+.github-link { display: inline-flex; align-items: center; gap: 8px; color: var(--texto); text-decoration: none; }
+.github-link .icone-github { flex-shrink: 0; }
+#acoes .github-link { justify-content: center; width: 34px; height: 34px; border: 1px solid var(--borda); border-radius: 999px; background: #fff; }
+#acoes .github-link span { display: none; }
+#acoes .github-link:hover, #github-topo:hover { background: #fff7d6; }
+#github-topo { display: none; }
+#legenda .github-link { font-weight: 600; color: var(--marca); }
+#legenda .github-link:hover { text-decoration: underline; }
+@media (max-width: 980px) {
+  #acoes .github-link { width: auto; height: auto; justify-content: flex-start; border: 0; border-radius: 10px; padding: 10px 12px; font-size: 14px; }
+  #acoes .github-link span { display: inline; }
+  #github-topo { display: inline-flex; justify-content: center; flex-shrink: 0; width: 38px; height: 38px; border: 1px solid var(--borda); border-radius: 12px; background: #fff; }
+}
+@media (max-width: 760px) {
+  #github-topo { order: 1; }
+}
