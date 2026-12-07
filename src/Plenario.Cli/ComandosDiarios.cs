@@ -419,8 +419,43 @@ static class ComandosDiarios
         var arquivo = a.Get("cenario", "cenarios/base.yaml");
         var cenario = CarregadorCenario.Carregar(arquivo, a.Sets, calibrado: false);
         var dados = RepositorioDados.Carregar(cenario, raiz);
-        var lista = ListaSeries.Carregar(Path.Combine(raiz, a.Get("fontes", "data/fontes/series.yaml")));
-        var alvos = new Dictionary<string, (string, List<PontoReal>)>();
+        var alvos = AlvosReais(raiz, cenario, a.Get("fontes", "data/fontes/series.yaml"));
+        if (alvos.Count == 0) { Console.Error.WriteLine("erro: nenhuma série real para calibrar"); return 1; }
+
+        var cal = Calibrador.Calibrar(cenario, dados, alvos);
+        Console.WriteLine($"calibração de {cenario.Id} ({cal.Inicio} a {cal.Fim}), validação a partir de {cal.CorteValidacao ?? "-"}:");
+        foreach (var (id, c) in cal.Indicadores)
+            Console.WriteLine($"  {id,-16} erro {c.ErroAntes,8:0.###} → {c.ErroDepois,8:0.###}  validação {c.ErroValidacao?.ToString("0.###") ?? "-",8}" +
+                              $"  tendência {c.Tendencia:0.###}  reversão {c.Reversao}  escala {c.EscalaExogenas:0.##}" +
+                              $"  final {c.FinalSimulado:0.##} (real {c.FinalReal:0.##} em {c.DataFinal})");
+        if (a.Valores.ContainsKey("seco")) return 0;
+
+        var destinoRel = cenario.Calibracao ?? throw new ArgumentException("o cenário não define 'calibracao' (caminho do arquivo)");
+        var destino = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(arquivo))!, destinoRel));
+        Directory.CreateDirectory(Path.GetDirectoryName(destino)!);
+        var yaml = new YamlDotNet.Serialization.SerializerBuilder()
+            .WithNamingConvention(YamlDotNet.Serialization.NamingConventions.UnderscoredNamingConvention.Instance)
+            .ConfigureDefaultValuesHandling(YamlDotNet.Serialization.DefaultValuesHandling.OmitNull)
+            .Build().Serialize(cal);
+        File.WriteAllText(destino,
+            "# Gerado por `calibrar`. Não edite à mão: rode o comando de novo.\n" +
+            "# tendencia: para onde o indicador anda sem empurrão (o que o modelo ainda não explica).\n" +
+            "# escala_exogenas: multiplica as elasticidades das exógenas desse indicador no cenário.\n" +
+            "# erro_*: raiz do erro quadrático médio, na unidade do indicador. erro_validacao: últimos meses, calibrando sem eles.\n" +
+            yaml);
+        Console.WriteLine($"gravado em {Path.GetRelativePath(raiz, destino)}");
+        return 0;
+    }
+
+    /// <summary>
+    /// Série real de cada indicador que tem como ser medido: a série ligada a ele no series.yaml, a conversão de outra
+    /// série (campo calibra) ou, para um índice sem estatística própria, a única exógena relativa e absoluta dele.
+    /// O cenário tem de vir sem calibração (as elasticidades da derivação são as do cenário). Calibrar e auditar usam esta lista.
+    /// </summary>
+    static Dictionary<string, (string Serie, List<PontoReal> Pontos)> AlvosReais(string raiz, Cenario cenario, string fontes)
+    {
+        var lista = ListaSeries.Carregar(Path.Combine(raiz, fontes));
+        var alvos = new Dictionary<string, (string Serie, List<PontoReal> Pontos)>();
         foreach (var s in lista.Series.Where(s => s.Ativa && !string.IsNullOrEmpty(s.Indicador)))
         {
             var arq = Path.Combine(raiz, cenario.Dados.Series, s.Id + ".json");
@@ -450,29 +485,50 @@ static class ComandosDiarios
             alvos[ind.Id] = (e.Serie, alvo);
             Console.WriteLine($"  {ind.Id}: alvo derivado de {e.Serie} (janela {Math.Max(1, e.JanelaMeses)} meses, elasticidade {e.Elasticidade}), {alvo.Count} pontos");
         }
-        if (alvos.Count == 0) { Console.Error.WriteLine("erro: nenhuma série real para calibrar"); return 1; }
+        return alvos;
+    }
 
-        var cal = Calibrador.Calibrar(cenario, dados, alvos);
-        Console.WriteLine($"calibração de {cenario.Id} ({cal.Inicio} a {cal.Fim}), validação a partir de {cal.CorteValidacao ?? "-"}:");
-        foreach (var (id, c) in cal.Indicadores)
-            Console.WriteLine($"  {id,-16} erro {c.ErroAntes,8:0.###} → {c.ErroDepois,8:0.###}  validação {c.ErroValidacao?.ToString("0.###") ?? "-",8}" +
-                              $"  tendência {c.Tendencia:0.###}  reversão {c.Reversao}  escala {c.EscalaExogenas:0.##}" +
-                              $"  final {c.FinalSimulado:0.##} (real {c.FinalReal:0.##} em {c.DataFinal})");
-        if (a.Valores.ContainsKey("seco")) return 0;
-
-        var destinoRel = cenario.Calibracao ?? throw new ArgumentException("o cenário não define 'calibracao' (caminho do arquivo)");
-        var destino = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(arquivo))!, destinoRel));
+    /// <summary>Grava a foto da projeção de um resultado com "hoje" em &lt;saida&gt;/&lt;cenario&gt;/&lt;hoje&gt;.json.</summary>
+    public static int Fotografar(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var arq = Path.Combine(raiz, a.Get("resultado", "out/base.json"));
+        var r = JsonSerializer.Deserialize<ResultadoSimulacao>(File.ReadAllText(arq), RepositorioDados.Json)
+                ?? throw new InvalidOperationException($"{arq} vazio");
+        var foto = AuditoriaProjecoes.Fotografar(r);
+        var destino = Path.Combine(raiz, a.Get("saida", "data/projecoes"), foto.Cenario, $"{foto.FeitaEm:yyyy-MM-dd}.json");
         Directory.CreateDirectory(Path.GetDirectoryName(destino)!);
-        var yaml = new YamlDotNet.Serialization.SerializerBuilder()
-            .WithNamingConvention(YamlDotNet.Serialization.NamingConventions.UnderscoredNamingConvention.Instance)
-            .ConfigureDefaultValuesHandling(YamlDotNet.Serialization.DefaultValuesHandling.OmitNull)
-            .Build().Serialize(cal);
-        File.WriteAllText(destino,
-            "# Gerado por `calibrar`. Não edite à mão: rode o comando de novo.\n" +
-            "# tendencia: para onde o indicador anda sem empurrão (o que o modelo ainda não explica).\n" +
-            "# escala_exogenas: multiplica as elasticidades das exógenas desse indicador no cenário.\n" +
-            "# erro_*: raiz do erro quadrático médio, na unidade do indicador. erro_validacao: últimos meses, calibrando sem eles.\n" +
-            yaml);
+        // Sem indentação: um arquivo por dia, só máquina lê. Uma rodada repetida no mesmo dia substitui a foto do dia.
+        File.WriteAllText(destino, JsonSerializer.Serialize(foto, new JsonSerializerOptions(RepositorioDados.Json) { WriteIndented = false }));
+        Console.WriteLine($"foto de {foto.Cenario} em {foto.FeitaEm:yyyy-MM-dd}: {foto.Meses.Count} meses, {foto.Sociedades.Count} sociedades → {Path.GetRelativePath(raiz, destino)}");
+        return 0;
+    }
+
+    /// <summary>Confere as fotos guardadas contra as séries reais e grava &lt;saida&gt;/&lt;cenario&gt;.json.</summary>
+    public static int Auditar(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var cenario = CarregadorCenario.Carregar(a.Get("cenario", "cenarios/base.yaml"), a.Sets, calibrado: false);
+        var pasta = Path.Combine(raiz, a.Get("fotos", "data/projecoes"), cenario.Id);
+        var fotos = Directory.Exists(pasta)
+            ? Directory.GetFiles(pasta, "*.json").Order(StringComparer.Ordinal)
+                .Select(f => JsonSerializer.Deserialize<FotoProjecao>(File.ReadAllText(f), RepositorioDados.Json)!).ToList()
+            : new List<FotoProjecao>();
+        var alvos = AlvosReais(raiz, cenario, a.Get("fontes", "data/fontes/series.yaml"));
+        var rel = AuditoriaProjecoes.Auditar(fotos, alvos, a.Get("sociedade", "indireta"));
+        rel.Cenario = cenario.Id;
+        Console.WriteLine($"auditoria de {cenario.Id}/{rel.Sociedade}: {rel.Fotos} fotos, {rel.Safras.Count} safras" +
+                          (rel.Safras.Count > 0 ? $" ({rel.Safras[0]:yyyy-MM-dd} a {rel.Safras[^1]:yyyy-MM-dd})" : ""));
+        foreach (var (id, ind) in rel.Indicadores)
+        {
+            if (ind.Comparacoes.Count == 0) { Console.WriteLine($"  {id,-16} ainda sem dado oficial depois das fotos"); continue; }
+            foreach (var h in ind.Resumo)
+                Console.WriteLine($"  {id,-16} {h.Faixa,-14} n={h.N,3}  erro médio {h.ErroMedio:0.###}  viés {h.Vies:+0.###;-0.###}" +
+                                  $"  na faixa de 80%: {(h.Cobertura is double c ? c.ToString("P0") : "-")}");
+        }
+        var destino = Path.Combine(raiz, a.Get("saida", "data/auditoria"), cenario.Id + ".json");
+        Directory.CreateDirectory(Path.GetDirectoryName(destino)!);
+        File.WriteAllText(destino, JsonSerializer.Serialize(rel, RepositorioDados.Json));
         Console.WriteLine($"gravado em {Path.GetRelativePath(raiz, destino)}");
         return 0;
     }

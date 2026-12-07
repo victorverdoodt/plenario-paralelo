@@ -123,14 +123,34 @@ jobs:
           dotnet run --project src/Plenario.Cli -c Release --no-build -- calibrar --cenario cenarios/base.yaml | tee calibracao.txt \
             || echo "::warning::a calibração falhou; o cenário segue com a calibração anterior"
 
+      # Roda antes de gravar no repositório: a foto da projeção e a auditoria entram no mesmo commit dos dados que as geraram.
+      - name: Roda os cenários
+        run: |
+          # "hoje" separa o dado real da projeção: o fim do cenário vira hoje + horizonte_meses.
+          HOJE=$(date -u +%F)
+          for c in cenarios/*.yaml; do
+            dotnet run --project src/Plenario.Cli -c Release --no-build -- simular --cenario "$c" --saida out --set hoje=$HOJE
+          done
+
+      # Registro para conferir depois: o que o cenário base projetava hoje (fim de cada mês, por sociedade) vira
+      # data/projecoes/base/<dia>.json, e a auditoria compara as fotos antigas com o dado oficial que já saiu.
+      - name: Guarda a projeção e confere as antigas
+        run: |
+          cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
+          $cli fotografar --resultado out/base.json --saida data/projecoes \
+            || echo "::warning::não consegui guardar a foto da projeção de hoje"
+          $cli auditar --cenario cenarios/base.yaml | tee auditoria.txt \
+            || echo "::warning::a auditoria das projeções falhou; a foto de hoje fica guardada mesmo assim"
+          [ -f data/auditoria/base.json ] && cp data/auditoria/base.json out/auditoria.json || true
+
       # Publicação automática: o commit é a trilha de auditoria (o que entrou, quando e com qual prompt).
       - name: Grava os dados no repositório
         run: |
           git config user.name "plenario-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ibge data/votos-cidadaos data/calibracao data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
+          git add data/ibge data/votos-cidadaos data/calibracao data/projecoes data/auditoria data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
           if ! git diff --cached --quiet; then
-            { echo "dados: coleta diária até $(date -u +%F)"; echo; cat catalogacao.txt 2>/dev/null || true; echo; cat calibracao.txt 2>/dev/null || true; } > msg.txt
+            { echo "dados: coleta diária até $(date -u +%F)"; echo; cat catalogacao.txt 2>/dev/null || true; echo; cat calibracao.txt 2>/dev/null || true; echo; cat auditoria.txt 2>/dev/null || true; } > msg.txt
             git commit -F msg.txt
             # a main pode ter andado durante a rodada (um merge ou outra rodada): rebase e tenta de novo. Se outra rodada
             # gravou os mesmos arquivos de dados, vale o desta, que é a coleta mais nova (-X theirs, no rebase, é o commit
@@ -143,13 +163,8 @@ jobs:
             done
           fi
 
-      - name: Roda os cenários
+      - name: Marca a rodada
         run: |
-          # "hoje" separa o dado real da projeção: o fim do cenário vira hoje + horizonte_meses.
-          HOJE=$(date -u +%F)
-          for c in cenarios/*.yaml; do
-            dotnet run --project src/Plenario.Cli -c Release --no-build -- simular --cenario "$c" --saida out --set hoje=$HOJE
-          done
           # Quando os dados foram consolidados e qual rodada fez isso: o site mostra no topo, com a contagem para a próxima.
           jq -n --arg em "$(date -u +%FT%TZ)" --arg commit "$(git rev-parse --short HEAD)" \
             --arg rodada "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \

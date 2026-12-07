@@ -20,6 +20,23 @@ export interface Resultado {
   pendencias: { proposicao: string; motivo: string }[];
 }
 
+/** Conferência das projeções guardadas contra o dado oficial (data/auditoria/<cenario>.json, comando auditar). */
+export interface Auditoria {
+  cenario: string;
+  sociedade: string;
+  geradoEm: string;
+  fotos: number;
+  safras: string[];
+  indicadores: Record<string, {
+    serie: string;
+    comparacoes: {
+      feitaEm: string; mes: string; horizonte: number; projetado: number; real: number; erro: number;
+      p10?: number | null; p90?: number | null; dentro?: boolean | null;
+    }[];
+    resumo: { faixa: string; de: number; ate: number; n: number; erroMedio: number; vies: number; cobertura?: number | null }[];
+  }>;
+}
+
 export interface IndicadorInfo {
   id: string;
   nome: string;

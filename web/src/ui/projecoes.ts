@@ -1,7 +1,7 @@
 // Gráficos de projeção: para cada indicador, o caminho de cada sociedade até hoje (linha cheia) e a projeção
 // daqui em diante (tracejada), com a faixa de incerteza que vem do erro de validação da calibração.
 // Paleta categórica validada (skill dataviz, slots em ordem fixa por sociedade, nunca reciclados).
-import type { IndicadorInfo, Resultado, SerieSociedade } from "../tipos";
+import type { Auditoria, IndicadorInfo, Resultado, SerieSociedade } from "../tipos";
 import { data } from "../estado";
 import { formatar, rotulo } from "./painel";
 
@@ -36,8 +36,11 @@ export class Projecoes {
   private raiz = el("section", "modal projecoes");
   private horizonte = 24;
   private foco: string | null = null;
+  /** Conferência das projeções antigas com o dado oficial; carrega na primeira abertura e é opcional. */
+  private auditoria: Auditoria | null = null;
+  private pedidoAuditoria: Promise<void> | null = null;
 
-  constructor(private r: Resultado, private socAtual: () => string) {
+  constructor(private r: Resultado, private socAtual: () => string, private urlAuditoria?: string) {
     this.raiz.setAttribute("role", "dialog");
     this.raiz.setAttribute("aria-label", "Projeções por indicador");
     this.fundo.onclick = () => this.fechar();
@@ -51,6 +54,14 @@ export class Projecoes {
     this.fundo.classList.add("aberta");
     this.raiz.classList.add("aberta");
     if (indicador) this.raiz.querySelector(`[data-ind="${indicador}"]`)?.scrollIntoView({ block: "center" });
+    if (this.urlAuditoria && !this.pedidoAuditoria) {
+      this.pedidoAuditoria = fetch(this.urlAuditoria).then((x) => (x.ok ? x.json() : null)).catch(() => null)
+        .then((a: Auditoria | null) => {
+          if (!a?.indicadores) return;
+          this.auditoria = a;
+          if (this.raiz.classList.contains("aberta")) this.desenhar();
+        });
+    }
   }
 
   fechar() {
@@ -119,6 +130,11 @@ export class Projecoes {
       const f = meiaFaixa(erro, mesesRef, p.t - hoje);
       min = Math.min(min, p.v - f); max = Math.max(max, p.v + f);
     }
+    // Dado oficial já conferido contra projeções guardadas: entra na escala para não sumir do gráfico.
+    const aud = this.auditoria?.indicadores[ind.id];
+    const reais = new Map<number, number>();
+    for (const c of aud?.comparacoes ?? []) reais.set(data(c.mes).getTime(), c.real);
+    for (const [t, v] of reais) if (t >= ini && t <= fim) { min = Math.min(min, v); max = Math.max(max, v); }
     if (!Number.isFinite(min)) { min = ind.inicial - 1; max = ind.inicial + 1; }
     const folga = Math.max((max - min) * 0.12, Math.abs(max) * 0.002, 1e-6);
     min -= folga; max += folga;
@@ -167,6 +183,15 @@ export class Projecoes {
       const largura = s.id === atual ? 2.5 : 2;
       if (passado.length > 1) g.append(svg("path", { d: caminho(passado), stroke: cor, "stroke-width": largura, class: "linha" }));
       if (futuro.length > 1) g.append(svg("path", { d: caminho(futuro), stroke: cor, "stroke-width": largura, class: "linha projetada" }));
+    }
+    // Dado oficial já conferido (o Brasil real): pontos vazados, para ver a projeção antiga contra o que aconteceu.
+    for (const [t, v] of reais) {
+      if (t < ini || t > fim) continue;
+      const pt = svg("circle", { cx: x(t), cy: y(v), r: 2.6, class: "real" });
+      const tt = svg("title");
+      tt.textContent = `Dado oficial de ${fmtMes.format(new Date(t))}: ${formatar(ind, v)}`;
+      pt.append(tt);
+      g.append(pt);
     }
     // Rótulos diretos no fim de cada linha (≤ 4 séries), com o valor, afastados para não colidir.
     const finais = series.map(({ s, pts, cor }) => ({ s, cor, v: pts[pts.length - 1]?.v })).filter((f) => f.v !== undefined)
@@ -241,8 +266,46 @@ export class Projecoes {
     const caixa = el("div", "plot");
     caixa.append(g, dica);
     card.append(cabeca, caixa);
+    const conferencia = this.conferencia(ind);
+    if (conferencia) card.append(conferencia);
     return card;
   }
+
+  /**
+   * "Projetamos X, aconteceu Y": a conferência mais recente da projeção do Congresso real com o dado oficial e o
+   * resumo de todas. Sem comparação ainda, diz desde quando a projeção está guardada.
+   */
+  private conferencia(ind: IndicadorInfo): HTMLElement | null {
+    const a = this.auditoria, aud = a?.indicadores[ind.id];
+    if (!a || !aud || a.safras.length === 0) return null;
+    const caixa = el("p", "conferencia");
+    const cs = aud.comparacoes;
+    if (cs.length === 0) {
+      caixa.textContent = `Projeção guardada desde ${fmtDia.format(data(a.safras[0]))}. A conferência com o dado oficial aparece aqui quando ele sair.`;
+      return caixa;
+    }
+    // O mês mais recente com dado, pela projeção mais antiga para ele (a que olhou mais longe).
+    const ultimoMes = cs.reduce((m, c) => (c.mes > m ? c.mes : m), cs[0].mes);
+    const c = cs.filter((x) => x.mes === ultimoMes).sort((p, q) => (p.feitaEm < q.feitaEm ? -1 : 1))[0];
+    const dentro = c.dentro === true ? " · dentro da faixa" : c.dentro === false ? " · fora da faixa" : "";
+    caixa.append(el("strong", "", "Projetamos × aconteceu: "),
+      document.createTextNode(`em ${fmtMes.format(data(c.feitaEm))}, projetamos ${formatar(ind, c.projetado)} para ${fmtMes.format(data(c.mes))} no Congresso real; o dado oficial foi ${formatar(ind, c.real)}${dentro}.`));
+    const comFaixa = cs.filter((x) => x.dentro !== null && x.dentro !== undefined);
+    const media = cs.reduce((s, x) => s + Math.abs(x.erro), 0) / cs.length;
+    const resumo = `${cs.length} ${cs.length === 1 ? "conferência" : "conferências"}, erro médio de ${fmtErro(ind, media)}` +
+      (comFaixa.length ? `; ${Math.round((100 * comFaixa.filter((x) => x.dentro).length) / comFaixa.length)}% dentro da faixa de 80%` : "") + ".";
+    caixa.append(el("span", "resumo", " " + resumo));
+    caixa.title = aud.resumo.map((h) => `${h.faixa} à frente: ${h.n} × erro médio ${fmtErro(ind, h.erroMedio)}` +
+      (h.cobertura != null ? `, ${Math.round(h.cobertura * 100)}% na faixa` : "")).join("\n");
+    return caixa;
+  }
+}
+
+/** Diferença na unidade do indicador: em pontos percentuais quando ele é um percentual. */
+function fmtErro(ind: IndicadorInfo, v: number): string {
+  if (ind.unidade === "%" || ind.unidade === "% do PIB") return v.toLocaleString("pt-BR", { maximumFractionDigits: 2 }) + " p.p.";
+  if (ind.unidade === "R$") return formatar(ind, v);
+  return v.toLocaleString("pt-BR", { maximumFractionDigits: 2 });
 }
 
 function nomeSoc(s: SerieSociedade) { return s.metodo === "configurada" ? s.nome : rotulo(s.id, s.nome); }
