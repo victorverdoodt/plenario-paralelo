@@ -46,5 +46,29 @@
     "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
     "compartilhaIgual": true
+  },
+  "friedman": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Portrait_Of_Milton_Friedman_(cropped).jpg",
+    "autor": "Bachrach Studios",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  },
+  "rawls": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:John_Rawls_(1971_photo_portrait).jpg",
+    "autor": "Published by the Belknap Press of Harvard University Press. Photograph taken by Alec Rawls, John's son. The portrait was uncredited on the original dust jacket, but Alec is identified as its photographer on the copyright page of the 1994 German-language first edition of the book John Rawls by Thomas Pogge.",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  },
+  "darcy": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Discurso_de_Darcy_Ribeiro_na_aprova%C3%A7%C3%A3o_da_Lei_de_Diretrizes_e_Bases_da_educa%C3%A7%C3%A3o_em_1996.png",
+    "autor": "Senado Federal / Agência Senado",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
   }
 }
