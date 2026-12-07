@@ -374,12 +374,14 @@ export class Mundo {
     const margem = raio + 2 * RAIO_HEX;
     const perto = this.hexes.map((_, i) => i).filter((i) => Math.abs(this.hexes[i].lat - lat0) < margem && Math.abs(this.hexes[i].lon - lon0) < margem);
     const centro = this.hexMaisPerto(lat0, lon0, perto);
-    if (centro < 0) return { chao: this.alturaEm(lat0, lon0), dentro: () => true, hexes: [] as number[] };
+    if (centro < 0) return { chao: this.alturaEm(lat0, lon0), dentro: () => true, hexes: [] as number[], cor: () => null };
     // os hexes cujo centro cai dentro do quadrado da cidade, com meia margem de hex (e sempre o do centro)
     const lim = raio + RAIO_HEX * 0.5;
     const set = new Set(perto.filter((i) => !this.hexes[i].praia && Math.abs(this.hexes[i].lat - lat0) <= lim && Math.abs(this.hexes[i].lon - lon0) <= lim));
     set.add(centro);
-    return { chao: this.hexes[centro].h, dentro: (lat: number, lon: number) => set.has(this.hexMaisPerto(lat, lon, perto)), hexes: [...set] };
+    return { chao: this.hexes[centro].h, dentro: (lat: number, lon: number) => set.has(this.hexMaisPerto(lat, lon, perto)), hexes: [...set],
+      // a cor de grama do hex sob o ponto, para o chão de relevo da cidade continuar o mapa em volta
+      cor: (lat: number, lon: number) => { const i = this.hexMaisPerto(lat, lon, perto); return i < 0 ? null : this.hexes[i].cor; } };
   }
 
   /**
@@ -486,7 +488,7 @@ export class Mundo {
     this.hexes.forEach((h, i) => {
       const c = this.camadaHex ? this.camadaHex[i] : this.camada?.get(h.uf);
       // o hex da cidade de perto fica com o chão urbano (antes, cada dia simulado repintava ele de grama)
-      if (this.niveladosSet.has(i)) this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(CHAO_URBANO, 0.85));
+      if (this.niveladosSet.has(i)) this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(CHAO_URBANO, 0.5));
       else if (c && !h.praia) this.grama.setColorAt(i, this.tmpC.copy(h.cor).lerp(c, 0.85));
       else {
         const k = Math.min(1, (this.perdidas.get(i) ?? 0) / 3);
