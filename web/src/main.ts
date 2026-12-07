@@ -87,7 +87,7 @@ async function iniciar() {
   const menu = $("#menu"), acoes = $("#acoes");
   const fecharMenu = () => { acoes.classList.remove("aberto"); menu.setAttribute("aria-expanded", "false"); };
   menu.onclick = () => { const a = acoes.classList.toggle("aberto"); menu.setAttribute("aria-expanded", String(a)); };
-  acoes.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest("button")) fecharMenu(); });
+  acoes.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest("button, a")) fecharMenu(); });
   $("#abrir-legenda").onclick = () => { const l = $("#legenda") as HTMLDetailsElement; l.classList.toggle("mostrar"); l.open = true; };
   // No celular, o painel de indicadores abre e fecha tocando no bem-estar.
   // pointerdown: o painel é redesenhado a cada dia simulado, e um "click" pode cair entre dois desenhos.
