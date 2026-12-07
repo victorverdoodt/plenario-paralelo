@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1343-2026
+titulo: 'MPV 1343/2026: Obriga o cadastro de toda operação de frete rodoviário e reforça a fiscalização do piso mínimo do frete'
+ementa: Altera a Lei nº 13.703, de 8 de agosto de 2018, para criar a obrigatoriedade de cadastramento da operação de transporte e a geração do Código Identificador da Operação de Transporte - CIOT, e para dispor sobre medidas administrativas para o cumprimento da Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas.
+resumo: A medida torna obrigatório o cadastramento de cada operação de transporte rodoviário de cargas, com a geração do Código Identificador da Operação de Transporte (CIOT). Também cria medidas administrativas e penalidades para garantir o cumprimento da política de pisos mínimos do frete, fiscalizada pela ANTT.
+argumentos_favor:
+- Defensores afirmam que o cadastro obrigatório permite fiscalizar o piso do frete e proteger a renda dos caminhoneiros autônomos.
+- Apoiadores argumentam que a identificação de cada operação reduz a informalidade e a sonegação no transporte de cargas.
+argumentos_contra:
+- Críticos afirmam que o piso de frete fixado pelo governo eleva custos logísticos que acabam repassados aos preços.
+- Opositores argumentam que a nova obrigação aumenta a burocracia para embarcadores e transportadores.
+posicao:
+  economica: -0.4
+  liberdades: 0.1
+efeitos: []
+locais: []
+temas:
+- Trabalho e Emprego
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1343/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2610975
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102087
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d647ce807c4db491f692195eeb6adc631a11aadd0e886599cfedb67fd9033e2c
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: baixa
+  ajustes: []

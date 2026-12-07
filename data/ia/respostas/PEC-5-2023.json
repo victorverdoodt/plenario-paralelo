@@ -1,0 +1,29 @@
+{
+  "titulo": "Amplia a imunidade tributária de templos e organizações religiosas",
+  "resumo": "A proposta acrescenta um parágrafo ao artigo 150 da Constituição para detalhar o alcance da imunidade tributária de templos de qualquer culto e de entidades como partidos, sindicatos e instituições sem fins lucrativos. O foco é a imunidade concedida às organizações religiosas, que passaria a alcançar situações hoje tributadas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida dá segurança jurídica às organizações religiosas e evita cobranças que contrariam o espírito da imunidade.",
+    "Apoiadores argumentam que as entidades religiosas prestam serviços sociais e não devem ser oneradas por tributos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que ampliar privilégios tributários a entidades religiosas fere a laicidade e a igualdade tributária.",
+    "Opositores apontam que a medida reduz a arrecadação e transfere o custo para os demais contribuintes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0.2,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0.6,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

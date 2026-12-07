@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite que cooperativas recebam recursos dos fundos de desenvolvimento do Nordeste, Amazônia e Centro-Oeste",
+  "resumo": "O projeto altera as normas do Fundo de Desenvolvimento do Nordeste, do Fundo de Desenvolvimento da Amazônia e do Fundo de Desenvolvimento do Centro-Oeste para permitir que cooperativas sejam beneficiárias de seus recursos.",
+  "argumentos_favor": [
+    "Defensores afirmam que as cooperativas reúnem pequenos produtores que hoje não acessam esses fundos.",
+    "Apoiadores argumentam que a medida amplia o alcance do desenvolvimento regional."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que os fundos têm recursos limitados e a ampliação pode diluir o apoio a grandes projetos estruturantes.",
+    "Opositores alertam para o risco de inadimplência e de uso político na seleção das cooperativas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

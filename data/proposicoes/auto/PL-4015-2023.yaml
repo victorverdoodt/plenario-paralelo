@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4015-2023
+titulo: 'PL 4015/2023: Torna qualificado o homicídio de juízes e membros do Ministério Público e reforça sua proteção'
+ementa: >-
+  Altera o art. 121 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940- Código Penal -  para prever como homicídio qualificado aquele praticado contra membros do Ministério Público e Magistratura, no exercício de sua função ou por causa dela e dá outras providências.
+
+
+  NOVA EMENTA: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e as Leis nºs 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), 12.694, de 24 julho de 2012, e 13.709, de 14 agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para reconhecer como atividade de risco permanente as atribuições inerentes ao Poder Judiciário e ao Ministério Público e garantir aos seus membros medidas de proteção, bem como recrudescer o tratamento penal destinado aos crimes de homicídio e de lesão corporal dolosa contra eles, desde que no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente, inclusive por afinidade, até o terceiro grau, em razão dessa condição.
+resumo: O projeto reconhece como atividade de risco permanente as funções do Judiciário e do Ministério Público e garante medidas de proteção a seus membros. Torna qualificados e hediondos o homicídio e agrava a lesão corporal contra eles, ou contra parentes, em razão da função.
+argumentos_favor:
+- Defensores afirmam que juízes e promotores que enfrentam o crime organizado sofrem ameaças e precisam de proteção reforçada.
+- Apoiadores argumentam que atacar quem aplica a lei atinge o próprio Estado e merece punição maior.
+argumentos_contra:
+- Críticos afirmam que a lei cria proteção penal diferenciada para algumas carreiras em relação aos demais cidadãos.
+- Opositores argumentam que o aumento de penas tem efeito limitado e que a proteção depende de estrutura de segurança.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.6
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4015/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1197773
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1316038
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: eaed52d7bd07dddc79a99cb87564f51741b5002aeb67838cc06941a2fea60b08
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui o quesito cor ou raça nos prontuários e cadastros do SUS",
+  "resumo": "O projeto altera o Estatuto da Igualdade Racial para incluir a informação de cor ou raça nos prontuários, registros e cadastros dos sistemas de informação em saúde do SUS.",
+  "argumentos_favor": [
+    "Defensores afirmam que os dados por raça revelam desigualdades no acesso e nos resultados de saúde e orientam políticas.",
+    "Apoiadores argumentam que a informação já é recomendada e que tornar obrigatória melhora a qualidade das estatísticas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a coleta obrigatória aumenta a burocracia nos atendimentos.",
+    "Opositores argumentam que a classificação racial nos registros de saúde reforça divisões e não muda o atendimento."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.3,
+    "social": -0.2,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

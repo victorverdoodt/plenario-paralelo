@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2879-2011
+titulo: 'PL 2879/2011: Exige semáforos com sinal sonoro e contador regressivo nas travessias de pedestres'
+ementa: Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a sinalização vertical da travessia de pedestre.
+resumo: O projeto altera o Código de Trânsito para dispor sobre a sinalização das travessias de pedestres. Prevê semáforos com sinalizador sonoro e contador regressivo de tempo.
+argumentos_favor:
+- Defensores afirmam que o sinal sonoro garante a travessia segura de pessoas com deficiência visual.
+- Apoiadores argumentam que o contador regressivo reduz atropelamentos ao mostrar o tempo restante.
+argumentos_contra:
+- Críticos afirmam que a obrigação gera custo para municípios que já têm dificuldade de manter a sinalização.
+- Opositores argumentam que a decisão sobre o tipo de semáforo deveria caber aos órgãos de trânsito locais.
+posicao:
+  federacao: -0.1
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2879/2011 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=530513
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=948745
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 817c672d9f7815df17d6c74338097fb0e3238b7dded61bdf55d846fc16404689
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

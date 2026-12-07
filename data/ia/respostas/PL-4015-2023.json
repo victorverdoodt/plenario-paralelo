@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna qualificado o homicídio de juízes e membros do Ministério Público e reforça sua proteção",
+  "resumo": "O projeto reconhece como atividade de risco permanente as funções do Judiciário e do Ministério Público e garante medidas de proteção a seus membros. Torna qualificados e hediondos o homicídio e agrava a lesão corporal contra eles, ou contra parentes, em razão da função.",
+  "argumentos_favor": [
+    "Defensores afirmam que juízes e promotores que enfrentam o crime organizado sofrem ameaças e precisam de proteção reforçada.",
+    "Apoiadores argumentam que atacar quem aplica a lei atinge o próprio Estado e merece punição maior."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei cria proteção penal diferenciada para algumas carreiras em relação aos demais cidadãos.",
+    "Opositores argumentam que o aumento de penas tem efeito limitado e que a proteção depende de estrutura de segurança."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0.6,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

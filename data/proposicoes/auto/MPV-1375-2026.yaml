@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1375-2026
+titulo: 'MPV 1375/2026: Amplia a indenização de fronteira a mais carreiras federais e reabre opção de policiais dos ex-territórios'
+ementa: Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.
+resumo: A medida estende a indenização paga a servidores que atuam em regiões de fronteira a novas carreiras, como as de órgãos ambientais, de controle e de inteligência. Reabre o prazo para que policiais dos ex-territórios de Rondônia, Roraima e Amapá optem pelo quadro da União e transforma cargos vagos em cargos da CVM.
+argumentos_favor:
+- Defensores afirmam que a indenização atrai e mantém servidores em áreas de fronteira, essenciais no combate ao crime organizado e a crimes ambientais.
+- Apoiadores argumentam que a reabertura do prazo corrige situações de servidores que não puderam exercer a opção antes.
+argumentos_contra:
+- Críticos apontam que a medida cria despesa permanente com pessoal sem avaliação clara de resultados.
+- Opositores argumentam que a ampliação de indenizações a novas carreiras abre caminho para pressões de outras categorias.
+posicao:
+  seguranca: 0.1
+  orcamento: -0.2
+efeitos: []
+locais:
+- AP
+- RO
+- RR
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1375/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637101
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157732
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e143c53f27433bc07db90c9467716cc79666ccdc5539d49e96003ed432c17e60
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

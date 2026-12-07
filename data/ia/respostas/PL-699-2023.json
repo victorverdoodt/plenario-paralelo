@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria programa de incentivo à indústria nacional de fertilizantes com redução de tributos",
+  "resumo": "O projeto institui o Programa de Desenvolvimento da Indústria de Fertilizantes (Profert), voltado a empresas com projetos aprovados para implantar, ampliar ou modernizar a produção de fertilizantes. Os participantes têm redução de PIS/Cofins e de outros tributos na compra de insumos e equipamentos.",
+  "argumentos_favor": [
+    "Defensores afirmam que o país importa a maior parte dos fertilizantes que usa e que produzir aqui reduz a vulnerabilidade do agronegócio.",
+    "Apoiadores argumentam que o incentivo atrai investimentos e gera empregos na indústria."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que os benefícios fiscais reduzem a arrecadação sem garantia de que a produção nacional se torne competitiva.",
+    "Opositores argumentam que o incentivo setorial distorce a economia e beneficia poucas empresas."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.2,
+    "federacao": 0,
+    "mundo": 0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

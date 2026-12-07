@@ -1,0 +1,29 @@
+{
+  "titulo": "Define que a aproximação do agressor com consentimento da vítima também descumpre a medida protetiva",
+  "resumo": "O projeto altera a Lei Maria da Penha para estabelecer que a aproximação voluntária do agressor configura crime de descumprimento de medida protetiva, mesmo que a vítima tenha consentido expressamente.",
+  "argumentos_favor": [
+    "Defensores afirmam que muitas vítimas são pressionadas a consentir e que a regra impede que o agressor use esse consentimento como defesa.",
+    "Apoiadores argumentam que a medida protetiva é uma ordem judicial e só o juiz pode revogá-la."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a regra ignora a vontade da vítima adulta e pode punir reconciliações consensuais.",
+    "Opositores argumentam que o caminho adequado é facilitar a revisão da medida pelo juiz, não criminalizar a aproximação consentida."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

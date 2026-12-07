@@ -1,0 +1,34 @@
+{
+  "titulo": "Reajusta a remuneração das forças de segurança do Distrito Federal e dos ex-territórios",
+  "resumo": "A medida reajusta a remuneração das polícias e do corpo de bombeiros do Distrito Federal, pagos com recursos da União, e da Polícia Militar e do Corpo de Bombeiros dos ex-territórios federais e do antigo Distrito Federal. Também altera o auxílio-moradia de militares e extingue cargos efetivos vagos.",
+  "argumentos_favor": [
+    "Defensores afirmam que o reajuste repõe perdas salariais e ajuda a reter profissionais de segurança pública.",
+    "Apoiadores argumentam que a extinção de cargos vagos compensa parte do custo e moderniza a estrutura do Executivo."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o reajuste aumenta o gasto da União com uma categoria de um só ente federado.",
+    "Opositores argumentam que a medida amplia diferenças salariais entre as forças do Distrito Federal e as dos estados."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [
+    "DF",
+    "AP",
+    "RO",
+    "RR"
+  ],
+  "confianca": "media"
+}

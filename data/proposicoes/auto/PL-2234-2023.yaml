@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2234-2023
+titulo: 'PL 2234/2023: Permite usar o Fundo Nacional de Segurança Pública em segurança viária e capacitação de agentes de trânsito'
+ementa: Altera redação de dispositivos do artigo 4° da Lei n° 10.201, de 14 de fevereiro de 2001, que instituiu o Fundo Nacional de Segurança Pública - FNSP.
+resumo: O projeto altera a lei do Fundo Nacional de Segurança Pública para permitir o uso de seus recursos em ações de segurança viária. Entre elas, o treinamento e a qualificação de agentes de trânsito.
+argumentos_favor:
+- Defensores afirmam que mortes no trânsito são um problema de segurança pública e merecem recursos do fundo.
+- Apoiadores argumentam que agentes de trânsito mais bem treinados reduzem acidentes e melhoram a fiscalização.
+argumentos_contra:
+- Críticos afirmam que o fundo já é insuficiente para policiamento e combate ao crime e não deve ser dividido.
+- Opositores argumentam que a segurança viária já conta com recursos próprios, como as multas de trânsito.
+posicao:
+  seguranca: -0.2
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2234/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1198010
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1316530
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b5a2369d2144cd35015b2e261a4a280172203a6643e8931b86d1f34273a48745
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

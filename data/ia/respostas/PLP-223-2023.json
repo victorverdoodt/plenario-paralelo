@@ -1,0 +1,29 @@
+{
+  "titulo": "Prorroga o prazo de impostos do Simples Nacional em estado de calamidade pública",
+  "resumo": "O projeto altera o Estatuto da Microempresa para prorrogar o prazo de recolhimento de impostos de microempresas e empresas de pequeno porte localizadas em municípios atingidos por calamidade pública estadual ou distrital reconhecida.",
+  "argumentos_favor": [
+    "Defensores afirmam que pequenas empresas atingidas por desastres precisam de fôlego para se reerguer sem fechar as portas.",
+    "Apoiadores argumentam que a regra automática evita esperar decisões caso a caso em momentos de crise."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que adiar tributos reduz a arrecadação justamente quando estados e municípios precisam de recursos.",
+    "Opositores argumentam que o reconhecimento de calamidade pode ser usado de forma ampla demais."
+  ],
+  "posicao": {
+    "economica": 0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

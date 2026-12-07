@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-34-2026
+titulo: 'PRC 34/2026: Cria na Câmara a Comenda Padre Cícero de Desenvolvimento Regional'
+ementa: Institui, no âmbito da Câmara dos Deputados, a Comenda Padre Cícero Romão Batista de Desenvolvimento Regional.
+resumo: O projeto de resolução institui na Câmara dos Deputados a Comenda Padre Cícero Romão Batista de Desenvolvimento Regional. A honraria é concedida a pessoas e instituições que contribuíram para o desenvolvimento socioeconômico do Nordeste.
+argumentos_favor:
+- Defensores afirmam que a comenda reconhece iniciativas de desenvolvimento do Nordeste.
+- Apoiadores argumentam que o nome homenageia uma figura histórica importante para a região.
+argumentos_contra:
+- Críticos afirmam que honrarias têm pouco efeito prático.
+- Opositores argumentam que dar nome de líder religioso a uma honraria do Legislativo mistura religião e Estado.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 34/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632932
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3148158
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: dd6ecec590052625550ae89a53651e13c34f6452f5b30821581817152299ba62
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite que trabalhador safrista mantenha benefícios sociais durante o contrato de safra",
+  "resumo": "O projeto altera a lei do trabalho rural para tornar compatível o contrato de trabalho por safra com a condição de titular de benefícios sociais. Assim, quem trabalha temporariamente na safra não perde automaticamente benefícios como os de transferência de renda.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida estimula a formalização, pois o trabalhador deixa de recusar contrato por medo de perder o benefício.",
+    "Apoiadores argumentam que a renda da safra é temporária e não tira a família da situação de vulnerabilidade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que manter o benefício durante o emprego pode levar ao pagamento a quem já tem renda suficiente.",
+    "Opositores argumentam que a regra cria exceção para uma categoria e complica a gestão dos programas sociais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

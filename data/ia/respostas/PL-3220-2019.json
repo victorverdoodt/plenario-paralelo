@@ -1,0 +1,29 @@
+{
+  "titulo": "Regula o compartilhamento de postes de energia elétrica com empresas de telecomunicações",
+  "resumo": "O projeto define regras para o compartilhamento da infraestrutura aérea das distribuidoras de energia, como postes, com prestadoras de serviços de telecomunicações. Altera as leis da Aneel, de telecomunicações e uma lei de 2024 sobre o tema.",
+  "argumentos_favor": [
+    "Defensores afirmam que regras claras reduzem disputas sobre preço e ocupação dos postes e facilitam a expansão da internet.",
+    "Apoiadores argumentam que a organização da ocupação reduz o emaranhado de fios e os riscos nas cidades."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei pode favorecer um dos setores na divisão de custos e responsabilidades.",
+    "Opositores argumentam que o tema é técnico e deveria ser tratado pelas agências reguladoras."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

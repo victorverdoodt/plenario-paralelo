@@ -1,0 +1,29 @@
+{
+  "titulo": "Limita o pagamento de precatórios pelos municípios e abre novo parcelamento de dívidas previdenciárias",
+  "resumo": "A proposta cria um limite anual para o pagamento de precatórios pelos municípios. Também abre um novo prazo de parcelamento especial das dívidas dos municípios com seus regimes próprios de previdência e com o Regime Geral de Previdência Social.",
+  "argumentos_favor": [
+    "Defensores afirmam que o limite dá fôlego às prefeituras, que hoje comprometem parte grande do orçamento com dívidas judiciais.",
+    "Apoiadores argumentam que o parcelamento regulariza a situação previdenciária dos municípios e garante o pagamento futuro."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que limitar precatórios adia o pagamento a credores que já ganharam na Justiça, inclusive servidores e aposentados.",
+    "Opositores argumentam que novos parcelamentos estimulam a inadimplência e empurram o problema para gestões futuras."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0.4,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.3
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

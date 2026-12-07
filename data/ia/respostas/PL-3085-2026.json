@@ -1,0 +1,29 @@
+{
+  "titulo": "Regulamenta o filtro de relevância para recursos especiais no Superior Tribunal de Justiça",
+  "resumo": "O projeto regulamenta a exigência de que o recurso especial demonstre a relevância da questão de direito federal para ser admitido no STJ. Altera o Código de Processo Civil para definir as regras e o procedimento dessa análise.",
+  "argumentos_favor": [
+    "Defensores afirmam que o filtro reduz o volume de processos no STJ e permite que o tribunal se concentre em teses de impacto amplo.",
+    "Apoiadores argumentam que decisões mais rápidas e uniformes trazem segurança jurídica."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o filtro restringe o acesso das partes a um tribunal superior e pode deixar injustiças sem correção.",
+    "Opositores argumentam que critérios de relevância dão ao tribunal margem ampla para escolher o que julgar."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0.1,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

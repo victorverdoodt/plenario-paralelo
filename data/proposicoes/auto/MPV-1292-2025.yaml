@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1292-2025
+titulo: 'MPV 1292/2025: Permite contratar crédito consignado de trabalhadores do setor privado por plataformas digitais'
+ementa: Altera a Lei nº 10.820, de 17 de dezembro de 2003, que trata sobre as operações de crédito consignado de empregados regidos pela Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, de trabalhadores regidos pela Lei nº 5.889, de 8 de junho de 1973, e pela Lei Complementar nº 150, de 1º de junho de 2015, e de diretores não empregados com direito ao Fundo de Garantia do Tempo de Serviço - FGTS, para dispor sobre a operacionalização das operações de crédito consignado por meio de sistemas ou de plataformas digitais.
+resumo: A medida muda a lei do crédito consignado para que o empréstimo com desconto em folha seja contratado e operado por sistemas e plataformas digitais. Amplia o público para trabalhadores domésticos, rurais e diretores com FGTS, cria um comitê gestor e prevê fiscalização pela inspeção do trabalho.
+argumentos_favor:
+- Defensores afirmam que a contratação digital dá ao trabalhador do setor privado acesso a juros menores, como os que já têm servidores e aposentados.
+- Apoiadores argumentam que a plataforma única aumenta a concorrência entre bancos e facilita a troca de dívidas caras por crédito mais barato.
+argumentos_contra:
+- Críticos alertam que o desconto em folha facilita o endividamento de trabalhadores de renda baixa e com pouca educação financeira.
+- Opositores apontam que o empregador passa a ter obrigações operacionais e que a perda do emprego pode deixar o trabalhador com dívida e sem a garantia prevista.
+posicao:
+  economica: 0.2
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1292/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486800
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868075
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6d1c65f86b10368c56ed3ce291216d7c9ae4d91ce0d843dbf64d78e069194f85
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: baixa
+  ajustes: []

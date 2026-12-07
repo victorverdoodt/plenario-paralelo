@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3085-2026
+titulo: 'PL 3085/2026: Regulamenta o filtro de relevância para recursos especiais no Superior Tribunal de Justiça'
+ementa: Regulamenta o regime de relevância das questões de direito federal infraconstitucional para admissão dos recursos especiais no Superior Tribunal de Justiça e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+resumo: O projeto regulamenta a exigência de que o recurso especial demonstre a relevância da questão de direito federal para ser admitido no STJ. Altera o Código de Processo Civil para definir as regras e o procedimento dessa análise.
+argumentos_favor:
+- Defensores afirmam que o filtro reduz o volume de processos no STJ e permite que o tribunal se concentre em teses de impacto amplo.
+- Apoiadores argumentam que decisões mais rápidas e uniformes trazem segurança jurídica.
+argumentos_contra:
+- Críticos afirmam que o filtro restringe o acesso das partes a um tribunal superior e pode deixar injustiças sem correção.
+- Opositores argumentam que critérios de relevância dão ao tribunal margem ampla para escolher o que julgar.
+posicao:
+  decisao: 0.1
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Direito e Justiça
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3085/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638483
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159931
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c797cd27b833be04aafe3cb1127af83893e5a2637c45e2da75c71dfd033b0efe
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

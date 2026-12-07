@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-262-2019
+titulo: 'PLP 262/2019: Permite que cooperativas recebam recursos dos fundos de desenvolvimento do Nordeste, Amazônia e Centro-Oeste'
+ementa: Altera a Medida Provisória nº 2.156-5, de 24 de agosto de 2001, a Medida Provisória nº 2.157-5, de 24 de agosto de 2001, e a Lei Complementar nº 129, de 8 de janeiro de 2009, para permitir que as cooperativas sejam beneficiárias dos recursos do Fundo de Desenvolvimento do Nordeste (FDNE), do Fundo de Desenvolvimento da Amazônia (FDA) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO).
+resumo: O projeto altera as normas do Fundo de Desenvolvimento do Nordeste, do Fundo de Desenvolvimento da Amazônia e do Fundo de Desenvolvimento do Centro-Oeste para permitir que cooperativas sejam beneficiárias de seus recursos.
+argumentos_favor:
+- Defensores afirmam que as cooperativas reúnem pequenos produtores que hoje não acessam esses fundos.
+- Apoiadores argumentam que a medida amplia o alcance do desenvolvimento regional.
+argumentos_contra:
+- Críticos afirmam que os fundos têm recursos limitados e a ampliação pode diluir o apoio a grandes projetos estruturantes.
+- Opositores alertam para o risco de inadimplência e de uso político na seleção das cooperativas.
+posicao:
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 262/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447983
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2452202
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6bbcf45e24867934ce41771aedc62c92df69aed0db91ea42ad52f390830df818
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

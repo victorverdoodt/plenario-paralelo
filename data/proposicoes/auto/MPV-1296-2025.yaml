@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1296-2025
+titulo: 'MPV 1296/2025: Cria programa para revisar benefícios e reduzir filas no INSS e na perícia médica federal'
+ementa: Institui o Programa de Gerenciamento de Benefícios no âmbito do Instituto Nacional do Seguro Social e do Departamento de Perícia Médica Federal da Secretaria de Regime Geral de Previdência Social do Ministério da Previdência Social.
+resumo: A medida institui o Programa de Gerenciamento de Benefícios no INSS e no Departamento de Perícia Médica Federal. O programa organiza a análise de pedidos represados e a reavaliação e revisão de benefícios previdenciários e assistenciais.
+argumentos_favor:
+- Defensores afirmam que o programa reduz o tempo de espera de quem aguarda análise de benefício ou perícia.
+- Apoiadores argumentam que revisar benefícios concedidos com irregularidade protege as contas da Previdência para quem tem direito.
+argumentos_contra:
+- Críticos temem que metas de revisão levem ao corte de benefícios de pessoas que ainda precisam deles.
+- Opositores afirmam que pagar por produtividade em análises e perícias pode priorizar volume em detrimento da qualidade das decisões.
+posicao:
+  orcamento: 0.3
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 90
+  duracao_dias: 730
+  persistente: false
+locais: []
+temas:
+- Administração Pública
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1296/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498090
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2887613
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5155a10bd7bc983c2b4a5edc2abee4b03f5e139bcf27b8b9f1cabd709fede854
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: baixa
+  ajustes: []

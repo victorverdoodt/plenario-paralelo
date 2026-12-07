@@ -1,0 +1,29 @@
+{
+  "titulo": "Atualiza o número de deputados federais por estado com base no Censo",
+  "resumo": "O projeto altera a lei complementar que define a quantidade de deputados federais por estado, para recalcular a representação a partir da população apurada no Censo demográfico.",
+  "argumentos_favor": [
+    "Defensores afirmam que a atualização corrige distorções e acompanha as mudanças na população dos estados.",
+    "Apoiadores argumentam que a Constituição manda ajustar a representação proporcional à população."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança pode aumentar o número total de deputados e o custo do Legislativo.",
+    "Opositores argumentam que estados perdem representação de uma vez e que o ajuste deveria ser gradual."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

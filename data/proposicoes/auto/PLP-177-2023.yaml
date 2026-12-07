@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-177-2023
+titulo: 'PLP 177/2023: Atualiza o número de deputados federais por estado com base no Censo'
+ementa: Altera a redação da Lei Complementar nº 78, de 30 de dezembro de 1993.
+resumo: O projeto altera a lei complementar que define a quantidade de deputados federais por estado, para recalcular a representação a partir da população apurada no Censo demográfico.
+argumentos_favor:
+- Defensores afirmam que a atualização corrige distorções e acompanha as mudanças na população dos estados.
+- Apoiadores argumentam que a Constituição manda ajustar a representação proporcional à população.
+argumentos_contra:
+- Críticos afirmam que a mudança pode aumentar o número total de deputados e o custo do Legislativo.
+- Opositores argumentam que estados perdem representação de uma vez e que o ajuste deveria ser gradual.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Política, Partidos e Eleições
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 177/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383019
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2318934
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: dffc913dd9cc94d823d84ee6015a116895119c8854bd7a8645dbac0035000dcb
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

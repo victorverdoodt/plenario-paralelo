@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1932-2021
+titulo: 'PL 1932/2021: Cria sistema integrado e em tempo real para controlar estoque e consumo de medicamentos no SUS'
+ementa: Altera a Lei nº 8.080, de 19 de setembro de 1990, para determinar que o abastecimento de medicamentos e de produtos para a saúde nos entes da federação será controlado por meio de sistema integrado de acompanhamento em tempo real do consumo e do estoque.
+resumo: O projeto altera a Lei Orgânica da Saúde para que o abastecimento de medicamentos e produtos de saúde em todos os entes da federação seja controlado por um sistema integrado. O sistema acompanha o consumo e o estoque em tempo real, com dados compartilhados e acessíveis à população pela internet.
+argumentos_favor:
+- Defensores afirmam que o controle em tempo real evita falta de remédios e desperdício por vencimento.
+- Apoiadores argumentam que a publicação dos dados aumenta a transparência e facilita a fiscalização pela sociedade.
+argumentos_contra:
+- Críticos afirmam que muitos municípios não têm estrutura de informática para alimentar um sistema em tempo real.
+- Opositores argumentam que a obrigação nacional interfere na gestão de estados e municípios e cria custos sem fonte definida.
+posicao:
+  federacao: -0.2
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1932/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305879
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2100771
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1bbd620f71803ba74bd40866f43ef67263dd8ffc97992fb778b15c91cd0fb0ce
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: baixa
+  ajustes: []

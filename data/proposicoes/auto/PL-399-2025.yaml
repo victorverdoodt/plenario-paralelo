@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-399-2025
+titulo: 'PL 399/2025: Aumenta as penalidades por adulteração e irregularidades na venda de combustíveis'
+ementa: Altera a Lei nº 9.847, de 26 de outubro de 1999, para dispor sobre penalidades relativas à comercialização de combustíveis e biocombustíveis.
+resumo: O projeto altera a lei do abastecimento nacional de combustíveis para mudar os critérios das penalidades aplicadas a infrações na comercialização de combustíveis e biocombustíveis, como a adulteração.
+argumentos_favor:
+- Defensores afirmam que penas maiores protegem o consumidor e os motores contra combustível adulterado.
+- Apoiadores argumentam que a adulteração está ligada à sonegação e ao crime organizado e precisa de punição dura.
+argumentos_contra:
+- Críticos afirmam que multas muito altas podem fechar pequenos postos por falhas sem má-fé.
+- Opositores argumentam que o problema é a falta de fiscalização, não o tamanho das penalidades.
+posicao:
+  economica: -0.1
+  seguranca: 0.3
+efeitos: []
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Energia, Recursos Hídricos e Minerais
+- Indústria, Comércio e Serviços
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 399/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483732
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2854297
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 53a95296b67c5f7d56eda1b44bb048f01fedde55b6e0014923690fafda0d32c0
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,33 @@
+{
+  "titulo": "Amplia a indenização de fronteira a mais carreiras federais e reabre opção de policiais dos ex-territórios",
+  "resumo": "A medida estende a indenização paga a servidores que atuam em regiões de fronteira a novas carreiras, como as de órgãos ambientais, de controle e de inteligência. Reabre o prazo para que policiais dos ex-territórios de Rondônia, Roraima e Amapá optem pelo quadro da União e transforma cargos vagos em cargos da CVM.",
+  "argumentos_favor": [
+    "Defensores afirmam que a indenização atrai e mantém servidores em áreas de fronteira, essenciais no combate ao crime organizado e a crimes ambientais.",
+    "Apoiadores argumentam que a reabertura do prazo corrige situações de servidores que não puderam exercer a opção antes."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a medida cria despesa permanente com pessoal sem avaliação clara de resultados.",
+    "Opositores argumentam que a ampliação de indenizações a novas carreiras abre caminho para pressões de outras categorias."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [
+    "AP",
+    "RO",
+    "RR"
+  ],
+  "confianca": "media"
+}

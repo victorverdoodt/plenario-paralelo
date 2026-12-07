@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4768-2016
+titulo: 'PL 4768/2016: Regulamenta a profissão de dançarino'
+ementa: Dispõe sobre o ofício de profissional da dança.
+resumo: O projeto regulamenta o ofício do profissional da dança, definindo requisitos para o exercício da atividade e as competências do profissional.
+argumentos_favor:
+- Defensores afirmam que a regulamentação dá reconhecimento e segurança jurídica a quem vive da dança.
+- Apoiadores argumentam que regras claras ajudam a garantir direitos trabalhistas na área.
+argumentos_contra:
+- Críticos afirmam que exigir requisitos para dançar profissionalmente restringe o acesso a uma atividade artística.
+- Opositores argumentam que a regulamentação pode criar reservas de mercado e excluir artistas sem formação formal.
+posicao:
+  economica: -0.3
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4768/2016 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2079783
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1444113
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 66fde3f7d4e59e5404b89f78044ace052501c524496e33b3922a72605a2e3030
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

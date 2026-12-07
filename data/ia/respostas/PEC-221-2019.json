@@ -1,0 +1,38 @@
+{
+  "titulo": "Reduz a jornada máxima de trabalho de 44 para 36 horas semanais ao longo de 10 anos",
+  "resumo": "A proposta altera a Constituição para reduzir a jornada de trabalho a 36 horas semanais, de forma gradual ao longo de dez anos. A redução vale para os trabalhadores com direitos previstos no artigo 7º da Constituição.",
+  "argumentos_favor": [
+    "Defensores afirmam que a jornada menor melhora a saúde e a qualidade de vida dos trabalhadores e pode distribuir melhor o trabalho disponível.",
+    "Apoiadores argumentam que a transição de dez anos dá tempo às empresas para se adaptar com ganhos de produtividade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a redução obrigatória eleva o custo do trabalho e pode levar a demissões, informalidade ou repasse a preços.",
+    "Opositores argumentam que a jornada deveria ser negociada entre empregados e empregadores conforme cada setor, e não fixada na Constituição."
+  ],
+  "posicao": {
+    "economica": -0.5,
+    "distribuicao": -0.4,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "produtividade",
+      "tipo": "relativo",
+      "valor": 0.01,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

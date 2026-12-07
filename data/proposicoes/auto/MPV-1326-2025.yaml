@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1326-2025
+titulo: 'MPV 1326/2025: Reajusta a remuneração das forças de segurança do Distrito Federal e dos ex-territórios'
+ementa: Dispõe sobre o reajuste da remuneração das forças de segurança pública do Distrito Federal, da remuneração da Polícia Militar e do Corpo de Bombeiros Militar dos ex-Territórios Federais e do antigo Distrito Federal e do valor do auxílio-moradia dos militares que especifica e sobre a extinção de cargos efetivos vagos.
+resumo: A medida reajusta a remuneração das polícias e do corpo de bombeiros do Distrito Federal, pagos com recursos da União, e da Polícia Militar e do Corpo de Bombeiros dos ex-territórios federais e do antigo Distrito Federal. Também altera o auxílio-moradia de militares e extingue cargos efetivos vagos.
+argumentos_favor:
+- Defensores afirmam que o reajuste repõe perdas salariais e ajuda a reter profissionais de segurança pública.
+- Apoiadores argumentam que a extinção de cargos vagos compensa parte do custo e moderniza a estrutura do Executivo.
+argumentos_contra:
+- Críticos apontam que o reajuste aumenta o gasto da União com uma categoria de um só ente federado.
+- Opositores argumentam que a medida amplia diferenças salariais entre as forças do Distrito Federal e as dos estados.
+posicao:
+  orcamento: -0.2
+efeitos: []
+locais:
+- DF
+- AP
+- RO
+- RR
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1326/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589912
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075200
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6c92fa13fc6fc5f755764afc5ea43f39fe828035ed55c6b30fd30f43e01c8756
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3240-2025
+titulo: 'PL 3240/2025: Proíbe sigilo sobre gastos da administração pública federal'
+ementa: Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), e a Lei nº 8.429, de 2 de junho de 1992 (Lei de Improbidade Administrativa), para vedar a imposição de sigilo sobre informações relativas a gastos da Administração Pública Federal, nos termos que especifica.
+resumo: O projeto altera a Lei de Acesso à Informação e a Lei de Improbidade Administrativa para vedar a imposição de sigilo sobre informações de gastos da administração pública federal, nos casos que especifica. Impor sigilo indevido a essas informações passa a poder configurar improbidade.
+argumentos_favor:
+- Defensores afirmam que o dinheiro público deve ter transparência total e que sigilos têm sido usados para esconder gastos.
+- Apoiadores argumentam que a punição por improbidade desestimula o uso abusivo do sigilo.
+argumentos_contra:
+- Críticos afirmam que alguns gastos, como os de segurança e inteligência, precisam de proteção para não expor pessoas e operações.
+- Opositores argumentam que a regra ampla pode gerar insegurança para gestores que seguem as hipóteses de sigilo já previstas em lei.
+posicao:
+  liberdades: -0.3
+  decisao: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3240/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531924
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2948982
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9585e13459d8388f6cbd8e59a17f9d4074d6c25dce5fbdac97440b210c22ba91
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

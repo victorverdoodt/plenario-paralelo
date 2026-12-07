@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-66-2023
+titulo: 'PEC 66/2023: Limita o pagamento de precatórios pelos municípios e abre novo parcelamento de dívidas previdenciárias'
+ementa: Institui limite para o pagamento de precatórios pelos Municípios, abre novo prazo de parcelamento especial de débitos dos Municípios com seus regimes próprios de previdência social e com o Regime Geral de Previdência Social e dá outras providências.
+resumo: A proposta cria um limite anual para o pagamento de precatórios pelos municípios. Também abre um novo prazo de parcelamento especial das dívidas dos municípios com seus regimes próprios de previdência e com o Regime Geral de Previdência Social.
+argumentos_favor:
+- Defensores afirmam que o limite dá fôlego às prefeituras, que hoje comprometem parte grande do orçamento com dívidas judiciais.
+- Apoiadores argumentam que o parcelamento regulariza a situação previdenciária dos municípios e garante o pagamento futuro.
+argumentos_contra:
+- Críticos afirmam que limitar precatórios adia o pagamento a credores que já ganharam na Justiça, inclusive servidores e aposentados.
+- Opositores argumentam que novos parcelamentos estimulam a inadimplência e empurram o problema para gestões futuras.
+posicao:
+  federacao: 0.4
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Finanças Públicas e Orçamento
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 66/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454495
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2468192
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4d1ab066823b4f900742ba0603e3186dd6f86702510575ca88d2ea35093acca5
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: baixa
+  ajustes: []

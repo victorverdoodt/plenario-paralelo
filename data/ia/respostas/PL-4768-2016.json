@@ -1,0 +1,29 @@
+{
+  "titulo": "Regulamenta a profissão de dançarino",
+  "resumo": "O projeto regulamenta o ofício do profissional da dança, definindo requisitos para o exercício da atividade e as competências do profissional.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regulamentação dá reconhecimento e segurança jurídica a quem vive da dança.",
+    "Apoiadores argumentam que regras claras ajudam a garantir direitos trabalhistas na área."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que exigir requisitos para dançar profissionalmente restringe o acesso a uma atividade artística.",
+    "Opositores argumentam que a regulamentação pode criar reservas de mercado e excluir artistas sem formação formal."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

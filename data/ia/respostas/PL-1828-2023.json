@@ -1,0 +1,46 @@
+{
+  "titulo": "Autoriza câmeras de reconhecimento facial em estações, vagões, vias e repartições públicas",
+  "resumo": "O projeto autoriza a instalação, em todo o país, de câmeras com reconhecimento facial em estações rodoviárias, ferroviárias e de metrô, dentro de vagões, em vias públicas e em repartições. Prevê parcerias com concessionárias e o uso das imagens pelos órgãos de segurança para localizar procurados e apurar crimes como abuso sexual de passageiros.",
+  "argumentos_favor": [
+    "Defensores afirmam que o reconhecimento facial ajuda a localizar foragidos e a esclarecer crimes em locais de grande circulação.",
+    "Apoiadores argumentam que a presença das câmeras inibe crimes, inclusive o assédio sexual no transporte público."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que a vigilância em massa ameaça a privacidade e a liberdade de circulação de todos os cidadãos.",
+    "Opositores apontam que os sistemas de reconhecimento facial erram mais com pessoas negras e podem levar a prisões injustas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.6,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "liberdades",
+      "tipo": "absoluto",
+      "valor": -0.3,
+      "defasagem_dias": 180,
+      "duracao_dias": 1095,
+      "persistente": true
+    },
+    {
+      "indicador": "seguranca",
+      "tipo": "absoluto",
+      "valor": 0.2,
+      "defasagem_dias": 180,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

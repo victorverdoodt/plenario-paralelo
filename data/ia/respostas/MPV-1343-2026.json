@@ -1,0 +1,29 @@
+{
+  "titulo": "Obriga o cadastro de toda operação de frete rodoviário e reforça a fiscalização do piso mínimo do frete",
+  "resumo": "A medida torna obrigatório o cadastramento de cada operação de transporte rodoviário de cargas, com a geração do Código Identificador da Operação de Transporte (CIOT). Também cria medidas administrativas e penalidades para garantir o cumprimento da política de pisos mínimos do frete, fiscalizada pela ANTT.",
+  "argumentos_favor": [
+    "Defensores afirmam que o cadastro obrigatório permite fiscalizar o piso do frete e proteger a renda dos caminhoneiros autônomos.",
+    "Apoiadores argumentam que a identificação de cada operação reduz a informalidade e a sonegação no transporte de cargas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o piso de frete fixado pelo governo eleva custos logísticos que acabam repassados aos preços.",
+    "Opositores argumentam que a nova obrigação aumenta a burocracia para embarcadores e transportadores."
+  ],
+  "posicao": {
+    "economica": -0.4,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}
