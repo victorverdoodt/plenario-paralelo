@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda a contagem da prescrição quando o preso foge ou tem o livramento condicional revogado",
+  "resumo": "O projeto altera o artigo 113 do Código Penal para mudar o critério de contagem do prazo de prescrição nos casos de fuga do preso ou de revogação do livramento condicional.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra atual favorece quem foge e permite que penas prescrevam.",
+    "Apoiadores argumentam que a mudança reduz a impunidade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que alongar a prescrição mantém pessoas indefinidamente sujeitas a punição.",
+    "Opositores argumentam que a mudança pode atingir casos de pequenos delitos de forma desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

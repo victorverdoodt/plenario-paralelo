@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite comprar hemoderivados da Hemobrás sem licitação",
+  "resumo": "O projeto altera a lei de licitações e a lei da Hemobrás para permitir a dispensa de licitação na compra de medicamentos hemoderivados e biotecnológicos pelo SUS, inclusive em contratos com a estatal.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida garante mercado para a produção nacional de hemoderivados e reduz a dependência de importações.",
+    "Apoiadores argumentam que a compra direta dá estabilidade ao abastecimento de pacientes como hemofílicos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a dispensa de licitação pode levar a preços mais altos que os do mercado internacional.",
+    "Opositores argumentam que a reserva de mercado protege a ineficiência da estatal."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

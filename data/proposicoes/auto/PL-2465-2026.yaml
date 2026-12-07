@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2465-2026
+titulo: 'PL 2465/2026: Fixa regras para empréstimos do FGTS a hospitais filantrópicos que atendem pelo SUS'
+ementa: Altera a Lei nº 8.036, de 11 de maio de 1990, que dispõe sobre o Fundo de Garantia do Tempo de Serviço.
+resumo: O projeto altera a lei do FGTS para fixar prazo máximo e regras de uso de recursos do fundo em operações de crédito a hospitais filantrópicos e entidades beneficentes que atendem pelo SUS e pessoas com deficiência.
+argumentos_favor:
+- Defensores afirmam que os hospitais filantrópicos são responsáveis por boa parte do atendimento do SUS e precisam de crédito barato.
+- Apoiadores argumentam que a linha do FGTS evita o fechamento de leitos.
+argumentos_contra:
+- Críticos afirmam que o FGTS é dinheiro do trabalhador e não deve ser usado em empréstimos de risco.
+- Opositores argumentam que o problema dos filantrópicos é a tabela de pagamento do SUS, não a falta de crédito.
+posicao:
+  economica: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Economia
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2465/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625767
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132279
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 327253f549b71546edc576569eb9cbed154f4476ac76ae817d380103c17b7502
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

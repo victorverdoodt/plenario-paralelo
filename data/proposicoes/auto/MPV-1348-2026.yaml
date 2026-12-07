@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1348-2026
+titulo: 'MPV 1348/2026: Amplia as receitas do fundo da Polícia Federal com dinheiro das apostas e cria auxílio-saúde para policiais federais'
+ementa: Altera a Lei Complementar nº 89, de 18 de fevereiro de 1997, para dispor sobre as receitas e a destinação de recursos do Fundo para Aparelhamento e Operacionalização das Atividades-fim da Polícia Federal - FUNAPOL e sobre o auxílio-saúde dos servidores das polícias federais, e a Lei nº 13.756, de 12 de dezembro de 2018, para ajustar a destinação do produto da arrecadação das apostas de quota fixa.
+resumo: A medida altera a lei do Fundo para Aparelhamento e Operacionalização da Polícia Federal (Funapol) para mudar suas receitas e a destinação dos recursos, incluindo parte da arrecadação das apostas de quota fixa. Também cria auxílio-saúde para servidores das polícias federais.
+argumentos_favor:
+- Defensores afirmam que a Polícia Federal precisa de recursos estáveis para combater o crime organizado.
+- Apoiadores argumentam que direcionar parte das apostas à segurança é uma fonte justa de financiamento.
+argumentos_contra:
+- Críticos afirmam que vincular receitas a um órgão reduz a flexibilidade do orçamento.
+- Opositores argumentam que o novo auxílio aumenta o gasto com uma categoria já bem remunerada.
+posicao:
+  seguranca: 0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Finanças Públicas e Orçamento
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1348/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613550
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3117421
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b5a0823d19893e5006d3910572d9e7fcd927db4848642a8dbaf90d2fdb0fef19
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

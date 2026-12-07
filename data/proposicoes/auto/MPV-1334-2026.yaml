@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1334-2026
+titulo: 'MPV 1334/2026: Muda a regra de reajuste do piso salarial nacional dos professores da educação básica'
+ementa: Altera a Lei nº 11.738, de 16 de julho de 2008, para dispor sobre o piso salarial profissional nacional para os profissionais do magistério público da educação básica.
+resumo: A medida altera a lei do piso salarial profissional nacional do magistério público da educação básica, mudando a forma de cálculo e de atualização do piso dos professores.
+argumentos_favor:
+- Defensores afirmam que a nova regra garante valorização real dos professores e previsibilidade para as redes.
+- Apoiadores argumentam que salários melhores atraem e mantêm bons profissionais na educação pública.
+argumentos_contra:
+- Críticos alertam que reajustes do piso pesam nas contas de estados e municípios, que pagam a maior parte dos professores.
+- Opositores argumentam que a regra nacional ignora as diferenças de capacidade fiscal entre as redes.
+posicao:
+  federacao: -0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Educação
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1334/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599928
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075288
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8b5d1e827b7532b54eda174d455e33968fddc77de1c7fb014ae1501979e97922
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

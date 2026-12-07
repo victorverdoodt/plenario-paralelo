@@ -1,0 +1,29 @@
+{
+  "titulo": "Reconhece a robótica como esporte de competição e atividade educacional",
+  "resumo": "O projeto reconhece a robótica como esporte de competição e de relevância educacional e prevê sua inclusão como atividade extracurricular ou disciplina optativa nas redes de ensino públicas e privadas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a robótica estimula raciocínio lógico, criatividade e interesse por ciência.",
+    "Apoiadores argumentam que o reconhecimento como esporte facilita o acesso a apoio e competições."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei cria expectativas para escolas sem estrutura de laboratório.",
+    "Opositores argumentam que classificar robótica como esporte distorce o conceito e o uso de recursos esportivos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

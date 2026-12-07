@@ -1,0 +1,29 @@
+{
+  "titulo": "Define direitos das pessoas com TDAH e cria o dia de conscientização sobre o transtorno",
+  "resumo": "O projeto define direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade, como apoio na educação e atenção integral à saúde no SUS, com avaliação do grau de dificuldade. Também cria o dia nacional de conscientização sobre o TDAH.",
+  "argumentos_favor": [
+    "Defensores afirmam que estudantes com TDAH têm desempenho prejudicado sem adaptações simples.",
+    "Apoiadores argumentam que a lei dá segurança jurídica para pedir apoio nas escolas e no SUS."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei pode estimular diagnósticos excessivos.",
+    "Opositores argumentam que escolas e SUS não têm estrutura para cumprir as novas obrigações."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

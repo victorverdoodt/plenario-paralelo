@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1602-2026
+titulo: 'PL 1602/2026: Cria o Circuito Nordestino de Quadrilhas Juninas no calendário oficial de turismo'
+ementa: Institui o Circuito Nordestino de Quadrilhas Juninas, inclui o evento no Calendário Oficial do Ministério do Turismo, e dá outras providências.
+resumo: O projeto institui o Circuito Nordestino de Quadrilhas Juninas, com etapas em cidades do Ceará, Paraíba e Pernambuco, e inclui o evento no calendário oficial do Ministério do Turismo.
+argumentos_favor:
+- Defensores afirmam que as festas juninas são uma das maiores manifestações culturais do país e movimentam o turismo.
+- Apoiadores argumentam que o calendário oficial facilita a divulgação e o apoio aos grupos.
+argumentos_contra:
+- Críticos afirmam que a criação de datas e títulos comemorativos tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais:
+- CE
+- PB
+- PE
+temas:
+- Arte, Cultura e Religião
+- Homenagens e Datas Comemorativas
+- Turismo
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1602/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613488
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3108814
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9fdfebf1b84a614c06b0b24b44edbd4d00b4485a121502d81766600e75b3bd73
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

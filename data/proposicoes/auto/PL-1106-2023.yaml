@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1106-2023
+titulo: 'PL 1106/2023: Reconhece a robótica como esporte de competição e atividade educacional'
+ementa: Reconhece a Robótica como esporte de competição e de relevância educacional, na forma que especifica.
+resumo: O projeto reconhece a robótica como esporte de competição e de relevância educacional e prevê sua inclusão como atividade extracurricular ou disciplina optativa nas redes de ensino públicas e privadas.
+argumentos_favor:
+- Defensores afirmam que a robótica estimula raciocínio lógico, criatividade e interesse por ciência.
+- Apoiadores argumentam que o reconhecimento como esporte facilita o acesso a apoio e competições.
+argumentos_contra:
+- Críticos afirmam que a lei cria expectativas para escolas sem estrutura de laboratório.
+- Opositores argumentam que classificar robótica como esporte distorce o conceito e o uso de recursos esportivos.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Educação
+- Esporte e Lazer
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1106/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351249
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2243096
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 904967807034b12536b1395320445b971366bba8100e579dbd91e29b12029895
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

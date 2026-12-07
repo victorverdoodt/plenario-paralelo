@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1364-2026
+titulo: 'MPV 1364/2026: Abre crédito extraordinário de R$ 49 milhões para compra de alimentos da agricultura familiar no Nordeste'
+ementa: Abre crédito extraordinário, em favor do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de R$ 49.200.000,00, para o fim que especifica.
+resumo: A medida abre crédito extraordinário de cerca de R$ 49 milhões para o Ministério do Desenvolvimento Social comprar alimentos da agricultura familiar e distribuí-los a famílias em insegurança alimentar no Nordeste.
+argumentos_favor:
+- Defensores afirmam que a compra pública garante renda ao agricultor e comida a quem passa fome.
+- Apoiadores argumentam que a seca no Nordeste exige resposta rápida.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.
+- Opositores argumentam que a resposta a eventos recorrentes deveria estar prevista no orçamento regular.
+posicao:
+  distribuicao: -0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1364/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629561
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3141844
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: eafd6a977d1f6efeeac603d8f12c2d6b2f8e6737f29a52399812d9ffae0e09b7
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

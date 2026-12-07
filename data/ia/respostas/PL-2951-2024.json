@@ -1,0 +1,29 @@
+{
+  "titulo": "Aperfeiçoa as regras do seguro rural e da subvenção ao prêmio",
+  "resumo": "O projeto altera a Lei da Política Agrícola, a lei do seguro rural e a lei complementar do fundo de catástrofe para aperfeiçoar o seguro rural, incluindo regras da subvenção econômica ao prêmio pago pelos produtores.",
+  "argumentos_favor": [
+    "Defensores afirmam que o seguro rural protege produtores de perdas climáticas e reduz a necessidade de renegociar dívidas.",
+    "Apoiadores argumentam que regras mais estáveis atraem seguradoras e ampliam a cobertura."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a subvenção ao seguro tem custo crescente para o Tesouro.",
+    "Opositores argumentam que o subsídio beneficia mais os grandes produtores."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

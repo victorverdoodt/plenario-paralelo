@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1361-2026
+titulo: 'MPV 1361/2026: Abre crédito extraordinário de R$ 75 milhões para auxílio a famílias da Zona da Mata mineira atingidas por desastre'
+ementa: Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 75.344.207,00, para o fim que especifica.
+resumo: A medida abre crédito extraordinário de cerca de R$ 75 milhões para o Ministério da Integração e do Desenvolvimento Regional pagar auxílio financeiro a famílias de municípios da Zona da Mata, em Minas Gerais, em calamidade pública por evento climático.
+argumentos_favor:
+- Defensores afirmam que as famílias atingidas precisam de renda imediata para se reerguer.
+- Apoiadores argumentam que o auxílio direto chega rápido a quem perdeu tudo.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.
+- Opositores argumentam que a resposta a eventos recorrentes deveria estar prevista no orçamento regular.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais:
+- MG
+temas:
+- Defesa e Segurança
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1361/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626766
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3136445
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 59005b0e3dee9696c23ee494583409d156a69c79c42649b1e8b253f4e5736d8c
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

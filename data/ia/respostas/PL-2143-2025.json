@@ -1,0 +1,29 @@
+{
+  "titulo": "Amplia o prazo de proteção de novas variedades de plantas",
+  "resumo": "O projeto altera a Lei de Proteção de Cultivares para aumentar o prazo de vigência do direito de proteção sobre novas variedades vegetais desenvolvidas por melhoramento.",
+  "argumentos_favor": [
+    "Defensores afirmam que prazos maiores estimulam investimento em pesquisa de sementes mais produtivas.",
+    "Apoiadores argumentam que o desenvolvimento de cultivares leva muitos anos e precisa de retorno."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a proteção mais longa encarece sementes para os agricultores.",
+    "Opositores argumentam que a medida favorece grandes empresas de sementes em detrimento da agricultura familiar."
+  ],
+  "posicao": {
+    "economica": 0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

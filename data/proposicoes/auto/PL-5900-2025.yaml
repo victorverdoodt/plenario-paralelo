@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5900-2025
+titulo: 'PL 5900/2025: Dá ao Ministério da Agricultura manifestação prévia vinculante sobre normas que afetem espécies de interesse produtivo'
+ementa: Acrescenta dispositivos à Lei nº 14.600, de 19 de junho de 2023, para estabelecer a competência privativa do órgão federal responsável pela agricultura para análise econômica e manifestação prévia vinculante sobre atos normativos que impactem espécies de interesse produtivo; e dá outras providências.
+resumo: O projeto altera a lei de organização dos ministérios para dar ao órgão federal de agricultura competência privativa para análise econômica e manifestação prévia vinculante sobre normas que impactem espécies vegetais e animais de interesse produtivo, inclusive em licenciamento ambiental e biossegurança.
+argumentos_favor:
+- Defensores afirmam que normas ambientais têm sido editadas sem considerar o impacto econômico sobre a produção.
+- Apoiadores argumentam que a análise prévia dá segurança jurídica ao agronegócio.
+argumentos_contra:
+- Críticos afirmam que dar poder de veto ao Ministério da Agricultura submete a proteção ambiental e a biossegurança a interesses econômicos.
+- Opositores argumentam que a mudança esvazia as competências técnicas de órgãos ambientais e sanitários.
+posicao:
+  ambiente: 0.6
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5900/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2586587
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3049494
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 009a7aec16874e180b91c3271c1e1d331e0254245b5a92a203e7dc130848ceef
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: baixa
+  ajustes: []

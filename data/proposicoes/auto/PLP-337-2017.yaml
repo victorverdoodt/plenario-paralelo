@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-337-2017
+titulo: 'PLP 337/2017: Reorganiza a estrutura da Advocacia-Geral da União'
+ementa: Altera a Lei Complementar nº 73, de 10 de fevereiro de 1993, que institui a Lei Orgânica da Advocacia-Geral da União.
+resumo: O projeto altera a Lei Orgânica da Advocacia-Geral da União para incluir a Procuradoria-Geral Federal e a Procuradoria-Geral do Banco Central entre seus órgãos de direção superior e para definir cargos, critérios de nomeação e atribuições de sua cúpula.
+argumentos_favor:
+- Defensores afirmam que a mudança atualiza uma lei de 1993 e organiza a defesa jurídica da União.
+- Apoiadores argumentam que a integração das procuradorias melhora a coordenação.
+argumentos_contra:
+- Críticos afirmam que a reestruturação pode criar cargos e despesas.
+- Opositores argumentam que a integração reduz a autonomia da procuradoria do Banco Central.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 337/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2122125
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1520485
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 68815b78dcce1292abfb976bc8e6dab725c7c4376ae620f86cc1fbb00c9d5398
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

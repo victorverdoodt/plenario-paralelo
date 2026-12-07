@@ -1,0 +1,29 @@
+{
+  "titulo": "Altera as regras da Comissão Permanente de Disciplina da Câmara",
+  "resumo": "O projeto de resolução altera a resolução que instituiu a Comissão Permanente de Disciplina da Câmara dos Deputados, que trata de processos disciplinares internos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mudança aperfeiçoa os procedimentos disciplinares da Casa.",
+    "Apoiadores argumentam que regras claras dão segurança a servidores e à administração."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o tema é interno e tem pouca relevância para a população.",
+    "Opositores argumentam que mudanças disciplinares devem garantir o direito de defesa."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

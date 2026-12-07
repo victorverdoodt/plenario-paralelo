@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria sistema nacional de enfrentamento à violência contra mulheres e reserva recursos contra o feminicídio",
+  "resumo": "O projeto institui o Sistema Nacional de Enfrentamento da Violência contra Meninas e Mulheres e define a destinação de recursos a ações de prevenção ao feminicídio e de atendimento às vítimas, com cooperação entre União, estados e municípios.",
+  "argumentos_favor": [
+    "Defensores afirmam que um sistema nacional integra serviços hoje dispersos e garante recursos estáveis.",
+    "Apoiadores argumentam que o feminicídio continua alto e exige prioridade orçamentária."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que vincular recursos reduz a flexibilidade do orçamento.",
+    "Opositores argumentam que o sistema cria estruturas burocráticas sobrepostas às existentes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": -0.2,
+    "ambiente": 0,
+    "federacao": -0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

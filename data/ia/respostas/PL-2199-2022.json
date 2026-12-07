@@ -1,0 +1,29 @@
+{
+  "titulo": "Atualiza o símbolo internacional de acessibilidade e amplia seu uso",
+  "resumo": "O projeto altera a lei do símbolo internacional de acesso para atualizar o modelo, ampliar os locais em que deve ser usado e prever sinalização tátil, com a substituição gradual de placas, inclusive em estacionamentos.",
+  "argumentos_favor": [
+    "Defensores afirmam que o novo símbolo representa melhor a autonomia das pessoas com deficiência.",
+    "Apoiadores argumentam que a sinalização ampliada melhora a acessibilidade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a troca de placas gera custo para órgãos públicos e empresas.",
+    "Opositores argumentam que mudar o símbolo pode confundir mais do que ajudar."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

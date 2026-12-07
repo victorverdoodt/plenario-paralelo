@@ -1,0 +1,33 @@
+{
+  "titulo": "Cria o Circuito Nordestino de Quadrilhas Juninas no calendário oficial de turismo",
+  "resumo": "O projeto institui o Circuito Nordestino de Quadrilhas Juninas, com etapas em cidades do Ceará, Paraíba e Pernambuco, e inclui o evento no calendário oficial do Ministério do Turismo.",
+  "argumentos_favor": [
+    "Defensores afirmam que as festas juninas são uma das maiores manifestações culturais do país e movimentam o turismo.",
+    "Apoiadores argumentam que o calendário oficial facilita a divulgação e o apoio aos grupos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas e títulos comemorativos tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "CE",
+    "PB",
+    "PE"
+  ],
+  "confianca": "alta"
+}

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1384-2011
+titulo: 'PL 1384/2011: Define volumes mínimos de estoques públicos de alimentos e permite restringir exportações em caso de falta'
+ementa: Dispõe sobre critérios complementares para a execução da política de estoques públicos vinculados ao programa de garantia dos preços mínimos e dá outras providências.
+resumo: O projeto define critérios complementares para a política de estoques públicos de alimentos ligada ao programa de preços mínimos. Fixa volumes mínimos, atribui competências à Conab e a ministérios e autoriza restringir exportações quando houver déficit do produto no país.
+argumentos_favor:
+- Defensores afirmam que estoques públicos evitam disparadas de preço dos alimentos e garantem o abastecimento.
+- Apoiadores argumentam que a segurança alimentar justifica intervir quando falta comida no mercado interno.
+argumentos_contra:
+- Críticos afirmam que manter estoques públicos é caro e sujeito a perdas e uso político.
+- Opositores argumentam que restringir exportações prejudica produtores e a credibilidade do país como fornecedor.
+posicao:
+  economica: -0.5
+  mundo: 0.4
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Agricultura, Pecuária, Pesca e Extrativismo
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1384/2011 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=502669
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=873277
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6d1ce4a04734b22f118a7cf3098dccee7962dc857779bab4f8d48fb2e255deae
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

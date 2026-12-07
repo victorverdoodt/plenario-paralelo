@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite fotos de documentos com cocar, turbante e outras vestimentas tradicionais",
+  "resumo": "O projeto autoriza o uso, nas fotografias de documentos oficiais como identidade, CNH, passaporte e carteira de trabalho, de elementos de indumentária tradicional que expressem a identidade da pessoa, como cocares indígenas e turbantes.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida respeita a identidade cultural e religiosa de indígenas, povos tradicionais e afrodescendentes.",
+    "Apoiadores argumentam que a regra evita constrangimentos na emissão de documentos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que elementos que cobrem a cabeça podem dificultar a identificação.",
+    "Opositores argumentam que a regra deveria trazer critérios objetivos para não abrir exceções amplas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": -0.1,
+    "liberdades": -0.2,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,48 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1344-2026
+titulo: 'MPV 1344/2026: Abre crédito extraordinário de R$ 10 bilhões para subsidiar o preço do diesel'
+ementa: Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 10.000.000.000,00, para os fins que especifica.
+resumo: A medida abre crédito extraordinário de R$ 10 bilhões para o Ministério de Minas e Energia pagar subvenção econômica ao óleo diesel usado no transporte rodoviário. O objetivo é conter a alta do combustível causada pela guerra e pelo mercado internacional de petróleo.
+argumentos_favor:
+- Defensores afirmam que o diesel move o transporte de cargas e que conter seu preço evita alta generalizada dos alimentos.
+- Apoiadores argumentam que o subsídio é temporário e protege a economia de um choque externo.
+argumentos_contra:
+- Críticos afirmam que subsidiar combustível fóssil é caro, beneficia mais quem consome mais e contraria a transição energética.
+- Opositores apontam que o crédito extraordinário aumenta a dívida pública fora da meta fiscal.
+posicao:
+  economica: -0.4
+  ambiente: 0.3
+  orcamento: -0.4
+efeitos:
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.08
+  defasagem_dias: 0
+  duracao_dias: 1095
+  persistente: true
+- indicador: inflacao
+  tipo: absoluto
+  valor: -0.08
+  defasagem_dias: 30
+  duracao_dias: 365
+  persistente: false
+locais: []
+temas:
+- Energia, Recursos Hídricos e Minerais
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1344/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2610976
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102088
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: de36f5341ea11c9e972ec1283e638a4d3699159a380cb8f62c0265aea1ba9aa5
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: baixa
+  ajustes: []

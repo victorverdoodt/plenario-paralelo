@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4133-2023
+titulo: 'PL 4133/2023: Define diretrizes para a política industrial, tecnológica e de comércio exterior'
+ementa: Dispõe sobre diretrizes para a formulação da política industrial, tecnológica e de comércio exterior brasileira.
+resumo: O projeto estabelece diretrizes para a formulação da política industrial, tecnológica e de comércio exterior do país, com foco em desenvolvimento produtivo, inovação, descarbonização e transição energética.
+argumentos_favor:
+- Defensores afirmam que o país precisa de uma política industrial estável para recuperar a indústria e gerar empregos qualificados.
+- Apoiadores argumentam que diretrizes em lei dão continuidade às políticas entre governos.
+argumentos_contra:
+- Críticos afirmam que políticas industriais costumam favorecer setores escolhidos e gerar custos fiscais.
+- Opositores argumentam que a melhor política industrial é melhorar o ambiente de negócios para todos.
+posicao:
+  economica: -0.4
+  ambiente: -0.2
+efeitos: []
+locais: []
+temas:
+- Ciência, Tecnologia e Inovação
+- Economia
+- Indústria, Comércio e Serviços
+- Meio Ambiente e Desenvolvimento Sustentável
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4133/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382675
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2318092
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0eab7ecbaf1732d6f9df8640e10bb3c804e40dfa60bd613acbaff8e578511675
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

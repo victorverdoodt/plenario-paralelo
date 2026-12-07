@@ -1,0 +1,31 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-33-2026
+titulo: 'PRC 33/2026: Altera as regras da Comissão Permanente de Disciplina da Câmara'
+ementa: Altera a Resolução n. 14, de 10 de abril de 2012, que instituiu a Comissão Permanente de Disciplina.
+resumo: O projeto de resolução altera a resolução que instituiu a Comissão Permanente de Disciplina da Câmara dos Deputados, que trata de processos disciplinares internos.
+argumentos_favor:
+- Defensores afirmam que a mudança aperfeiçoa os procedimentos disciplinares da Casa.
+- Apoiadores argumentam que regras claras dão segurança a servidores e à administração.
+argumentos_contra:
+- Críticos afirmam que o tema é interno e tem pouca relevância para a população.
+- Opositores argumentam que mudanças disciplinares devem garantir o direito de defesa.
+posicao: {}
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 33/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632835
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3147934
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 951ef7bbe6ba767d32402bd673c0a83ac39738954c2a58037dfdd6ec8bf22e64
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

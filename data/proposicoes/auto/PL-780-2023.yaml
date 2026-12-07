@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-780-2023
+titulo: 'PL 780/2023: Dá o nome de Heitor Miranda dos Santos ao trecho brasileiro da ponte entre Porto Murtinho e o Paraguai'
+ementa: Denomina Ponte Heitor Miranda dos Santos o trecho brasileiro da ponte sobre o Rio Paraguai, entre Porto Murtinho e Carmelo Peralta, na divisa da República Federativa do Brasil com a República do Paraguai.
+resumo: O projeto denomina Ponte Heitor Miranda dos Santos o trecho brasileiro da ponte sobre o Rio Paraguai entre Porto Murtinho, no Mato Grosso do Sul, e Carmelo Peralta, no Paraguai. É uma homenagem póstuma.
+argumentos_favor:
+- Defensores afirmam que a homenagem reconhece um ex-prefeito ligado à luta pela ponte.
+- Apoiadores argumentam que a ponte é obra estratégica para a região.
+argumentos_contra:
+- Críticos afirmam que a criação de datas e títulos comemorativos tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais:
+- MS
+temas:
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 780/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349768
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2238851
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 67f03a7a42b7e3483fab922dbe668f402f47c5f3dc3a4630626352c4c51cd155
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

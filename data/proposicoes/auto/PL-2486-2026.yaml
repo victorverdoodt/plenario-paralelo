@@ -1,0 +1,42 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2486-2026
+titulo: 'PL 2486/2026: Reduz a Floresta Nacional do Jamanxim e cria uma área de proteção ambiental menos restritiva no Pará'
+ementa: Altera os limites da Floresta Nacional do Jamanxim e cria a Área de Proteção Ambiental do Jamanxim, localizadas no Município de Novo Progresso, Estado do Pará.
+resumo: O projeto altera os limites da Floresta Nacional do Jamanxim, em Novo Progresso, no Pará, e cria a Área de Proteção Ambiental do Jamanxim. Parte da área passa a uma categoria que permite propriedades privadas e mais atividades econômicas, com regularização fundiária.
+argumentos_favor:
+- Defensores afirmam que a mudança regulariza a situação de produtores que já ocupavam a área antes da criação da floresta nacional.
+- Apoiadores argumentam que a segurança jurídica reduz conflitos fundiários na região.
+argumentos_contra:
+- Críticos afirmam que a redução da proteção premia invasões e estimula o desmatamento na Amazônia.
+- Opositores alertam que a mudança abre precedente para reduzir outras unidades de conservação.
+posicao:
+  ambiente: 0.7
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: -0.2
+  defasagem_dias: 180
+  duracao_dias: 1095
+  persistente: true
+locais:
+- PA
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Estrutura Fundiária
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2486/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625949
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132677
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a775287fcba2324fe8b11679d3cb0f894a86b7e3857dc714d62a631efe66f4a9
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,40 @@
+{
+  "titulo": "Reduz a Floresta Nacional do Jamanxim e cria uma área de proteção ambiental menos restritiva no Pará",
+  "resumo": "O projeto altera os limites da Floresta Nacional do Jamanxim, em Novo Progresso, no Pará, e cria a Área de Proteção Ambiental do Jamanxim. Parte da área passa a uma categoria que permite propriedades privadas e mais atividades econômicas, com regularização fundiária.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mudança regulariza a situação de produtores que já ocupavam a área antes da criação da floresta nacional.",
+    "Apoiadores argumentam que a segurança jurídica reduz conflitos fundiários na região."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a redução da proteção premia invasões e estimula o desmatamento na Amazônia.",
+    "Opositores alertam que a mudança abre precedente para reduzir outras unidades de conservação."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.7,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "meio_ambiente",
+      "tipo": "absoluto",
+      "valor": -0.2,
+      "defasagem_dias": 180,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [
+    "PA"
+  ],
+  "confianca": "baixa"
+}

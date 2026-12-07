@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o acordo de livre comércio entre o Mercosul e Singapura",
+  "resumo": "O projeto aprova o acordo de livre comércio entre o Mercosul e Singapura, assinado em 2023. O acordo reduz tarifas e trata de comércio de serviços, investimentos e compras governamentais.",
+  "argumentos_favor": [
+    "Defensores afirmam que Singapura é porta de entrada para a Ásia e o acordo amplia o acesso de empresas brasileiras.",
+    "Apoiadores argumentam que acordos comerciais aumentam a competitividade e atraem investimentos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o ganho comercial com um mercado pequeno é limitado.",
+    "Opositores argumentam que regras sobre compras públicas e serviços reduzem a margem de política nacional."
+  ],
+  "posicao": {
+    "economica": 0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.6,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}
