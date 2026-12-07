@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-724-2003
+titulo: 'PL 724/2003: Proíbe tratores em rodovias federais à noite e endurece penas por dirigir alcoolizado'
+ementa: Altera a Lei nº 9.503, de 23 de setembro de 1997, que "Institui o Código de Trânsito Brasileiro", para dispor sobre circulação de veículos de tração e crimes de trânsito.
+resumo: O projeto altera o Código de Trânsito para proibir a circulação de tratores em rodovias federais após as 18 horas. Também transforma em reclusão a pena de quem dirige sob influência de álcool e aumenta a pena quando há homicídio ou lesão corporal.
+argumentos_favor:
+- Defensores afirmam que tratores lentos à noite causam acidentes graves nas rodovias.
+- Apoiadores argumentam que penas mais duras para quem dirige bêbado reduzem mortes no trânsito.
+argumentos_contra:
+- Críticos afirmam que a proibição prejudica produtores rurais que precisam usar a rodovia em época de safra.
+- Opositores argumentam que a fiscalização importa mais do que o aumento de penas.
+posicao:
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 724/2003 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=110593
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=124587
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f2dc82ffd8088ccb7d533a10bb8a6bddd4c06ce60c75e717705f74d9f0b1eed1
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

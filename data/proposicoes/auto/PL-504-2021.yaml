@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-504-2021
+titulo: 'PL 504/2021: Cria a política nacional de residência para profissionais da saúde'
+ementa: Cria a Política Nacional de Residência em Área Profissional da Saúde.
+resumo: O projeto institui a Política Nacional de Residência em Área Profissional da Saúde, que organiza a pós-graduação em serviço de profissionais de saúde não médicos no SUS. Define competências dos ministérios da Saúde e da Educação e renomeia a comissão nacional responsável.
+argumentos_favor:
+- Defensores afirmam que a residência forma profissionais qualificados para o SUS.
+- Apoiadores argumentam que a política dá estabilidade a programas que hoje dependem de normas infralegais.
+argumentos_contra:
+- Críticos afirmam que a política pode criar despesas permanentes com bolsas.
+- Opositores argumentam que a regulação deveria continuar em normas dos ministérios, mais fáceis de ajustar.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Educação
+- Saúde
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 504/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270540
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1964794
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a086f5b001f3c605864e38ab42b662b448a4520bc963b44626b12149d50e06e7
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

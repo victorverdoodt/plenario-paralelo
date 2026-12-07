@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4159-2025
+titulo: 'PL 4159/2025: Inscreve o Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria'
+ementa: Inscreve o nome de Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria.
+resumo: O projeto inscreve o nome do Padre Inácio de Sousa Rolim, sacerdote e educador, no Livro dos Heróis e Heroínas da Pátria. É uma homenagem póstuma sem efeitos financeiros.
+argumentos_favor:
+- Defensores afirmam que o padre teve papel importante na educação no sertão nordestino no século 19.
+- Apoiadores argumentam que a homenagem valoriza a memória regional.
+argumentos_contra:
+- Críticos afirmam que o livro tem recebido muitos nomes e perde o caráter excepcional.
+- Opositores argumentam que a homenagem a líderes religiosos deve ser feita com cautela num Estado laico.
+posicao: {}
+efeitos: []
+locais:
+- PB
+- CE
+temas:
+- Arte, Cultura e Religião
+- Educação
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4159/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551091
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2982390
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 82bb1bfc60399b8a3bc75997427b4fdb526316d453f047df6e3056411f7fdc14
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

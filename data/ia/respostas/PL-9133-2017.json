@@ -1,0 +1,29 @@
+{
+  "titulo": "Prevê suspensão do credenciamento de escolas privadas que negarem matrícula a alunos com deficiência",
+  "resumo": "O projeto altera a LDB para prever a suspensão do credenciamento de instituições de ensino privadas que recusarem a matrícula de estudantes, com foco em alunos com deficiência.",
+  "argumentos_favor": [
+    "Defensores afirmam que a recusa de matrícula a alunos com deficiência é discriminação e precisa de sanção efetiva.",
+    "Apoiadores argumentam que a lei de inclusão já proíbe a recusa, mas falta punição."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a sanção é desproporcional e pode fechar escolas por casos isolados.",
+    "Opositores argumentam que escolas pequenas não têm estrutura para atender todas as deficiências."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

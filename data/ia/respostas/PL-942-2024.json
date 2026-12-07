@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta a pena de quem fornece álcool ou drogas a criança ou adolescente quando há consumo",
+  "resumo": "O projeto altera o ECA para criar causa de aumento de pena no crime de vender ou fornecer bebida alcoólica ou outros produtos que causam dependência a criança ou adolescente, quando o menor chega a consumir o produto.",
+  "argumentos_favor": [
+    "Defensores afirmam que o consumo efetivo agrava o dano à saúde da criança e merece pena maior.",
+    "Apoiadores argumentam que a medida reforça a proteção da infância contra o álcool."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização no comércio.",
+    "Opositores argumentam que a diferença de pena pelo consumo é difícil de comprovar."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

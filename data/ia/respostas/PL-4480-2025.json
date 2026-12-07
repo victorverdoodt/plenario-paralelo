@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda critérios do Habite Seguro e permite crédito a policial ameaçado que precisa mudar de casa",
+  "resumo": "O projeto altera a lei do Programa Habite Seguro, que subsidia a compra de casa por profissionais de segurança pública. Muda critérios de concessão das subvenções e cria nova hipótese de acesso ao crédito para quem precisa mudar de domicílio por ameaça ou agressão ligada à profissão.",
+  "argumentos_favor": [
+    "Defensores afirmam que policiais ameaçados precisam de apoio para proteger suas famílias.",
+    "Apoiadores argumentam que o programa ajuda a valorizar os profissionais de segurança."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que subsídios habitacionais a uma categoria criam privilégio em relação a outros trabalhadores.",
+    "Opositores argumentam que o programa tem custo para o fundo de segurança pública."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

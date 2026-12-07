@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3402-2026
+titulo: 'PL 3402/2026: Amplia o uso de recursos do FAT pelo BNDES para financiar inovação e digitalização de empresas'
+ementa: Altera a Lei nº 13.483, de 21 de setembro de 2017
+resumo: O projeto altera a lei da Taxa de Longo Prazo para ampliar o período e o percentual de recursos do FAT repassados ao BNDES que podem ser usados com critérios do Conselho Monetário Nacional. O foco é financiar inovação, digitalização e produtividade de empresas, no âmbito da Nova Indústria Brasil.
+argumentos_favor:
+- Defensores afirmam que crédito de longo prazo mais barato estimula investimento em tecnologia e produtividade.
+- Apoiadores argumentam que a medida apoia a política industrial e a modernização das empresas.
+argumentos_contra:
+- Críticos afirmam que crédito subsidiado com recursos do trabalhador favorece grandes empresas e tem custo fiscal.
+- Opositores argumentam que a ampliação reduz a eficácia da política monetária.
+posicao:
+  economica: -0.4
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3402/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636164
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154929
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 84394fa73bcaa3f3da84289457829eced3b470c687a22ebab4ed640c7d543edc
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: baixa
+  ajustes: []

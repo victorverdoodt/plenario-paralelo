@@ -1,0 +1,41 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-479-2015
+titulo: 'PL 479/2015: Inclui na LDB regras para a implantação da educação em tempo integral'
+ementa: Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação - LDB), para dispor sobre educação em tempo integral.
+resumo: O projeto altera a Lei de Diretrizes e Bases da Educação para dispor sobre a educação em tempo integral na educação infantil, no ensino fundamental e no ensino médio, com previsão de complementação de recursos.
+argumentos_favor:
+- Defensores afirmam que a jornada ampliada melhora a aprendizagem e protege crianças em situação de vulnerabilidade.
+- Apoiadores argumentam que o tempo integral permite atividades de esporte, cultura e reforço.
+argumentos_contra:
+- Críticos afirmam que redes com pouca estrutura terão dificuldade de cumprir a jornada sem recursos adicionais.
+- Opositores argumentam que ampliar o tempo sem melhorar a qualidade do ensino tem pouco efeito.
+posicao:
+  distribuicao: -0.2
+  orcamento: -0.1
+efeitos:
+- indicador: educacao
+  tipo: absoluto
+  valor: 0.05
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Educação
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 479/2015 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=949156
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1303633
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 61c0bb54ce24784b56b9b18a6083853045c52a94d03ef9dc02457a55f939377b
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: baixa
+  ajustes: []

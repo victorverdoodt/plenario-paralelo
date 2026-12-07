@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4480-2025
+titulo: 'PL 4480/2025: Muda critérios do Habite Seguro e permite crédito a policial ameaçado que precisa mudar de casa'
+ementa: Altera a Lei nº 14.312, de 2022, para dispor sobre critérios de concessão de subvenções econômicas e estabelecer nova hipótese de acesso a operações de crédito imobiliário no âmbito do Programa Habite Seguro.
+resumo: O projeto altera a lei do Programa Habite Seguro, que subsidia a compra de casa por profissionais de segurança pública. Muda critérios de concessão das subvenções e cria nova hipótese de acesso ao crédito para quem precisa mudar de domicílio por ameaça ou agressão ligada à profissão.
+argumentos_favor:
+- Defensores afirmam que policiais ameaçados precisam de apoio para proteger suas famílias.
+- Apoiadores argumentam que o programa ajuda a valorizar os profissionais de segurança.
+argumentos_contra:
+- Críticos afirmam que subsídios habitacionais a uma categoria criam privilégio em relação a outros trabalhadores.
+- Opositores argumentam que o programa tem custo para o fundo de segurança pública.
+posicao:
+  seguranca: 0.1
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Defesa e Segurança
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4480/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557714
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2994276
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: db537686a14475f626a2f02ebdfa52720c13ba9a31176c400547a490a90cb6b5
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

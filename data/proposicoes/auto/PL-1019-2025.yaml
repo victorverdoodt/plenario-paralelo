@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1019-2025
+titulo: 'PL 1019/2025: Permite registrar a surdez na carteira de identidade'
+ementa: Acrescenta art. à Lei nº 9.049, de 18 de maio de 1995, facultando a afixação na Cédula de Identidade do registro da deficiência física do surdo.
+resumo: O projeto altera a lei da carteira de identidade para permitir, a pedido da pessoa, que o documento traga o registro de que ela é surda.
+argumentos_favor:
+- Defensores afirmam que o registro facilita a comunicação e o atendimento de pessoas surdas em serviços e abordagens policiais.
+- Apoiadores argumentam que a medida é opcional e não cria custo relevante.
+argumentos_contra:
+- Críticos afirmam que o registro de deficiência em documento pode expor a pessoa a discriminação.
+- Opositores argumentam que já existem outros meios de comprovar a deficiência.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1019/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=255291
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=222202
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9001248761a018cf2a49b100609bb303f3c683fc48c1263bcddff979839a9f6d
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

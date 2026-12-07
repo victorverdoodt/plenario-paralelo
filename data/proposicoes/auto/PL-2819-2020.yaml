@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2819-2020
+titulo: 'PL 2819/2020: Garante atenção à saúde da população negra em epidemias e calamidades'
+ementa: Dispõe sobre medidas de garantia da equidade na atenção integral à saúde da população negra em casos de epidemias ou pandemias, surtos provocados por doenças contagiosas ou durante a decretação de Estado de Calamidade Pública.
+resumo: O projeto estabelece medidas para garantir equidade na atenção à saúde da população negra durante epidemias, pandemias, surtos e calamidades públicas. Aplica o Estatuto da Igualdade Racial e a política de saúde da população negra no combate ao racismo institucional.
+argumentos_favor:
+- Defensores afirmam que a população negra teve mortalidade maior na pandemia e precisa de atenção específica.
+- Apoiadores argumentam que dados e ações dirigidas reduzem desigualdades no atendimento.
+argumentos_contra:
+- Críticos afirmam que o SUS já é universal e que critérios por raça podem gerar divisões.
+- Opositores argumentam que a lei repete políticas que já existem.
+posicao:
+  distribuicao: -0.3
+  social: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2819/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2253448
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1896502
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2774192cf1adb15d076a9c55d22013b3e7464e152e22d22cd3c56ab44e4c4497
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova tratado de assistência jurídica mútua em matéria penal entre Brasil e Japão",
+  "resumo": "O projeto aprova o tratado de assistência jurídica mútua em matéria penal entre Brasil e Japão, assinado em 2024. O tratado prevê colaboração em investigações e processos penais, com troca de provas e informações.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tratado facilita investigações de crimes que envolvem os dois países, onde vivem grandes comunidades de origem brasileira e japonesa.",
+    "Apoiadores argumentam que a cooperação acelera pedidos que hoje dependem de canais diplomáticos lentos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o compartilhamento de dados precisa de garantias de proteção de direitos.",
+    "Opositores argumentam que o tratado tem efeito prático limitado."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

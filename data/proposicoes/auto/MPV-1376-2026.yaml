@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1376-2026
+titulo: 'MPV 1376/2026: Cria linhas de crédito para renegociar dívidas rurais e fundo garantidor para produtores afetados pelo clima'
+ementa: Autoriza a criação de linhas de crédito para composição de dívidas para liquidação ou amortização de operações de crédito rural e de Cédulas de Produto Rural e autoriza a participação da União em fundo garantidor destinado à cobertura de operações de crédito rural contratadas por produtores rurais afetados por eventos climáticos adversos.
+resumo: A medida autoriza linhas de crédito para que produtores rurais quitem ou amortizem dívidas de crédito rural e de Cédulas de Produto Rural. Também autoriza a União a participar de um fundo garantidor para operações de crédito de produtores atingidos por eventos climáticos adversos, e ajusta regras de financiamento ligadas a cooperativas e veículos elétricos.
+argumentos_favor:
+- Defensores afirmam que produtores atingidos por secas e enchentes precisam de crédito para não perder a próxima safra.
+- Apoiadores argumentam que o fundo garantidor reduz o risco dos bancos e barateia o crédito no campo.
+argumentos_contra:
+- Críticos apontam que a União assume riscos e custos com sucessivas renegociações de dívidas rurais.
+- Opositores argumentam que o socorro frequente desestimula o seguro rural e a gestão de risco pelos produtores.
+posicao:
+  economica: -0.2
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1376/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639957
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3163739
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3903ee09ea874436ef192969aa34ccb6f330cd0635f0652b0edd40f1902fff47
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: baixa
+  ajustes: []

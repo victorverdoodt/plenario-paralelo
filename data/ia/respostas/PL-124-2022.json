@@ -1,0 +1,29 @@
+{
+  "titulo": "Suspende cobranças adicionais nas contas de água e luz durante emergências e calamidades",
+  "resumo": "O projeto cria medida excepcional para suspender cobranças adicionais, como bandeiras e taxas extras, nas contas de água e energia elétrica durante situação de emergência ou calamidade pública decretada por desastre natural ou causado pelo homem.",
+  "argumentos_favor": [
+    "Defensores afirmam que famílias atingidas por desastres não podem arcar com cobranças extras em serviços essenciais.",
+    "Apoiadores argumentam que a medida é temporária e protege quem mais precisa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as cobranças adicionais cobrem custos reais e a suspensão desequilibra as concessionárias.",
+    "Opositores argumentam que o custo acaba repassado aos demais consumidores."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

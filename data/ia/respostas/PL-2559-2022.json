@@ -1,0 +1,29 @@
+{
+  "titulo": "Proíbe acordo de não persecução penal e outras medidas despenalizadoras em crimes de racismo",
+  "resumo": "O projeto altera o Código de Processo Penal e a Lei dos Juizados Especiais para impedir a aplicação de instrumentos despenalizadores, como o acordo de não persecução penal, aos crimes de racismo.",
+  "argumentos_favor": [
+    "Defensores afirmam que o racismo é crime inafiançável e imprescritível pela Constituição e não deve ser resolvido por acordo.",
+    "Apoiadores argumentam que acordos têm levado à impunidade em casos de racismo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que os acordos dão resposta rápida e reparação à vítima sem o tempo de um processo.",
+    "Opositores argumentam que retirar alternativas penais aumenta a carga do Judiciário e do sistema prisional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

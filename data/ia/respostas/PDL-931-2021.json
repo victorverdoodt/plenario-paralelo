@@ -1,0 +1,33 @@
+{
+  "titulo": "Aprova acordo com a Argentina para atendimento de emergência e defesa civil em cidades de fronteira",
+  "resumo": "O projeto aprova o ajuste complementar ao acordo entre Brasil e Argentina sobre localidades fronteiriças vinculadas. O ajuste permite a prestação conjunta de serviços de assistência de emergência e de cooperação em defesa civil entre cidades dos dois lados da fronteira.",
+  "argumentos_favor": [
+    "Defensores afirmam que cidades vizinhas podem socorrer emergências mais rápido que serviços distantes do próprio país.",
+    "Apoiadores argumentam que o acordo formaliza uma cooperação que já ocorre na prática."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o acordo precisa de regras claras sobre custos e responsabilidades.",
+    "Opositores argumentam que o impacto é limitado a poucas localidades."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "RS",
+    "SC",
+    "PR"
+  ],
+  "confianca": "alta"
+}

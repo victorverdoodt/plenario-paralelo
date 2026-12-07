@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-557-2026
+titulo: 'PDL 557/2026: Aprova a adesão do Brasil à convenção internacional sobre reciclagem segura de navios'
+ementa: Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios de 2009 (HKC), para fins de adesão brasileira ao referido instrumento.
+resumo: O projeto aprova o texto da Convenção Internacional de Hong Kong de 2009 para a reciclagem segura e ambientalmente adequada de navios, para adesão do Brasil. A convenção define regras para o desmonte de navios em fim de vida.
+argumentos_favor:
+- Defensores afirmam que a convenção protege trabalhadores e o meio ambiente no desmonte de navios.
+- Apoiadores argumentam que a adesão pode atrair a atividade de reciclagem naval para estaleiros brasileiros que cumpram os padrões.
+argumentos_contra:
+- Críticos afirmam que as exigências podem aumentar custos para armadores e estaleiros nacionais.
+- Opositores argumentam que a fiscalização das regras exigirá estrutura que o país ainda não tem.
+posicao:
+  ambiente: -0.3
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Meio Ambiente e Desenvolvimento Sustentável
+- Relações Internacionais e Comércio Exterior
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 557/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629310
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3139887
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0607cb42a0cc29579a0f57cb7a103ce64598ffde6dc6ee446e1c0ff3ba3b7d16
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

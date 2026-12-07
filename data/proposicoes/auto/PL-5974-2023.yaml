@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5974-2023
+titulo: 'PL 5974/2023: Permite adaptar obras para linguagem simples para pessoas com deficiência intelectual sem pagar direitos autorais'
+ementa: Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.
+resumo: O projeto permite a reprodução adaptada de obras literárias, artísticas e científicas em linguagem simples, destinada a pessoas com deficiência intelectual, sem que isso viole direitos autorais.
+argumentos_favor:
+- Defensores afirmam que a adaptação garante acesso à cultura e ao conhecimento a pessoas com deficiência intelectual.
+- Apoiadores argumentam que a medida segue o modelo da exceção já existente para pessoas cegas.
+argumentos_contra:
+- Críticos afirmam que a adaptação pode alterar o sentido das obras sem participação dos autores.
+- Opositores argumentam que a exceção pode ser usada de forma abusiva para circular obras sem pagamento.
+posicao:
+  liberdades: -0.1
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Direito Constitucional
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5974/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412504
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2374424
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b3818f0c90cd0f1afd28e7809158cbb925b9d03dd69ce7a793283b9568e8c7b1
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

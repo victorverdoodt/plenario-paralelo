@@ -1,0 +1,42 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2726-2022
+titulo: 'PL 2726/2022: Cria política nacional de convivência sociocultural e economia solidária no SUS, financiada por imposto sobre grandes fortunas'
+ementa: Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS).
+resumo: O projeto institui a Política Nacional de Convivência Sociocultural e Economia Solidária, com centros de convivência e acolhimento no SUS e fomento à economia solidária. Como fonte de recursos, cria o Imposto sobre Grandes Fortunas.
+argumentos_favor:
+- Defensores afirmam que centros de convivência ajudam na saúde mental e na inclusão social de pessoas vulneráveis.
+- Apoiadores argumentam que tributar grandes fortunas é uma forma justa de financiar políticas sociais.
+argumentos_contra:
+- Críticos afirmam que o imposto sobre grandes fortunas arrecada pouco e estimula a saída de capital do país.
+- Opositores argumentam que a criação de um imposto não deveria vir junto de uma política setorial.
+posicao:
+  economica: -0.4
+  distribuicao: -0.6
+efeitos:
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: 0.1
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Administração Pública
+- Arte, Cultura e Religião
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2726/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2336566
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2212779
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 23c6cd6ec37f3a9fde5663515caf12f71ca5562abe0f100643fe702575ece204
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: baixa
+  ajustes: []

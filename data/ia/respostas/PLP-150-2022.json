@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a política nacional de bioeconomia com crédito mais barato para projetos sustentáveis",
+  "resumo": "O projeto institui a Política Nacional de Bioeconomia, ligada ao planejamento do desenvolvimento nacional. Reduz encargos do crédito dos fundos constitucionais para projetos de conservação ambiental e bioeconomia e inclui a estratégia nos planos regionais da Amazônia, do Nordeste e do Centro-Oeste e na política de mudança do clima.",
+  "argumentos_favor": [
+    "Defensores afirmam que a bioeconomia gera renda mantendo a floresta em pé.",
+    "Apoiadores argumentam que crédito mais barato direciona investimento a atividades sustentáveis."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que juros subsidiados têm custo para os fundos públicos.",
+    "Opositores argumentam que o conceito de bioeconomia é amplo e pode beneficiar projetos sem ganho ambiental real."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.4,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante ao BNDES, Finame e Finep a recuperação automática de créditos quando banco repassador quebra",
+  "resumo": "O projeto altera a lei da Taxa de Juros de Longo Prazo para prever a sub-rogação automática de créditos e garantias ao BNDES, à Finame ou à Finep em caso de falência, liquidação ou intervenção de instituição financeira que repassava seus recursos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra protege recursos públicos, inclusive do FAT, quando um banco intermediário quebra.",
+    "Apoiadores argumentam que a segurança jurídica reduz o custo do crédito de longo prazo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a regra coloca os bancos públicos à frente de outros credores na falência.",
+    "Opositores argumentam que a mudança reduz o incentivo do BNDES a fiscalizar os bancos repassadores."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

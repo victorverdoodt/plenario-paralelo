@@ -1,0 +1,29 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 360 milhões para resposta a desastres climáticos",
+  "resumo": "A medida abre crédito extraordinário de R$ 360 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos vão para entes federados em situação de emergência ou calamidade pública causada por desastres e eventos climáticos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a ajuda rápida a cidades atingidas por desastres salva vidas e acelera a reconstrução.",
+    "Apoiadores argumentam que eventos climáticos extremos são imprevisíveis e justificam gasto fora do orçamento."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal.",
+    "Opositores argumentam que a prevenção de desastres deveria estar prevista no orçamento regular."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

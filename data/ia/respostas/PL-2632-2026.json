@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a política nacional Mulheres em Movimento de autonomia econômica e empreendedorismo feminino",
+  "resumo": "O projeto institui uma política nacional para a autonomia econômica, o empreendedorismo e a inserção produtiva de mulheres. Altera leis para facilitar crédito do Pronampe e de outros programas a mulheres, prever continuidade do BPC em certos casos e permitir que editais de licitação exijam percentual mínimo de mão de obra feminina.",
+  "argumentos_favor": [
+    "Defensores afirmam que a autonomia financeira é decisiva para que mulheres saiam de situações de violência e pobreza.",
+    "Apoiadores argumentam que crédito e formação para empreendedoras geram renda e empregos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que cotas em licitações aumentam custos e restringem a gestão das empresas contratadas.",
+    "Opositores argumentam que a política sobrepõe programas existentes e cria gastos sem fonte definida."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": -0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

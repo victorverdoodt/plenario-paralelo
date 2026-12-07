@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2475-2025
+titulo: 'PL 2475/2025: Torna hediondo o crime de maus-tratos a animais que resulte em morte'
+ementa: Altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para tornar hediondo o crime de maus-tratos aos animais, quando do evento criminoso resultar a morte do animal.
+resumo: O projeto altera a Lei dos Crimes Hediondos para incluir o crime de maus-tratos a animais quando resultar na morte do animal.
+argumentos_favor:
+- Defensores afirmam que a crueldade contra animais é grave e indica risco de violência contra pessoas.
+- Apoiadores argumentam que penas brandas não têm coibido os casos de maus-tratos.
+argumentos_contra:
+- Críticos afirmam que equiparar maus-tratos a animais a crimes hediondos contra pessoas é desproporcional.
+- Opositores argumentam que o endurecimento pode atingir produtores e situações de manejo rural.
+posicao:
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2475/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515534
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2916380
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 21c798d5ce152a3c91d1828132b27c25e794e8c2b3e0cbfd565a634b1a4bd680
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

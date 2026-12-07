@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-565-2020
+titulo: 'PL 565/2020: Inclui ações de educação em saúde entre as atribuições dos profissionais do SUS'
+ementa: Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde.
+resumo: O projeto altera a Lei Orgânica da Saúde para tratar de ações de educação em saúde realizadas por profissionais do SUS na atenção primária, voltadas às famílias e à prevenção de doenças.
+argumentos_favor:
+- Defensores afirmam que a educação em saúde previne doenças e reduz custos de tratamento.
+- Apoiadores argumentam que a lei valoriza o trabalho preventivo da atenção primária.
+argumentos_contra:
+- Críticos afirmam que a lei repete atribuições que já existem.
+- Opositores argumentam que as equipes já estão sobrecarregadas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 565/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238560
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1864114
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c0e357dd9fef9bff26a27df453696fd962b219375e3fe42d812412b049e6936a
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

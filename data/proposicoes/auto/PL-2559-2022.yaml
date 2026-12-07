@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2559-2022
+titulo: 'PL 2559/2022: Proíbe acordo de não persecução penal e outras medidas despenalizadoras em crimes de racismo'
+ementa: Altera dispositivos do Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal e da Lei nº 9.099, de 26 de setembro de 1995 – Lei dos Juizados Especiais, relativos ao cabimento de instrumentos despenalizantes.
+resumo: O projeto altera o Código de Processo Penal e a Lei dos Juizados Especiais para impedir a aplicação de instrumentos despenalizadores, como o acordo de não persecução penal, aos crimes de racismo.
+argumentos_favor:
+- Defensores afirmam que o racismo é crime inafiançável e imprescritível pela Constituição e não deve ser resolvido por acordo.
+- Apoiadores argumentam que acordos têm levado à impunidade em casos de racismo.
+argumentos_contra:
+- Críticos afirmam que os acordos dão resposta rápida e reparação à vítima sem o tempo de um processo.
+- Opositores argumentam que retirar alternativas penais aumenta a carga do Judiciário e do sistema prisional.
+posicao:
+  distribuicao: -0.1
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2559/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2335264
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2208478
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c6c33352d19e5251f6a1c308d8c540ccb974c3fa3c5858e1c1f8ef5c0ec070c8
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

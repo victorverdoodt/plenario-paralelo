@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3099-2019
+titulo: 'PL 3099/2019: Cria o Dia Nacional do Autocuidado'
+ementa: Institui no calendário nacional o "Dia Nacional do Autocuidado".
+resumo: O projeto institui no calendário nacional o Dia Nacional do Autocuidado, em julho, com ações de conscientização. A data não cria obrigações nem despesas.
+argumentos_favor:
+- Defensores afirmam que a data incentiva hábitos de prevenção em saúde.
+- Apoiadores argumentam que campanhas de autocuidado reduzem a procura por atendimento evitável.
+argumentos_contra:
+- Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar medidas concretas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3099/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204495
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1751589
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b52bd77483e1d63ddd90ea381419b26d224d370ee283546fde85096597581161
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []
