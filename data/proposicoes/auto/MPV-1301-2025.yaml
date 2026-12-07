@@ -1,0 +1,63 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1301-2025
+titulo: 'MPV 1301/2025: Institui o Programa Agora Tem Especialistas e o Projeto Mais Médicos Especialistas para ampliar a atenção especializada no SUS'
+ementa: Institui o Programa Agora Tem Especialistas, dispõe sobre o Grupo Hospitalar Conceição S.A., altera a Lei nº 8.080, de 19 de setembro de 1990, a Lei nº 8.958, de 20 de dezembro de 1994, a Lei nº 9.656, de 3 de junho de 1998, a Lei nº 12.732, de 22 de novembro de 2012, a Lei nº 12.871, de 22 de outubro de 2013, e a Lei nº 13.958, de 18 de dezembro de 2019.
+resumo: A medida provisória cria o Programa Agora Tem Especialistas e o Projeto Mais Médicos Especialistas, voltados à ampliação do atendimento médico especializado e de alta complexidade no Sistema Único de Saúde (SUS), incluindo tratamentos de radioterapia para pacientes com câncer. Para reduzir o tempo de espera na rede pública, o texto prevê a atuação de hospitais privados mediante concessão de crédito financeiro, isenção de tributos federais e compensação de débitos tributários. A proposta também dispõe sobre o Grupo Hospitalar Conceição S.A., envolve a Agência Brasileira de Apoio à Gestão do SUS (AGSUS) e a Fiocruz, altera leis da área da saúde e trata da transformação de cargos públicos no Poder Executivo.
+argumentos_favor:
+- Segundo defensores da proposta, a parceria com hospitais privados por meio de créditos financeiros e compensação tributária permite utilizar a capacidade instalada existente para reduzir rapidamente as filas de exames, cirurgias e tratamentos oncológicos no SUS.
+- Argumenta-se que a criação do Projeto Mais Médicos Especialistas, com apoio da AGSUS e da Fiocruz, amplia a oferta e a fixação de médicos especialistas em regiões com alta demanda reprimida.
+- Aponta-se que a reorganização institucional envolvendo o Grupo Hospitalar Conceição e a atualização de normas da saúde otimizam a gestão e aceleram a entrega de serviços de alta complexidade sem esperar a construção de novas unidades.
+argumentos_contra:
+- Críticos da medida afirmam que a concessão de isenções tributárias, créditos financeiros e compensação de débitos fiscais a hospitais privados reduz a arrecadação federal e pode drenar recursos que deveriam fortalecer a rede pública própria.
+- Sustenta-se que ampliar a prestação de serviços via setor privado e entidades como a AGSUS aprofunda a terceirização no SUS e cria dependência estrutural em relação a prestadores privados.
+- Questiona-se o uso de medida provisória para alterar múltiplas leis estruturantes da saúde e regras de transformação de cargos públicos, o que reduz o tempo de debate prévio com conselhos de saúde e trabalhadores do setor.
+posicao:
+  economica: 0.2
+  distribuicao: -0.2
+  orcamento: -0.4
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.8
+  defasagem_dias: 180
+  duracao_dias: 1095
+  persistente: true
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: -0.03
+  defasagem_dias: 180
+  duracao_dias: 1095
+  persistente: true
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.05
+  defasagem_dias: 180
+  duracao_dias: 1095
+  persistente: true
+- indicador: idh
+  tipo: absoluto
+  valor: 0.001
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Administração Pública
+- Finanças Públicas e Orçamento
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1301/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519886
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2931755
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9963508564a55d1299bc2dc97f339ceb621c7793361dbf6d04527b291931ecba
+  gerado_em: 2026-12-07T09:20:00Z
+  confianca: media
+  ajustes: []

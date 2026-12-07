@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1546-2024
+titulo: 'PL 1546/2024: Altera regras de autorização para desconto de mensalidades de associações em benefícios do INSS'
+ementa: Altera a Lei nº 8.213, de 24 de julho de 1991, para dispor sobre exigência de escritura pública, instrumento particular com firma reconhecida ou assinatura eletrônica qualificada, para autorização de desconto de mensalidades de associações e demais entidades de aposentados legalmente reconhecidas em benefícios administrados pelo Instituto Nacional do Seguro Social (INSS).
+resumo: A proposta altera a Lei nº 8.213, de 1991, para definir formas obrigatórias de autenticação na autorização de descontos de mensalidades de associações e entidades de aposentados em benefícios do INSS. Com a mudança, o consentimento do beneficiário deverá ser formalizado por escritura pública, documento particular com firma reconhecida ou assinatura eletrônica qualificada. A exigência aplica-se às entidades de aposentados legalmente reconhecidas que operam com desconto direto na folha previdenciária.
+argumentos_favor:
+- Combate fraudes e descontos indevidos nos benefícios de aposentados e pensionistas, que frequentemente são vítimas de filiações não autorizadas.
+- Garante maior segurança jurídica ao exigir mecanismos rigorosos de confirmação da identidade e da vontade do segurado antes de efetuar a cobrança.
+- Protege a renda de pessoas idosas e vulneráveis ao substituir autorizações simples, sujeitas a falsificação, por validação em cartório ou certificado digital.
+argumentos_contra:
+- Cria burocracia excessiva e custos financeiros adicionais para aposentados que desejam se associar, ao exigir idas a cartórios ou certificado digital pago.
+- Dificulta o funcionamento e a sustentabilidade financeira de entidades legítimas de representação dos aposentados, sobretudo onde há menos acesso a cartórios ou internet.
+- Ignora soluções modernas e gratuitas do próprio setor público, como a biometria e a validação via conta Gov.br, que coíbem fraudes sem onerar o beneficiário.
+posicao:
+  economica: -0.2
+  liberdades: 0.1
+efeitos: []
+locais: []
+temas:
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1546/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430953
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2416595
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4095dba27225bb720452d330dea244b8b6ceb0d5ac0a8abaf7809e8b458d5d4c
+  gerado_em: 2026-12-07T09:20:00Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,52 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2122-2025
+titulo: 'PL 2122/2025: Institui política nacional de proteção emocional, educação digital e combate à violência entre jovens'
+ementa: Institui a Política Nacional de Proteção Emocional, Educação Consciente e Combate à Violência entre Jovens – JUVENTUDE EQUILIBRADA, e dá outras providências.
+resumo: O projeto cria a Política Nacional de Proteção Emocional, Educação Consciente e Combate à Violência entre Jovens, alterando a Lei de Diretrizes e Bases da Educação Nacional, a lei sobre serviços de psicologia e serviço social nas escolas e a Política Nacional de Educação Digital. A proposta estabelece diretrizes curriculares, protocolos de prevenção à violência escolar e atuação de equipes multidisciplinares no apoio à saúde mental de estudantes. Também prevê conteúdos voltados a relações interpessoais, sexualidade, combate à desinformação e segurança cibernética no ambiente escolar.
+argumentos_favor:
+- Defensores da proposta apontam que a integração entre saúde emocional, equipes multidisciplinares e prevenção à violência nas escolas responde ao aumento de transtornos psicológicos e conflitos entre jovens.
+- Apoiadores destacam que protocolos claros e educação digital preparam os estudantes para lidar com riscos cibernéticos, desinformação e relações interpessoais tanto no ambiente presencial quanto no online.
+- Argumenta-se que o alinhamento de leis educacionais vigentes fortalece a presença de psicólogos e assistentes sociais nas redes de ensino, tornando o ambiente escolar mais seguro e acolhedor.
+argumentos_contra:
+- Críticos argumentam que a criação de novas diretrizes curriculares e a ampliação de equipes multidisciplinares podem gerar custos elevados para estados e municípios sem previsão de novos recursos.
+- Opositores questionam a definição de conteúdos sobre sexualidade, relações interpessoais e desinformação por lei federal, apontando risco de interferência na autonomia pedagógica e nos valores das famílias.
+- Sustenta-se também que os temas já constam em normas em vigor, como a LDB, a lei de psicologia escolar e a Política Nacional de Educação Digital, o que pode gerar sobreposição normativa sem ganho prático.
+posicao:
+  social: -0.2
+  seguranca: -0.3
+  orcamento: -0.2
+efeitos:
+- indicador: educacao
+  tipo: absoluto
+  valor: 0.02
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.15
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+- Educação
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2122/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504603
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2899094
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bec3d30c5f91211c57c7f77d1ae82c81ac1c0359dd89813217de83f6272a10ec
+  gerado_em: 2026-12-07T09:20:00Z
+  confianca: baixa
+  ajustes: []

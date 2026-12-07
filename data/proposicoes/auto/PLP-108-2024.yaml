@@ -1,0 +1,49 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-108-2024
+titulo: 'PLP 108/2024: Institui o Comitê Gestor do IBS e regulamenta a distribuição do imposto e o ITCMD'
+ementa: Institui o Comitê Gestor do Imposto sobre Bens e Serviços - CG-IBS, dispõe sobre o processo administrativo tributário relativo ao lançamento de ofício do Imposto sobre Bens e Serviços - IBS, sobre a distribuição para os entes federativos do produto da arrecadação do IBS, e sobre o Imposto sobre TransmissãoCausa mortis e Doação de Quaisquer Bens ou Direitos - ITCMD, e dá outras providências.
+resumo: A proposta cria o Comitê Gestor do Imposto sobre Bens e Serviços (CG-IBS) para coordenar a arrecadação, a administração e a distribuição do tributo entre estados, Distrito Federal e municípios. O texto também define as regras do processo administrativo tributário do IBS e os procedimentos para utilização de saldos credores acumulados de ICMS. Além disso, estabelece normas gerais para o Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) e altera regras sobre ITBI, COSIP, Simples Nacional e inclusão do Imposto Seletivo na base do ICMS durante a transição.
+argumentos_favor:
+- Defensores da medida afirmam que a criação do CG-IBS assegura gestão compartilhada e técnica entre estados e municípios, reduzindo conflitos federativos e garantindo previsibilidade na partilha da arrecadação.
+- Apoiadores destacam que a padronização do processo administrativo tributário e a definição de regras para saldos credores de ICMS aumentam a segurança jurídica e simplificam o cumprimento das obrigações fiscais pelos contribuintes.
+- Proponentes argumentam que a regulamentação nacional do ITCMD e os ajustes na legislação tributária fecham brechas para planejamento fiscal abusivo e alinham os tributos subnacionais às diretrizes da reforma constitucional.
+argumentos_contra:
+- Críticos apontam que a estrutura do CG-IBS pode concentrar poder decisório, gerar novos custos administrativos e restringir a autonomia individual de estados e municípios na gestão de suas receitas.
+- Opositores argumentam que a inclusão do Imposto Seletivo na base de cálculo do ICMS durante o período de transição pode elevar a carga tributária efetiva sobre determinados setores e encarecer preços ao consumidor.
+- Contrários à proposta sustentam que as novas exigências para o ITCMD e as mudanças no Simples Nacional aumentam a complexidade para famílias e pequenos negócios, mantendo incertezas sobre a compensação de créditos de ICMS.
+posicao:
+  distribuicao: -0.2
+  federacao: 0.2
+  orcamento: 0.2
+efeitos:
+- indicador: produtividade
+  tipo: relativo
+  valor: 0.003
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+- indicador: desigualdade
+  tipo: relativo
+  valor: -0.002
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 108/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2438459
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2433204
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 881603ac95e960ec46ec8317f76779548fe892a0e523b69490cd30ef67f34266
+  gerado_em: 2026-12-07T09:20:00Z
+  confianca: baixa
+  ajustes: []

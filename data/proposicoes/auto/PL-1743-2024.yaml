@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1743-2024
+titulo: 'PL 1743/2024: Altera a nomenclatura da Secretaria-Geral Adjunta e a composição da Diretoria do Conselho Federal da OAB'
+ementa: Altera o artigo 55 da Lei nº 8.906, de 4 de julho de 1994 - que dispõe sobre o Estatuto da Advocacia e a Ordem dos Advogados do Brasil - OAB, para fins de alterar a nomenclatura da Secretaria-Geral Adjunta, bem como a composição da Diretoria do Conselho Federal da OAB, e acrescenta o parágrafo único ao artigo 57.
+resumo: O projeto de lei modifica a Lei nº 8.906 de 1994, que dispõe sobre o Estatuto da Advocacia e a Ordem dos Advogados do Brasil (OAB). A proposta altera o artigo 55 para mudar a nomenclatura da Secretaria-Geral Adjunta e ajustar a composição da Diretoria do Conselho Federal da entidade, além de acrescentar um parágrafo único ao artigo 57. As mudanças tratam especificamente da organização administrativa interna e da estrutura diretiva do órgão federal da categoria.
+argumentos_favor:
+- Defensores da proposta afirmam que a atualização da nomenclatura e da composição da diretoria moderniza a estrutura administrativa do Conselho Federal da OAB e alinha o texto legal às funções de corregedoria.
+- Apoiadores destacam que a definição mais precisa das atribuições diretivas no estatuto fortalece a organização institucional e dá maior clareza ao funcionamento interno da entidade de classe.
+argumentos_contra:
+- Críticos avaliam que alterações na estrutura organizacional e na denominação de cargos diretivos deveriam ser tratadas no regimento interno da entidade, evitando rigidez na legislação federal.
+- Opositores apontam que mudanças na composição da diretoria podem acarretar rearranjos burocráticos e custos administrativos sem trazer benefícios diretos ao exercício profissional da advocacia.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direito e Justiça
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1743/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432865
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2421784
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: da23b177a6461baea89f40cff272afca6827716ce740ac6ed90acda37d196222
+  gerado_em: 2026-12-07T09:20:00Z
+  confianca: alta
+  ajustes: []

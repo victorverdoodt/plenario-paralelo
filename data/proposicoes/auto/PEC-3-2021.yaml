@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-3-2021
+titulo: 'PEC 3/2021: Altera regras da Constituição sobre prerrogativas parlamentares, imunidade e foro'
+ementa: Altera os arts. 14, 27, 53, 102 e 105 da Constituição Federal, para dispor sobre as prerrogativas parlamentares e dá outras providências.
+resumo: A Proposta de Emenda à Constituição altera os artigos 14, 27, 53, 102 e 105 da Constituição Federal para dispor sobre prerrogativas parlamentares de deputados e senadores. O texto trata da imunidade material, das condições para prisão em flagrante por crime inafiançável e da custódia de parlamentares pela Câmara dos Deputados ou pelo Senado Federal. Também aborda a proibição de afastamento cautelar pelo Poder Judiciário e regras de foro envolvendo o Supremo Tribunal Federal e a Justiça comum.
+argumentos_favor:
+- A definição clara da imunidade material e dos limites à atuação judicial protege a independência do Poder Legislativo e a liberdade de manifestação dos parlamentares eleitos.
+- A vedação ao afastamento cautelar pelo Judiciário impede que decisões provisórias interrompam mandatos conferidos pelo voto popular antes de um julgamento definitivo.
+- O regramento da prisão em flagrante, da custódia nas Casas legislativas e da competência entre o Supremo Tribunal Federal e a Justiça comum reduz conflitos entre os Poderes.
+argumentos_contra:
+- A ampliação de proteções parlamentares e a restrição a medidas cautelares dificultam a responsabilização judicial de agentes políticos em investigações e processos criminais.
+- A transferência de custódia para o próprio Parlamento e a limitação da atuação judicial podem gerar percepção de impunidade e tratamento desigual frente aos demais cidadãos.
+- Alterações nas regras de foro por prerrogativa de função e de afastamento cautelar podem enfraquecer o combate a ilícitos e desequilibrar o sistema de freios e contrapesos.
+posicao:
+  liberdades: -0.2
+  seguranca: -0.3
+  decisao: 0.3
+efeitos: []
+locais: []
+temas:
+- Direito Constitucional
+- Direito e Justiça
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 3/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270800
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1966562
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7248ad698754954d3bf515fcd6dd5341f6a05a4b11c74a75c280ca2af4b664b6
+  gerado_em: 2026-12-07T09:20:00Z
+  confianca: media
+  ajustes: []
