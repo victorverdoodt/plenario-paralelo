@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-7536-2010
+titulo: 'PL 7536/2010: Cria o Dia Nacional da Capoeira'
+ementa: Institui o Dia Nacional da Capoeira.
+resumo: O projeto institui o Dia Nacional da Capoeira.
+argumentos_favor:
+- Defensores afirmam que a capoeira é patrimônio cultural afro-brasileiro reconhecido pela Unesco.
+- Apoiadores argumentam que a data valoriza mestres e grupos.
+argumentos_contra:
+- Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 7536/2010 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=481891
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=783611
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 074bf86ad0e770a0c6dc16dcdca4c5638c6dc23b39b1670686720307e95bcf65
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

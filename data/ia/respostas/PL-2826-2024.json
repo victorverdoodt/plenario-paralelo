@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria crimes de uso de aeronaves e embarcações para violência e de pilotar sem licença",
+  "resumo": "O projeto altera o Código Penal para punir a aquisição, preparação ou uso de embarcação ou aeronave para atos de violência, cria o crime de pilotar aeronave sem licença e revoga contravenções sobre o tema.",
+  "argumentos_favor": [
+    "Defensores afirmam que aeronaves clandestinas são usadas pelo tráfico e pelo garimpo ilegal.",
+    "Apoiadores argumentam que a contravenção atual tem pena irrisória."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

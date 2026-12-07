@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite ao INPI fazer convênios e parcerias",
+  "resumo": "O projeto altera a Lei de Propriedade Industrial para permitir que o Instituto Nacional da Propriedade Industrial celebre convênios e parcerias.",
+  "argumentos_favor": [
+    "Defensores afirmam que parcerias ajudam a reduzir a fila de pedidos de patente.",
+    "Apoiadores argumentam que o instituto precisa de flexibilidade para modernizar-se."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que parcerias podem comprometer a independência do exame de patentes.",
+    "Opositores argumentam que o problema do INPI é falta de pessoal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Semana Nacional de Retiros Culturais",
+  "resumo": "O projeto institui a Semana Nacional de Retiros Culturais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a data valoriza eventos culturais e religiosos tradicionais.",
+    "Apoiadores argumentam que esses retiros movimentam o turismo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1260-2024
+titulo: 'MPV 1260/2024: Abre crédito extraordinário de R$ 1,66 bilhão para agricultura e infraestrutura no RS'
+ementa: Abre crédito extraordinário, em favor dos Ministérios da Agricultura e Pecuária, da Ciência, Tecnologia e Inovação, do Desenvolvimento Agrário e Agricultura Familiar, e de Portos e Aeroportos, e de Operações Oficiais de Crédito, no valor de R$ 1.659.821.159,00, para os fins que especifica.
+resumo: A medida provisória abre crédito extraordinário de cerca de R$ 1,66 bilhão para os ministérios da Agricultura, Ciência e Tecnologia, Desenvolvimento Agrário e Portos e Aeroportos e para operações oficiais de crédito, em resposta às enchentes no Rio Grande do Sul.
+argumentos_favor:
+- Defensores afirmam que produtores e a infraestrutura do estado precisavam de socorro rápido.
+- Apoiadores argumentam que o crédito evita a quebra de produtores atingidos.
+argumentos_contra:
+- Críticos afirmam que créditos extraordinários ficam fora das regras fiscais.
+- Opositores argumentam que o instrumento é usado para despesas previsíveis.
+posicao:
+  orcamento: -0.2
+efeitos: []
+locais:
+- RS
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1260/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459456
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2480886
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7a52352cbf3b8e61334682b87746589a325c32b08b1c1ee1c848ce6e4fa8dfc6
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Revoga a Lei de Alienação Parental",
+  "resumo": "O projeto revoga a Lei 12.318/2010, que define a alienação parental e prevê medidas como mudança de guarda contra o genitor que dificulta a relação do filho com o outro.",
+  "argumentos_favor": [
+    "Defensores afirmam que a lei é usada por agressores para tirar a guarda de mães que denunciam abuso.",
+    "Apoiadores argumentam que o conceito não tem base científica sólida e foi abandonado em outros países."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a revogação deixa sem proteção crianças afastadas de um dos pais por manipulação.",
+    "Opositores argumentam que o correto seria corrigir os abusos na aplicação, não revogar a lei."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": -0.2,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

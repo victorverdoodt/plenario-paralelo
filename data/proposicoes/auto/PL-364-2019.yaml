@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-364-2019
+titulo: 'PL 364/2019: Protege os campos de altitude da Mata Atlântica'
+ementa: Dispõe sobre a utilização e proteção da vegetação nativa dos Campos de Altitude associados ou abrangidos pelo bioma Mata Atlântica.
+resumo: O projeto define regras de uso e proteção da vegetação nativa dos campos de altitude associados ao bioma Mata Atlântica, com restrições ao desmatamento.
+argumentos_favor:
+- Defensores afirmam que os campos de altitude abrigam espécies que só existem neles.
+- Apoiadores argumentam que a lei dá segurança jurídica sobre o que pode ser feito nessas áreas.
+argumentos_contra:
+- Críticos afirmam que a restrição prejudica produtores que usam os campos há gerações.
+- Opositores argumentam que a lei da Mata Atlântica já trata do tema.
+posicao:
+  ambiente: -0.5
+efeitos: []
+locais:
+- SC
+- RS
+- PR
+- MG
+- RJ
+- SP
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 364/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190986
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1707353
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 739f8fb4ae6e2d7175e5f22e6e18cb68c052add8e48072f2deaa359bc47e73bf
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

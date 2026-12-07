@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o acordo da OMC sobre subsídios à pesca",
+  "resumo": "O projeto aprova o Acordo sobre Subsídios à Pesca da Organização Mundial do Comércio, que proíbe subsídios à pesca ilegal, à pesca de estoques sobreexplorados e à pesca em alto-mar não regulada.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo protege os estoques de peixes do mundo.",
+    "Apoiadores argumentam que subsídios a frotas de outros países prejudicam pescadores brasileiros."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o acordo pode limitar o apoio do governo a pescadores nacionais.",
+    "Opositores argumentam que regras globais reduzem a autonomia da política pesqueira."
+  ],
+  "posicao": {
+    "economica": 0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.3,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

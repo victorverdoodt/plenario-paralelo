@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5868-2025
+titulo: 'PL 5868/2025: Garante direitos às pessoas com diabetes tipo 1'
+ementa: Dispõe sobre os direitos de pessoas com diabetes mellitus tipo 1 e sobre ações voltadas à promoção de sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.
+resumo: O projeto define direitos das pessoas com diabetes mellitus tipo 1 e ações para promover sua participação plena na sociedade, como acesso a insumos e atendimento em escolas.
+argumentos_favor:
+- Defensores afirmam que crianças com diabetes enfrentam dificuldades na escola e no trabalho.
+- Apoiadores argumentam que o acesso a tecnologias evita complicações caras.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação não vem acompanhada de recursos.
+- Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas.
+posicao:
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Saúde
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5868/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596617
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3067653
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 09af2988c0e1df0eb33660a7d21126ecc67fe0ed464ef54603a273f47c2525a6
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

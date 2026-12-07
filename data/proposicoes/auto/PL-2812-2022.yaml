@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2812-2022
+titulo: 'PL 2812/2022: Revoga a Lei de Alienação Parental'
+ementa: Revoga a Lei no 12.318, de 26 de agosto de 2010 - Lei de Alienação Parental.
+resumo: O projeto revoga a Lei 12.318/2010, que define a alienação parental e prevê medidas como mudança de guarda contra o genitor que dificulta a relação do filho com o outro.
+argumentos_favor:
+- Defensores afirmam que a lei é usada por agressores para tirar a guarda de mães que denunciam abuso.
+- Apoiadores argumentam que o conceito não tem base científica sólida e foi abandonado em outros países.
+argumentos_contra:
+- Críticos afirmam que a revogação deixa sem proteção crianças afastadas de um dos pais por manipulação.
+- Opositores argumentam que o correto seria corrigir os abusos na aplicação, não revogar a lei.
+posicao:
+  social: -0.2
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2812/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2338753
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2216469
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4eb6b663430a7af8f38353b430cfcf609488677c8661db18154eddaa5720afeb
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: media
+  ajustes: []

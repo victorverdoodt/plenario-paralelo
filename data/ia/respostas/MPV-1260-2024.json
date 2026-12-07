@@ -1,0 +1,31 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 1,66 bilhão para agricultura e infraestrutura no RS",
+  "resumo": "A medida provisória abre crédito extraordinário de cerca de R$ 1,66 bilhão para os ministérios da Agricultura, Ciência e Tecnologia, Desenvolvimento Agrário e Portos e Aeroportos e para operações oficiais de crédito, em resposta às enchentes no Rio Grande do Sul.",
+  "argumentos_favor": [
+    "Defensores afirmam que produtores e a infraestrutura do estado precisavam de socorro rápido.",
+    "Apoiadores argumentam que o crédito evita a quebra de produtores atingidos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que créditos extraordinários ficam fora das regras fiscais.",
+    "Opositores argumentam que o instrumento é usado para despesas previsíveis."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [
+    "RS"
+  ],
+  "confianca": "alta"
+}

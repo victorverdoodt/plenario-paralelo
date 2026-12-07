@@ -1,0 +1,40 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 5,1 bilhões para a resposta às enchentes do RS",
+  "resumo": "A medida provisória abre crédito extraordinário de cerca de R$ 5,1 bilhões para os ministérios da Previdência, Saúde e Desenvolvimento Social e para transferências a estados e municípios, para enfrentar as consequências das enchentes no Rio Grande do Sul.",
+  "argumentos_favor": [
+    "Defensores afirmam que a calamidade exigia recursos imediatos para a população atingida.",
+    "Apoiadores argumentam que a antecipação de benefícios ajuda as famílias a recomeçar."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que créditos extraordinários ficam fora das regras fiscais.",
+    "Opositores argumentam que o instrumento é usado para despesas previsíveis."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.3
+  },
+  "efeitos": [
+    {
+      "indicador": "divida_publica",
+      "tipo": "absoluto",
+      "valor": 0.04,
+      "defasagem_dias": 0,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [
+    "RS"
+  ],
+  "confianca": "baixa"
+}

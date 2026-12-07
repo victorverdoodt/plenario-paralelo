@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de cooperação científica com a Tunísia",
+  "resumo": "O projeto aprova acordo de cooperação em ciência, tecnologia e inovação entre Brasil e Tunísia.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo facilita parcerias entre universidades e centros de pesquisa.",
+    "Apoiadores argumentam que amplia a presença brasileira no norte da África."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

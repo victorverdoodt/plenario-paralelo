@@ -1,0 +1,29 @@
+{
+  "titulo": "Responsabiliza quem pede interdição abusiva de idosos",
+  "resumo": "O projeto altera o Código Civil e o Estatuto da Pessoa Idosa para responsabilizar quem promove a interdição abusiva de pessoa idosa, usada para tomar o controle de seus bens.",
+  "argumentos_favor": [
+    "Defensores afirmam que familiares usam a interdição para se apropriar do patrimônio de idosos.",
+    "Apoiadores argumentam que a medida protege a autonomia de idosos capazes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o medo de punição pode inibir pedidos legítimos de interdição.",
+    "Opositores argumentam que o juiz já pode rejeitar pedidos abusivos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

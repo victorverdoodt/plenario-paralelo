@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta a pena de crime eleitoral cometido por organização criminosa",
+  "resumo": "O projeto altera o Código Eleitoral para aumentar a pena da compra de votos quando praticada por meio de associações ou organizações criminosas.",
+  "argumentos_favor": [
+    "Defensores afirmam que facções e milícias passaram a controlar votos em seus territórios.",
+    "Apoiadores argumentam que a pena maior protege a liberdade do eleitor."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

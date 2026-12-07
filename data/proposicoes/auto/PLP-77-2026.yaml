@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-77-2026
+titulo: 'PLP 77/2026: Define regras para benefícios tributários e despesas obrigatórias em 2026'
+ementa: Dispõe sobre regras relativas a benefícios tributários e despesas obrigatórias no exercício de 2026.
+resumo: O projeto estabelece regras relativas a benefícios tributários e despesas obrigatórias no exercício de 2026, para adequar a execução do orçamento às metas fiscais.
+argumentos_favor:
+- Defensores afirmam que a medida ajuda a cumprir a meta fiscal.
+- Apoiadores argumentam que dá segurança à execução do orçamento.
+argumentos_contra:
+- Críticos afirmam que regras temporárias criam insegurança para empresas e beneficiários.
+- Opositores argumentam que a solução definitiva exige reforma das despesas obrigatórias.
+posicao:
+  orcamento: 0.2
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 77/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611717
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3104102
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4957c009b66e4a87585593a162e5fb9956efa4c68b4fd253f6c03844c993f9a7
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Define regras para benefícios tributários e despesas obrigatórias em 2026",
+  "resumo": "O projeto estabelece regras relativas a benefícios tributários e despesas obrigatórias no exercício de 2026, para adequar a execução do orçamento às metas fiscais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida ajuda a cumprir a meta fiscal.",
+    "Apoiadores argumentam que dá segurança à execução do orçamento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que regras temporárias criam insegurança para empresas e beneficiários.",
+    "Opositores argumentam que a solução definitiva exige reforma das despesas obrigatórias."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

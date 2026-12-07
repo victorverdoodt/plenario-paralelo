@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite usar recursos do FGO para garantir crédito do Pronaf",
+  "resumo": "O projeto autoriza o uso de recursos não comprometidos do Fundo Garantidor de Operações para cobrir operações de crédito do Pronaf, o programa de crédito à agricultura familiar.",
+  "argumentos_favor": [
+    "Defensores afirmam que a garantia amplia o crédito para pequenos agricultores.",
+    "Apoiadores argumentam que o fundo tem recursos parados."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o fundo foi criado para pequenas empresas urbanas.",
+    "Opositores argumentam que o risco de inadimplência pode consumir os recursos."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

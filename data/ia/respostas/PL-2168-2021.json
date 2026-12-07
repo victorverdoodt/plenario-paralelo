@@ -1,0 +1,29 @@
+{
+  "titulo": "Declara de utilidade pública obras de irrigação e de água para animais",
+  "resumo": "O projeto altera o Código Florestal para considerar de utilidade pública as obras de infraestrutura de irrigação e de dessedentação animal, o que permite sua instalação em áreas de preservação permanente.",
+  "argumentos_favor": [
+    "Defensores afirmam que a irrigação é essencial para a produção, sobretudo no semiárido.",
+    "Apoiadores argumentam que a burocracia impede obras simples de captação de água."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medida abre áreas de preservação permanente à intervenção.",
+    "Opositores argumentam que a irrigação sem controle agrava a crise hídrica."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.5,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

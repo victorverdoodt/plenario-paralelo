@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova emendas à convenção que cria a Organização Marítima Internacional",
+  "resumo": "O projeto aprova emendas à Convenção Constitutiva da Organização Marítima Internacional, adotadas em 2021, que ampliam o conselho da organização e mudam regras de funcionamento.",
+  "argumentos_favor": [
+    "Defensores afirmam que as emendas ampliam a representação de países como o Brasil.",
+    "Apoiadores argumentam que a participação na organização protege interesses da navegação brasileira."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}
