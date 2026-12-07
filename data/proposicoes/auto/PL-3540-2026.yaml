@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3540-2026
+titulo: 'PL 3540/2026: Fixa a alíquota de CSLL das resseguradoras locais e libera a compensação de prejuízos do setor'
+ementa: Altera a Lei nº 7.689, de 15 de dezembro de 1988, e a Lei nº 8.981, de 20 de janeiro de 1995, para fixar alíquota de Contribuição Social sobre Lucro Líquido – CSLL das sociedades resseguradoras locais e para afastar o limite de compensação de prejuízos fiscais e bases de cálculo negativas relativas às atividades de resseguro e retrocessão.
+resumo: O projeto fixa a alíquota da Contribuição Social sobre o Lucro Líquido das resseguradoras locais e afasta, para as atividades de resseguro e retrocessão, o limite de compensação de prejuízos fiscais.
+argumentos_favor:
+- Defensores afirmam que a medida iguala a tributação das resseguradoras locais à de concorrentes estrangeiras.
+- Apoiadores argumentam que um mercado de resseguro forte é essencial para seguros agrícolas e de grandes obras.
+argumentos_contra:
+- Críticos apontam que o benefício reduz a arrecadação em favor de um setor financeiro.
+- Opositores argumentam que exceções ao limite de compensação de prejuízos abrem precedente para outros setores.
+posicao:
+  economica: 0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3540/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637883
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3158459
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3a54f5e798ced29f795a42a83565f0b3fe7cfff65344f1211df93420b1f910fe
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

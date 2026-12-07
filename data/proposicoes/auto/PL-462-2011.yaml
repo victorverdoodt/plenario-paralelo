@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-462-2011
+titulo: 'PL 462/2011: Permite pagar o aluguel residencial com desconto em folha de pagamento'
+ementa: Institui a consignação em folha de pagamento de aluguéis residenciais.
+resumo: O projeto altera a Lei do Inquilinato para autorizar que servidores e empregados paguem o aluguel residencial por consignação em folha, com limite percentual do salário líquido e repasse do empregador ao locador.
+argumentos_favor:
+- Defensores afirmam que o desconto em folha reduz o risco do locador e pode dispensar fiador ou caução.
+- Apoiadores argumentam que a medida facilita o acesso à moradia alugada.
+argumentos_contra:
+- Críticos afirmam que o desconto compromete a renda do trabalhador e reduz sua margem para outras despesas.
+- Opositores argumentam que a obrigação de repasse cria custos e responsabilidades para o empregador.
+posicao:
+  economica: 0.2
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 462/2011 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=492267
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=841208
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 069883a1f0ca0fef3e9eda4a0522db7b4812ee02a06f2c8fa7b41ec9932caf0e
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

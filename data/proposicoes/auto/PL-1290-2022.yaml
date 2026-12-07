@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1290-2022
+titulo: 'PL 1290/2022: Atualiza os valores de custas e emolumentos da Justiça do Trabalho pela inflação'
+ementa: Altera o Decreto-lei n., 5.452, de 01 de maio de 1943 (Consolidação das Leis do Trabalho - CLT) para dispor sobre a atualização dos valores de custas e emolumentos devidos no âmbito da Justiça do Trabalho.
+resumo: O projeto altera a CLT para atualizar os valores de custas e emolumentos cobrados na Justiça do Trabalho, com correção pelo INPC.
+argumentos_favor:
+- Defensores afirmam que os valores estão defasados há anos e não cobrem os custos dos serviços.
+- Apoiadores argumentam que a correção automática evita novas defasagens.
+argumentos_contra:
+- Críticos afirmam que custas maiores dificultam o acesso do trabalhador à Justiça.
+- Opositores argumentam que a correção deveria ter limites para não pesar sobre quem tem menos renda.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Direito e Justiça
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1290/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323657
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2172017
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e1700f6d024b0260736d792bb8b0c57a6ae47380e2dd82e5cefbb6bdbd8753ce
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

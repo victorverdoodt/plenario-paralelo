@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria campanha sobre engasgo e obriga estabelecimentos a afixar cartazes da manobra de desobstrução",
+  "resumo": "O projeto institui a campanha nacional permanente Recrutando Anjos e obriga escolas e outros estabelecimentos a afixar cartazes que ensinam manobras para desobstruir as vias respiratórias, como a manobra de Heimlich. Também altera o ECA sobre o tema.",
+  "argumentos_favor": [
+    "Defensores afirmam que saber a manobra salva vidas, principalmente de crianças.",
+    "Apoiadores argumentam que o custo de um cartaz é baixo diante do benefício."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a obrigação gera custo e fiscalização para pequenos estabelecimentos.",
+    "Opositores argumentam que cartazes têm pouco efeito sem treinamento prático."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

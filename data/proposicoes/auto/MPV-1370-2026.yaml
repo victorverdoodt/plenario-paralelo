@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1370-2026
+titulo: 'MPV 1370/2026: Cria exame nacional obrigatório para formandos de medicina exercerem a profissão'
+ementa: Altera a Lei nº 12.871, de 22 de outubro de 2013, a Lei nº 3.268, de 30 de setembro de 1957, a Lei nº 6.932, de 7 de julho de 1981, a Lei nº 13.959, de 18 de dezembro de 2019, e a Lei nº 10.861, de 14 de abril de 2004, para dispor sobre o Exame Nacional de Avaliação da  Formação Médica.
+resumo: A medida cria o Exame Nacional de Avaliação da Formação Médica, aplicado a estudantes de medicina, e um sistema nacional de avaliação da residência médica. A aprovação passa a ser exigida para a inscrição no Conselho Regional de Medicina, com reflexos no Mais Médicos e no Revalida.
+argumentos_favor:
+- Defensores afirmam que a expansão de cursos de medicina sem qualidade exige um filtro para proteger os pacientes.
+- Apoiadores argumentam que o exame avalia também as faculdades e pressiona por melhor formação.
+argumentos_contra:
+- Críticos afirmam que o exame transfere ao estudante a responsabilidade por falhas das faculdades.
+- Opositores argumentam que a exigência pode reduzir a oferta de médicos em regiões carentes.
+posicao:
+  distribuicao: 0.3
+efeitos: []
+locais: []
+temas:
+- Educação
+- Saúde
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1370/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634542
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157736
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 023205d38561fa5f877b9dd306948c0e185ae86a8313c9a00cb13db1849e5095
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Institui o Plano Nacional de Cultura para 2025 a 2035",
+  "resumo": "O projeto aprova o Plano Nacional de Cultura para o decênio 2025-2035, com diretrizes, objetivos e metas da política cultural.",
+  "argumentos_favor": [
+    "Defensores afirmam que o plano dá previsibilidade e continuidade às políticas culturais.",
+    "Apoiadores argumentam que as metas permitem acompanhar e cobrar resultados."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que planos decenais costumam ter metas não cumpridas por falta de recursos.",
+    "Opositores argumentam que o plano direciona recursos públicos a prioridades definidas pelo governo da vez."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui teste vocacional não avaliativo no Saeb e no Enem",
+  "resumo": "O projeto inclui um teste vocacional, sem efeito na nota, nas edições do Saeb do 3º ano do ensino médio e do Enem, para ajudar os jovens a decidir o que estudar e em que trabalhar.",
+  "argumentos_favor": [
+    "Defensores afirmam que muitos jovens escolhem cursos sem orientação e acabam desistindo.",
+    "Apoiadores argumentam que aproveitar provas que já existem barateia a aplicação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o teste alonga provas já longas e cansativas.",
+    "Opositores argumentam que testes vocacionais padronizados têm pouca validade científica."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

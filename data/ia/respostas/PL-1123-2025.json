@@ -1,0 +1,38 @@
+{
+  "titulo": "Obriga o SUS a aceitar exames feitos em serviços privados",
+  "resumo": "O projeto altera a Lei Orgânica da Saúde para obrigar as unidades do SUS a aceitarem exames realizados em serviços privados de saúde.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra evita repetir exames já feitos, poupando tempo do paciente e dinheiro público.",
+    "Apoiadores argumentam que a medida reduz filas para exames no SUS."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que exames de qualidade desconhecida podem levar a diagnósticos errados.",
+    "Opositores argumentam que a decisão sobre aceitar um exame deve caber ao profissional que atende."
+  ],
+  "posicao": {
+    "economica": 0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "servicos_publicos",
+      "tipo": "absoluto",
+      "valor": 0.1,
+      "defasagem_dias": 180,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

@@ -1,0 +1,33 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 305 milhões para defesa civil após chuvas em PE, PB e RS",
+  "resumo": "A medida abre crédito extraordinário de R$ 305 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos financiam ações de defesa civil, socorro e assistência a vítimas de chuvas e desastres em Pernambuco, Paraíba e Rio Grande do Sul.",
+  "argumentos_favor": [
+    "Defensores afirmam que as vítimas de enchentes precisam de socorro imediato.",
+    "Apoiadores argumentam que a mudança do clima tem tornado esses eventos mais frequentes e graves."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.",
+    "Opositores argumentam que a resposta a desastres recorrentes deveria estar prevista no orçamento regular."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "PE",
+    "PB",
+    "RS"
+  ],
+  "confianca": "alta"
+}

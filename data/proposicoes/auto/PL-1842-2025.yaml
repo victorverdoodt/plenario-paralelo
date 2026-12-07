@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1842-2025
+titulo: 'PL 1842/2025: Reconhece o futebol como patrimônio cultural imaterial do Brasil'
+ementa: Reconhece o futebol praticado no Brasil como manifestação da cultura nacional e patrimônio cultural imaterial do povo brasileiro.
+resumo: O projeto reconhece o futebol praticado no Brasil como manifestação da cultura nacional e patrimônio cultural imaterial do povo brasileiro. É um reconhecimento simbólico.
+argumentos_favor:
+- Defensores afirmam que o futebol é parte central da identidade cultural brasileira.
+- Apoiadores argumentam que o reconhecimento pode apoiar ações de preservação da memória do esporte.
+argumentos_contra:
+- Críticos afirmam que reconhecimentos por lei têm pouco efeito prático.
+- Opositores argumentam que o registro de patrimônio imaterial deveria seguir o processo técnico do Iphan.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Esporte e Lazer
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1842/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500126
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891294
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0bb9c197dd13529a5665adb195625046d03910e5145ab3f8e9bd02fb174786b9
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

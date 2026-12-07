@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta o limite de faturamento e de empregados do Microempreendedor Individual",
+  "resumo": "O projeto altera o Estatuto da Microempresa para aumentar o limite de receita bruta anual do Microempreendedor Individual e o número de empregados que ele pode contratar.",
+  "argumentos_favor": [
+    "Defensores afirmam que o limite está defasado e empurra pequenos negócios para a informalidade.",
+    "Apoiadores argumentam que permitir mais empregados gera emprego formal."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o MEI paga pouca contribuição e a ampliação aumenta a perda de arrecadação e o déficit da Previdência.",
+    "Opositores argumentam que empresas maiores podem migrar para o MEI só para pagar menos imposto."
+  ],
+  "posicao": {
+    "economica": 0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

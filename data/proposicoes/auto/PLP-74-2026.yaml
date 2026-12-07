@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-74-2026
+titulo: 'PLP 74/2026: Afasta regras da LDO de 2026 para garantir benefícios tributários como o regime de datacenters'
+ementa: Dispõe sobre regras relativas a benefícios tributários e despesas obrigatórias no exercício de 2026.
+resumo: O projeto define regras sobre benefícios tributários e despesas obrigatórias em 2026, afastando exigências da Lei de Diretrizes Orçamentárias para dar segurança jurídica a benefícios como o regime especial de datacenters.
+argumentos_favor:
+- Defensores afirmam que a medida dá segurança a investimentos já anunciados.
+- Apoiadores argumentam que o regime de datacenters atrai investimento em tecnologia.
+argumentos_contra:
+- Críticos afirmam que afastar regras fiscais para criar benefícios enfraquece o controle do orçamento.
+- Opositores apontam que a renúncia reduz a arrecadação.
+posicao:
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 74/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611313
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102864
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 440f17ea85e425827837d479d89a023dd352eacc142d27a207a242f371530b80
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Prevê cassação da carteira de motorista de quem abandona animal na rua usando veículo",
+  "resumo": "O projeto altera o Código de Trânsito para prever a cassação da habilitação de quem usar veículo para abandonar animal em via pública.",
+  "argumentos_favor": [
+    "Defensores afirmam que o abandono de animais é crime frequente e precisa de punição que doa no bolso e na rotina.",
+    "Apoiadores argumentam que o uso do veículo para o abandono justifica sanção de trânsito."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a sanção mistura infração de trânsito com crime ambiental e é desproporcional.",
+    "Opositores argumentam que a comprovação do abandono com uso do veículo é difícil."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

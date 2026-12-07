@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3904-2023
+titulo: 'PL 3904/2023: Cria a política nacional de agroecologia e produção orgânica'
+ementa: Institui a Política Nacional de Agroecologia e Produção Orgânica.
+resumo: O projeto institui a Política Nacional de Agroecologia e Produção Orgânica, com diretrizes para apoiar a agricultura familiar, orgânica e sustentável.
+argumentos_favor:
+- Defensores afirmam que a agroecologia reduz o uso de agrotóxicos e gera renda para a agricultura familiar.
+- Apoiadores argumentam que transformar a política em lei garante continuidade entre governos.
+argumentos_contra:
+- Críticos afirmam que a política pode direcionar recursos a um modelo de produção em detrimento de outros.
+- Opositores argumentam que a política já existe por decreto e a lei adiciona pouco.
+posicao:
+  distribuicao: -0.1
+  ambiente: -0.4
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3904/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2379032
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2311850
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2eddb95c698439eda4fb0ca7bedbc9daf505dd8925402c50fcde293ac585942d
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

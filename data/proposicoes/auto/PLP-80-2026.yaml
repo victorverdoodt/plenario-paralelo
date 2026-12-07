@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-80-2026
+titulo: 'PLP 80/2026: Prorroga a isenção do adicional de frete da marinha mercante para portos do Norte e do Nordeste'
+ementa: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) prevista no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997, nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.
+resumo: O projeto prorroga a não incidência do Adicional ao Frete para Renovação da Marinha Mercante na navegação de cabotagem, fluvial e lacustre com origem ou destino em portos do Norte ou do Nordeste.
+argumentos_favor:
+- Defensores afirmam que a isenção reduz o custo do frete para regiões distantes dos grandes centros.
+- Apoiadores argumentam que o benefício estimula a navegação e o desenvolvimento regional.
+argumentos_contra:
+- Críticos afirmam que a renúncia reduz recursos do fundo que financia a indústria naval.
+- Opositores argumentam que benefícios temporários prorrogados sem fim viram privilégio permanente.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 80/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611992
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3104722
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6d4e99be6de09c00b79930e88234f3249ede20002564a55aa2f8b623c1bc437d
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

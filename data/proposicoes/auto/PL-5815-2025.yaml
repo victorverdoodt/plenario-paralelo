@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5815-2025
+titulo: 'PL 5815/2025: Cria programa de acompanhamento anual médico e psicossocial de crianças e adolescentes'
+ementa: Institui e cria o Programa Nacional de Acompanhamento Anual Pediátrico/Médico e Emocional/Psicossocial da Infância e Adolescência - PNAPE, com o objetivo de colocar crianças e adolescentes, os filhos da sociedade brasileira, a salvo das mais  diversas forma de transtorno mental, negligência, discriminação, exploração, violência, automutilação, crueldade, opressão, tráfico humano e especialmente prevenindo abuso e exploração sexual (Lei Augusto Cury). A partir da Lei Augusto Cury o Estado brasileiro não será apenas o  responsável teórico pelo desenvolvimento saudável dos seus filhos, mas acompanhará anualmente este desenvolvimento! Os predadores sexuais, em destaque, saberão que o Estado Brasileiro estará de olho em suas crianças e adolescentes através de escuta ativa e periódica.
+resumo: O projeto institui o Programa Nacional de Acompanhamento Anual Pediátrico e Psicossocial da Infância e Adolescência. Prevê avaliação anual da saúde física e emocional de crianças e adolescentes, com escuta periódica, para prevenir transtornos mentais, negligência, violência e abuso sexual.
+argumentos_favor:
+- Defensores afirmam que o acompanhamento anual permite identificar cedo sinais de abuso e sofrimento mental.
+- Apoiadores argumentam que a escuta periódica protege crianças que não têm a quem recorrer.
+argumentos_contra:
+- Críticos afirmam que o SUS não tem profissionais suficientes para avaliar todas as crianças todo ano.
+- Opositores argumentam que a avaliação obrigatória interfere na autonomia das famílias.
+posicao:
+  liberdades: 0.1
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5815/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2584437
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3045101
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 73514d3fa0734f34733b12229466dca370cc1a290c083c51ac76cc383af42617
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

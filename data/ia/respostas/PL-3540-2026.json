@@ -1,0 +1,29 @@
+{
+  "titulo": "Fixa a alíquota de CSLL das resseguradoras locais e libera a compensação de prejuízos do setor",
+  "resumo": "O projeto fixa a alíquota da Contribuição Social sobre o Lucro Líquido das resseguradoras locais e afasta, para as atividades de resseguro e retrocessão, o limite de compensação de prejuízos fiscais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida iguala a tributação das resseguradoras locais à de concorrentes estrangeiras.",
+    "Apoiadores argumentam que um mercado de resseguro forte é essencial para seguros agrícolas e de grandes obras."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o benefício reduz a arrecadação em favor de um setor financeiro.",
+    "Opositores argumentam que exceções ao limite de compensação de prejuízos abrem precedente para outros setores."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

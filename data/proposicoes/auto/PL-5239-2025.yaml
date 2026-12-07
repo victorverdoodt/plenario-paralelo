@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5239-2025
+titulo: 'PL 5239/2025: Prevê a primeira consulta ginecológica para meninas a partir dos 10 anos no SUS'
+ementa: Dispõe sobre a viabilização da primeira consulta ginecológica a partir dos 10 anos de idade no âmbito do Sistema Único de Saúde – SUS, visando à promoção da saúde reprodutiva e preventiva de meninas.
+resumo: O projeto prevê a oferta, no SUS, da primeira consulta ginecológica a partir dos 10 anos de idade, para promover a saúde reprodutiva e preventiva de meninas.
+argumentos_favor:
+- Defensores afirmam que a consulta precoce orienta sobre saúde, previne doenças e pode identificar abusos.
+- Apoiadores argumentam que muitas meninas não têm acesso a orientação em casa.
+argumentos_contra:
+- Críticos afirmam que a idade é precoce e o tema deveria ser decidido pela família.
+- Opositores argumentam que a atenção primária já pode fazer essa orientação.
+posicao:
+  social: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5239/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572799
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3023773
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f10830705b669047ad9666d3d4904b4ff8c8561acbf9fd467679bcc07fe9032e
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

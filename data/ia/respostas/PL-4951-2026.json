@@ -1,0 +1,31 @@
+{
+  "titulo": "Cria a Universidade Federal da Fronteira Norte a partir de campus da Unifap em Oiapoque",
+  "resumo": "O projeto cria a Universidade Federal da Fronteira Norte, por desmembramento de campus da Universidade Federal do Amapá em Oiapoque, com atividades de ensino, pesquisa e extensão.",
+  "argumentos_favor": [
+    "Defensores afirmam que a universidade leva ensino superior a uma região de fronteira isolada.",
+    "Apoiadores argumentam que a instituição estimula o desenvolvimento regional e a cooperação com a Guiana Francesa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que criar uma universidade aumenta despesas permanentes com pessoal e estrutura.",
+    "Opositores argumentam que fortalecer o campus existente seria mais barato."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0.1,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "AP"
+  ],
+  "confianca": "alta"
+}

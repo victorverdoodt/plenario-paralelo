@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna crime usar drones para entregar objetos em presídios",
+  "resumo": "O projeto altera o Código Penal para criar crime de usar drones no espaço aéreo de presídios, inclusive para entregar objetos a presos, com pena de reclusão e multa.",
+  "argumentos_favor": [
+    "Defensores afirmam que drones têm sido usados para levar celulares, drogas e armas a presídios.",
+    "Apoiadores argumentam que o crime específico facilita a punição."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a conduta já pode ser punida por outros tipos penais.",
+    "Opositores argumentam que o problema exige tecnologia de bloqueio, não apenas nova lei penal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

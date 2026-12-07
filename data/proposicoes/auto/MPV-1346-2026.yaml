@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1346-2026
+titulo: 'MPV 1346/2026: Abre crédito extraordinário de R$ 20 milhões para assentamentos rurais atingidos por desastre no Paraná'
+ementa: Abre crédito extraordinário, em favor do Ministério do Desenvolvimento Agrário e Agricultura Familiar e de Operações Oficiais de Crédito, no valor de R$ 20.429.000,00, para os fins que especifica.
+resumo: A medida abre crédito extraordinário de cerca de R$ 20 milhões para o Ministério do Desenvolvimento Agrário e operações oficiais de crédito. Os recursos financiam crédito-instalação para famílias assentadas em municípios do Paraná atingidos por desastre climático, para recuperar a produção.
+argumentos_favor:
+- Defensores afirmam que famílias assentadas perderam a produção e precisam de apoio rápido para recomeçar.
+- Apoiadores argumentam que o valor é pequeno e direcionado a quem foi atingido.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.
+- Opositores argumentam que a resposta a desastres recorrentes deveria estar prevista no orçamento regular.
+posicao:
+  distribuicao: -0.1
+  orcamento: -0.1
+efeitos: []
+locais:
+- PR
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1346/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612633
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106415
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4f0fa46332a6f608bd658ce84709ee445f75d7f5a28c8b931bae96c16de6e8f2
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

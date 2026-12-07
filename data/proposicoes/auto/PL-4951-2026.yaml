@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4951-2026
+titulo: 'PL 4951/2026: Cria a Universidade Federal da Fronteira Norte a partir de campus da Unifap em Oiapoque'
+ementa: Cria a Universidade Federal da Fronteira Norte.
+resumo: O projeto cria a Universidade Federal da Fronteira Norte, por desmembramento de campus da Universidade Federal do Amapá em Oiapoque, com atividades de ensino, pesquisa e extensão.
+argumentos_favor:
+- Defensores afirmam que a universidade leva ensino superior a uma região de fronteira isolada.
+- Apoiadores argumentam que a instituição estimula o desenvolvimento regional e a cooperação com a Guiana Francesa.
+argumentos_contra:
+- Críticos afirmam que criar uma universidade aumenta despesas permanentes com pessoal e estrutura.
+- Opositores argumentam que fortalecer o campus existente seria mais barato.
+posicao:
+  federacao: 0.1
+  orcamento: -0.1
+efeitos: []
+locais:
+- AP
+temas:
+- Administração Pública
+- Educação
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4951/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642328
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169586
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2cbca9c29366e5fbad0b08c0a75c3800ed3428f147414adec9fdc4cf7984efb7
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3220-2025
+titulo: 'PL 3220/2025: Cria o Dia Nacional da Consolidação da Independência do Brasil'
+ementa: Institui o Dia Nacional da Consolidação da Independência do Brasil.
+resumo: O projeto institui no calendário oficial o Dia Nacional da Consolidação da Independência do Brasil, em julho. A data é comemorativa.
+argumentos_favor:
+- Defensores afirmam que a data lembra as lutas que consolidaram a independência, como na Bahia.
+- Apoiadores argumentam que a data valoriza a história regional.
+argumentos_contra:
+- Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3220/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531613
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2948514
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3df0f74e3fe95e4983a8991e1fc497d6fd1ea40f3e04daf3361e6d61740ebd50
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

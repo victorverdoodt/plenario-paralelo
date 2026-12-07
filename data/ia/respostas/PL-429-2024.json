@@ -1,0 +1,29 @@
+{
+  "titulo": "Atualiza as custas da Justiça Federal e cria fundo especial para o tribunal",
+  "resumo": "O projeto define novas regras para as custas judiciais na Justiça Federal, cria o Fundo Especial da Justiça Federal e revoga a lei de custas de 1996.",
+  "argumentos_favor": [
+    "Defensores afirmam que as custas estão defasadas e que o fundo dá recursos para modernizar a Justiça Federal.",
+    "Apoiadores argumentam que quem usa o serviço judicial deve arcar com parte do custo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que custas maiores dificultam o acesso à Justiça.",
+    "Opositores argumentam que fundos vinculados reduzem o controle orçamentário."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

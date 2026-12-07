@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a política nacional de agroecologia e produção orgânica",
+  "resumo": "O projeto institui a Política Nacional de Agroecologia e Produção Orgânica, com diretrizes para apoiar a agricultura familiar, orgânica e sustentável.",
+  "argumentos_favor": [
+    "Defensores afirmam que a agroecologia reduz o uso de agrotóxicos e gera renda para a agricultura familiar.",
+    "Apoiadores argumentam que transformar a política em lei garante continuidade entre governos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a política pode direcionar recursos a um modelo de produção em detrimento de outros.",
+    "Opositores argumentam que a política já existe por decreto e a lei adiciona pouco."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.4,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

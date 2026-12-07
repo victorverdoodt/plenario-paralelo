@@ -1,0 +1,29 @@
+{
+  "titulo": "Proíbe o contingenciamento do fundo de universalização das telecomunicações",
+  "resumo": "O projeto altera a Lei de Responsabilidade Fiscal para proibir o bloqueio de despesas do Fundo de Universalização dos Serviços de Telecomunicações (Fust). Também altera a lei do fundo para ajustar regras de seus programas.",
+  "argumentos_favor": [
+    "Defensores afirmam que o dinheiro do Fust é arrecadado para levar internet a quem não tem e não deve ficar parado.",
+    "Apoiadores argumentam que a medida acelera a conexão de escolas e áreas remotas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que blindar despesas do contingenciamento reduz a flexibilidade para cumprir as metas fiscais.",
+    "Opositores argumentam que cada nova exceção enfraquece a Lei de Responsabilidade Fiscal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.3
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

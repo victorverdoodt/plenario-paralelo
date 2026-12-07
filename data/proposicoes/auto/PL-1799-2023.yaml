@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1799-2023
+titulo: 'PL 1799/2023: Cria campanha de avaliação periódica e prevenção em saúde da mulher'
+ementa: Institui campanha para avaliação completa e periódica da saúde da mulher por profissional de saúde e para a promoção da conscientização acerca da importância da prevenção de doenças.
+resumo: O projeto institui campanha para incentivar a avaliação completa e periódica da saúde da mulher por profissional de saúde e para conscientizar sobre a prevenção de doenças.
+argumentos_favor:
+- Defensores afirmam que a prevenção e o diagnóstico precoce salvam vidas e reduzem custos.
+- Apoiadores argumentam que muitas mulheres só procuram atendimento quando a doença está avançada.
+argumentos_contra:
+- Críticos afirmam que campanhas têm efeito limitado sem ampliar o acesso a consultas e exames.
+- Opositores argumentam que a lei repete ações que o SUS já realiza.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1799/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355750
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257544
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6c2fc35cfdc5c53e8c6c26b108be2a58f172b4fdfc05626215bcf4af5bc402a1
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

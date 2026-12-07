@@ -1,0 +1,33 @@
+{
+  "titulo": "Autoriza apoio financeiro a produtores de cana do Nordeste e crédito para renovar caminhões",
+  "resumo": "O projeto autoriza apoio financeiro, em 2026, aos produtores independentes de cana-de-açúcar do Nordeste afetados por prejuízos e pelas tarifas dos Estados Unidos. Também destina recursos de fundos federais a linhas de financiamento para renovação de frota de caminhões.",
+  "argumentos_favor": [
+    "Defensores afirmam que os produtores do Nordeste foram atingidos por clima adverso e tarifas externas e precisam de ajuda.",
+    "Apoiadores argumentam que renovar a frota reduz custos e poluição no transporte."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o apoio a um setor específico tem custo para o Tesouro.",
+    "Opositores argumentam que usar recursos de fundos de ciência e exportação para outros fins desvia sua finalidade."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [
+    "PE",
+    "AL",
+    "PB"
+  ],
+  "confianca": "media"
+}

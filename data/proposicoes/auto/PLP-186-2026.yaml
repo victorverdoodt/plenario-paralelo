@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-186-2026
+titulo: 'PLP 186/2026: Aumenta o limite de faturamento e de empregados do Microempreendedor Individual'
+ementa: Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para dispor sobre o limite de receita bruta anual e o número de empregados do Microempreendedor Individual.
+resumo: O projeto altera o Estatuto da Microempresa para aumentar o limite de receita bruta anual do Microempreendedor Individual e o número de empregados que ele pode contratar.
+argumentos_favor:
+- Defensores afirmam que o limite está defasado e empurra pequenos negócios para a informalidade.
+- Apoiadores argumentam que permitir mais empregados gera emprego formal.
+argumentos_contra:
+- Críticos apontam que o MEI paga pouca contribuição e a ampliação aumenta a perda de arrecadação e o déficit da Previdência.
+- Opositores argumentam que empresas maiores podem migrar para o MEI só para pagar menos imposto.
+posicao:
+  economica: 0.3
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 186/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635476
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3153934
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 32e8dedb17a43facf0947f04c3e21ddf832762f1f7ebb1d1e53b7874b62b1230
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

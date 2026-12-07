@@ -1,0 +1,38 @@
+{
+  "titulo": "Altera o programa de revisão de benefícios do INSS para incluir o BPC e reduzir prazos de análise",
+  "resumo": "A medida altera a lei do Programa de Gerenciamento de Benefícios do INSS e da perícia médica federal. Ajusta regras de revisão e reavaliação de benefícios previdenciários e assistenciais, incluindo o Benefício de Prestação Continuada, e busca reduzir o prazo de análise dos processos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida reduz filas e acelera a resposta a quem pede benefício.",
+    "Apoiadores argumentam que revisar o BPC identifica pagamentos indevidos e protege o orçamento da assistência."
+  ],
+  "argumentos_contra": [
+    "Críticos temem que a revisão leve ao corte de benefícios de idosos e pessoas com deficiência pobres.",
+    "Opositores argumentam que metas de produtividade podem reduzir a qualidade das análises."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.3
+  },
+  "efeitos": [
+    {
+      "indicador": "servicos_publicos",
+      "tipo": "absoluto",
+      "valor": 0.1,
+      "defasagem_dias": 90,
+      "duracao_dias": 730,
+      "persistente": false
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

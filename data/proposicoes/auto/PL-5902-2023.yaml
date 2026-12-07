@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5902-2023
+titulo: 'PL 5902/2023: Torna crime usar drones para entregar objetos em presídios'
+ementa: Altera o Decreto-Lei nº 2848, de 07 de dezembro de 1940 – Código Penal, para dispor sobre o uso de drones no espaço aéreo dos presídios.
+resumo: O projeto altera o Código Penal para criar crime de usar drones no espaço aéreo de presídios, inclusive para entregar objetos a presos, com pena de reclusão e multa.
+argumentos_favor:
+- Defensores afirmam que drones têm sido usados para levar celulares, drogas e armas a presídios.
+- Apoiadores argumentam que o crime específico facilita a punição.
+argumentos_contra:
+- Críticos afirmam que a conduta já pode ser punida por outros tipos penais.
+- Opositores argumentam que o problema exige tecnologia de bloqueio, não apenas nova lei penal.
+posicao:
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5902/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2410357
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2371207
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 847419e7d92c9a95cba09cca4cf9821439372be2ce58f957ac5e72ecf9725d16
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

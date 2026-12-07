@@ -1,0 +1,29 @@
+{
+  "titulo": "Reconhece o futebol como patrimônio cultural imaterial do Brasil",
+  "resumo": "O projeto reconhece o futebol praticado no Brasil como manifestação da cultura nacional e patrimônio cultural imaterial do povo brasileiro. É um reconhecimento simbólico.",
+  "argumentos_favor": [
+    "Defensores afirmam que o futebol é parte central da identidade cultural brasileira.",
+    "Apoiadores argumentam que o reconhecimento pode apoiar ações de preservação da memória do esporte."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que reconhecimentos por lei têm pouco efeito prático.",
+    "Opositores argumentam que o registro de patrimônio imaterial deveria seguir o processo técnico do Iphan."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

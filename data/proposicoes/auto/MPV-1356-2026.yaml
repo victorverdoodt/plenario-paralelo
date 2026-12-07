@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1356-2026
+titulo: 'MPV 1356/2026: Abre crédito extraordinário de R$ 305 milhões para defesa civil após chuvas em PE, PB e RS'
+ementa: Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 305.000.000,00, para o fim que especifica.
+resumo: A medida abre crédito extraordinário de R$ 305 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos financiam ações de defesa civil, socorro e assistência a vítimas de chuvas e desastres em Pernambuco, Paraíba e Rio Grande do Sul.
+argumentos_favor:
+- Defensores afirmam que as vítimas de enchentes precisam de socorro imediato.
+- Apoiadores argumentam que a mudança do clima tem tornado esses eventos mais frequentes e graves.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.
+- Opositores argumentam que a resposta a desastres recorrentes deveria estar prevista no orçamento regular.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais:
+- PE
+- PB
+- RS
+temas:
+- Cidades e Desenvolvimento Urbano
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1356/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620930
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3124367
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 427a1d20bdcce261e0be8a8aae5808490e408737806d1a05aae2a1a167812cd6
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

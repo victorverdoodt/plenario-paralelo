@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1123-2025
+titulo: 'PL 1123/2025: Obriga o SUS a aceitar exames feitos em serviços privados'
+ementa: Altera a Lei nº 8.080, de 19 de setembro de 1990, para determinar a aceitação, pelas unidades do Sistema Único de Saúde (SUS), de exames realizados em serviços privados.
+resumo: O projeto altera a Lei Orgânica da Saúde para obrigar as unidades do SUS a aceitarem exames realizados em serviços privados de saúde.
+argumentos_favor:
+- Defensores afirmam que a regra evita repetir exames já feitos, poupando tempo do paciente e dinheiro público.
+- Apoiadores argumentam que a medida reduz filas para exames no SUS.
+argumentos_contra:
+- Críticos afirmam que exames de qualidade desconhecida podem levar a diagnósticos errados.
+- Opositores argumentam que a decisão sobre aceitar um exame deve caber ao profissional que atende.
+posicao:
+  economica: 0.1
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.1
+  defasagem_dias: 180
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1123/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487836
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869401
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: fa11525a55b273dc2e1099154f2096972f9b7866daa7f34503c5ce2ff802a509
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: baixa
+  ajustes: []

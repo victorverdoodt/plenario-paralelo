@@ -1,0 +1,31 @@
+{
+  "titulo": "Cria a Rota Turística da Fé Jardim da Imaculada, em Cidade Ocidental (GO)",
+  "resumo": "O projeto cria a Rota Turística da Fé Jardim da Imaculada, no município de Cidade Ocidental, em Goiás, ligada a festa religiosa realizada em dezembro.",
+  "argumentos_favor": [
+    "Defensores afirmam que o turismo religioso gera renda para a região do entorno do Distrito Federal.",
+    "Apoiadores argumentam que o reconhecimento ajuda a divulgar a festa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o Estado laico não deveria criar rotas ligadas a uma religião.",
+    "Opositores argumentam que o tema é local e não precisa de lei federal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0.2,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "GO"
+  ],
+  "confianca": "alta"
+}

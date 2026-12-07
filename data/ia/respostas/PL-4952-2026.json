@@ -1,0 +1,32 @@
+{
+  "titulo": "Transforma os Cefets de Minas Gerais e do Rio de Janeiro em universidades federais",
+  "resumo": "O projeto transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro em universidades federais de ciência e inovação, alterando a lei da rede federal de educação profissional.",
+  "argumentos_favor": [
+    "Defensores afirmam que as instituições já oferecem graduação e pós-graduação e merecem o status de universidade.",
+    "Apoiadores argumentam que a mudança dá autonomia e atrai recursos para pesquisa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a transformação pode reduzir o foco no ensino técnico de nível médio.",
+    "Opositores argumentam que a mudança tende a aumentar custos com pessoal e estrutura."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "MG",
+    "RJ"
+  ],
+  "confianca": "alta"
+}

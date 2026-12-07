@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5538-2019
+titulo: 'PL 5538/2019: Cria programa nacional de assistência integral às pessoas com epilepsia'
+ementa: Institui o Programa Nacional de Assistência Integral às Pessoas com Epilepsia.
+resumo: O projeto institui o Programa Nacional de Assistência Integral às Pessoas com Epilepsia no SUS, com diretrizes para diagnóstico, tratamento e acompanhamento.
+argumentos_favor:
+- Defensores afirmam que muitas pessoas com epilepsia ficam sem diagnóstico e tratamento adequados.
+- Apoiadores argumentam que o programa reduz o preconceito e melhora a qualidade de vida dos pacientes.
+argumentos_contra:
+- Críticos afirmam que programas por doença fragmentam o SUS.
+- Opositores argumentam que a lei não indica de onde virão os recursos.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5538/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2225432
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1821308
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ed149430569ee15657b6831da59fe5408fea82b91c33d5dfb36c829a5c8e5126
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []
