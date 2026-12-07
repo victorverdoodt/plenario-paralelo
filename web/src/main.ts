@@ -182,7 +182,7 @@ async function iniciar() {
   const marcarAba = () => abas.querySelectorAll<HTMLButtonElement>("button[data-id]").forEach((b) => b.classList.toggle("ativa", b.dataset.id === socId));
   desenharAbas();
   $("#montar").onclick = () => montador.abrir();
-  const projecoes = new Projecoes(r, () => socId);
+  const projecoes = new Projecoes(r, () => socId, baseDados() + "auditoria.json");
   $("#abrir-projecoes").onclick = () => projecoes.abrir();
   // Clicar num indicador abre o gráfico dele.
   $("#indicadores").addEventListener("click", (e) => {

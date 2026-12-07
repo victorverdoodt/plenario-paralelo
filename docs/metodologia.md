@@ -240,7 +240,28 @@ A rodada diária roda os cenários com `--set hoje=<data>`. O cenário base tem 
 
 **Faixa de incerteza.** A calibração separa os últimos 6 meses com dado real e mede o erro do modelo neles sem tê-los usado (`erro_validacao`). O resultado publica esse erro por indicador em `incerteza`. O site desenha a faixa de 80% (P10 a P90) em volta da sociedade escolhida: ±1,28 × erro × √(meses desde hoje ÷ 6). Indicador sem série oficial (serviços, segurança, meio ambiente, liberdades) não tem como medir o erro, e a projeção aparece sem faixa.
 
-**Ainda não entra** (próximos passos): as expectativas do boletim Focus do Banco Central como choques futuros (IPCA, Selic, câmbio, PIB), o voto da plataforma decidindo a Direta a partir da data em que a votação fecha, e a comparação "projetamos X, aconteceu Y".
+**Registro e auditoria das projeções.** Toda rodada diária guarda uma foto do que o cenário base projetava naquele
+dia (`fotografar`): o valor no último dia de cada mês, do mês de hoje até o fim do horizonte, por sociedade e indicador,
+com o erro que desenhava a faixa, a versão do motor e o hash da entrada. A foto vai para `data/projecoes/base/<dia>.json`
+no mesmo commit dos dados que a geraram e nunca é refeita, então o histórico do git prova o que foi projetado e quando.
+Depois, o comando `auditar` confere as fotos com o dado oficial que já saiu e grava `data/auditoria/base.json`:
+
+- Só a sociedade indireta é conferida. Ela é o Brasil real (as leis que o Congresso aprovou); as outras são
+  contrafactuais e não têm dado oficial.
+- O alvo de cada indicador é o mesmo da calibração (série do `series.yaml`, conversão do campo `calibra` ou alvo
+  derivado), com a mesma convenção de datas: a série mensal vale no último dia do mês.
+- Entra na conta uma foto por mês, a primeira do mês (a "safra"), para cada mês com dado oficial a partir da foto.
+  O horizonte é quantos meses separam a foto do mês medido (0 = o próprio mês).
+- Para cada comparação: projetado, real, erro (projetado − real), a faixa de 80% da foto e se o real caiu dentro.
+  O resumo por horizonte (até 2, 3 a 5, 6 a 11 e 12 a 24 meses) traz o erro médio absoluto, o viés e a cobertura da
+  faixa. Uma faixa bem calibrada acerta perto de 80% das vezes; muito menos que isso quer dizer que ela é estreita demais.
+
+O site mostra, em cada gráfico de projeção, os pontos do dado oficial e a frase "projetamos X para o mês M; o dado
+oficial foi Y", com o resumo das conferências. As fotos começam na primeira rodada diária com este registro (dezembro de 2026): projeções
+anteriores não foram guardadas e não são reconstruídas, porque rodar o motor de hoje sobre o passado não é o que foi
+projetado na época.
+
+**Ainda não entra** (próximos passos): as expectativas do boletim Focus do Banco Central como choques futuros (IPCA, Selic, câmbio, PIB) e o voto da plataforma decidindo a Direta a partir da data em que a votação fecha.
 
 ## Limites que precisam estar claros
 

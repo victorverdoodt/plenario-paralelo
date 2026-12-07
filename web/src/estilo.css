@@ -538,6 +538,9 @@ body.no-futuro .bem-estar .rotulo::after { content: " projetado"; text-transform
 .grafico .linha.projetada { stroke-dasharray: 5 3; }
 .grafico .ponta { stroke: #fff; stroke-width: 2; }
 .grafico .rotulo-fim { font-size: 10px; fill: var(--texto); }
+.grafico .real { fill: #fff; stroke: var(--texto); stroke-width: 1.4; }
+.grafico .conferencia { margin: 4px 2px 2px; font-size: 11px; color: var(--texto); line-height: 1.4; }
+.grafico .conferencia .resumo { color: var(--apagado); }
 .grafico .marca-decisao { fill: #6b7385; cursor: help; }
 .grafico .cursor { stroke: rgba(43, 45, 66, 0.5); stroke-width: 1; }
 .grafico .alvo { fill: transparent; cursor: crosshair; }

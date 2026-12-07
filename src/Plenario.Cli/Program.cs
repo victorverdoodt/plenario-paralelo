@@ -25,6 +25,8 @@ try
         "catalogar" when opcoes.Sub == "proposicoes" => await ComandosDiarios.CatalogarProposicoes(opcoes),
         "abertas" => ComandosDiarios.Abertas(opcoes),
         "calibrar" => ComandosDiarios.Calibrar(opcoes),
+        "fotografar" => ComandosDiarios.Fotografar(opcoes),
+        "auditar" => ComandosDiarios.Auditar(opcoes),
         "exportar-votacoes" => ComandosDiarios.ExportarVotacoes(opcoes),
         "candidatas" => Comandos.Candidatas(opcoes),
         "alinhamento" => Comandos.Alinhamento(opcoes),
@@ -96,6 +98,10 @@ static class Comandos
                       O que o cidadão pode votar agora: em pauta e ainda não votado na Câmara.
             exportar-votacoes [--saida out/votacoes] [--cenario <arquivo>]
                       Índice das votações e o voto de cada parlamentar, um arquivo por mês, para o site.
+            fotografar [--resultado out/base.json] [--saida data/projecoes]
+                      Guarda a projeção do resultado (fim de cada mês, por sociedade) em <saida>/<cenario>/<hoje>.json.
+            auditar   [--cenario cenarios/base.yaml] [--fotos data/projecoes] [--saida data/auditoria] [--sociedade indireta]
+                      Confere as projeções guardadas contra o dado oficial: erro, viés e acerto da faixa por horizonte.
             candidatas [--raiz .] [--todas]
                       Proposições com votação de mérito no Plenário que ainda não têm arquivo de efeitos.
             alinhamento [--raiz .] [--bancada Governo]

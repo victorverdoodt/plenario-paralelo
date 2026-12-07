@@ -138,6 +138,8 @@ peso × sentido × variação relativa ao início, com pesos que mudam por grupo
 Valores sem fonte ainda (serviços públicos, liberdades, a ideologia dos agentes nos 10 eixos novos) estão marcados como
 suposição em [docs/calibracao.md](docs/calibracao.md). A calibração automática ajusta tendências e escalas contra as
 séries reais e guarda o erro de validação de cada indicador; é esse erro que desenha a faixa de 80% das projeções.
+Cada rodada também guarda a projeção do dia em `data/projecoes/`, e o comando `auditar` a confere com o dado oficial
+quando ele sai (`data/auditoria/`).
 
 ### Mapa 3D com relevo, prédios e ruas reais
 
@@ -278,6 +280,9 @@ dotnet run --project src/Plenario.Cli -- simular --cenario cenarios/base.yaml \
 dotnet run --project src/Plenario.Cli -- ingerir camara --de 2025-02-01 --ate 2025-02-28
 # proposições votadas que ainda não têm modelo
 dotnet run --project src/Plenario.Cli -- candidatas
+# guardar a projeção de hoje e conferir as guardadas com o dado oficial (docs/metodologia.md, "Futuro e projeções")
+dotnet run --project src/Plenario.Cli -- fotografar --resultado out/base.json
+dotnet run --project src/Plenario.Cli -- auditar
 ```
 
 Parâmetros de URL do site: `?foco=RJ` chega perto de uma capital, `?dados=<url>` abre outro resultado, `?cenario=`
