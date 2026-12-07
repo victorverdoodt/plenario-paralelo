@@ -58,7 +58,7 @@ export function nivelPara(distancia: number, antes?: Nivel): Nivel {
 /** O mapa de hexágonos, para a cidade nivelar os hexes que ocupa e devolvê-los quando sai da tela. */
 export interface Terreno {
   /** Os hexes que a cidade cobriria, sem mexer neles (para montar a cidade antes de ela entrar na tela). */
-  medir(lat: number, lon: number, raio: number): { chao: number; dentro: (lat: number, lon: number) => boolean };
+  medir(lat: number, lon: number, raio: number): { chao: number; dentro: (lat: number, lon: number) => boolean; cor?: (lat: number, lon: number) => THREE.Color | null };
   nivelar(lat: number, lon: number, raio: number, relevo?: boolean): { chao: number; dentro: (lat: number, lon: number) => boolean };
   restaurar(): void;
   /** Compila os shaders do objeto antes de ele aparecer, sem travar a tela. */
@@ -219,7 +219,7 @@ export class PrediosReais {
   // a rua é desenhada um pouco à frente do chão (polygonOffset), para não sumir nele onde os dois quase se tocam
   private materialVias = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide,
     polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, depthWrite: false });
-  private materialChao = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.97, flatShading: true, side: THREE.DoubleSide });
+  private materialChao = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.97, side: THREE.DoubleSide });
   /** Carros e pessoas de todas as cidades (a cor vai por instância). */
   private materialVida = new THREE.MeshStandardMaterial({ roughness: 0.6 });
   private cidade: Cidade | null = null;
@@ -524,20 +524,44 @@ export class PrediosReais {
    * saia descendo na borda até a terra do hex. Cada vértice guarda quantos metros está acima do ponto mais baixo.
    */
   private async montarChao(t: Relevo, lat0: number, lon0: number, base: number, dentro: (lat: number, lon: number) => boolean, elev: Elevacao,
-    f: ReturnType<typeof fatiador>) {
+    f: ReturnType<typeof fatiador>, urbanoEm: (lat: number, lon: number) => number, corHex?: (lat: number, lon: number) => THREE.Color | null) {
     const n = t.n, passo = (2 * t.r) / (n - 1);
-    const pos: number[] = [], cor: number[] = [], el: number[] = [], idx: number[] = [];
-    const urbano = new THREE.Color("#cfccc0"), alto = new THREE.Color("#b9b5a6"), agua = new THREE.Color("#8fb8cf"), c = new THREE.Color();
+    const pos: number[] = [], cor: number[] = [], el: number[] = [], idx: number[] = [], nor: number[] = [];
+    const urbano = new THREE.Color("#cfccc0"), mato = new THREE.Color("#93db7c"), agua = new THREE.Color("#8fb8cf"), c = new THREE.Color();
     const indice = new Int32Array(n * n).fill(-1);
+    // a normal do relevo na escala vertical de perto (2,5 vezes): morro com sombreado suave, não em facetas
+    const dz = (2 * passo) / (2.5 * METRO);
     const vert = (i: number, j: number) => {
       const k = i * n + j;
       if (indice[k] >= 0) return indice[k];
-      const lat = lat0 + t.r - i * passo, lon = lon0 - t.r + j * passo, [x, z] = projetar(lat, lon), e = elev(lat, lon);
+      let lat = lat0 + t.r - i * passo, lon = lon0 - t.r + j * passo;
+      // O vértice da beira que cai fora dos hexes da cidade escorrega até a borda do hex, na direção dos quadrados
+      // de dentro: a beira segue o lado do hexágono, em vez de uma escada de quadrados com uma saia serrilhada.
+      if (!dentro(lat, lon)) {
+        let cLat = 0, cLon = 0, q = 0;
+        for (const [a, b] of [[i - 1, j - 1], [i - 1, j], [i, j - 1], [i, j]] as const)
+          if (ok(a, b)) { cLat += lat0 + t.r - (a + 0.5) * passo; cLon += lon0 - t.r + (b + 0.5) * passo; q++; }
+        if (q) {
+          let inLat = cLat / q, inLon = cLon / q, foraLat = lat, foraLon = lon;
+          if (dentro(inLat, inLon)) {
+            for (let it = 0; it < 10; it++) {
+              const mLat = (inLat + foraLat) / 2, mLon = (inLon + foraLon) / 2;
+              if (dentro(mLat, mLon)) { inLat = mLat; inLon = mLon; } else { foraLat = mLat; foraLon = mLon; }
+            }
+            lat = inLat; lon = inLon;
+          }
+        }
+      }
+      const [x, z] = projetar(lat, lon), e = elev(lat, lon);
       pos.push(x, base, z); el.push(e);
-      // um leve escurecido com a altura, para o morro aparecer mesmo de cima
-      // mar, baía, rio e lago ficam com cor de água
+      const ex = elev(lat, lon + passo) - elev(lat, lon - passo), en = elev(lat + passo, lon) - elev(lat - passo, lon);
+      // leste é +x e norte é -z
+      const nx = -ex, ny = dz, nz = en, l = Math.hypot(nx, ny, nz) || 1;
+      nor.push(nx / l, ny / l, nz / l);
+      // Mar, baía, rio e lago com cor de água; o resto com a cor do próprio hex do mapa (o mesmo verde ou bege dos
+      // vizinhos), puxando para o cinza do asfalto só onde há cidade. Antes era tudo cinza: o hex destoava do mapa.
       if (t.m[k] < 0) c.copy(agua);
-      else c.copy(urbano).lerp(alto, Math.min(1, e / 400)).offsetHSL(0, 0, (sorteio(i, j) - 0.5) * 0.02);
+      else c.copy(corHex?.(lat, lon) ?? mato).lerp(urbano, urbanoEm(lat, lon)).offsetHSL(0, 0, (sorteio(i, j) - 0.5) * 0.015);
       cor.push(c.r, c.g, c.b);
       return (indice[k] = pos.length / 3 - 1);
     };
@@ -550,10 +574,15 @@ export class PrediosReais {
     }
     const ok = (i: number, j: number) => i >= 0 && j >= 0 && i < n - 1 && j < n - 1 && entra[i * (n - 1) + j] === 1;
     const fundo = base - 0.06;
+    const [cx, cz] = projetar(lat0, lon0);
     const saia = (a: number, b: number) => {
       // dois vértices de cima (os da borda) e dois embaixo, na altura da terra do hex, sem elevação
       const i0 = pos.length / 3;
       pos.push(pos[a * 3], fundo, pos[a * 3 + 2], pos[b * 3], fundo, pos[b * 3 + 2]); el.push(0, 0);
+      // a saia é uma parede: normal na horizontal, para fora a partir do centro da cidade (a da beira de cada trecho
+      // alterna nos dentes que sobram da grade e deixava a parede listrada)
+      const ex = (pos[a * 3] + pos[b * 3]) / 2 - cx, ez = (pos[a * 3 + 2] + pos[b * 3 + 2]) / 2 - cz, le = Math.hypot(ex, ez) || 1;
+      for (let q = 0; q < 4; q++) nor.push(ex / le, 0, ez / le);
       cor.push(0.55, 0.42, 0.3, 0.55, 0.42, 0.3);
       // cópias dos de cima, com a cor de terra, para a saia não herdar a cor do chão
       pos.push(pos[a * 3], base, pos[a * 3 + 2], pos[b * 3], base, pos[b * 3 + 2]); el.push(el[a], el[b]);
@@ -579,8 +608,7 @@ export class PrediosReais {
     g.setAttribute("color", new THREE.Float32BufferAttribute(cor, 3));
     g.setAttribute("aElev", new THREE.Float32BufferAttribute(el, 1));
     g.setIndex(idx);
-    // sombreado chapado: a normal sai da própria superfície no shader; esta só preenche o atributo
-    g.setAttribute("normal", paraCima(pos.length / 3));
+    g.setAttribute("normal", new THREE.Float32BufferAttribute(nor, 3));
     const m = new THREE.Mesh(g, this.materialChao);
     m.receiveShadow = true; m.frustumCulled = false;
     return m;
@@ -641,7 +669,16 @@ export class PrediosReais {
       }
       if (Number.isFinite(minimo)) {
         elev = (lat, lon) => PrediosReais.altitude(relevo, lat0, lon0, lat, lon) - minimo;
-        chaoReal = await this.montarChao(relevo, lat0, lon0, chao, dentro, elev, f);
+        // quanto de cidade há em cada ponto: a cobertura das células do nível cidade, suavizada com as vizinhas
+        const cob = new Map<number, number>();
+        for (const [ci, cj, cc] of cidade.celulas) cob.set(ci * 65536 + cj, cc);
+        const urbanoEm = (lat: number, lon: number) => {
+          const ci = Math.floor((lon - lon0) / cidade.passo), cj = Math.floor((lat - lat0) / cidade.passo);
+          let soma = 0;
+          for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) soma += cob.get((ci + a) * 65536 + cj + b) ?? 0;
+          return Math.min(0.9, (soma / 9 / 1000) * 3);
+        };
+        chaoReal = await this.montarChao(relevo, lat0, lon0, chao, dentro, elev, f, urbanoEm, area?.cor);
       }
     }
     // sem a malha de relevo (arquivo faltando ou vazio), a tampa do hex fica e o chão é plano
