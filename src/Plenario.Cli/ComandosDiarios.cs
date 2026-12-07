@@ -218,8 +218,13 @@ static class ComandosDiarios
             File.WriteAllText(Path.Combine(dir, c.Id + ".yaml"), yaml);
             Console.WriteLine($"choque  {c.Id}  ({c.Efeitos.Count} efeitos, confiança {c.Auditoria?.Confianca})");
         }
-        foreach (var x in r.Recusados) Console.WriteLine("recusado  " + x);
-        Console.WriteLine($"{noticias.Count} notícias, {r.Aceitos.Count} choques aceitos, {r.Recusados.Count} recusados pela validação");
+        // "chamada falhou" é falta de cota ou erro da IA, não um choque recusado pela validação: conta à parte.
+        var falhas = r.Recusados.Where(x => x.StartsWith("chamada falhou", StringComparison.Ordinal)).ToList();
+        var recusados = r.Recusados.Except(falhas).ToList();
+        foreach (var x in recusados) Console.WriteLine("recusado  " + x);
+        foreach (var x in falhas) Console.WriteLine("sem IA    " + x["chamada falhou: ".Length..]);
+        Console.WriteLine($"{noticias.Count} notícias, {r.Aceitos.Count} choques aceitos, {recusados.Count} recusados pela validação"
+            + (falhas.Count > 0 ? ", notícias não lidas pela IA (ficam para a próxima rodada)" : ""));
         if (!seco) RegistrarCusto(raiz, cfgIa, cat, "choques");
         AvisarPendentes(cat, cfgIa);
         return 0;
@@ -275,9 +280,13 @@ static class ComandosDiarios
             catch (Exception ex) when (ex is HttpRequestException or JsonException or KeyNotFoundException)
             { Console.WriteLine($"falhou      {p.Sigla}: {ex.Message}"); }
         }
+        // Sem cota no dia, uma linha só com as siglas que esperam, em vez de uma falha repetida por proposição.
+        var semCota = new List<string>();
+        string? motivoCota = null;
         foreach (var r in await cat.CatalogarProposicoes(itens, prompt))
         {
             var sigla = siglas.GetValueOrDefault(r.Texto.Id, r.Texto.Sigla);
+            if (r.Modelo is null && EhFaltaDeCota(r.Erro)) { semCota.Add(sigla); motivoCota ??= r.Erro; continue; }
             if (r.Modelo is null) { Console.WriteLine($"{(r.Erro?.StartsWith("pendente") == true ? "pendente " : "falhou   ")}   {sigla}: {r.Erro}"); continue; }
             // tema oficial da Câmara, para a Tecnocracia por área (falhando, o comando ingerir temas tenta de novo amanhã)
             if (pauta.TryGetValue(r.Modelo.Id, out var idTemas))
@@ -289,11 +298,18 @@ static class ComandosDiarios
             File.WriteAllText(Path.Combine(dir, r.Modelo.Id + ".yaml"), yaml);
             Console.WriteLine($"catalogada  {sigla}  ({r.Modelo.Efeitos.Count} efeitos, confiança {r.Modelo.Auditoria?.Confianca})");
         }
+        if (semCota.Count > 0) Console.WriteLine($"sem cota    {semCota.Count} ficam para a próxima rodada ({motivoCota}): {string.Join(", ", semCota)}");
         if (!seco) RegistrarCusto(raiz, cfg, cat, "proposicoes");
         AvisarPendentes(cat, cfg);
-        Console.WriteLine($"{fila.Count} na fila, {abertas.Count(x => x.Estado == "aberta" && !x.Catalogada) - fila.Count} ficam para amanhã");
+        // Na pauta, o resto é o que está aberto e sem modelo além da fila; nas decididas, a fila já é o lote do dia.
+        var resto = a.Valores.ContainsKey("decididas") ? 0 : Math.Max(0, abertas.Count(x => x.Estado == "aberta" && !x.Catalogada) - fila.Count);
+        Console.WriteLine($"{fila.Count} na fila, {resto + semCota.Count} ficam para amanhã");
         return 0;
     }
+
+    /// <summary>Erro de cota do dia (limite local ou 429 diário do provedor): a proposição só espera a próxima rodada.</summary>
+    internal static bool EhFaltaDeCota(string? erro) =>
+        erro is not null && (erro.StartsWith("limite de ", StringComparison.Ordinal) || erro.StartsWith("cota do dia", StringComparison.Ordinal));
 
     /// <summary>
     /// Votações reais para o site: um índice leve e um arquivo por mês com o voto de cada parlamentar
