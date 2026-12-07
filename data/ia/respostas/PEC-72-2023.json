@@ -1,0 +1,29 @@
+{
+  "titulo": "Dá imunidade de IPVA a veículos antigos que especifica",
+  "resumo": "A proposta altera a Constituição para conceder imunidade do IPVA a determinados veículos, como automóveis, caminhonetes e veículos mistos de passageiros, a partir de certa idade de fabricação.",
+  "argumentos_favor": [
+    "Defensores afirmam que donos de carros antigos, em geral de menor renda, pagam imposto sobre um bem que vale pouco.",
+    "Apoiadores argumentam que vários estados já isentam veículos antigos e a regra uniformiza o tratamento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a imunidade reduz a arrecadação de estados e municípios, que dividem o IPVA.",
+    "Opositores argumentam que carros antigos poluem mais e não deveriam receber benefício."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.1,
+    "federacao": -0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria protocolo com prazos para atendimento à vítima e coleta de provas em casos de estupro",
+  "resumo": "O projeto institui um protocolo para a atuação das autoridades em casos de estupro, com prazos para o exame de corpo de delito, a administração de medicamentos profiláticos e a audiência de custódia, além de medidas de atendimento à vítima e preservação de provas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a demora no exame e no atendimento destrói provas e expõe a vítima a doenças e gravidez.",
+    "Apoiadores argumentam que um protocolo nacional padroniza o atendimento e reduz a revitimização."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que muitos municípios não têm peritos nem estrutura para cumprir os prazos.",
+    "Opositores argumentam que o protocolo deveria ficar em normas técnicas, mais fáceis de atualizar."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

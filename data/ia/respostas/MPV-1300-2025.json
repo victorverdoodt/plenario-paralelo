@@ -1,0 +1,29 @@
+{
+  "titulo": "Amplia a tarifa social de energia e reorganiza encargos do setor elétrico",
+  "resumo": "A medida provisória amplia a tarifa social de energia elétrica, com gratuidade para famílias de baixa renda até um limite de consumo e desconto para outras famílias do Cadastro Único, e altera regras de encargos e subsídios do setor elétrico, redistribuindo custos entre consumidores.",
+  "argumentos_favor": [
+    "Defensores afirmam que a energia pesa muito no orçamento das famílias pobres.",
+    "Apoiadores argumentam que a reorganização dos encargos corrige subsídios que beneficiavam grandes consumidores."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o custo da gratuidade é repassado à conta dos demais consumidores.",
+    "Opositores argumentam que mudanças por medida provisória trazem insegurança regulatória ao setor."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": -0.6,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de cooperação em educação com a Croácia",
+  "resumo": "O projeto aprova acordo de cooperação na área de educação entre Brasil e Croácia.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo facilita intercâmbio de estudantes e professores.",
+    "Apoiadores argumentam que aproxima os sistemas de ensino dos dois países."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

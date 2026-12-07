@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5127-2026
+titulo: 'PL 5127/2026: Reconhece a Romaria do Divino Pai Eterno, em Trindade (GO), como manifestação da cultura nacional'
+ementa: Reconhece como manifestação da cultura nacional a Romaria do Divino Pai Eterno, realizada no Município de Trindade, no Estado de Goiás.
+resumo: O projeto reconhece como manifestação da cultura nacional a Romaria do Divino Pai Eterno, realizada no município de Trindade, em Goiás. É um reconhecimento simbólico.
+argumentos_favor:
+- Defensores afirmam que a romaria reúne milhões de pessoas e é parte da identidade cultural do Centro-Oeste.
+- Apoiadores argumentam que o reconhecimento fortalece o turismo na região.
+argumentos_contra:
+- Críticos afirmam que o Estado laico não deveria reconhecer eventos religiosos por lei.
+- Opositores argumentam que reconhecimentos por lei têm pouco efeito prático.
+posicao:
+  religiao: 0.2
+efeitos: []
+locais:
+- GO
+temas:
+- Arte, Cultura e Religião
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5127/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644208
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3173788
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 00afacc4cebb50279fd75290d280dbf52382e492832da2eaddd9b8c89eb10679
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

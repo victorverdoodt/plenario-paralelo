@@ -1,0 +1,29 @@
+{
+  "titulo": "Restringe o uso da palavra leite em rótulos a produtos de origem animal",
+  "resumo": "O projeto regula o uso da palavra leite em embalagens, rótulos e publicidade de alimentos. A restrição atinge produtos que não são derivados de leite, como bebidas vegetais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra evita que o consumidor confunda bebidas vegetais com leite, que tem outra composição nutricional.",
+    "Apoiadores argumentam que a medida protege a identidade dos produtos lácteos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o consumidor já entende a diferença e que a regra só favorece um setor.",
+    "Opositores argumentam que a restrição impõe custos de troca de embalagem e limita a liberdade comercial."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5405-2025
+titulo: 'PL 5405/2025: Cria o Dia da Autoestima da Mulher Brasileira'
+ementa: Estabelece o dia 21 de setembro como o Dia da Autoestima da Mulher Brasileira.
+resumo: O projeto institui o dia 21 de setembro como Dia da Autoestima da Mulher Brasileira. A data é comemorativa.
+argumentos_favor:
+- Defensores afirmam que a data estimula ações de valorização e saúde mental das mulheres.
+- Apoiadores argumentam que campanhas simbólicas podem ter efeito positivo.
+argumentos_contra:
+- Críticos afirmam que a criação de datas, títulos e prêmios comemorativos tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5405/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2575942
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3029283
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b1bdf810ead49d4e9031e9f9d2ae88443f8e45a71cf743ff511ff5f2e3ba0377
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

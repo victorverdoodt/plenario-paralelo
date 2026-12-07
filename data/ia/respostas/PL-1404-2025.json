@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite quebrar o sigilo bancário e fiscal do devedor de pensão alimentícia que oculta bens",
+  "resumo": "O projeto altera o Código de Processo Civil para permitir que o juiz determine a quebra de sigilo bancário e fiscal em ações de alimentos quando houver indícios de que o devedor esconde renda ou patrimônio.",
+  "argumentos_favor": [
+    "Defensores afirmam que muitos devedores escondem renda para pagar pensão menor aos filhos.",
+    "Apoiadores argumentam que a medida depende de decisão judicial e de indícios."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a quebra de sigilo é medida extrema e pode ser usada de forma abusiva em disputas familiares.",
+    "Opositores argumentam que o juiz já pode usar outros instrumentos de busca de bens."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

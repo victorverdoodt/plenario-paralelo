@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6140-2025
+titulo: 'PL 6140/2025: Obriga a divulgação do Ligue 180 em notícias sobre violência contra a mulher'
+ementa: Acrescenta dispositivo à Lei nº 10.714, de 13 de agosto de 2003, para tornar obrigatória a divulgação do serviço Ligue 180 em notícias e informações relativas à violência contra a mulher veiculadas em qualquer meio de comunicação.
+resumo: O projeto obriga os meios de comunicação a divulgar o serviço Ligue 180, central de atendimento à mulher, em notícias e informações sobre violência contra a mulher.
+argumentos_favor:
+- Defensores afirmam que a informação no momento da notícia ajuda vítimas a buscar ajuda.
+- Apoiadores argumentam que o custo para os veículos é mínimo.
+argumentos_contra:
+- Críticos afirmam que a obrigação interfere na liberdade editorial dos veículos.
+- Opositores argumentam que a fiscalização da regra seria difícil.
+posicao:
+  liberdades: 0.1
+efeitos: []
+locais: []
+temas:
+- Comunicações
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6140/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2592030
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3058610
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: fb9b90591a6d39f86a53b9e0ec0c6bcb2772e530f175d115d8c9707e516a1377
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

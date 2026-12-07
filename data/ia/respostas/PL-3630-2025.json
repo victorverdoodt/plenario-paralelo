@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite que lojas divulguem imagens de pessoas flagradas cometendo crimes",
+  "resumo": "O projeto altera a Lei Geral de Proteção de Dados para permitir a divulgação de imagens de pessoas flagradas cometendo crimes dentro de estabelecimentos comerciais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a divulgação ajuda a identificar criminosos e desestimula furtos e roubos.",
+    "Apoiadores argumentam que comerciantes vítimas de crimes têm o direito de alertar outros."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medida permite linchamentos virtuais e expõe pessoas ainda não julgadas.",
+    "Opositores alertam que erros de identificação podem destruir a reputação de inocentes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.3,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

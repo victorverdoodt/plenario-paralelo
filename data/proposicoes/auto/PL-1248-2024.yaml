@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1248-2024
+titulo: 'PL 1248/2024: Considera o custo amazônico no repasse de recursos da merenda escolar'
+ementa: Altera a redação do § 4º no art. 5º da Lei nº 11.947, de 16 de junho de 2009, para que seja considerado o custo amazônico em relação às matrículas da região amazônica.
+resumo: O projeto altera a lei da alimentação escolar para que o cálculo dos repasses por aluno considere o custo amazônico, mais alto, nas matrículas da região amazônica.
+argumentos_favor:
+- Defensores afirmam que alimentos custam muito mais na Amazônia por causa da logística e que o repasse igual prejudica os alunos da região.
+- Apoiadores argumentam que a medida reduz desigualdades regionais.
+argumentos_contra:
+- Críticos afirmam que o aumento para uma região pode reduzir recursos de outras se o total não crescer.
+- Opositores argumentam que a definição de custo amazônico precisa de critérios objetivos.
+posicao:
+  distribuicao: -0.2
+  federacao: 0.1
+efeitos: []
+locais:
+- AM
+- PA
+- AC
+- RO
+- RR
+- AP
+temas:
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1248/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426763
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2407095
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 44e5e96591f07fe2aaea6f30689a08e3f0300bfd953881956ae630e0ecd05625
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

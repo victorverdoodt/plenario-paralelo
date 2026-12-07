@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria política de proteção da primeira infância no ambiente digital",
+  "resumo": "O projeto institui a Política Nacional de Proteção à Primeira Infância no Ambiente Digital, para promover o uso seguro e consciente da tecnologia por crianças de até seis anos, com ações da União, dos estados e dos municípios.",
+  "argumentos_favor": [
+    "Defensores afirmam que o uso excessivo de telas na primeira infância prejudica o desenvolvimento.",
+    "Apoiadores argumentam que famílias precisam de orientação pública sobre o tema."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação para estados e municípios não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de princípios e diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0.1,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

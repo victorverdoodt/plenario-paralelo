@@ -1,0 +1,29 @@
+{
+  "titulo": "Regula o processo das ações de controle de constitucionalidade no STF",
+  "resumo": "O projeto define regras de processo e julgamento das ações de controle concentrado de constitucionalidade no Supremo Tribunal Federal, como ADI, ADC e ADPF, incluindo limites a decisões individuais de ministros e efeitos das decisões, e altera o Código de Processo Civil.",
+  "argumentos_favor": [
+    "Defensores afirmam que a lei consolida regras espalhadas e dá previsibilidade ao Supremo.",
+    "Apoiadores argumentam que limitar decisões individuais fortalece o colegiado."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o Congresso pode usar a lei para restringir o Supremo.",
+    "Opositores argumentam que limites a decisões urgentes podem deixar direitos sem proteção."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0.1,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1367-2026
+titulo: 'MPV 1367/2026: Abre crédito extraordinário de R$ 337 milhões para o Ibama e o ICMBio combaterem incêndios florestais'
+ementa: Abre crédito extraordinário, em favor do Ministério do Meio Ambiente e Mudança do Clima, no valor de R$ 337.483.432,00, para os fins que especifica.
+resumo: A medida abre crédito extraordinário de cerca de R$ 337 milhões para o Ministério do Meio Ambiente, o Ibama e o ICMBio. Os recursos financiam fiscalização, prevenção e combate a incêndios florestais.
+argumentos_favor:
+- Defensores afirmam que os incêndios florestais atingem níveis recordes e exigem reforço imediato das brigadas.
+- Apoiadores argumentam que a fumaça das queimadas afeta a saúde de milhões de pessoas.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.
+- Opositores argumentam que a resposta a eventos recorrentes deveria estar prevista no orçamento regular.
+posicao:
+  ambiente: -0.3
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1367/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632301
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157740
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 376762119966f3dab8018c3143bef1d6a6f233f0fe07645eee15a23b662a8f25
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

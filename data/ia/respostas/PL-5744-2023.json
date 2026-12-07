@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta as penas de homicídio e lesão corporal contra vigilantes da segurança privada",
+  "resumo": "O projeto altera o Código Penal e a Lei dos Crimes Hediondos para tornar qualificado e hediondo o homicídio, e agravar a lesão corporal, contra profissionais de segurança privada no exercício da função, ou contra seus familiares por essa condição.",
+  "argumentos_favor": [
+    "Defensores afirmam que vigilantes enfrentam criminosos armados como policiais e merecem a mesma proteção penal.",
+    "Apoiadores argumentam que a pena maior desestimula ataques a vigilantes em assaltos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sobre a criminalidade sem investigação e fiscalização.",
+    "Opositores argumentam que leis penais aprovadas caso a caso tornam o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.5,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

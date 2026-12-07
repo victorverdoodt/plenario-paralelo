@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-230-2025
+titulo: 'PLP 230/2025: Proíbe o contingenciamento do fundo de universalização das telecomunicações'
+ementa: Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.
+resumo: O projeto altera a Lei de Responsabilidade Fiscal para proibir o bloqueio de despesas do Fundo de Universalização dos Serviços de Telecomunicações (Fust). Também altera a lei do fundo para ajustar regras de seus programas.
+argumentos_favor:
+- Defensores afirmam que o dinheiro do Fust é arrecadado para levar internet a quem não tem e não deve ficar parado.
+- Apoiadores argumentam que a medida acelera a conexão de escolas e áreas remotas.
+argumentos_contra:
+- Críticos afirmam que blindar despesas do contingenciamento reduz a flexibilidade para cumprir as metas fiscais.
+- Opositores argumentam que cada nova exceção enfraquece a Lei de Responsabilidade Fiscal.
+posicao:
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Comunicações
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 230/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2580259
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3037247
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: fc9a4ff2452f4c2f07899a11e0c32c79e7f24e476be9d160dde526473b8ded3a
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

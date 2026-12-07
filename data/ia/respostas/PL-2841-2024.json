@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria programa nacional para adaptar escolas a desastres e mudanças do clima",
+  "resumo": "O projeto institui o Programa Nacional de Fomento às Escolas Resilientes, para adaptar instituições de ensino às mudanças climáticas e a desastres ambientais.",
+  "argumentos_favor": [
+    "Defensores afirmam que enchentes e ondas de calor têm fechado escolas e prejudicado o aprendizado.",
+    "Apoiadores argumentam que escolas preparadas também servem de abrigo em emergências."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o programa cria metas sem recursos garantidos.",
+    "Opositores argumentam que a manutenção básica das escolas deveria vir antes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

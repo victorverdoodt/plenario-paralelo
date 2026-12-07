@@ -1,0 +1,29 @@
+{
+  "titulo": "Isenta taxistas da taxa de verificação do taxímetro",
+  "resumo": "A medida altera a lei do taxista para isentar a cobrança da taxa de verificação inicial e periódica do taxímetro, feita pelo Inmetro.",
+  "argumentos_favor": [
+    "Defensores afirmam que a isenção alivia os custos de uma categoria que enfrenta a concorrência dos aplicativos.",
+    "Apoiadores argumentam que o valor é pequeno para o governo e relevante para o taxista."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a taxa financia a fiscalização que protege o passageiro de taxímetros adulterados.",
+    "Opositores argumentam que a isenção para uma categoria abre precedente para outras."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

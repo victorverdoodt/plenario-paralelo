@@ -1,0 +1,32 @@
+{
+  "titulo": "Autoriza a doação de dois helicópteros ao Paraguai para combater o crime na fronteira",
+  "resumo": "O projeto autoriza o Poder Executivo a doar duas aeronaves de asas rotativas à República do Paraguai, para cooperação policial no combate ao crime na fronteira.",
+  "argumentos_favor": [
+    "Defensores afirmam que o crime na fronteira com o Paraguai abastece o tráfico de drogas e armas no Brasil.",
+    "Apoiadores argumentam que fortalecer a polícia paraguaia beneficia a segurança brasileira."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as aeronaves poderiam reforçar as próprias forças brasileiras.",
+    "Opositores argumentam que não há garantia de uso adequado dos equipamentos doados."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "MS",
+    "PR"
+  ],
+  "confianca": "alta"
+}

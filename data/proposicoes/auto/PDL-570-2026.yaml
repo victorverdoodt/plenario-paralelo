@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-570-2026
+titulo: 'PDL 570/2026: Aprova o acordo de livre comércio entre o Mercosul e a EFTA'
+ementa: Aprova o texto do Acordo de Livre Comércio entre o Mercado Comum do Sul (MERCOSUL) e os Estados da Associação Europeia de Livre Comércio (EFTA), assinado no Rio de Janeiro, em 16 de setembro de 2025.
+resumo: O projeto aprova o acordo de livre comércio entre o Mercosul e os países da Associação Europeia de Livre Comércio (Suíça, Noruega, Islândia e Liechtenstein), assinado em 2025. O acordo reduz tarifas e cria regras de comércio entre os blocos.
+argumentos_favor:
+- Defensores afirmam que o acordo abre mercados de alta renda para produtos brasileiros, especialmente do agronegócio.
+- Apoiadores argumentam que a redução de tarifas barateia máquinas e insumos e aumenta a competitividade.
+argumentos_contra:
+- Críticos afirmam que a abertura expõe a indústria nacional à concorrência de produtos europeus.
+- Opositores argumentam que regras de propriedade intelectual e compras públicas reduzem a margem de política industrial.
+posicao:
+  economica: 0.4
+  mundo: -0.7
+efeitos: []
+locais: []
+temas:
+- Economia
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 570/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630608
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143251
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ef3db10769feb19e6ea72ec8e5ce927a9703a48990f2e71ecd7c9a111e93f5af
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

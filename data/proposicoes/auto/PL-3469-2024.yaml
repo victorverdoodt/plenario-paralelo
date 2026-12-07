@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3469-2024
+titulo: 'PL 3469/2024: Amplia a resposta do poder público a incêndios florestais'
+ementa: Altera a Lei nº 7.565, de 19 de dezembro de 1986 – Código Brasileiro de Aeronáutica, e a Lei nº 7.957, de 20 de dezembro de 1989, para dispor sobre medidas de aumento da capacidade de resposta do Poder Público frente às ocorrências de incêndios florestais e demais hipóteses que especifica.
+resumo: O projeto altera o Código Brasileiro de Aeronáutica e a lei de aviação agrícola para facilitar o uso de aeronaves e outras medidas de resposta a incêndios florestais e situações semelhantes.
+argumentos_favor:
+- Defensores afirmam que a aviação agrícola pode ajudar no combate rápido ao fogo.
+- Apoiadores argumentam que a burocracia atrasa a resposta aos incêndios.
+argumentos_contra:
+- Críticos afirmam que a flexibilização de regras aeronáuticas pode reduzir a segurança.
+- Opositores argumentam que a prevenção é mais importante que a resposta.
+posicao:
+  ambiente: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Meio Ambiente e Desenvolvimento Sustentável
+- Trabalho e Emprego
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3469/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456731
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2473030
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a8248d486f98c013dbe99aaf0458b836c5de84a2715900036f04257cb339c34c
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3652-2025
+titulo: 'PL 3652/2025: Inclui teste vocacional não avaliativo no Saeb e no Enem'
+ementa: Inclui teste vocacional como instrumento não avaliativo nas edições do 3o ano do ensino médio do Saeb e do Enem, para apoio à tomada de decisão dos jovens brasileiros.
+resumo: O projeto inclui um teste vocacional, sem efeito na nota, nas edições do Saeb do 3º ano do ensino médio e do Enem, para ajudar os jovens a decidir o que estudar e em que trabalhar.
+argumentos_favor:
+- Defensores afirmam que muitos jovens escolhem cursos sem orientação e acabam desistindo.
+- Apoiadores argumentam que aproveitar provas que já existem barateia a aplicação.
+argumentos_contra:
+- Críticos afirmam que o teste alonga provas já longas e cansativas.
+- Opositores argumentam que testes vocacionais padronizados têm pouca validade científica.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Educação
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3652/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539048
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2964116
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 56b8fd2373d5b464cff23524966fd8d3ae7971955e7f9d545b8dc5af2a40d85f
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

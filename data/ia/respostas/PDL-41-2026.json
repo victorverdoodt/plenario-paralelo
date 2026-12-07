@@ -1,0 +1,38 @@
+{
+  "titulo": "Aprova o acordo provisório de comércio entre o Mercosul e a União Europeia",
+  "resumo": "O projeto aprova o acordo provisório de comércio entre o Mercosul e a União Europeia, assinado em janeiro de 2026. O acordo reduz gradualmente tarifas sobre a maior parte do comércio entre os blocos e cria regras sobre temas como compras públicas, indicações geográficas e desenvolvimento sustentável.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo abre o maior mercado de alta renda do mundo para produtos brasileiros, especialmente do agronegócio.",
+    "Apoiadores argumentam que a importação mais barata de máquinas e insumos aumenta a produtividade da economia."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a indústria brasileira ficará exposta à concorrência europeia e pode perder empregos.",
+    "Opositores argumentam que regras ambientais e de compras públicas limitam a autonomia do país."
+  ],
+  "posicao": {
+    "economica": 0.5,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.8,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "produtividade",
+      "tipo": "relativo",
+      "valor": 0.003,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

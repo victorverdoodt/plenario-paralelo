@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-22-2026
+titulo: 'PRC 22/2026: Cria na Câmara secretaria para acompanhar decisões do sistema interamericano de direitos humanos'
+ementa: Altera o Regimento Interno da Câmara dos Deputados para criar a Secretaria de Monitoramento e Fiscalização das Decisões do Sistema Interamericano de Direitos Humanos.
+resumo: O projeto de resolução altera o Regimento Interno da Câmara para criar a Secretaria de Monitoramento e Fiscalização das Decisões do Sistema Interamericano de Direitos Humanos.
+argumentos_favor:
+- Defensores afirmam que o Brasil tem condenações na Corte Interamericana não cumpridas e o Legislativo deve acompanhar.
+- Apoiadores argumentam que a secretaria fortalece o compromisso do país com direitos humanos.
+argumentos_contra:
+- Críticos afirmam que a secretaria cria estrutura e gasto para uma função que outros órgãos já exercem.
+- Opositores argumentam que decisões de cortes internacionais não devem pautar o Legislativo nacional.
+posicao:
+  liberdades: -0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 22/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617614
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116319
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d7eac0f655d6144d4003419077717e5216284bddca5ddedb677d27cba1f39d4e
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

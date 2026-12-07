@@ -1,0 +1,29 @@
+{
+  "titulo": "Transforma a autoridade de proteção de dados em agência reguladora e cria carreira própria",
+  "resumo": "A medida altera a Lei Geral de Proteção de Dados para transformar a Autoridade Nacional de Proteção de Dados em Agência Nacional de Proteção de Dados, com status de agência reguladora. Cria a carreira de regulação e fiscalização de proteção de dados e dá à agência funções ligadas ao Estatuto Digital da Criança e do Adolescente.",
+  "argumentos_favor": [
+    "Defensores afirmam que uma agência com autonomia e pessoal próprio protege melhor os dados pessoais dos cidadãos.",
+    "Apoiadores argumentam que a fiscalização de grandes plataformas exige um regulador forte."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova agência cria custos e amplia o poder regulatório sobre empresas de tecnologia.",
+    "Opositores alertam para o risco de a agência ser usada para controlar conteúdos na internet."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.2,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

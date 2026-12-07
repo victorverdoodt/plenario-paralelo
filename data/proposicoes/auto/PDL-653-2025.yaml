@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-653-2025
+titulo: 'PDL 653/2025: Aprova o acordo da ONU sobre biodiversidade marinha em alto-mar'
+ementa: Aprova o texto do Acordo no marco da Convenção das Nações Unidas sobre o Direito do Mar relativo à conservação e o uso sustentável da diversidade biológica marinha das áreas situadas além da jurisdição nacional (Acordo BBNJ)”, assinado pelo Brasil em 21 de setembro de 2023.
+resumo: O projeto aprova o Acordo BBNJ, no marco da Convenção da ONU sobre o Direito do Mar, sobre conservação e uso sustentável da diversidade biológica marinha em áreas além da jurisdição nacional, que prevê áreas protegidas em alto-mar e repartição de benefícios de recursos genéticos.
+argumentos_favor:
+- Defensores afirmam que o acordo cria pela primeira vez proteção para o alto-mar.
+- Apoiadores argumentam que a repartição de benefícios favorece países em desenvolvimento.
+argumentos_contra:
+- Críticos afirmam que as regras podem limitar a pesca e a pesquisa.
+- Opositores argumentam que a governança global reduz a autonomia dos países.
+posicao:
+  ambiente: -0.4
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Meio Ambiente e Desenvolvimento Sustentável
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 653/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2554698
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2988531
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0a5493cfd47b4ffc12b0d12505a982256e25b2b541da4e5b0e8fdc8d716fed39
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

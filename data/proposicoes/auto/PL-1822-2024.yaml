@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1822-2024
+titulo: 'PL 1822/2024: Garante aos pais a internação imediata de adolescentes dependentes químicos ou ameaçados por facções'
+ementa: 'Garante aos pais ou responsáveis a imediata internação de jovens e adolescentes, viciados em substancias psicoativas, em vulnerabilidade social, ou ameaçados de morte por traficantes e facções criminosas para tratamento da dependência química em entidades que tratem desta doença, legitimadas pelos poderes públicos Municipais, Estaduais e Federais e que comprovem ter em seus quadros profissionais do sistema único de assistência social como: psicólogos, assistentes sociais, e se possível de psiquiatria.'
+resumo: O projeto garante aos pais ou responsáveis o direito de internar imediatamente jovens e adolescentes dependentes de drogas, em vulnerabilidade social ou ameaçados de morte por traficantes. A internação seria feita em entidades reconhecidas pelo poder público e com psicólogos e assistentes sociais.
+argumentos_favor:
+- Defensores afirmam que famílias de dependentes químicos ficam sem resposta e veem os filhos serem cooptados ou mortos pelo tráfico.
+- Apoiadores argumentam que a internação rápida pode salvar vidas em situações de risco extremo.
+argumentos_contra:
+- Críticos afirmam que a internação sem decisão médica e judicial fere direitos de adolescentes e a lei da reforma psiquiátrica.
+- Opositores alertam que entidades sem fiscalização adequada podem cometer abusos.
+posicao:
+  social: 0.2
+  liberdades: 0.4
+efeitos: []
+locais: []
+temas:
+- Previdência e Assistência Social
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1822/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433663
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2423598
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 737f427e717563b49cb7e592bdf1ea0d72888aa9f860bda576cc28b4a89c2a1e
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

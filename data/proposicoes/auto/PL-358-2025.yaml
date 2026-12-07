@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-358-2025
+titulo: 'PL 358/2025: Transfere a sede do governo federal para Belém durante a COP 30'
+ementa: Dispõe sobre a transferência temporária da sede do Governo Federal para a cidade de Belém, no Estado do Pará, durante a realização da 30ª Conferência das Partes da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (COP 30), entre os dias 11 e 21 de novembro de 2025.
+resumo: O projeto transfere temporariamente a sede do governo federal para Belém, no Pará, entre 11 e 21 de novembro de 2025, durante a Conferência do Clima da ONU.
+argumentos_favor:
+- Defensores afirmam que a medida simboliza o compromisso do país com a Amazônia e a COP 30.
+- Apoiadores argumentam que facilita a presença das autoridades na conferência.
+argumentos_contra:
+- Críticos afirmam que a transferência é simbólica e gera custos.
+- Opositores argumentam que a medida tem caráter de propaganda.
+posicao: {}
+efeitos: []
+locais:
+- PA
+temas:
+- Administração Pública
+- Meio Ambiente e Desenvolvimento Sustentável
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 358/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483447
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2853226
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7b819853773eb1a7a66e82f5072ac1898914fa66fb7f1435c3fb2accd33e4880
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

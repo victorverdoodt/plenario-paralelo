@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3158-2025
+titulo: 'PL 3158/2025: Torna inafiançáveis os crimes ligados à pedofilia'
+ementa: Torna insuscetíveis de fiança os crimes relacionados à pedofilia.
+resumo: O projeto altera o Código de Processo Penal para proibir a fiança em crimes sexuais contra crianças e adolescentes, como corrupção de menores, exploração sexual e divulgação de pornografia infantil.
+argumentos_favor:
+- Defensores afirmam que a gravidade desses crimes justifica que o acusado não seja solto mediante pagamento.
+- Apoiadores argumentam que a medida protege vítimas de novas agressões e intimidações.
+argumentos_contra:
+- Críticos afirmam que a vedação automática de fiança restringe a análise do juiz caso a caso.
+- Opositores argumentam que a prisão preventiva já pode ser decretada quando há risco.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.5
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3158/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2529801
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2945932
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0fd7d80ab0885209d39eff492d18cdd4d57530d46a2f96343138555d71aece50
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

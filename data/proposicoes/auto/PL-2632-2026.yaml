@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2632-2026
+titulo: 'PL 2632/2026: Cria a política nacional Mulheres em Movimento de autonomia econômica e empreendedorismo feminino'
+ementa: Institui a Política Nacional Integrada de Autonomia Econômica, Empreendedorismo e Inserção Produtiva de Mulheres, denominada “Mulheres em Movimento”.
+resumo: O projeto institui uma política nacional para a autonomia econômica, o empreendedorismo e a inserção produtiva de mulheres. Altera leis para facilitar crédito do Pronampe e de outros programas a mulheres, prever continuidade do BPC em certos casos e permitir que editais de licitação exijam percentual mínimo de mão de obra feminina.
+argumentos_favor:
+- Defensores afirmam que a autonomia financeira é decisiva para que mulheres saiam de situações de violência e pobreza.
+- Apoiadores argumentam que crédito e formação para empreendedoras geram renda e empregos.
+argumentos_contra:
+- Críticos afirmam que cotas em licitações aumentam custos e restringem a gestão das empresas contratadas.
+- Opositores argumentam que a política sobrepõe programas existentes e cria gastos sem fonte definida.
+posicao:
+  economica: -0.1
+  distribuicao: -0.3
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2632/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628054
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3137744
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a1aa978426c3401451b33e5e6d3bf385f3992dc6ca323186ed9a4c46d3a99be3
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

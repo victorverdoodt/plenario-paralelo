@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1339-2026
+titulo: 'MPV 1339/2026: Abre crédito extraordinário de R$ 267 milhões para defesa civil e famílias atingidas por enchentes em Minas Gerais'
+ementa: Abre crédito extraordinário em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 266.512.000,00, para os fins que especifica.
+resumo: A medida abre crédito extraordinário de cerca de R$ 267 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos financiam ações de defesa civil e assistência financeira a famílias atingidas por enchentes e inundações em Minas Gerais.
+argumentos_favor:
+- Defensores afirmam que as famílias atingidas precisam de socorro imediato.
+- Apoiadores argumentam que eventos climáticos extremos justificam gasto emergencial.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.
+- Opositores argumentam que a resposta a eventos recorrentes deveria estar prevista no orçamento regular.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais:
+- MG
+temas:
+- Cidades e Desenvolvimento Urbano
+- Direitos Humanos e Minorias
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1339/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607474
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094410
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3ef7a55459e0b2c0479b399f2ce17ed7816a1922c7e9039bfb98d433159e8074
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

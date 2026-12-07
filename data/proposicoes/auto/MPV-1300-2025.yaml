@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1300-2025
+titulo: 'MPV 1300/2025: Amplia a tarifa social de energia e reorganiza encargos do setor elétrico'
+ementa: Altera a Lei nº 9.074, de 7 de julho de 1995, a Lei nº 9.427, de 26 de dezembro de 1996, a Lei nº 10.438, de 26 de abril de 2002, a Lei nº 10.848, de 15 de março de 2004, a Lei nº 12.111, de 9 de dezembro de 2009, a Lei nº 12.212, de 20 de janeiro de 2010, a Lei nº 13.203, de 8 de dezembro de 2015, e a Lei nº 14.300, de 6 de janeiro de 2022.
+resumo: A medida provisória amplia a tarifa social de energia elétrica, com gratuidade para famílias de baixa renda até um limite de consumo e desconto para outras famílias do Cadastro Único, e altera regras de encargos e subsídios do setor elétrico, redistribuindo custos entre consumidores.
+argumentos_favor:
+- Defensores afirmam que a energia pesa muito no orçamento das famílias pobres.
+- Apoiadores argumentam que a reorganização dos encargos corrige subsídios que beneficiavam grandes consumidores.
+argumentos_contra:
+- Críticos afirmam que o custo da gratuidade é repassado à conta dos demais consumidores.
+- Opositores argumentam que mudanças por medida provisória trazem insegurança regulatória ao setor.
+posicao:
+  economica: -0.2
+  distribuicao: -0.6
+efeitos: []
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Direitos Humanos e Minorias
+- Energia, Recursos Hídricos e Minerais
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1300/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515300
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2931807
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4b78d8457fdd494bcc8df02646fcba565ee2cd9780ca443b83e7d71084c29eec
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

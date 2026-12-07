@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria formas qualificadas de furto e receptação",
+  "resumo": "O projeto altera o Código Penal para criar novas modalidades qualificadas dos crimes de furto e receptação, com penas maiores.",
+  "argumentos_favor": [
+    "Defensores afirmam que punir a receptação com mais rigor desestimula o furto.",
+    "Apoiadores argumentam que o mercado de bens furtados financia o crime organizado."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

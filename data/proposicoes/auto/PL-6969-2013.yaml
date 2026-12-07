@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6969-2013
+titulo: 'PL 6969/2013: Cria a política nacional de conservação e uso sustentável do bioma marinho'
+ementa: Institui a Política Nacional para a Conservação e o Uso Sustentável do Bioma Marinho Brasileiro (PNCMar) e dá outras providências.
+resumo: O projeto institui a Política Nacional para a Conservação e o Uso Sustentável do Bioma Marinho Brasileiro. Prevê planejamento espacial marinho, diretrizes para a zona costeira e a pesca e inclui na Lei de Crimes Ambientais condutas contra manguezais, praias e ilhas.
+argumentos_favor:
+- Defensores afirmam que o mar brasileiro não tem uma política própria e sofre com pesca predatória e poluição.
+- Apoiadores argumentam que o planejamento espacial marinho organiza usos como pesca, petróleo, energia e turismo.
+argumentos_contra:
+- Críticos afirmam que novas restrições podem prejudicar a pesca, o turismo e a exploração de petróleo.
+- Opositores argumentam que a política cria burocracia e insegurança para atividades econômicas no litoral.
+posicao:
+  ambiente: -0.6
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6969/2013 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=604557
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1214143
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 88254d1306c1994b9007d59b3fe18b8f8b15a2032e0ab7e2eb3c847182545b73
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: baixa
+  ajustes: []

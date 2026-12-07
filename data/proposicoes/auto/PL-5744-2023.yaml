@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5744-2023
+titulo: 'PL 5744/2023: Aumenta as penas de homicídio e lesão corporal contra vigilantes da segurança privada'
+ementa: Altera os arts. 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), bem como o art. 1º da Lei nº 8.072, de 25 de julho de 1990 (Lei de Crimes Hediondos), para recrudescer o tratamento penal dispensado aos crimes de homicídio e de lesão corporal contra integrante da Segurança Privada, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até segundo grau, em razão dessa condição.
+resumo: O projeto altera o Código Penal e a Lei dos Crimes Hediondos para tornar qualificado e hediondo o homicídio, e agravar a lesão corporal, contra profissionais de segurança privada no exercício da função, ou contra seus familiares por essa condição.
+argumentos_favor:
+- Defensores afirmam que vigilantes enfrentam criminosos armados como policiais e merecem a mesma proteção penal.
+- Apoiadores argumentam que a pena maior desestimula ataques a vigilantes em assaltos.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sobre a criminalidade sem investigação e fiscalização.
+- Opositores argumentam que leis penais aprovadas caso a caso tornam o sistema de penas desproporcional.
+posicao:
+  seguranca: 0.5
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5744/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2407337
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2365601
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f2c79fd7306f5adde507ee85da975332c0bac059c71337cc1ff905d17659825d
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

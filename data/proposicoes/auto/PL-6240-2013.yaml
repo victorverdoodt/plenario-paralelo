@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6240-2013
+titulo: 'PL 6240/2013: Tipifica o desaparecimento forçado de pessoa como crime hediondo'
+ementa: Acrescenta art. 149-A ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de desaparecimento forçado de pessoa, e acrescenta inciso VIII ao art. 1º da Lei nº 8.072, de 25 de julho de 1990, para considerar esse crime hediondo.
+resumo: O projeto inclui no Código Penal o crime de desaparecimento forçado de pessoa, quando agentes do Estado ou grupos com seu apoio privam alguém de liberdade e ocultam seu paradeiro. O crime passa a ser hediondo, com redução de pena para quem colaborar na localização da vítima.
+argumentos_favor:
+- Defensores afirmam que o Brasil assumiu compromissos internacionais de tipificar esse crime e ainda não o fez.
+- Apoiadores argumentam que a lei protege cidadãos contra abusos de agentes do Estado e de milícias.
+argumentos_contra:
+- Críticos afirmam que condutas parecidas já são punidas como sequestro e ocultação de cadáver.
+- Opositores alertam que a definição pode ser usada contra policiais em operações legítimas.
+posicao:
+  liberdades: -0.3
+  seguranca: 0.3
+  mundo: -0.1
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6240/2013 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=589982
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1123680
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: eba154981813b21b961f534f5155b1e12c106dde4fb26d5a6f89f453d8da882f
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

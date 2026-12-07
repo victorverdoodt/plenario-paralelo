@@ -1,0 +1,38 @@
+{
+  "titulo": "Cria a Licença Ambiental Especial para empreendimentos considerados estratégicos",
+  "resumo": "A medida cria a Licença Ambiental Especial, um procedimento de licenciamento para atividades e empreendimentos definidos como estratégicos. Estabelece diretrizes, requisitos e prioridade na análise, mantendo exigências como estudo e relatório de impacto ambiental.",
+  "argumentos_favor": [
+    "Defensores afirmam que obras estratégicas de energia e infraestrutura ficam anos paradas no licenciamento e que a prioridade destrava investimentos.",
+    "Apoiadores argumentam que o procedimento especial mantém o estudo de impacto e só torna a análise mais rápida."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acelerar o licenciamento de grandes obras aumenta o risco de danos ambientais e sociais.",
+    "Opositores argumentam que a definição de empreendimento estratégico por decisão política enfraquece a análise técnica."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.6,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "meio_ambiente",
+      "tipo": "absoluto",
+      "valor": -0.3,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

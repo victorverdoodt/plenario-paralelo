@@ -1,0 +1,31 @@
+{
+  "titulo": "Reconhece o artesanato tradicional do Maranhão como manifestação da cultura nacional",
+  "resumo": "O projeto reconhece o artesanato tradicional do Estado do Maranhão como manifestação da cultura nacional. É um reconhecimento simbólico, sem obrigações financeiras.",
+  "argumentos_favor": [
+    "Defensores afirmam que o reconhecimento valoriza saberes tradicionais e a economia criativa local.",
+    "Apoiadores argumentam que o título ajuda na divulgação e comercialização dos produtos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que reconhecimentos por lei têm pouco efeito prático.",
+    "Opositores argumentam que o tema poderia ser tratado pelos órgãos de patrimônio cultural."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "MA"
+  ],
+  "confianca": "alta"
+}

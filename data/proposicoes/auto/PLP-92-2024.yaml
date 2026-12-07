@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-92-2024
+titulo: 'PLP 92/2024: Define que o ISS de guincho e guindaste é devido no local da obra'
+ementa: Altera a Lei Complementar nº 116, de 31 de julho de 2003, para explicitar que o Imposto Sobre Serviços de Qualquer Natureza (ISS) incidente sobre os serviços de guincho intramunicipal, de guindaste e de içamento é devido no local da execução da obra.
+resumo: O projeto altera a lei do ISS para deixar claro que o imposto sobre serviços de guincho intramunicipal, guindaste e içamento é devido no município onde a obra é executada.
+argumentos_favor:
+- Defensores afirmam que a regra acaba com disputas entre municípios.
+- Apoiadores argumentam que o imposto deve ficar onde o serviço é prestado.
+argumentos_contra:
+- Críticos afirmam que a mudança aumenta a burocracia para empresas que atuam em vários municípios.
+- Opositores argumentam que a reforma tributária já vai mudar a regra.
+posicao:
+  federacao: 0.1
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 92/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481721
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2846557
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 38e4b2e2deac2b72c5ab8d933fbc868b121dc9b01ce47d72a590fc8ddd210f57
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

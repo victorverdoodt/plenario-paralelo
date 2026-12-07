@@ -1,0 +1,29 @@
+{
+  "titulo": "Reorganiza na Constituição as competências da União, estados e municípios em segurança pública",
+  "resumo": "A proposta altera a Constituição para dar à União competência de definir a política nacional de segurança pública e o Sistema Único de Segurança Pública. Cria a Polícia Viária Federal, inclui as guardas municipais entre os órgãos de segurança e amplia a atuação da Polícia Federal contra crimes ambientais, organizações criminosas e milícias.",
+  "argumentos_favor": [
+    "Defensores afirmam que o crime organizado atua em todo o país e exige coordenação nacional e regras comuns.",
+    "Apoiadores argumentam que a medida fortalece a Polícia Federal e integra as forças de segurança."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a proposta concentra poder na União e reduz a autonomia dos estados sobre suas polícias.",
+    "Opositores argumentam que mudar a Constituição não resolve a falta de recursos e de efetivo nas polícias."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": -0.4,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

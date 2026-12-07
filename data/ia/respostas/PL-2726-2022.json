@@ -1,0 +1,38 @@
+{
+  "titulo": "Cria política nacional de convivência sociocultural e economia solidária no SUS, financiada por imposto sobre grandes fortunas",
+  "resumo": "O projeto institui a Política Nacional de Convivência Sociocultural e Economia Solidária, com centros de convivência e acolhimento no SUS e fomento à economia solidária. Como fonte de recursos, cria o Imposto sobre Grandes Fortunas.",
+  "argumentos_favor": [
+    "Defensores afirmam que centros de convivência ajudam na saúde mental e na inclusão social de pessoas vulneráveis.",
+    "Apoiadores argumentam que tributar grandes fortunas é uma forma justa de financiar políticas sociais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o imposto sobre grandes fortunas arrecada pouco e estimula a saída de capital do país.",
+    "Opositores argumentam que a criação de um imposto não deveria vir junto de uma política setorial."
+  ],
+  "posicao": {
+    "economica": -0.4,
+    "distribuicao": -0.6,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "carga_tributaria",
+      "tipo": "absoluto",
+      "valor": 0.1,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

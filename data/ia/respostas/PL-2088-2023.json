@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Lei da Reciprocidade econômica",
+  "resumo": "O projeto estabelece critérios para o Brasil suspender concessões comerciais, investimentos e obrigações de propriedade intelectual em resposta a medidas unilaterais de outros países ou blocos que prejudiquem a competitividade brasileira, como barreiras ambientais e tarifas.",
+  "argumentos_favor": [
+    "Defensores afirmam que o país precisa de instrumento para responder a tarifas e barreiras abusivas.",
+    "Apoiadores argumentam que a lei fortalece o Brasil em negociações comerciais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que retaliações podem gerar guerras comerciais que prejudicam exportadores.",
+    "Opositores argumentam que suspender direitos de propriedade intelectual afasta investimentos."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.6,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

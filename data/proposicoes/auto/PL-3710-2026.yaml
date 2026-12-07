@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3710-2026
+titulo: 'PL 3710/2026: Cria a Rota Turística da Fé Jardim da Imaculada, em Cidade Ocidental (GO)'
+ementa: Cria a Rota Turística da Fé Jardim da Imaculada, no Município de Cidade Ocidental, Estado de Goiás.
+resumo: O projeto cria a Rota Turística da Fé Jardim da Imaculada, no município de Cidade Ocidental, em Goiás, ligada a festa religiosa realizada em dezembro.
+argumentos_favor:
+- Defensores afirmam que o turismo religioso gera renda para a região do entorno do Distrito Federal.
+- Apoiadores argumentam que o reconhecimento ajuda a divulgar a festa.
+argumentos_contra:
+- Críticos afirmam que o Estado laico não deveria criar rotas ligadas a uma religião.
+- Opositores argumentam que o tema é local e não precisa de lei federal.
+posicao:
+  religiao: 0.2
+efeitos: []
+locais:
+- GO
+temas:
+- Arte, Cultura e Religião
+- Cidades e Desenvolvimento Urbano
+- Homenagens e Datas Comemorativas
+- Turismo
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3710/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639657
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162697
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0407a8b857a9da9c2508aee9cea1f5dd65fdf3c917f9f024ed53d4ca6a2b5212
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

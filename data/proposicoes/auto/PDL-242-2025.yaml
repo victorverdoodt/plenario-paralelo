@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-242-2025
+titulo: 'PDL 242/2025: Aprova a adesão do Brasil ao Fundo Multilateral de Investimentos IV'
+ementa: Aprova o texto de adesão da República Federativa do Brasil ao Convênio Constitutivo do Fundo Multilateral de Investimentos IV – FUMIN IV e ao Convênio de Administração do Fundo Multilateral de Investimento IV – FUMIN IV, assinada em Punta Cana, República Dominicana, em 10 de março de 2024.
+resumo: O projeto aprova a adesão do Brasil ao convênio que constitui o Fundo Multilateral de Investimentos IV (FUMIN IV), do grupo BID, que financia iniciativas de inovação e empreendedorismo na América Latina e Caribe.
+argumentos_favor:
+- Defensores afirmam que o fundo apoia pequenos negócios e inovação na região.
+- Apoiadores argumentam que a participação amplia a presença do Brasil no BID.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Economia
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 242/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2517547
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2919995
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8020c2a55e6d6771735057390deaf4af203df08d1abdcf9e5471803f184b460b
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

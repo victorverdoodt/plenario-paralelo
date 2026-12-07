@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria regras de proteção a animais em desastres",
+  "resumo": "O projeto cria normas gerais de proteção a animais em situação de desastre, tipifica crime de maus-tratos ligado a desastres e inclui os cuidados com animais na Política Nacional de Segurança de Barragens.",
+  "argumentos_favor": [
+    "Defensores afirmam que os desastres de Mariana, Brumadinho e do Rio Grande do Sul deixaram milhares de animais sem socorro.",
+    "Apoiadores argumentam que empresas responsáveis por barragens devem prever o resgate de animais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as novas obrigações aumentam custos de empresas e de defesa civil.",
+    "Opositores argumentam que o socorro a pessoas deve ter prioridade."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": -0.3,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

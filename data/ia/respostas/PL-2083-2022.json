@@ -1,0 +1,29 @@
+{
+  "titulo": "Endurece a execução penal de agressores de mulheres e tipifica como tortura a violência doméstica reiterada",
+  "resumo": "O projeto altera a Lei de Execução Penal para criar faltas disciplinares quando o agressor preso ou condenado ameaça ou se aproxima da vítima. Também altera a Lei dos Crimes de Tortura para prever como tortura submeter a mulher, de forma reiterada, a intenso sofrimento físico ou mental no contexto doméstico.",
+  "argumentos_favor": [
+    "Defensores afirmam que a lei protege mulheres que continuam ameaçadas mesmo com o agressor preso.",
+    "Apoiadores argumentam que reconhecer a violência doméstica reiterada como tortura reflete a gravidade desses casos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que ampliar o conceito de tortura pode gerar insegurança jurídica e penas desproporcionais.",
+    "Opositores argumentam que a proteção depende mais de estrutura de atendimento e fiscalização do que de novas tipificações penais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.5,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria protocolo de acolhimento a vítimas de discriminação racial nas escolas",
+  "resumo": "O projeto cria um protocolo de acolhimento e atendimento a vítimas de discriminação racial e condutas parecidas nas escolas. Inclui a discriminação racial entre as formas de violência psicológica contra crianças e adolescentes e prevê atividades educativas de conscientização.",
+  "argumentos_favor": [
+    "Defensores afirmam que estudantes vítimas de racismo precisam de acolhimento e de resposta clara da escola.",
+    "Apoiadores argumentam que a educação para a diversidade previne conflitos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a escola já tem instrumentos para lidar com casos de violência e discriminação.",
+    "Opositores argumentam que o protocolo cria obrigações burocráticas para escolas com poucos recursos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": -0.2,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

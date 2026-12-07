@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta penas para incêndio em florestas e poluição e proíbe infratores de receber recursos públicos",
+  "resumo": "O projeto altera a Lei de Crimes Ambientais e o Código Florestal. Aumenta as penas para incêndio em floresta e para poluição, cria agravantes quando o crime prejudica serviços públicos ou é cometido em grupo e proíbe quem usar fogo irregularmente de contratar com o poder público ou receber recursos públicos.",
+  "argumentos_favor": [
+    "Defensores afirmam que as queimadas criminosas cresceram e precisam de punição mais dura.",
+    "Apoiadores argumentam que cortar o acesso a crédito e contratos públicos atinge o interesse econômico dos infratores."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que pequenos produtores que usam fogo de forma tradicional podem ser punidos de forma desproporcional.",
+    "Opositores argumentam que o combate às queimadas depende de fiscalização e brigadas, não de penas maiores."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": -0.5,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

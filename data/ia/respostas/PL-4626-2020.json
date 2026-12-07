@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta as penas de abandono e maus-tratos, inclusive contra idosos",
+  "resumo": "O projeto altera o Código Penal e o Estatuto da Pessoa Idosa para aumentar as penas dos crimes de abandono de incapaz, maus-tratos e exposição a perigo da saúde e da integridade do idoso.",
+  "argumentos_favor": [
+    "Defensores afirmam que as penas atuais são baixas para a gravidade das agressões.",
+    "Apoiadores argumentam que idosos dependentes estão mais expostos a abuso."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

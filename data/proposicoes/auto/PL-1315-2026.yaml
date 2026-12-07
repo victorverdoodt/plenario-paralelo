@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1315-2026
+titulo: 'PL 1315/2026: Define regras para a Copa do Mundo Feminina de 2027 e premia jogadoras pioneiras de 1988'
+ementa: Dispõe sobre as medidas relativas à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil e sobre a concessão de prêmio às jogadoras da seleção brasileira do 1988 FIFA Women's Invitation Tournament.
+resumo: O projeto define medidas para a realização da Copa do Mundo Feminina da FIFA de 2027 no Brasil e concede prêmio em dinheiro às jogadoras da seleção brasileira que disputaram o torneio experimental da FIFA em 1988, na China.
+argumentos_favor:
+- Defensores afirmam que regras claras são necessárias para sediar um evento internacional desse porte.
+- Apoiadores argumentam que o prêmio reconhece pioneiras do futebol feminino que nunca foram valorizadas.
+argumentos_contra:
+- Críticos afirmam que leis de grandes eventos costumam conceder privilégios à FIFA.
+- Opositores apontam o custo público de sediar o evento.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Esporte e Lazer
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1315/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611078
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102262
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2bda9c725e391a0db737cdb32f856f6773fc00b672c6b8efb2e84d941ffd6dee
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

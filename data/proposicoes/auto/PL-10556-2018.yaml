@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-10556-2018
+titulo: 'PL 10556/2018: Restringe o uso da palavra leite em rótulos a produtos de origem animal'
+ementa: Dispõe sobre a utilização da palavra "leite" nas embalagens e rótulos de alimentos.
+resumo: O projeto regula o uso da palavra leite em embalagens, rótulos e publicidade de alimentos. A restrição atinge produtos que não são derivados de leite, como bebidas vegetais.
+argumentos_favor:
+- Defensores afirmam que a regra evita que o consumidor confunda bebidas vegetais com leite, que tem outra composição nutricional.
+- Apoiadores argumentam que a medida protege a identidade dos produtos lácteos.
+argumentos_contra:
+- Críticos afirmam que o consumidor já entende a diferença e que a regra só favorece um setor.
+- Opositores argumentam que a restrição impõe custos de troca de embalagem e limita a liberdade comercial.
+posicao:
+  economica: -0.2
+efeitos: []
+locais: []
+temas:
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 10556/2018 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181415
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1675731
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 68b91dc74bf9b73b69a71fbd275c3d64a2bda9a53b184120674ef300b6d5d8fe
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

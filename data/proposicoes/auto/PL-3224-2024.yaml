@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3224-2024
+titulo: 'PL 3224/2024: Cria campanha nacional de uso consciente de jogos, redes sociais e tecnologia digital'
+ementa: Institui a Campanha Nacional de Utilização Consciente da Tecnologia Digital, que se destina a incentivar o uso ponderado e responsável de jogos eletrônicos, redes sociais, programas computacionais, softwares, e similares conectados à internet ou a outra rede de comunicações, e dá outras providências.
+resumo: O projeto institui a Campanha Nacional de Utilização Consciente da Tecnologia Digital. A campanha incentiva o uso responsável de jogos eletrônicos, redes sociais e programas conectados à internet, com atenção a crianças e adolescentes.
+argumentos_favor:
+- Defensores afirmam que o uso excessivo de telas prejudica a saúde de crianças e adolescentes e exige conscientização.
+- Apoiadores argumentam que campanhas educativas são uma forma de baixo custo de proteger os jovens.
+argumentos_contra:
+- Críticos afirmam que campanhas têm efeito limitado e não mudam o desenho dos produtos digitais.
+- Opositores argumentam que cabe às famílias, e não ao Estado, orientar o uso da tecnologia.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Ciência, Tecnologia e Inovação
+- Comunicações
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3224/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2466237
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b1447d8438e47c4aed60a0e783b0b56a54e85f2dfb82e737e0b0f28fde870659
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: alta
+  ajustes: []

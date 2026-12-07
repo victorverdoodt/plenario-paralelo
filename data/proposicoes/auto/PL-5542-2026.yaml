@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5542-2026
+titulo: 'PL 5542/2026: Define regras mínimas para a tornozeleira eletrônica em medidas protetivas da Lei Maria da Penha'
+ementa: Altera a Lei nº 11.340, de 7 de agosto de 2006 – Lei Maria da Penha, a fim de estabelecer garantias mínimas para a execução da monitoração eletrônica como medida protetiva de urgência, inclusive quanto à emissão de alertas sonoros e luminosos, à utilização excepcional de mecanismo de contenção física remota e à proteção da vítima.
+resumo: O projeto altera a Lei Maria da Penha para estabelecer garantias mínimas na monitoração eletrônica de agressores como medida protetiva. Prevê alertas sonoros e luminosos, uso excepcional de mecanismo de contenção física remota e regras de proteção à vítima e de tratamento de dados.
+argumentos_favor:
+- Defensores afirmam que muitas mulheres são mortas mesmo com medida protetiva e que o monitoramento precisa funcionar de verdade.
+- Apoiadores argumentam que alertas imediatos dão tempo à vítima e à polícia para agir.
+argumentos_contra:
+- Críticos alertam que a contenção física remota levanta questões de integridade física e direitos do monitorado.
+- Opositores argumentam que a eficácia depende de centrais de monitoramento que muitos estados não têm.
+posicao:
+  liberdades: 0.3
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5542/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647427
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183470
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 56b6e28af1fea8420e3136fdc763efaa2a18f03e37a3e7eea6124fdda7eff1b3
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

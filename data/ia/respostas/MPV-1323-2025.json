@@ -1,0 +1,29 @@
+{
+  "titulo": "Endurece as regras de acesso ao seguro-defeso do pescador artesanal",
+  "resumo": "A medida altera a lei do seguro-desemprego pago ao pescador artesanal no período de defeso. Passa a exigir inscrição no CadÚnico e no Registro Geral da Atividade Pesqueira, identificação biométrica e cruzamento de dados, e transfere a competência pelo benefício para o Ministério do Trabalho e Emprego.",
+  "argumentos_favor": [
+    "Defensores afirmam que as novas exigências combatem fraudes e direcionam o benefício a quem de fato vive da pesca.",
+    "Apoiadores argumentam que o cruzamento de dados e a biometria dão mais controle sobre um gasto público relevante."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que pescadores de comunidades isoladas têm dificuldade de cumprir exigências de cadastro e biometria e podem perder o benefício.",
+    "Opositores afirmam que o problema de fraude deve ser resolvido com fiscalização, sem impor barreiras a quem tem direito."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.4
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria diretrizes para a regulação de novas tecnologias contra o câncer",
+  "resumo": "O projeto altera a Política Nacional de Prevenção e Controle do Câncer para definir princípios e diretrizes para o desenvolvimento e a regulação sanitária de novas tecnologias contra o câncer.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regulação lenta atrasa o acesso a tratamentos novos.",
+    "Apoiadores argumentam que diretrizes claras atraem pesquisa ao país."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que pressionar a regulação pode reduzir a segurança dos tratamentos.",
+    "Opositores argumentam que a Anvisa já tem regras para isso."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

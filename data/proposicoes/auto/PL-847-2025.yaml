@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-847-2025
+titulo: 'PL 847/2025: Muda a destinação de recursos do FNDCT'
+ementa: Altera a Lei nº 11.540, de 12 de novembro de 2007, que dispõe sobre o Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT), para aprimorar a destinação de recursos do Fundo.
+resumo: O projeto altera a lei do Fundo Nacional de Desenvolvimento Científico e Tecnológico para aprimorar a destinação de seus recursos entre ações de pesquisa e inovação.
+argumentos_favor:
+- Defensores afirmam que a mudança melhora o uso dos recursos da ciência.
+- Apoiadores argumentam que a pesquisa precisa de financiamento estável.
+argumentos_contra:
+- Críticos afirmam que mudanças frequentes nas regras do fundo trazem insegurança.
+- Opositores argumentam que o fundo é usado para cobrir outras despesas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 847/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519695
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2924012
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d9887cb6a68f1a01fd9b78f1077491dc28bdc9a4f0b6571c099b1ea4a6805900
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: baixa
+  ajustes: []

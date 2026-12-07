@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria fundo para fortalecer a Defensoria Pública da União",
+  "resumo": "O projeto institui o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União, com regras de composição, gestão e fontes de recursos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a Defensoria da União está ausente em muitas cidades e a população pobre fica sem acesso à Justiça.",
+    "Apoiadores argumentam que o fundo garante recursos estáveis para expandir o atendimento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que fundos vinculados reduzem o controle do orçamento.",
+    "Opositores argumentam que a expansão da Defensoria deveria disputar recursos no orçamento como os demais órgãos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

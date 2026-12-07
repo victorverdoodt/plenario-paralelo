@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5122-2023
+titulo: 'PL 5122/2023: Permite renegociar, quitar com desconto e anistiar dívidas de crédito rural'
+ementa: Dispõe sobre a liquidação, anistia, renegociação e rebate de dívidas originárias de crédito rural para agricultores, pecuaristas, piscicultores, pescadores e carcinicultores, em geral, e dá outras providências, bem como altera a Lei no 14.554, de 20 de abril de 2023, que altera as Leis nos 13.999, de 18 de maio de 2020, 14.166, de 10 de junho de 2021, 11.540, de 12 de novembro de 2007, e 14.042, de 19 de agosto de 2020, para tratar do refinanciamento de dívidas e altera a Lei no 7.827, de 27 de setembro de 1989, a fim de sanar omissão legislativa.
+resumo: O projeto trata da liquidação, anistia, renegociação e desconto de dívidas de crédito rural de agricultores, pecuaristas e pescadores, especialmente as afetadas por seca, estiagem e calamidades. Altera regras de refinanciamento e dos fundos constitucionais, como o do Nordeste.
+argumentos_favor:
+- Defensores afirmam que produtores atingidos por secas e desastres não têm como pagar e precisam de alívio para continuar produzindo.
+- Apoiadores argumentam que a renegociação evita a perda de terras e o êxodo rural de pequenos produtores.
+argumentos_contra:
+- Críticos afirmam que anistias repetidas estimulam a inadimplência de quem poderia pagar.
+- Opositores apontam que o custo recai sobre os fundos públicos e o Tesouro.
+posicao:
+  distribuicao: -0.2
+  orcamento: -0.5
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5122/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2398530
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2349007
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3262a1820518840d961753b42d7238fd524714fd66ec231e4cd53ce65f1a18f5
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: baixa
+  ajustes: []

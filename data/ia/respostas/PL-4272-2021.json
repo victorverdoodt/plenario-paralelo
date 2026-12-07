@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria sistema de acompanhamento de pacientes com câncer no SUS",
+  "resumo": "O projeto altera o Estatuto da Pessoa com Câncer para criar um sistema nacional de navegação, que acompanha o paciente com suspeita ou diagnóstico de câncer em cada etapa do atendimento no SUS.",
+  "argumentos_favor": [
+    "Defensores afirmam que a demora entre diagnóstico e tratamento reduz as chances de cura.",
+    "Apoiadores argumentam que a navegação de pacientes funciona em outros países."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

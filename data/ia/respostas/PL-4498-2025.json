@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria cooperação entre órgãos de controle e de persecução penal",
+  "resumo": "O projeto estabelece mecanismos de atuação conjunta e troca de informações entre órgãos de fiscalização e controle, como tribunais de contas e Receita, e órgãos de investigação e acusação penal.",
+  "argumentos_favor": [
+    "Defensores afirmam que a troca de dados acelera o combate à corrupção e à lavagem de dinheiro.",
+    "Apoiadores argumentam que a falta de coordenação hoje deixa crimes sem investigação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o compartilhamento amplo de dados ameaça o sigilo fiscal e bancário.",
+    "Opositores argumentam que a medida precisa de controle judicial para evitar abusos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

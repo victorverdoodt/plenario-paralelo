@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6601-2025
+titulo: 'PL 6601/2025: Regulamenta a profissão de trabalhador em refeições coletivas'
+ementa: Dispõe sobre a regulamentação da profissão de Trabalhador em Refeições Coletivas e dá outras providências
+resumo: O projeto regulamenta a profissão de trabalhador em refeições coletivas, em cozinhas industriais públicas e privadas. Trata de piso salarial, jornada, intervalos e adicionais de insalubridade e periculosidade.
+argumentos_favor:
+- Defensores afirmam que esses trabalhadores enfrentam calor, ritmo intenso e riscos e precisam de direitos específicos.
+- Apoiadores argumentam que a regulamentação valoriza a categoria.
+argumentos_contra:
+- Críticos afirmam que pisos e adicionais por lei elevam custos e podem reduzir empregos formais.
+- Opositores argumentam que esses temas deveriam ser negociados em convenção coletiva.
+posicao:
+  economica: -0.4
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Direito e Justiça
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6601/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598651
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3070886
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 87ec055396d577352d7f1153a7fbf15b211fa0234d0eff28d25343e116e6bd60
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

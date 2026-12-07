@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-366-2025
+titulo: 'PDL 366/2025: Aprova tratado de auxílio jurídico mútuo em matéria penal entre Brasil e Guiana'
+ementa: Aprova o texto do Tratado entre a República Federativa do Brasil e a República Cooperativa da Guiana sobre Auxílio Jurídico Mútuo em Matéria Penal, assinado em Georgetown, em 6 de maio de 2022.
+resumo: O projeto aprova o tratado entre Brasil e Guiana sobre auxílio jurídico mútuo em matéria penal, assinado em 2022. O tratado prevê cooperação em investigações e processos criminais, como troca de provas e informações.
+argumentos_favor:
+- Defensores afirmam que a cooperação ajuda a combater crimes na fronteira, como tráfico e contrabando.
+- Apoiadores argumentam que o tratado dá base legal para a troca de provas entre os dois países.
+argumentos_contra:
+- Críticos afirmam que o tratado precisa de garantias para que dados pessoais compartilhados sejam protegidos.
+- Opositores argumentam que o impacto prático depende de estrutura que ainda não existe.
+posicao:
+  seguranca: 0.1
+  mundo: -0.3
+efeitos: []
+locais:
+- RR
+temas:
+- Direito Penal e Processual Penal
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 366/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532113
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949443
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bc4b9bd46bf548bac1a93192645c2527ec335b14f9aa0c5c26d3a1ded368bf39
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

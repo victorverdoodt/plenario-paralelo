@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1347-2026
+titulo: 'MPV 1347/2026: Abre crédito extraordinário de R$ 285 milhões para recuperação de municípios atingidos por desastres'
+ementa: Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 285.000.000,00, para o fim que especifica.
+resumo: A medida abre crédito extraordinário de R$ 285 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos vão para ações de resposta e recuperação econômica em municípios em situação de emergência ou calamidade por eventos climáticos.
+argumentos_favor:
+- Defensores afirmam que a ajuda rápida a cidades atingidas acelera a reconstrução.
+- Apoiadores argumentam que eventos climáticos extremos são imprevisíveis e justificam gasto emergencial.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.
+- Opositores argumentam que a resposta a desastres recorrentes deveria estar prevista no orçamento regular.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1347/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612634
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106416
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 29793c004782f3b3f7fb869ed2d94ba5eac9b5bf310028cce4d6e5f9c8c27dbc
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

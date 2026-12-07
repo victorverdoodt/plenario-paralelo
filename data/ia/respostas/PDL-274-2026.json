@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo do Mercosul para reconhecimento mútuo de medidas protetivas a mulheres",
+  "resumo": "O projeto aprova o acordo entre os países do Mercosul e associados para o reconhecimento mútuo de medidas de proteção a mulheres em situação de violência de gênero, assinado em 2022. Uma medida protetiva concedida em um país passa a valer nos demais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mulher protegida não pode perder a proteção ao cruzar a fronteira.",
+    "Apoiadores argumentam que o acordo dificulta a fuga de agressores para países vizinhos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a aplicação depende de estruturas de comunicação entre países que ainda não existem.",
+    "Opositores argumentam que decisões judiciais estrangeiras devem passar por análise antes de valer no país."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

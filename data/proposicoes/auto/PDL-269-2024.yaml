@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-269-2024
+titulo: 'PDL 269/2024: Aprova a convenção internacional sobre remoção de destroços de navios'
+ementa: Aprova o texto da Convenção Internacional sobre a Remoção de Destroços (WRC), adotada em 2007, no âmbito da Organização Marítima Internacional (IMO).
+resumo: O projeto aprova a Convenção Internacional de Nairóbi sobre Remoção de Destroços, adotada pela Organização Marítima Internacional em 2007, que responsabiliza armadores pela retirada de destroços perigosos.
+argumentos_favor:
+- Defensores afirmam que a convenção protege a navegação e o meio ambiente marinho.
+- Apoiadores argumentam que transfere o custo da remoção ao responsável pelo navio.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  ambiente: -0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 269/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434472
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2425187
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 36e00ca594f599c88e8e29b8858d9404f0d651450c3811b41afef3010f710b62
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

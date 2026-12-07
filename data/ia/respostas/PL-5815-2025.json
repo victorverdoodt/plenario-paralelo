@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria programa de acompanhamento anual médico e psicossocial de crianças e adolescentes",
+  "resumo": "O projeto institui o Programa Nacional de Acompanhamento Anual Pediátrico e Psicossocial da Infância e Adolescência. Prevê avaliação anual da saúde física e emocional de crianças e adolescentes, com escuta periódica, para prevenir transtornos mentais, negligência, violência e abuso sexual.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acompanhamento anual permite identificar cedo sinais de abuso e sofrimento mental.",
+    "Apoiadores argumentam que a escuta periódica protege crianças que não têm a quem recorrer."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o SUS não tem profissionais suficientes para avaliar todas as crianças todo ano.",
+    "Opositores argumentam que a avaliação obrigatória interfere na autonomia das famílias."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante aos pais a internação imediata de adolescentes dependentes químicos ou ameaçados por facções",
+  "resumo": "O projeto garante aos pais ou responsáveis o direito de internar imediatamente jovens e adolescentes dependentes de drogas, em vulnerabilidade social ou ameaçados de morte por traficantes. A internação seria feita em entidades reconhecidas pelo poder público e com psicólogos e assistentes sociais.",
+  "argumentos_favor": [
+    "Defensores afirmam que famílias de dependentes químicos ficam sem resposta e veem os filhos serem cooptados ou mortos pelo tráfico.",
+    "Apoiadores argumentam que a internação rápida pode salvar vidas em situações de risco extremo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a internação sem decisão médica e judicial fere direitos de adolescentes e a lei da reforma psiquiátrica.",
+    "Opositores alertam que entidades sem fiscalização adequada podem cometer abusos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0.2,
+    "liberdades": 0.4,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

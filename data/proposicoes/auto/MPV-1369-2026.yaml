@@ -1,0 +1,45 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1369-2026
+titulo: 'MPV 1369/2026: Altera o programa de revisão de benefícios do INSS para incluir o BPC e reduzir prazos de análise'
+ementa: >-
+  Altera a Lei nº15.201, de 9 de setembro de 2025, que institui o Programa de Gerenciamento de Benefícios no âmbito do Instituto Nacional do Seguro Social e do Departamento de Perícia Médica Federal da Secretaria de Regime Geral de Previdência Social
+
+  do Ministério da Previdência Social.
+resumo: A medida altera a lei do Programa de Gerenciamento de Benefícios do INSS e da perícia médica federal. Ajusta regras de revisão e reavaliação de benefícios previdenciários e assistenciais, incluindo o Benefício de Prestação Continuada, e busca reduzir o prazo de análise dos processos.
+argumentos_favor:
+- Defensores afirmam que a medida reduz filas e acelera a resposta a quem pede benefício.
+- Apoiadores argumentam que revisar o BPC identifica pagamentos indevidos e protege o orçamento da assistência.
+argumentos_contra:
+- Críticos temem que a revisão leve ao corte de benefícios de idosos e pessoas com deficiência pobres.
+- Opositores argumentam que metas de produtividade podem reduzir a qualidade das análises.
+posicao:
+  orcamento: 0.3
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.1
+  defasagem_dias: 90
+  duracao_dias: 730
+  persistente: false
+locais: []
+temas:
+- Administração Pública
+- Finanças Públicas e Orçamento
+- Previdência e Assistência Social
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1369/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634392
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157737
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0bdbfe01e550fe58fa5282fdd3bdefba1959e267645f5eaee837f83c2d08a41a
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: baixa
+  ajustes: []

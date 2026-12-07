@@ -1,0 +1,41 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1257-2024
+titulo: 'MPV 1257/2024: Abre crédito extraordinário de R$ 5,1 bilhões para a resposta às enchentes do RS'
+ementa: Abre crédito extraordinário, em favor dos Ministérios da Previdência Social, da Saúde e do Desenvolvimento e Assistência Social, Família e Combate à Fome e de Encargos Financeiros da União e de Transferências a Estados, Distrito Federal e Municípios, no valor de R$ 5.131.822.721,00, para os fins que especifica.
+resumo: A medida provisória abre crédito extraordinário de cerca de R$ 5,1 bilhões para os ministérios da Previdência, Saúde e Desenvolvimento Social e para transferências a estados e municípios, para enfrentar as consequências das enchentes no Rio Grande do Sul.
+argumentos_favor:
+- Defensores afirmam que a calamidade exigia recursos imediatos para a população atingida.
+- Apoiadores argumentam que a antecipação de benefícios ajuda as famílias a recomeçar.
+argumentos_contra:
+- Críticos afirmam que créditos extraordinários ficam fora das regras fiscais.
+- Opositores argumentam que o instrumento é usado para despesas previsíveis.
+posicao:
+  distribuicao: -0.2
+  orcamento: -0.3
+efeitos:
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.04
+  defasagem_dias: 0
+  duracao_dias: 1095
+  persistente: true
+locais:
+- RS
+temas:
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1257/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458405
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479128
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 780203a13616323c09d9d30efd928b63f63855946d950d219dad5889d2c74959
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: baixa
+  ajustes: []

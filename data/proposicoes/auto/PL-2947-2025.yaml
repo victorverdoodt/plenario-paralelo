@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2947-2025
+titulo: 'PL 2947/2025: Atribui à Cipa a educação climática para prevenção e resposta a desastres nas empresas'
+ementa: Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para atribuir à Comissão Interna de Prevenção de Acidentes e de Assédio (Cipa) o dever de promover a educação climática voltada à prevenção e à resposta a desastres.
+resumo: O projeto altera a CLT para atribuir à Comissão Interna de Prevenção de Acidentes e de Assédio o dever de promover educação climática voltada à prevenção e à resposta a desastres no ambiente de trabalho.
+argumentos_favor:
+- Defensores afirmam que trabalhadores precisam saber como agir em eventos extremos no local de trabalho.
+- Apoiadores argumentam que a Cipa já existe e pode incorporar o tema sem grande custo.
+argumentos_contra:
+- Críticos afirmam que a nova atribuição sobrecarrega a Cipa e gera custos às empresas.
+- Opositores argumentam que o tema é de defesa civil, não de relações de trabalho.
+posicao:
+  economica: -0.1
+efeitos: []
+locais: []
+temas:
+- Educação
+- Meio Ambiente e Desenvolvimento Sustentável
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2947/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526776
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2937956
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: cd60983e0cd66a999e83455eb5108ef820cd18a487d6606a688d521b66cc138a
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

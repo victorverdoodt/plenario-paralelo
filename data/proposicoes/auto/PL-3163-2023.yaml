@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3163-2023
+titulo: 'PL 3163/2023: Exige votação imune a fraude nas eleições de organizações esportivas'
+ementa: Altera o inciso IV do Artigo 60 da Lei nº 14.597, de 14 de junho de 2023, para determinar, nos processos eleitorais das organizações esportivas, sistema de recolhimento de votos imunes a fraude, assegurada a votação não presencial.
+resumo: O projeto altera a Lei Geral do Esporte para exigir sistemas de votação imunes a fraude nas eleições de entidades esportivas, assegurando o voto não presencial.
+argumentos_favor:
+- Defensores afirmam que a medida dá transparência às eleições de federações e confederações.
+- Apoiadores argumentam que o voto a distância amplia a participação de atletas e clubes.
+argumentos_contra:
+- Críticos afirmam que a lei interfere na autonomia das entidades esportivas.
+- Opositores argumentam que sistemas eletrônicos também podem ser fraudados.
+posicao:
+  decisao: -0.1
+efeitos: []
+locais: []
+temas:
+- Esporte e Lazer
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3163/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2370495
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2291253
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 40939cb15c0d8d414013ee83e746b249ccc81734b7a76d5c72cd0b7e8bffaf15
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3220-2019
+titulo: 'PL 3220/2019: Regula o compartilhamento de postes de energia elétrica com empresas de telecomunicações'
+ementa: Dispõe sobre o compartilhamento de infraestrutura física aérea de titularidade de prestadoras de serviços de distribuição de energia elétrica com prestadoras de serviços de telecomunicações, altera a Lei nº 9.427, de 26 de dezembro de 1996, a Lei nº 9.472, de 16 de julho de 1997, e a Lei nº 14.947, de 2 de agosto de 2024, e dá outras providências.
+resumo: O projeto define regras para o compartilhamento da infraestrutura aérea das distribuidoras de energia, como postes, com prestadoras de serviços de telecomunicações. Altera as leis da Aneel, de telecomunicações e uma lei de 2024 sobre o tema.
+argumentos_favor:
+- Defensores afirmam que regras claras reduzem disputas sobre preço e ocupação dos postes e facilitam a expansão da internet.
+- Apoiadores argumentam que a organização da ocupação reduz o emaranhado de fios e os riscos nas cidades.
+argumentos_contra:
+- Críticos afirmam que a lei pode favorecer um dos setores na divisão de custos e responsabilidades.
+- Opositores argumentam que o tema é técnico e deveria ser tratado pelas agências reguladoras.
+posicao:
+  economica: 0.2
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Comunicações
+- Energia, Recursos Hídricos e Minerais
+- Indústria, Comércio e Serviços
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3220/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617269
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115561
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 345817696b0d75d4154ff5fd07cc7723f667f172ec8101369cf04f83815a04f1
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

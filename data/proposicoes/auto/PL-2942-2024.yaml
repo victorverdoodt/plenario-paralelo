@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2942-2024
+titulo: 'PL 2942/2024: Torna obrigatório o monitoramento eletrônico de agressores em casos de violência doméstica'
+ementa: Determina a aplicação de monitoramento eletrônico para agressores em casos de violência doméstica , como medida de proteção às vítimas e prevenção de novos episódios de agressão.
+resumo: O projeto determina a aplicação de monitoramento eletrônico, como tornozeleira, a agressores em casos de violência doméstica, como medida de proteção às vítimas e de prevenção de novas agressões.
+argumentos_favor:
+- Defensores afirmam que o monitoramento permite saber se o agressor se aproxima e salva vidas.
+- Apoiadores argumentam que medidas protetivas sem fiscalização são frequentemente descumpridas.
+argumentos_contra:
+- Críticos afirmam que a obrigatoriedade retira do juiz a análise do caso concreto.
+- Opositores argumentam que faltam equipamentos e centrais de monitoramento nos estados.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Direito e Justiça
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2942/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449741
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2455837
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7bd79a712fd3a2c1da3a0bd7e122da4cb91492d6971a697ac8baaca35ef3f0d8
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

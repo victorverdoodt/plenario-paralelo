@@ -1,0 +1,43 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-539-2024
+titulo: 'PL 539/2024: Permite que empresas aéreas sul-americanas operem voos domésticos na Amazônia Legal'
+ementa: Altera a Lei nº 7.565, de 19 de dezembro de 1986, que institui o Código Brasileiro de Aeronáutica, para estabelecer hipóteses de autorização da realização de serviços aéreos de transporte doméstico por empresas sul-americanas na Amazônia Legal
+resumo: O projeto altera o Código Brasileiro de Aeronáutica para autorizar, em certas hipóteses, que empresas aéreas de países sul-americanos façam voos domésticos dentro da Amazônia Legal.
+argumentos_favor:
+- Defensores afirmam que muitas cidades da Amazônia têm poucos voos e preços altíssimos, e a concorrência pode ajudar.
+- Apoiadores argumentam que a medida melhora a ligação de comunidades isoladas.
+argumentos_contra:
+- Críticos afirmam que abrir o mercado doméstico a estrangeiras prejudica as empresas e os empregos nacionais.
+- Opositores alertam para riscos à soberania e à segurança em uma região sensível.
+posicao:
+  economica: 0.4
+  mundo: -0.5
+efeitos: []
+locais:
+- AM
+- PA
+- AC
+- RO
+- RR
+- AP
+- MT
+- TO
+- MA
+temas:
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 539/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419185
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2391263
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b21c7aa35043bc21700f90b2838596fe088a23069c4120cba73e637a1e0ef515
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

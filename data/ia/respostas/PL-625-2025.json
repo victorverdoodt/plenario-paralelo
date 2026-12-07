@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Selo Compromisso com a Primeiríssima Infância",
+  "resumo": "O projeto institui um selo de reconhecimento para entidades e municípios que adotem boas práticas de cuidado com crianças na primeiríssima infância.",
+  "argumentos_favor": [
+    "Defensores afirmam que o selo incentiva políticas para os primeiros anos de vida.",
+    "Apoiadores argumentam que o reconhecimento público estimula a adesão voluntária."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que selos honoríficos têm efeito prático pequeno.",
+    "Opositores argumentam que o Congresso deveria priorizar financiamento das políticas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

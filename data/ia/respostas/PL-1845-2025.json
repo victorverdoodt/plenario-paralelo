@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda o cálculo da tarifa de água em condomínios com um só hidrômetro",
+  "resumo": "O projeto altera a lei do saneamento para definir como é calculada a tarifa de água e esgoto em condomínios com várias unidades e medidor único. A cobrança passa a considerar o consumo real dividido pelas unidades, sem multiplicar o consumo mínimo pelo número de apartamentos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra impede que condomínios paguem por água que não consumiram.",
+    "Apoiadores argumentam que a cobrança pelo consumo real é mais justa e incentiva a economia de água."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a tarifa mínima cobre custos fixos da rede e que a mudança pode exigir reajustes para os demais usuários.",
+    "Opositores argumentam que a regra interfere em contratos de concessão e na regulação feita pelas agências locais."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

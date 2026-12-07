@@ -1,0 +1,29 @@
+{
+  "titulo": "Define que o ISS de guincho e guindaste é devido no local da obra",
+  "resumo": "O projeto altera a lei do ISS para deixar claro que o imposto sobre serviços de guincho intramunicipal, guindaste e içamento é devido no município onde a obra é executada.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra acaba com disputas entre municípios.",
+    "Apoiadores argumentam que o imposto deve ficar onde o serviço é prestado."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança aumenta a burocracia para empresas que atuam em vários municípios.",
+    "Opositores argumentam que a reforma tributária já vai mudar a regra."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0.1,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

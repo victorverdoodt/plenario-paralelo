@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova a Convenção TIR de transporte internacional de mercadorias",
+  "resumo": "O projeto aprova a Convenção TIR de 1975, que simplifica o trânsito aduaneiro de cargas entre países com o uso de cadernetas de garantia internacional.",
+  "argumentos_favor": [
+    "Defensores afirmam que a convenção reduz o tempo e o custo de passagem de cargas nas fronteiras.",
+    "Apoiadores argumentam que o sistema é usado por dezenas de países e facilita exportações por rodovia."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

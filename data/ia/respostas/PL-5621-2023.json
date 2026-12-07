@@ -1,0 +1,29 @@
+{
+  "titulo": "Dá prioridade no Minha Casa, Minha Vida a famílias com crianças e pessoas com câncer",
+  "resumo": "O projeto altera a lei do Programa Minha Casa, Minha Vida para dar prioridade de acesso a algumas categorias de famílias, especialmente as que têm crianças e adolescentes e as que têm pessoas com câncer.",
+  "argumentos_favor": [
+    "Defensores afirmam que famílias com crianças e doentes graves são as mais prejudicadas pela falta de moradia.",
+    "Apoiadores argumentam que a prioridade direciona o programa a quem mais precisa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que listas de prioridade cada vez maiores perdem o efeito de priorizar.",
+    "Opositores argumentam que a mudança não aumenta o número de moradias disponíveis."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

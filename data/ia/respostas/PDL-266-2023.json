@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o Acordo Internacional do Café de 2022",
+  "resumo": "O projeto aprova o Acordo Internacional do Café de 2022, que regula a Organização Internacional do Café e a cooperação entre países produtores e consumidores.",
+  "argumentos_favor": [
+    "Defensores afirmam que o Brasil, maior produtor mundial, precisa estar na organização.",
+    "Apoiadores argumentam que o acordo promove sustentabilidade e renda dos produtores."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

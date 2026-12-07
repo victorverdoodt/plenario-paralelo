@@ -1,0 +1,29 @@
+{
+  "titulo": "Endurece a repressão a organizações criminosas",
+  "resumo": "O projeto altera o Código Penal, o Código de Processo Penal, a Lei de Crimes Hediondos e a Lei das Organizações Criminosas para aumentar penas e ampliar instrumentos de investigação e prisão contra membros de organizações criminosas.",
+  "argumentos_favor": [
+    "Defensores afirmam que facções controlam territórios e precisam de resposta penal mais dura.",
+    "Apoiadores argumentam que penas maiores e regras processuais mais rígidas dificultam o comando do crime a partir das prisões."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o endurecimento aumenta a superlotação carcerária, que fortalece as próprias facções.",
+    "Opositores argumentam que regras processuais mais duras podem atingir garantias de defesa."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0.6,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

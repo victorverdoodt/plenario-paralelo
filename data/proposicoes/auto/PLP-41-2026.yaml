@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-41-2026
+titulo: 'PLP 41/2026: Cria sistema nacional de enfrentamento à violência contra mulheres e reserva recursos contra o feminicídio'
+ementa: Dispõe sobre o Sistema Nacional de Enfrentamento da Violência contra Meninas e Mulheres e a destinação de recursos às ações de enfrentamento ao feminicídio e de garantia da vida de meninas e mulheres.
+resumo: O projeto institui o Sistema Nacional de Enfrentamento da Violência contra Meninas e Mulheres e define a destinação de recursos a ações de prevenção ao feminicídio e de atendimento às vítimas, com cooperação entre União, estados e municípios.
+argumentos_favor:
+- Defensores afirmam que um sistema nacional integra serviços hoje dispersos e garante recursos estáveis.
+- Apoiadores argumentam que o feminicídio continua alto e exige prioridade orçamentária.
+argumentos_contra:
+- Críticos afirmam que vincular recursos reduz a flexibilidade do orçamento.
+- Opositores argumentam que o sistema cria estruturas burocráticas sobrepostas às existentes.
+posicao:
+  seguranca: -0.2
+  federacao: -0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 41/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606313
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3091429
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: eca2d085b58d35134ed039ee0727d1a9edd9cf10ffbe7407fb2c759a64ff4ef6
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

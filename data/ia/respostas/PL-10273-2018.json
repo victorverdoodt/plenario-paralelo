@@ -1,0 +1,29 @@
+{
+  "titulo": "Ajusta a cobrança da taxa de fiscalização ambiental",
+  "resumo": "O projeto altera a Política Nacional do Meio Ambiente para mudar a incidência da Taxa de Controle e Fiscalização Ambiental (TCFA), cobrada pelo Ibama de atividades potencialmente poluidoras.",
+  "argumentos_favor": [
+    "Defensores afirmam que a cobrança atual é desproporcional para pequenos empreendimentos.",
+    "Apoiadores argumentam que o ajuste reduz disputas judiciais sobre a taxa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança reduz recursos do Ibama.",
+    "Opositores argumentam que a fiscalização ambiental já é subfinanciada."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.1,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

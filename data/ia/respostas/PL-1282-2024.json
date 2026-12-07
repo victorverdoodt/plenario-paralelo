@@ -1,0 +1,29 @@
+{
+  "titulo": "Altera regras do Garantia-Safra para agricultores atingidos pela seca",
+  "resumo": "O projeto altera a lei do Fundo Garantia-Safra, que paga benefício a agricultores familiares que perdem a safra por estiagem, mudando regras de acesso e pagamento.",
+  "argumentos_favor": [
+    "Defensores afirmam que o benefício é essencial para famílias do semiárido.",
+    "Apoiadores argumentam que as regras atuais deixam de fora agricultores atingidos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a ampliação aumenta o gasto da União.",
+    "Opositores argumentam que o programa precisa de focalização melhor."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

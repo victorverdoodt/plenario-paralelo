@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria regras de proteção de crianças e adolescentes nos ambientes digitais",
+  "resumo": "O projeto cria regras para proteger crianças e adolescentes em plataformas digitais, com verificação de idade, supervisão parental, configuração padrão protetiva, restrição de publicidade e de caixas de recompensa e obrigações de prevenção a conteúdo nocivo, sob fiscalização de autoridade administrativa.",
+  "argumentos_favor": [
+    "Defensores afirmam que as plataformas expõem crianças a abuso, conteúdo nocivo e práticas viciantes.",
+    "Apoiadores argumentam que a responsabilidade não pode ficar só com as famílias."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a verificação de idade ameaça a privacidade de todos os usuários.",
+    "Opositores argumentam que a fiscalização por autoridade administrativa pode levar a censura de conteúdo."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0.2,
+    "liberdades": 0.2,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

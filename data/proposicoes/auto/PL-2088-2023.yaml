@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2088-2023
+titulo: 'PL 2088/2023: Cria a Lei da Reciprocidade econômica'
+ementa: Estabelece critérios para suspensão de concessões comerciais, de investimentos e de obrigações relativas a direitos de propriedade intelectual em resposta a medidas unilaterais adotadas por país ou bloco econômico que impactem negativamente a competitividade internacional brasileira; e dá outras providências.
+resumo: O projeto estabelece critérios para o Brasil suspender concessões comerciais, investimentos e obrigações de propriedade intelectual em resposta a medidas unilaterais de outros países ou blocos que prejudiquem a competitividade brasileira, como barreiras ambientais e tarifas.
+argumentos_favor:
+- Defensores afirmam que o país precisa de instrumento para responder a tarifas e barreiras abusivas.
+- Apoiadores argumentam que a lei fortalece o Brasil em negociações comerciais.
+argumentos_contra:
+- Críticos afirmam que retaliações podem gerar guerras comerciais que prejudicam exportadores.
+- Opositores argumentam que suspender direitos de propriedade intelectual afasta investimentos.
+posicao:
+  economica: -0.2
+  mundo: 0.6
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+- Meio Ambiente e Desenvolvimento Sustentável
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2088/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2492307
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2877291
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6037d26b20152132df3d6cdc112c2c03d7e5b56cc22371fa9c3c8292dc3e6042
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

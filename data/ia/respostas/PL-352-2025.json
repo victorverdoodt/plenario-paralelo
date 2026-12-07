@@ -1,0 +1,29 @@
+{
+  "titulo": "Obriga operadoras a reforçar a identificação de chamadas e a ativação de chips contra golpes",
+  "resumo": "O projeto obriga as operadoras de telefonia móvel a adotar medidas de segurança na identificação de chamadas e na ativação de chips de celular, para prevenir fraudes e golpes, com regulamentação da Anatel.",
+  "argumentos_favor": [
+    "Defensores afirmam que golpes por telefone causam prejuízos bilionários e as operadoras precisam agir.",
+    "Apoiadores argumentam que a verificação na ativação dificulta o uso de chips por criminosos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que exigências na ativação podem dificultar o acesso de pessoas sem documentos à telefonia.",
+    "Opositores argumentam que o custo das medidas será repassado aos clientes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

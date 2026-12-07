@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1969-2022
+titulo: 'PL 1969/2022: Reconhece a responsabilidade do Estado na Chacina de Acari e prevê reparação às famílias'
+ementa: Reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari.
+resumo: O projeto reconhece a responsabilidade do Estado pelo desaparecimento forçado de 11 vítimas da Chacina de Acari, no Rio de Janeiro, em 1990. Prevê medidas de reparação e não repetição, pensão especial vitalícia a familiares e a inscrição das mães das vítimas no Livro dos Heróis e Heroínas da Pátria.
+argumentos_favor:
+- Defensores afirmam que o reconhecimento cumpre obrigações de direitos humanos e dá resposta a famílias que esperam há décadas.
+- Apoiadores argumentam que medidas de não repetição ajudam a prevenir abusos de agentes do Estado.
+argumentos_contra:
+- Críticos afirmam que a responsabilização deveria ser decidida na Justiça, caso a caso.
+- Opositores argumentam que a pensão por lei específica abre precedente para outros pedidos.
+posicao:
+  liberdades: -0.3
+  seguranca: -0.2
+efeitos: []
+locais:
+- RJ
+temas:
+- Direito e Justiça
+- Direitos Humanos e Minorias
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1969/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332174
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2197137
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 55e5fc002c3aa75597a9d283696f72bd10b3562e6f5f2f2478230b9136eb85b7
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

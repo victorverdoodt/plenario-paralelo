@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2922-2022
+titulo: 'PL 2922/2022: Obriga celulares a ter botão de pânico'
+ementa: Altera a Lei nº 9.472, de 1997 para dispor sobre a obrigatoriedade de instalação, nos aparelhos de telefonia móvel homologados pela Agência Nacional de Telecomunicação (Anatel), de tecnologia que permita a sua localização em tempo real e o acionamento de autoridades competentes e familiares em caso de iminente ameaça de agressão (“botão de pânico”).
+resumo: O projeto altera a Lei Geral de Telecomunicações para obrigar que celulares homologados pela Anatel tenham tecnologia de localização em tempo real e um botão de pânico que acione autoridades e familiares em caso de ameaça de agressão.
+argumentos_favor:
+- Defensores afirmam que o botão pode salvar mulheres em situação de violência.
+- Apoiadores argumentam que a tecnologia já existe e custa pouco.
+argumentos_contra:
+- Críticos afirmam que a obrigação de localização em tempo real ameaça a privacidade.
+- Opositores argumentam que exigências técnicas nacionais encarecem os aparelhos.
+posicao:
+  economica: -0.1
+  liberdades: 0.1
+  seguranca: 0.2
+efeitos: []
+locais: []
+temas:
+- Comunicações
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2922/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2341047
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2221003
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 96606d68110a1c439b53e553dcd4fd36dc2512522e8afb60fc48fda885cf65a9
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

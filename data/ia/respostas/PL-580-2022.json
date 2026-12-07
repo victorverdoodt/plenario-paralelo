@@ -1,0 +1,29 @@
+{
+  "titulo": "Prevê penalidades para quem joga lixo nas ruas",
+  "resumo": "O projeto altera a Política Nacional de Resíduos Sólidos para prever penalidades a pessoas físicas e jurídicas que descartarem lixo em vias e locais públicos, a serem detalhadas nos planos e leis municipais.",
+  "argumentos_favor": [
+    "Defensores afirmam que o lixo nas ruas entope bueiros, causa enchentes e espalha doenças.",
+    "Apoiadores argumentam que uma base nacional fortalece a fiscalização dos municípios."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que multas a pessoas físicas são difíceis de aplicar e fiscalizar.",
+    "Opositores argumentam que o tema é de competência municipal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.2,
+    "federacao": -0.1,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

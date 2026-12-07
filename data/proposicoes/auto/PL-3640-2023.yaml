@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3640-2023
+titulo: 'PL 3640/2023: Regula o processo das ações de controle de constitucionalidade no STF'
+ementa: Dispõe sobre o processo e o julgamento das ações de controle concentrado de constitucionalidade perante o Supremo Tribunal Federal; e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+resumo: O projeto define regras de processo e julgamento das ações de controle concentrado de constitucionalidade no Supremo Tribunal Federal, como ADI, ADC e ADPF, incluindo limites a decisões individuais de ministros e efeitos das decisões, e altera o Código de Processo Civil.
+argumentos_favor:
+- Defensores afirmam que a lei consolida regras espalhadas e dá previsibilidade ao Supremo.
+- Apoiadores argumentam que limitar decisões individuais fortalece o colegiado.
+argumentos_contra:
+- Críticos afirmam que o Congresso pode usar a lei para restringir o Supremo.
+- Opositores argumentam que limites a decisões urgentes podem deixar direitos sem proteção.
+posicao:
+  decisao: 0.1
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Direito Constitucional
+- Direito e Justiça
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3640/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374540
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2303044
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 67b673d66800f4f67b2812722306232500aa0800f054433e90b5db1b05fa1858
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: media
+  ajustes: []

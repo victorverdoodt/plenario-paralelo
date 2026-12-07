@@ -1,0 +1,29 @@
+{
+  "titulo": "Define prazo de prescrição para punições administrativas a donos de cartório",
+  "resumo": "O projeto altera a lei dos cartórios para incluir regras de responsabilidade administrativa de notários e registradores, com prazos de prescrição para a aplicação de penalidades.",
+  "argumentos_favor": [
+    "Defensores afirmam que prazos claros dão segurança jurídica e evitam processos que se arrastam indefinidamente.",
+    "Apoiadores argumentam que a regra iguala o tratamento ao de outros agentes públicos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que prazos curtos de prescrição podem levar à impunidade de irregularidades.",
+    "Opositores argumentam que a fiscalização dos cartórios já é fraca."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

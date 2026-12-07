@@ -1,0 +1,31 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 357 milhões para ações após o desastre no Rio Grande do Sul",
+  "resumo": "A medida abre crédito extraordinário de cerca de R$ 357 milhões para ministérios e operações oficiais de crédito. Os recursos vão para ações de resposta e recuperação da calamidade pública causada pelas enchentes no Rio Grande do Sul.",
+  "argumentos_favor": [
+    "Defensores afirmam que a população e as empresas atingidas precisam de ajuda rápida para se recuperar.",
+    "Apoiadores argumentam que a calamidade é imprevisível e justifica gasto fora do orçamento normal."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle sobre o gasto.",
+    "Opositores argumentam que parte das ações poderia ser atendida remanejando recursos já existentes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "RS"
+  ],
+  "confianca": "media"
+}

@@ -1,0 +1,31 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 1,3 bilhão para assistência social e moradia após desastre em Minas Gerais",
+  "resumo": "A medida abre crédito extraordinário de cerca de R$ 1,3 bilhão para os ministérios do Desenvolvimento Social e das Cidades, encargos financeiros da União e operações oficiais de crédito. Os recursos financiam proteção social, reposição de moradias pelo Fundo de Arrendamento Residencial e garantias de crédito em resposta à emergência climática em Minas Gerais.",
+  "argumentos_favor": [
+    "Defensores afirmam que famílias que perderam a casa precisam de moradia e renda rapidamente.",
+    "Apoiadores argumentam que as garantias de crédito ajudam pequenos negócios atingidos a se recuperar."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.",
+    "Opositores argumentam que a resposta a eventos recorrentes deveria estar prevista no orçamento regular."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [
+    "MG"
+  ],
+  "confianca": "media"
+}

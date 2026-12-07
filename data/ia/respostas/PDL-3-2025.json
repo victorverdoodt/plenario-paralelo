@@ -1,0 +1,29 @@
+{
+  "titulo": "Susta resolução do Conanda sobre atendimento a crianças e adolescentes vítimas de violência sexual",
+  "resumo": "O projeto susta a Resolução nº 258/2024 do Conselho Nacional dos Direitos da Criança e do Adolescente, que define diretrizes para o atendimento a crianças e adolescentes vítimas de violência sexual, inclusive o acesso ao aborto nos casos previstos em lei.",
+  "argumentos_favor": [
+    "Defensores afirmam que o conselho extrapolou sua competência ao tratar de tema que cabe ao Congresso.",
+    "Apoiadores argumentam que a resolução reduzia o papel dos pais nas decisões sobre os filhos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a sustação dificulta o atendimento de meninas vítimas de estupro a direitos já previstos em lei.",
+    "Opositores argumentam que a resolução apenas organizava o atendimento da rede de proteção e não criava direitos novos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0.6,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0.4,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

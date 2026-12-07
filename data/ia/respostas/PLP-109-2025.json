@@ -1,0 +1,29 @@
+{
+  "titulo": "Dá à ANP acesso a informações fiscais das empresas do setor de combustíveis",
+  "resumo": "O projeto permite que a Agência Nacional do Petróleo acesse informações fiscais dos agentes regulados para fiscalizar e regular o setor de combustíveis, como prevê a Constituição.",
+  "argumentos_favor": [
+    "Defensores afirmam que o cruzamento de dados fiscais ajuda a combater sonegação, adulteração e a presença do crime organizado no setor.",
+    "Apoiadores argumentam que a ANP precisa de informações para regular um setor com fraudes bilionárias."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o compartilhamento de dados fiscais amplia riscos ao sigilo das empresas.",
+    "Opositores argumentam que a fiscalização tributária já cabe à Receita Federal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

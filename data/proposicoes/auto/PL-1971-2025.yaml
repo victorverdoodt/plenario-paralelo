@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1971-2025
+titulo: 'PL 1971/2025: Cria política de proteção da primeira infância no ambiente digital'
+ementa: Institui a Política Nacional de Proteção à Primeira Infância no Ambiente Digital (PNPIAD), com o objetivo de promover o uso seguro, saudável e consciente da tecnologia por crianças de até 6 (seis) anos de idade, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios.
+resumo: O projeto institui a Política Nacional de Proteção à Primeira Infância no Ambiente Digital, para promover o uso seguro e consciente da tecnologia por crianças de até seis anos, com ações da União, dos estados e dos municípios.
+argumentos_favor:
+- Defensores afirmam que o uso excessivo de telas na primeira infância prejudica o desenvolvimento.
+- Apoiadores argumentam que famílias precisam de orientação pública sobre o tema.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação para estados e municípios não vem acompanhada de recursos.
+- Opositores argumentam que leis de princípios e diretrizes mudam pouco a prática das políticas públicas.
+posicao:
+  social: 0.1
+efeitos: []
+locais: []
+temas:
+- Ciência, Tecnologia e Inovação
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1971/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2502882
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2895755
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 640f56d69c4d98be7cc577de01cde5ebebcbabb05b0c7de477a9757d2772dfe1
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

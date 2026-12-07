@@ -1,0 +1,29 @@
+{
+  "titulo": "Amplia prazo para georreferenciar imóveis rurais na faixa de fronteira",
+  "resumo": "O projeto amplia o prazo para requerer a certificação de georreferenciamento e atualizar o cadastro rural para ratificar registros de imóveis rurais na faixa de fronteira.",
+  "argumentos_favor": [
+    "Defensores afirmam que muitos proprietários não conseguiram cumprir o prazo por custo e burocracia.",
+    "Apoiadores argumentam que a medida evita a perda de títulos de produtores."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que prorrogações sucessivas favorecem a regularização de terras griladas.",
+    "Opositores argumentam que a faixa de fronteira exige controle rigoroso."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.1,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

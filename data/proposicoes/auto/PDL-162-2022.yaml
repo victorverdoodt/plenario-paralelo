@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-162-2022
+titulo: 'PDL 162/2022: Aprova decisão do Conselho do Mercado Comum do Mercosul de 2019'
+ementa: Aprova o texto da Decisão do Conselho do Mercado Comum nº 07/2019, aprovada em Santa Fé, em 16 de julho de 2019.
+resumo: O projeto aprova a Decisão nº 07/2019 do Conselho do Mercado Comum do Mercosul.
+argumentos_favor:
+- Defensores afirmam que a incorporação de normas do bloco mantém a integração regional.
+- Apoiadores argumentam que o Brasil já aprovou a decisão no âmbito do bloco.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  mundo: -0.2
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 162/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324978
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2176786
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 84dbbe6e6f4e81adc8a29ce45c200c886c1a89bb23693534afdf60da53f30f95
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: baixa
+  ajustes: []

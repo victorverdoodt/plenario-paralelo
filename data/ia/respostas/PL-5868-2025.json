@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante direitos às pessoas com diabetes tipo 1",
+  "resumo": "O projeto define direitos das pessoas com diabetes mellitus tipo 1 e ações para promover sua participação plena na sociedade, como acesso a insumos e atendimento em escolas.",
+  "argumentos_favor": [
+    "Defensores afirmam que crianças com diabetes enfrentam dificuldades na escola e no trabalho.",
+    "Apoiadores argumentam que o acesso a tecnologias evita complicações caras."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

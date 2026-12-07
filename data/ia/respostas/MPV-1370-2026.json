@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria exame nacional obrigatório para formandos de medicina exercerem a profissão",
+  "resumo": "A medida cria o Exame Nacional de Avaliação da Formação Médica, aplicado a estudantes de medicina, e um sistema nacional de avaliação da residência médica. A aprovação passa a ser exigida para a inscrição no Conselho Regional de Medicina, com reflexos no Mais Médicos e no Revalida.",
+  "argumentos_favor": [
+    "Defensores afirmam que a expansão de cursos de medicina sem qualidade exige um filtro para proteger os pacientes.",
+    "Apoiadores argumentam que o exame avalia também as faculdades e pressiona por melhor formação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o exame transfere ao estudante a responsabilidade por falhas das faculdades.",
+    "Opositores argumentam que a exigência pode reduzir a oferta de médicos em regiões carentes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

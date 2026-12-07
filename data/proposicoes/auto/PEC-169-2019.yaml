@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-169-2019
+titulo: 'PEC 169/2019: Permite acumular um cargo público de professor com outro cargo de qualquer natureza'
+ementa: Altera o art. 37 da Constituição Federal, para permitir a acumulação remunerada de um cargo de professor com outro de qualquer natureza.
+resumo: A proposta altera o artigo 37 da Constituição para permitir que um servidor acumule, com remuneração, um cargo de professor com outro cargo público de qualquer natureza, desde que haja compatibilidade de horários.
+argumentos_favor:
+- Defensores afirmam que a medida amplia a oferta de professores ao permitir que profissionais de outras áreas também lecionem.
+- Apoiadores argumentam que servidores com formação podem contribuir com a educação sem abrir mão do cargo atual.
+argumentos_contra:
+- Críticos afirmam que a acumulação pode comprometer a dedicação a um dos cargos.
+- Opositores argumentam que a mudança aumenta o gasto com pessoal e abre brechas para supersalários.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 169/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2225224
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1820760
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c5937a6d454efc729e8d16c74ce95a0b1110d1705903d96e5c1287a8dfb9057d
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

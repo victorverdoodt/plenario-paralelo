@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1242-2026
+titulo: 'PL 1242/2026: Proíbe divulgar a imagem de vítimas de crimes ou acidentes'
+ementa: Dispõe sobre a proteção à imagem de vítima de crime ou acidente.
+resumo: O projeto altera o Código Civil para proteger a imagem de vítimas de crime ou acidente, proibindo sua divulgação.
+argumentos_favor:
+- Defensores afirmam que a exposição de vítimas em redes sociais e na imprensa agrava o sofrimento das famílias.
+- Apoiadores argumentam que a dignidade da vítima deve prevalecer sobre a curiosidade do público.
+argumentos_contra:
+- Críticos afirmam que a proibição ampla pode restringir o trabalho jornalístico e o interesse público.
+- Opositores argumentam que o Código Civil já protege a imagem e permite indenização por abusos.
+posicao:
+  liberdades: 0.1
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1242/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2168236
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1640951
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: dfeedc41d70447243faa3bf7c9df96b924c8d7b89d74d28d7ed778b619336b4f
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: media
+  ajustes: []

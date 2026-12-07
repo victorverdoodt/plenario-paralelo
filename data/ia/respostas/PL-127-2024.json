@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria programa de saúde mental para idosos de baixa renda",
+  "resumo": "O projeto altera o Estatuto da Pessoa Idosa para criar um programa de saúde mental voltado a idosos de baixa renda.",
+  "argumentos_favor": [
+    "Defensores afirmam que depressão e isolamento são comuns entre idosos pobres.",
+    "Apoiadores argumentam que o envelhecimento da população exige atenção específica."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

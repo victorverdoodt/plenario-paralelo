@@ -1,0 +1,29 @@
+{
+  "titulo": "Concede prêmio às jogadoras da Seleção na Copa do Mundo de 1995",
+  "resumo": "O projeto concede prêmio em dinheiro às jogadoras que integraram a Seleção Brasileira na Copa do Mundo Feminina de 1995.",
+  "argumentos_favor": [
+    "Defensores afirmam que as pioneiras do futebol feminino nunca foram reconhecidas.",
+    "Apoiadores argumentam que a seleção masculina recebeu homenagens semelhantes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que prêmios individuais pagos pelo governo abrem precedente.",
+    "Opositores argumentam que o recurso seria melhor usado no fomento ao esporte feminino."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

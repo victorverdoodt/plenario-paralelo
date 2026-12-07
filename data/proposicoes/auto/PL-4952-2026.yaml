@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4952-2026
+titulo: 'PL 4952/2026: Transforma os Cefets de Minas Gerais e do Rio de Janeiro em universidades federais'
+ementa: Transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de Ciência e Inovação de Minas Gerais e na Universidade Federal de Ciência e Inovação do Rio de Janeiro, e altera a Lei nº 11.892, de 29 de dezembro de 2008
+resumo: O projeto transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro em universidades federais de ciência e inovação, alterando a lei da rede federal de educação profissional.
+argumentos_favor:
+- Defensores afirmam que as instituições já oferecem graduação e pós-graduação e merecem o status de universidade.
+- Apoiadores argumentam que a mudança dá autonomia e atrai recursos para pesquisa.
+argumentos_contra:
+- Críticos afirmam que a transformação pode reduzir o foco no ensino técnico de nível médio.
+- Opositores argumentam que a mudança tende a aumentar custos com pessoal e estrutura.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais:
+- MG
+- RJ
+temas:
+- Administração Pública
+- Ciência, Tecnologia e Inovação
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4952/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642329
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169587
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7270163f425a6607de4d86e0957b0d77a544b6306312de38b57cd92f0a672a49
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,31 @@
+{
+  "titulo": "Reconhece o Cais do Valongo como patrimônio afro-brasileiro",
+  "resumo": "O projeto reconhece o sítio arqueológico Cais do Valongo, no Rio de Janeiro, maior porto de desembarque de africanos escravizados nas Américas, como patrimônio histórico-cultural afro-brasileiro e define diretrizes para sua proteção.",
+  "argumentos_favor": [
+    "Defensores afirmam que o local é memória essencial da escravidão no Brasil.",
+    "Apoiadores argumentam que a proteção cumpre compromissos assumidos com a Unesco."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o reconhecimento sem recursos muda pouco a conservação do sítio.",
+    "Opositores argumentam que o tema cabe ao Iphan e à prefeitura."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": -0.2,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "RJ"
+  ],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria na Câmara secretaria para acompanhar decisões do sistema interamericano de direitos humanos",
+  "resumo": "O projeto de resolução altera o Regimento Interno da Câmara para criar a Secretaria de Monitoramento e Fiscalização das Decisões do Sistema Interamericano de Direitos Humanos.",
+  "argumentos_favor": [
+    "Defensores afirmam que o Brasil tem condenações na Corte Interamericana não cumpridas e o Legislativo deve acompanhar.",
+    "Apoiadores argumentam que a secretaria fortalece o compromisso do país com direitos humanos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a secretaria cria estrutura e gasto para uma função que outros órgãos já exercem.",
+    "Opositores argumentam que decisões de cortes internacionais não devem pautar o Legislativo nacional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

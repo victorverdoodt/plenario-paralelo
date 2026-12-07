@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta a pena para disparo de arma de fogo de uso restrito ou proibido",
+  "resumo": "O projeto altera o Estatuto do Desarmamento para aumentar a pena de reclusão do crime de disparo de arma de fogo quando a arma for de uso restrito ou proibido.",
+  "argumentos_favor": [
+    "Defensores afirmam que armas de uso restrito têm maior poder de destruição e o disparo merece punição maior.",
+    "Apoiadores argumentam que a medida atinge o crime organizado, que usa armamento pesado."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem pouco efeito sobre a criminalidade.",
+    "Opositores argumentam que a diferença de pena pelo tipo de arma pode gerar distorções."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

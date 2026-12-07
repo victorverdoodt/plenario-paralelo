@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-720-2024
+titulo: 'PDL 720/2024: Aprova a convenção da OIT sobre promoção da segurança e saúde no trabalho'
+ementa: Aprova o texto da Convenção nº 187 da Organização Internacional do Trabalho (OIT) sobre o Marco Promocional para a Segurança e a Saúde no Trabalho (SST), adotada durante a 95ª Conferência Internacional do Trabalho, em maio de 2006.
+resumo: O projeto aprova o texto da Convenção nº 187 da Organização Internacional do Trabalho, sobre o marco promocional para a segurança e a saúde no trabalho, adotada em 2006. A convenção prevê políticas nacionais de prevenção de acidentes e doenças ocupacionais.
+argumentos_favor:
+- Defensores afirmam que a convenção fortalece a prevenção de acidentes de trabalho, que ainda matam milhares por ano.
+- Apoiadores argumentam que a adesão alinha o país às boas práticas internacionais.
+argumentos_contra:
+- Críticos afirmam que a convenção pode gerar novas obrigações e custos para empregadores.
+- Opositores argumentam que a legislação brasileira já trata do tema e a adesão tem efeito limitado.
+posicao:
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+- Saúde
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 720/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2480299
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2842755
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2a851e6053c61d86c4880749ef7c5fb147de680dec63ef8b1b1cfe0436959b27
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

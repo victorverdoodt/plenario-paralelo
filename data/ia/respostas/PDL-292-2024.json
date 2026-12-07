@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova convenção ibero-americana de circulação de talentos",
+  "resumo": "O projeto aprova a Convenção-Quadro para a Promoção da Circulação do Talento no Espaço Ibero-Americano, que facilita a mobilidade de estudantes, pesquisadores e profissionais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mobilidade fortalece a pesquisa e a formação.",
+    "Apoiadores argumentam que o acordo amplia oportunidades para brasileiros."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

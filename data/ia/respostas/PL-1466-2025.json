@@ -1,0 +1,29 @@
+{
+  "titulo": "Reestrutura carreiras e reajusta salários do Executivo federal",
+  "resumo": "O projeto cria novas carreiras no Executivo federal, reajusta a remuneração de servidores, cargos em comissão e funções de confiança, reestrutura planos de cargos, unifica regras de gratificações e transforma cargos vagos.",
+  "argumentos_favor": [
+    "Defensores afirmam que o reajuste cumpre acordos com servidores e repõe perdas salariais.",
+    "Apoiadores argumentam que a reestruturação moderniza as carreiras e atrai profissionais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento do gasto com pessoal pressiona as contas públicas.",
+    "Opositores argumentam que o projeto deveria vir acompanhado de reforma administrativa."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.5
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

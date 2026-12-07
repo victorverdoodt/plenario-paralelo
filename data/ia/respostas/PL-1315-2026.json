@@ -1,0 +1,29 @@
+{
+  "titulo": "Define regras para a Copa do Mundo Feminina de 2027 e premia jogadoras pioneiras de 1988",
+  "resumo": "O projeto define medidas para a realização da Copa do Mundo Feminina da FIFA de 2027 no Brasil e concede prêmio em dinheiro às jogadoras da seleção brasileira que disputaram o torneio experimental da FIFA em 1988, na China.",
+  "argumentos_favor": [
+    "Defensores afirmam que regras claras são necessárias para sediar um evento internacional desse porte.",
+    "Apoiadores argumentam que o prêmio reconhece pioneiras do futebol feminino que nunca foram valorizadas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que leis de grandes eventos costumam conceder privilégios à FIFA.",
+    "Opositores apontam o custo público de sediar o evento."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

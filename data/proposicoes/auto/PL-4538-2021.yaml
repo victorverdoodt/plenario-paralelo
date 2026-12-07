@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4538-2021
+titulo: 'PL 4538/2021: Isenta o advogado de custas na execução de honorários'
+ementa: Desobriga o advogado de pagar custas em execução de honorários.
+resumo: O projeto altera o Código de Processo Civil para dispensar o advogado do pagamento de custas na execução de seus honorários.
+argumentos_favor:
+- Defensores afirmam que os honorários têm natureza alimentar e não deveriam gerar custas.
+- Apoiadores argumentam que a medida facilita o recebimento por advogados de menor renda.
+argumentos_contra:
+- Críticos afirmam que a isenção cria privilégio para uma categoria.
+- Opositores argumentam que reduz a arrecadação do Judiciário.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4538/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2158510
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1614286
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f51754ce0a9d4399c66a735d9ac4a07b7c092f270a86dbab4fc932979e8a9f2b
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

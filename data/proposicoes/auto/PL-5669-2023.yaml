@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5669-2023
+titulo: 'PL 5669/2023: Cria política nacional de prevenção e combate à violência nas escolas'
+ementa: Institui Política de Prevenção e Combate à Violência em  Âmbito Escolar (Prever).
+resumo: O projeto institui a Política de Prevenção e Combate à Violência em Âmbito Escolar (Prever). Integra educação, saúde, assistência social e segurança, prevê monitoramento de redes sociais para identificar ameaças, ações contra bullying e saúde mental, recursos do Fundo Nacional de Segurança Pública e pensão especial a vítimas de ataques em escolas.
+argumentos_favor:
+- Defensores afirmam que os ataques a escolas exigem uma política integrada de prevenção e resposta.
+- Apoiadores argumentam que unir saúde mental, assistência e segurança permite identificar riscos antes da violência.
+argumentos_contra:
+- Críticos alertam que o monitoramento de redes sociais de crianças e adolescentes ameaça a privacidade.
+- Opositores argumentam que a política cria muitas obrigações sem fonte de recursos clara.
+posicao:
+  liberdades: 0.2
+  seguranca: -0.2
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+- Educação
+- Previdência e Assistência Social
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5669/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406231
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2363563
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 774843fb9458b8f1ab0a10a2705075095d008a8b5d5eb4daa2bac85f21738848
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Determina o mapeamento dos impactos da crise climática sobre meninas e mulheres",
+  "resumo": "O projeto prevê o mapeamento, a organização e a divulgação de dados sobre os impactos da crise climática na vida de meninas e mulheres, com recortes de raça e comunidades tradicionais. Também altera a Política Nacional sobre Mudança do Clima para garantir a participação de mulheres nas decisões.",
+  "argumentos_favor": [
+    "Defensores afirmam que mulheres pobres, negras e indígenas são as mais afetadas por desastres e precisam ser vistas nos dados.",
+    "Apoiadores argumentam que dados detalhados melhoram as políticas de adaptação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medida cria obrigações de pesquisa sem recursos definidos.",
+    "Opositores argumentam que recortes de gênero na política climática desviam o foco de ações concretas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

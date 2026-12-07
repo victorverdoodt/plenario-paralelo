@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2996-2024
+titulo: 'PL 2996/2024: Garante ao BNDES, Finame e Finep a recuperação automática de créditos quando banco repassador quebra'
+ementa: Altera a Lei nº 9.365, de 16 de dezembro de 1996, para dispor sobre a sub-rogação automática de créditos e garantias em casos de falência, liquidação extrajudicial ou intervenção em instituição financeira agente do Banco Nacional de Desenvolvimento Econômico e Social - BNDES, da Agência Especial de Financiamento Industrial - FINAME ou da Financiadora de Estudos e Projetos - FINEP.
+resumo: O projeto altera a lei da Taxa de Juros de Longo Prazo para prever a sub-rogação automática de créditos e garantias ao BNDES, à Finame ou à Finep em caso de falência, liquidação ou intervenção de instituição financeira que repassava seus recursos.
+argumentos_favor:
+- Defensores afirmam que a regra protege recursos públicos, inclusive do FAT, quando um banco intermediário quebra.
+- Apoiadores argumentam que a segurança jurídica reduz o custo do crédito de longo prazo.
+argumentos_contra:
+- Críticos afirmam que a regra coloca os bancos públicos à frente de outros credores na falência.
+- Opositores argumentam que a mudança reduz o incentivo do BNDES a fiscalizar os bancos repassadores.
+posicao:
+  economica: -0.1
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2996/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2450434
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2457850
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 82e8eafa22fdb2c318ff8dcbc3443e87b069009ea96db84242e9ec6f44a7fcf9
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria programa de sustentabilidade da indústria química com redução de PIS e Cofins",
+  "resumo": "O projeto institui o Programa Especial de Sustentabilidade da Indústria Química (Presiq), com redução de alíquotas de PIS/Pasep e Cofins para a indústria química e petroquímica, condicionada a investimentos e modernização.",
+  "argumentos_favor": [
+    "Defensores afirmam que a indústria química enfrenta concorrência desleal de importados e precisa de apoio para não fechar fábricas.",
+    "Apoiadores argumentam que exigir contrapartidas de investimento garante retorno à sociedade."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a renúncia fiscal reduz a arrecadação sem avaliação periódica de resultados.",
+    "Opositores argumentam que benefícios setoriais distorcem a concorrência."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

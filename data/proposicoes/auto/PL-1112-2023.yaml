@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1112-2023
+titulo: 'PL 1112/2023: Exige 80% da pena para progressão de regime em feminicídio'
+ementa: >-
+  Acrescenta inciso ao art. 112 da Lei nº 7.210, de 11 de julho de 1984 - Lei de Execução Penal, para estabelecer em 80% (oitenta por cento) o cumprimento mínimo da pena para progressão de regime, caso o apenado seja
+
+  condenado por homicídio na forma do art. 121, § 2º, inciso VII do Código Penal.
+resumo: O projeto altera a Lei de Execução Penal para exigir o cumprimento de 80% da pena antes da progressão de regime nos condenados por homicídio qualificado previsto no inciso VII do parágrafo 2º do artigo 121 do Código Penal.
+argumentos_favor:
+- Defensores afirmam que condenados por crimes graves saem cedo demais do regime fechado.
+- Apoiadores argumentam que a regra reforça a proteção das vítimas e de suas famílias.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional.
+posicao:
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1112/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351284
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2243230
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: cb2bd2920bb37584d014b83439076181d64ca5fff8333116129304e220c40455
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

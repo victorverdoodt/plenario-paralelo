@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3824-2023
+titulo: 'PL 3824/2023: Cria a Política Nacional de Indução à Docência na Educação Básica'
+ementa: Estabelece a Política Nacional de Indução à Docência na Educação Básica.
+resumo: O projeto institui uma política de acompanhamento e formação de professores iniciantes da educação básica, com mentoria e apoio no começo da carreira.
+argumentos_favor:
+- Defensores afirmam que o início da carreira concentra a evasão de professores.
+- Apoiadores argumentam que a mentoria melhora a qualidade das aulas.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação para estados e municípios não vem acompanhada de recursos.
+- Opositores argumentam que leis de princípios e diretrizes mudam pouco a prática das políticas públicas.
+posicao:
+  orcamento: -0.1
+efeitos:
+- indicador: educacao
+  tipo: absoluto
+  valor: 0.03
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3824/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2409088
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2369183
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2ffb54dcc6efd9edf006e1d3cca5ccded080dc2253375df1ba54e31dff0f938c
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: baixa
+  ajustes: []

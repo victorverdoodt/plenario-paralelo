@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-5-2023
+titulo: 'PEC 5/2023: Amplia a imunidade tributária de templos e organizações religiosas'
+ementa: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.
+resumo: A proposta acrescenta um parágrafo ao artigo 150 da Constituição para detalhar o alcance da imunidade tributária de templos de qualquer culto e de entidades como partidos, sindicatos e instituições sem fins lucrativos. O foco é a imunidade concedida às organizações religiosas, que passaria a alcançar situações hoje tributadas.
+argumentos_favor:
+- Defensores afirmam que a medida dá segurança jurídica às organizações religiosas e evita cobranças que contrariam o espírito da imunidade.
+- Apoiadores argumentam que as entidades religiosas prestam serviços sociais e não devem ser oneradas por tributos.
+argumentos_contra:
+- Críticos afirmam que ampliar privilégios tributários a entidades religiosas fere a laicidade e a igualdade tributária.
+- Opositores apontam que a medida reduz a arrecadação e transfere o custo para os demais contribuintes.
+posicao:
+  social: 0.2
+  religiao: 0.6
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Direito Constitucional
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 5/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2244245
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ad71bc1cb05d7b98c11b50ec0953a28108ea16fa964d5e0b01bf6d4c08145885
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria feriado escolar e o Dia Nacional dos Professores e Profissionais da Educação",
+  "resumo": "O projeto institui o Dia Nacional dos Professores, Professoras e Profissionais de Educação, em outubro, como feriado escolar.",
+  "argumentos_favor": [
+    "Defensores afirmam que a data valoriza os profissionais da educação.",
+    "Apoiadores argumentam que o feriado escolar já é praticado em muitas redes e passa a ter base nacional."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que mais um dia sem aula reduz o tempo de aprendizagem.",
+    "Opositores argumentam que a valorização depende de salário e condições de trabalho, não de datas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

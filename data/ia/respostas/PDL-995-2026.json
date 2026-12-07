@@ -1,0 +1,29 @@
+{
+  "titulo": "Escolhe novo ministro do Tribunal de Contas da União indicado pelo Congresso",
+  "resumo": "O projeto de decreto legislativo escolhe, entre as vagas de indicação do Congresso Nacional, um novo ministro para o Tribunal de Contas da União, nos termos da Constituição.",
+  "argumentos_favor": [
+    "Defensores afirmam que a escolha preenche uma vaga necessária ao funcionamento do tribunal.",
+    "Apoiadores argumentam que a indicação pelo Congresso segue o rito previsto na Constituição."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que indicações políticas comprometem a independência técnica do tribunal de contas.",
+    "Opositores argumentam que as vagas deveriam ser preenchidas por servidores de carreira do controle externo."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

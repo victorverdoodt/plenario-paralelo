@@ -1,0 +1,38 @@
+{
+  "titulo": "Cria sistema integrado e em tempo real para controlar estoque e consumo de medicamentos no SUS",
+  "resumo": "O projeto altera a Lei Orgânica da Saúde para que o abastecimento de medicamentos e produtos de saúde em todos os entes da federação seja controlado por um sistema integrado. O sistema acompanha o consumo e o estoque em tempo real, com dados compartilhados e acessíveis à população pela internet.",
+  "argumentos_favor": [
+    "Defensores afirmam que o controle em tempo real evita falta de remédios e desperdício por vencimento.",
+    "Apoiadores argumentam que a publicação dos dados aumenta a transparência e facilita a fiscalização pela sociedade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que muitos municípios não têm estrutura de informática para alimentar um sistema em tempo real.",
+    "Opositores argumentam que a obrigação nacional interfere na gestão de estados e municípios e cria custos sem fonte definida."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": -0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "servicos_publicos",
+      "tipo": "absoluto",
+      "valor": 0.2,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

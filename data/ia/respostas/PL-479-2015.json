@@ -1,0 +1,38 @@
+{
+  "titulo": "Inclui na LDB regras para a implantação da educação em tempo integral",
+  "resumo": "O projeto altera a Lei de Diretrizes e Bases da Educação para dispor sobre a educação em tempo integral na educação infantil, no ensino fundamental e no ensino médio, com previsão de complementação de recursos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a jornada ampliada melhora a aprendizagem e protege crianças em situação de vulnerabilidade.",
+    "Apoiadores argumentam que o tempo integral permite atividades de esporte, cultura e reforço."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que redes com pouca estrutura terão dificuldade de cumprir a jornada sem recursos adicionais.",
+    "Opositores argumentam que ampliar o tempo sem melhorar a qualidade do ensino tem pouco efeito."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [
+    {
+      "indicador": "educacao",
+      "tipo": "absoluto",
+      "valor": 0.05,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

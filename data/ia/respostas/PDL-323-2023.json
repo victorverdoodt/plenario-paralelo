@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o protocolo da OIT contra o trabalho forçado",
+  "resumo": "O projeto aprova o Protocolo de 2014 à Convenção 29 da Organização Internacional do Trabalho, que reforça a prevenção, a proteção das vítimas e a reparação nos casos de trabalho forçado.",
+  "argumentos_favor": [
+    "Defensores afirmam que o protocolo reforça o combate ao trabalho escravo no Brasil.",
+    "Apoiadores argumentam que a adesão melhora a imagem dos produtos brasileiros no exterior."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o conceito de trabalho análogo à escravidão é amplo e gera insegurança jurídica.",
+    "Opositores argumentam que o país já tem leis suficientes."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1342-2026
+titulo: 'MPV 1342/2026: Abre crédito extraordinário de R$ 1,3 bilhão para assistência social e moradia após desastre em Minas Gerais'
+ementa: Abre crédito extraordinário em favor do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome e do Ministério das Cidades; de Encargos Financeiros da União; e de Operações Oficiais de Crédito, no valor de R$ 1.305.000.000,00, para os fins que especifica.
+resumo: A medida abre crédito extraordinário de cerca de R$ 1,3 bilhão para os ministérios do Desenvolvimento Social e das Cidades, encargos financeiros da União e operações oficiais de crédito. Os recursos financiam proteção social, reposição de moradias pelo Fundo de Arrendamento Residencial e garantias de crédito em resposta à emergência climática em Minas Gerais.
+argumentos_favor:
+- Defensores afirmam que famílias que perderam a casa precisam de moradia e renda rapidamente.
+- Apoiadores argumentam que as garantias de crédito ajudam pequenos negócios atingidos a se recuperar.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.
+- Opositores argumentam que a resposta a eventos recorrentes deveria estar prevista no orçamento regular.
+posicao:
+  distribuicao: -0.1
+  orcamento: -0.2
+efeitos: []
+locais:
+- MG
+temas:
+- Administração Pública
+- Cidades e Desenvolvimento Urbano
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1342/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2610017
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3099900
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d3b7dbc556966774a440dfd8df131f716141384da22611dfb5cffc98256ce60c
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite adaptar obras para linguagem simples para pessoas com deficiência intelectual sem pagar direitos autorais",
+  "resumo": "O projeto permite a reprodução adaptada de obras literárias, artísticas e científicas em linguagem simples, destinada a pessoas com deficiência intelectual, sem que isso viole direitos autorais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a adaptação garante acesso à cultura e ao conhecimento a pessoas com deficiência intelectual.",
+    "Apoiadores argumentam que a medida segue o modelo da exceção já existente para pessoas cegas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a adaptação pode alterar o sentido das obras sem participação dos autores.",
+    "Opositores argumentam que a exceção pode ser usada de forma abusiva para circular obras sem pagamento."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

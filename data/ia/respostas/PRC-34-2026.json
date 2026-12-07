@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria na Câmara a Comenda Padre Cícero de Desenvolvimento Regional",
+  "resumo": "O projeto de resolução institui na Câmara dos Deputados a Comenda Padre Cícero Romão Batista de Desenvolvimento Regional. A honraria é concedida a pessoas e instituições que contribuíram para o desenvolvimento socioeconômico do Nordeste.",
+  "argumentos_favor": [
+    "Defensores afirmam que a comenda reconhece iniciativas de desenvolvimento do Nordeste.",
+    "Apoiadores argumentam que o nome homenageia uma figura histórica importante para a região."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que honrarias têm pouco efeito prático.",
+    "Opositores argumentam que dar nome de líder religioso a uma honraria do Legislativo mistura religião e Estado."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

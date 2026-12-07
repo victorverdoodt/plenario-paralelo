@@ -1,0 +1,29 @@
+{
+  "titulo": "Obriga a cirurgia reparadora de fissura labiopalatina no SUS e planos",
+  "resumo": "O projeto torna obrigatória a cirurgia reparadora de lábio leporino e fenda palatina no SUS e na rede conveniada, com tratamento completo.",
+  "argumentos_favor": [
+    "Defensores afirmam que a cirurgia precoce evita problemas de fala, alimentação e discriminação.",
+    "Apoiadores argumentam que muitas famílias esperam anos pelo procedimento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o procedimento já é coberto e o problema é a fila.",
+    "Opositores argumentam que a obrigação sem recursos não muda a oferta."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

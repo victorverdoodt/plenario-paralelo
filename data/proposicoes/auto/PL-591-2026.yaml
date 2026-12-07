@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-591-2026
+titulo: 'PL 591/2026: Cria no CNJ departamento para acompanhar decisões de tribunais internacionais de direitos humanos'
+ementa: Cria, no âmbito do Conselho Nacional de Justiça, o Departamento de Monitoramento e Fiscalização das Decisões dos Sistemas Internacionais de Direitos Humanos – DDH.
+resumo: O projeto cria, no Conselho Nacional de Justiça, o Departamento de Monitoramento e Fiscalização das Decisões dos Sistemas Internacionais de Direitos Humanos, para acompanhar o cumprimento de condenações ao Brasil e promover o controle de convencionalidade.
+argumentos_favor:
+- Defensores afirmam que o Brasil tem condenações internacionais não cumpridas e precisa de acompanhamento.
+- Apoiadores argumentam que o departamento ajuda a prevenir novas condenações.
+argumentos_contra:
+- Críticos afirmam que o departamento cria estrutura e gasto para funções que o CNJ já pode exercer.
+- Opositores argumentam que decisões internacionais não devem se sobrepor ao Judiciário nacional.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 591/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603272
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3084630
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6bdbd6a4ee54343c1bccc06808aa7ad6a5fe9a8238aafd9a0b34c9d4d6463807
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

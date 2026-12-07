@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5391-2020
+titulo: 'PL 5391/2020: Manda para presídios federais de segurança máxima os acusados de matar agentes de segurança'
+ementa: >-
+  Alteram-se o §3º do art. 52 da Lei 7.210 de 11 de julho de 1984 (Lei de Execução Penal) e o caput do art. 3º da Lei nº 11.671, de 8 de maio de 2008, que tratam sobre o regime disciplinar e a transferência e inclusão de presos em estabelecimentos penais federais de segurança máxima.
+
+
+  NOVA EMENTA: Altera a Lei nº 11.671, de 8 de maio de 2008, para incluir em estabelecimentos penais federais de segurança máxima o preso, provisório ou condenado, pela prática do crime de homicídio qualificado previsto no inciso VII do § 2º do art. 121 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para dispor sobre a aplicação do regime disciplinar diferenciado, na forma que especifica.
+resumo: O projeto altera a lei dos presídios federais para incluir em estabelecimentos de segurança máxima presos, provisórios ou condenados, por homicídio qualificado contra agentes de segurança pública ou seus familiares. Também ajusta regras do regime disciplinar diferenciado na Lei de Execução Penal.
+argumentos_favor:
+- Defensores afirmam que quem mata policial costuma ser ligado a facções e precisa ser isolado.
+- Apoiadores argumentam que a medida protege os agentes de segurança e desestimula ataques.
+argumentos_contra:
+- Críticos afirmam que os presídios federais têm vagas limitadas e devem ser reservados a líderes de facções.
+- Opositores argumentam que enviar presos provisórios ao regime mais duro antecipa a punição.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.5
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5391/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2266116
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1947064
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 21a445ea17c1b7b00e1668f495ddc816649b7cab0567fdc5938625132acb29e3
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

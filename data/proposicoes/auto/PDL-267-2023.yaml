@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-267-2023
+titulo: 'PDL 267/2023: Aprova acordo de cooperação técnica com o Camboja'
+ementa: Aprova o texto do Acordo de Cooperação Técnica entre o Governo da República Federativa do Brasil e o Governo do Reino do Camboja, assinado em Bangkok, em 2 de julho de 2021.
+resumo: O projeto aprova acordo de cooperação técnica entre Brasil e Camboja.
+argumentos_favor:
+- Defensores afirmam que a cooperação amplia a presença do Brasil no Sudeste Asiático.
+- Apoiadores argumentam que o país pode compartilhar experiência em agricultura e saúde.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  mundo: -0.2
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 267/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380386
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314072
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 93ea17cf48eeb30974a4b78e75b766b571d035a46b2ed8905abe39db9384ce64
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-135-2004
+titulo: 'PRC 135/2004: Cria o Grupo Parlamentar Internacional do Café na Câmara'
+ementa: Institui o Grupo Parlamentar Internacional do Café e dá outras providências.
+resumo: O projeto de resolução institui na Câmara dos Deputados o Grupo Parlamentar Internacional do Café, voltado a promover a cafeicultura e as relações com outros países produtores e consumidores.
+argumentos_favor:
+- Defensores afirmam que o café é um dos principais produtos de exportação e merece atuação parlamentar específica.
+- Apoiadores argumentam que o grupo facilita o diálogo com parlamentos de outros países.
+argumentos_contra:
+- Críticos afirmam que grupos parlamentares têm pouco efeito prático.
+- Opositores argumentam que a medida favorece um setor específico.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 135/2004 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=156300
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=202600
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 148e8df0940449fdbfa10c9c65617ead9dcb7f44bfeb1dfca57e5eb2e61bc1de
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: alta
+  ajustes: []

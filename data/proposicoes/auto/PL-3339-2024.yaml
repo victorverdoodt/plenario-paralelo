@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3339-2024
+titulo: 'PL 3339/2024: Aumenta penas para incêndio em florestas e poluição e proíbe infratores de receber recursos públicos'
+ementa: Altera a Leis 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais) e a Lei 12.651, de 25 de maio de 2012 (Código Florestal), para caracterizar circunstância agravante a prática de infrações que dificultem a plena prestação de serviços públicos e em concurso de pessoas; aumentar penas para crimes de incêndio em floresta e de poluição de qualquer natureza; e proibir aquele que fizer uso irregular do fogo em terras públicas ou particulares de contratar com o Poder Público ou receber recursos públicos.
+resumo: O projeto altera a Lei de Crimes Ambientais e o Código Florestal. Aumenta as penas para incêndio em floresta e para poluição, cria agravantes quando o crime prejudica serviços públicos ou é cometido em grupo e proíbe quem usar fogo irregularmente de contratar com o poder público ou receber recursos públicos.
+argumentos_favor:
+- Defensores afirmam que as queimadas criminosas cresceram e precisam de punição mais dura.
+- Apoiadores argumentam que cortar o acesso a crédito e contratos públicos atinge o interesse econômico dos infratores.
+argumentos_contra:
+- Críticos afirmam que pequenos produtores que usam fogo de forma tradicional podem ser punidos de forma desproporcional.
+- Opositores argumentam que o combate às queimadas depende de fiscalização e brigadas, não de penas maiores.
+posicao:
+  seguranca: 0.3
+  ambiente: -0.5
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3339/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2455564
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2470537
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7ebfba2f3df07f89b8db13404ddf0f97fbb689df62c2368e55413d96f96330b1
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

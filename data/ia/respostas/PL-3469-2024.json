@@ -1,0 +1,29 @@
+{
+  "titulo": "Amplia a resposta do poder público a incêndios florestais",
+  "resumo": "O projeto altera o Código Brasileiro de Aeronáutica e a lei de aviação agrícola para facilitar o uso de aeronaves e outras medidas de resposta a incêndios florestais e situações semelhantes.",
+  "argumentos_favor": [
+    "Defensores afirmam que a aviação agrícola pode ajudar no combate rápido ao fogo.",
+    "Apoiadores argumentam que a burocracia atrasa a resposta aos incêndios."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a flexibilização de regras aeronáuticas pode reduzir a segurança.",
+    "Opositores argumentam que a prevenção é mais importante que a resposta."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.3,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

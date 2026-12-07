@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-332-2025
+titulo: 'PDL 332/2025: Aprova tratado de cooperação penal com a Austrália'
+ementa: Aprova o texto do Tratado sobre Auxílio Jurídico Mútuo em Matéria Penal entre a República Federativa do Brasil e a Austrália, assinado em Brisbane, no dia 15 de novembro de 2014.
+resumo: O projeto aprova o tratado de auxílio jurídico mútuo em matéria penal entre Brasil e Austrália, que facilita troca de provas e informações em investigações.
+argumentos_favor:
+- Defensores afirmam que o tratado agiliza investigações de crimes transnacionais.
+- Apoiadores argumentam que facilita a recuperação de ativos desviados.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  seguranca: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Direito e Justiça
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 332/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525551
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2935903
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4bbce553ce1334b580c7bf0bd3a5a2d9195f64b0f7ff4935be208c51e675ab4a
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

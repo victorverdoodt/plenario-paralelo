@@ -1,0 +1,31 @@
+{
+  "titulo": "Reconhece a Romaria do Divino Pai Eterno, em Trindade (GO), como manifestação da cultura nacional",
+  "resumo": "O projeto reconhece como manifestação da cultura nacional a Romaria do Divino Pai Eterno, realizada no município de Trindade, em Goiás. É um reconhecimento simbólico.",
+  "argumentos_favor": [
+    "Defensores afirmam que a romaria reúne milhões de pessoas e é parte da identidade cultural do Centro-Oeste.",
+    "Apoiadores argumentam que o reconhecimento fortalece o turismo na região."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o Estado laico não deveria reconhecer eventos religiosos por lei.",
+    "Opositores argumentam que reconhecimentos por lei têm pouco efeito prático."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0.2,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "GO"
+  ],
+  "confianca": "alta"
+}

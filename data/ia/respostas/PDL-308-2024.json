@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova emendas à convenção internacional de segurança no mar",
+  "resumo": "O projeto aprova resoluções adotadas entre 2007 e 2009 pela Organização Marítima Internacional que alteram a Convenção SOLAS, sobre a segurança da vida humana no mar.",
+  "argumentos_favor": [
+    "Defensores afirmam que as emendas atualizam padrões de segurança de navios.",
+    "Apoiadores argumentam que a adesão é necessária para a navegação internacional."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

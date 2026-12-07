@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-77-2025
+titulo: 'PRC 77/2025: Amplia as atribuições da Polícia Legislativa da Câmara e altera as regras do cargo'
+ementa: Altera a Resolução n. 18, de 18 de dezembro de 2003, que dispõe sobre o Departamento de Polícia Legislativa Federal e sobre o cargo de Técnico Legislativo -especialidade Policial Legislativo Federal e dá outras providências.
+resumo: O projeto de resolução altera as normas do Departamento de Polícia Legislativa da Câmara dos Deputados. Amplia as atividades típicas da polícia legislativa e muda regras do concurso e de cargos e funções do policial legislativo.
+argumentos_favor:
+- Defensores afirmam que a mudança dá segurança jurídica à atuação da polícia legislativa.
+- Apoiadores argumentam que a Câmara precisa de segurança adequada para parlamentares e visitantes.
+argumentos_contra:
+- Críticos afirmam que a ampliação de atribuições pode sobrepor funções das polícias regulares.
+- Opositores argumentam que a mudança pode aumentar o gasto com pessoal da Câmara.
+posicao:
+  liberdades: 0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 77/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578161
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3032517
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: cb65f39cd6ce72c27b582c7b60714a9c1efe82ab618b906f542dc8f483ac64cb
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4626-2020
+titulo: 'PL 4626/2020: Aumenta as penas de abandono e maus-tratos, inclusive contra idosos'
+ementa: >-
+  Altera o Decreto-Lei 2.848, de 7 de dezembro de 1940 e a lei 10.741, de 1° de outubro de 2003, para estabelecer penas maiores para casos de abandono de incapaz, maus-tratos e expor a perigo a integridade e a saúde, física ou psíquica, do idoso, submetendo-o a condições desumanas ou degradantes ou privando-o de alimentos e cuidados indispensáveis, quando obrigado a fazê-lo, ou sujeitando-o a trabalho excessivo ou inadequado 
+
+
+  NOVA EMENTA: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para modificar as penas dos crimes de abandono de incapaz e de maus-tratos, e a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto do Idoso), para modificar as penas do crime de exposição a perigo da saúde e da integridade física ou psíquica do idoso.
+resumo: O projeto altera o Código Penal e o Estatuto da Pessoa Idosa para aumentar as penas dos crimes de abandono de incapaz, maus-tratos e exposição a perigo da saúde e da integridade do idoso.
+argumentos_favor:
+- Defensores afirmam que as penas atuais são baixas para a gravidade das agressões.
+- Apoiadores argumentam que idosos dependentes estão mais expostos a abuso.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional.
+posicao:
+  seguranca: 0.3
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4626/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263017
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1930804
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f5d9819ee5df38caeb152eec439cf6ea68e340398cca1dc4999cae244c4292a2
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

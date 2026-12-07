@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-268-2024
+titulo: 'PDL 268/2024: Aprova acordo de serviços aéreos com a Finlândia'
+ementa: Aprova o texto do Acordo sobre Serviços Aéreos entre a República Federativa do Brasil e a República da Finlândia, assinado em Brasília, em 1º de junho de 2023.
+resumo: O projeto aprova acordo de serviços aéreos entre Brasil e Finlândia, que regula voos e direitos de tráfego.
+argumentos_favor:
+- Defensores afirmam que o acordo facilita a criação de rotas aéreas.
+- Apoiadores argumentam que estimula turismo e comércio.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  economica: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 268/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434471
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2425180
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 93199fb1d2f13a1d75341c79c41a4e66ad3dcc56d4a26ef994581e858ec84557
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

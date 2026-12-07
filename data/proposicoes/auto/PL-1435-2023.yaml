@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1435-2023
+titulo: 'PL 1435/2023: Cria campanha sobre engasgo e obriga estabelecimentos a afixar cartazes da manobra de desobstrução'
+ementa: >-
+  Dispõe sobre a obrigatoriedade da afixação de cartazes ilustrativos sobre o método pré-hospitalar denominado Manobra de Heimlich nas instituições de ensino e para outros nos estabelecimentos.
+
+
+  NOVA EMENTA: Institui a campanha nacional permanente Recrutando Anjos; obriga os estabelecimentos a afixar cartazes sobre manobras para desobstrução das vias respiratórias; e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+resumo: O projeto institui a campanha nacional permanente Recrutando Anjos e obriga escolas e outros estabelecimentos a afixar cartazes que ensinam manobras para desobstruir as vias respiratórias, como a manobra de Heimlich. Também altera o ECA sobre o tema.
+argumentos_favor:
+- Defensores afirmam que saber a manobra salva vidas, principalmente de crianças.
+- Apoiadores argumentam que o custo de um cartaz é baixo diante do benefício.
+argumentos_contra:
+- Críticos afirmam que a obrigação gera custo e fiscalização para pequenos estabelecimentos.
+- Opositores argumentam que cartazes têm pouco efeito sem treinamento prático.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1435/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353617
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2250225
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6cfa1669ee429e685dcd4e692d3641fb6c1388fabd5aed9708b17fa84d932acc
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

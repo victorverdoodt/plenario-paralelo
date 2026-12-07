@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta as penalidades por adulteração e irregularidades na venda de combustíveis",
+  "resumo": "O projeto altera a lei do abastecimento nacional de combustíveis para mudar os critérios das penalidades aplicadas a infrações na comercialização de combustíveis e biocombustíveis, como a adulteração.",
+  "argumentos_favor": [
+    "Defensores afirmam que penas maiores protegem o consumidor e os motores contra combustível adulterado.",
+    "Apoiadores argumentam que a adulteração está ligada à sonegação e ao crime organizado e precisa de punição dura."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que multas muito altas podem fechar pequenos postos por falhas sem má-fé.",
+    "Opositores argumentam que o problema é a falta de fiscalização, não o tamanho das penalidades."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

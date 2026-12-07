@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite contratar crédito consignado de trabalhadores do setor privado por plataformas digitais",
+  "resumo": "A medida muda a lei do crédito consignado para que o empréstimo com desconto em folha seja contratado e operado por sistemas e plataformas digitais. Amplia o público para trabalhadores domésticos, rurais e diretores com FGTS, cria um comitê gestor e prevê fiscalização pela inspeção do trabalho.",
+  "argumentos_favor": [
+    "Defensores afirmam que a contratação digital dá ao trabalhador do setor privado acesso a juros menores, como os que já têm servidores e aposentados.",
+    "Apoiadores argumentam que a plataforma única aumenta a concorrência entre bancos e facilita a troca de dívidas caras por crédito mais barato."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que o desconto em folha facilita o endividamento de trabalhadores de renda baixa e com pouca educação financeira.",
+    "Opositores apontam que o empregador passa a ter obrigações operacionais e que a perda do emprego pode deixar o trabalhador com dívida e sem a garantia prevista."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

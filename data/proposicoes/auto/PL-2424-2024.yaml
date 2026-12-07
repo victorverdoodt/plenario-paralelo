@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2424-2024
+titulo: 'PL 2424/2024: Inclui gestão de riscos climáticos na política da agricultura familiar'
+ementa: Altera a Lei nº 11.326, de 24 de julho de 2006, e a Lei nº 12.512, de 14 de outubro de 2011, para dispor sobre o planejamento e a gestão de riscos em eventos climáticos na Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais e no Programa de Fomento às Atividades Produtivas Rurais.
+resumo: O projeto altera a lei da agricultura familiar e o Programa de Fomento às Atividades Produtivas Rurais para incluir o planejamento e a gestão de riscos de eventos climáticos extremos.
+argumentos_favor:
+- Defensores afirmam que secas e enchentes atingem primeiro o pequeno produtor.
+- Apoiadores argumentam que o planejamento prévio reduz perdas e custos de socorro.
+argumentos_contra:
+- Críticos afirmam que a lei de diretrizes muda pouco sem recursos.
+- Opositores argumentam que o tema já cabe nos programas existentes.
+posicao:
+  ambiente: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2424/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441270
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2438479
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7be7eff51417a54b6a817aa2f3f3298a30bbedd018a3d6e5ad5318c510dd76b5
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

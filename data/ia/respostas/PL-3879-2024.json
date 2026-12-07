@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda o nome dos cargos da polícia institucional do Ministério Público da União",
+  "resumo": "O projeto altera a lei das carreiras do Ministério Público da União para mudar a nomenclatura dos cargos da polícia institucional, para inspetor e agente de polícia institucional.",
+  "argumentos_favor": [
+    "Defensores afirmam que o novo nome reflete as atribuições de segurança exercidas pelos servidores.",
+    "Apoiadores argumentam que a mudança não tem custo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança de nome pode servir de base para pedidos de equiparação salarial com policiais.",
+    "Opositores argumentam que o tema tem pouca relevância."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

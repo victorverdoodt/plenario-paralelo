@@ -1,0 +1,29 @@
+{
+  "titulo": "Exige semáforos com sinal sonoro e contador regressivo nas travessias de pedestres",
+  "resumo": "O projeto altera o Código de Trânsito para dispor sobre a sinalização das travessias de pedestres. Prevê semáforos com sinalizador sonoro e contador regressivo de tempo.",
+  "argumentos_favor": [
+    "Defensores afirmam que o sinal sonoro garante a travessia segura de pessoas com deficiência visual.",
+    "Apoiadores argumentam que o contador regressivo reduz atropelamentos ao mostrar o tempo restante."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a obrigação gera custo para municípios que já têm dificuldade de manter a sinalização.",
+    "Opositores argumentam que a decisão sobre o tipo de semáforo deveria caber aos órgãos de trânsito locais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": -0.1,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

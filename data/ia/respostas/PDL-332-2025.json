@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova tratado de cooperação penal com a Austrália",
+  "resumo": "O projeto aprova o tratado de auxílio jurídico mútuo em matéria penal entre Brasil e Austrália, que facilita troca de provas e informações em investigações.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tratado agiliza investigações de crimes transnacionais.",
+    "Apoiadores argumentam que facilita a recuperação de ativos desviados."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

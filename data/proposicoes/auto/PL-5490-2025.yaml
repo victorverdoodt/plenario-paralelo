@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5490-2025
+titulo: 'PL 5490/2025: Cria cargos efetivos, em comissão e funções no Conselho Nacional de Justiça'
+ementa: Dispõe sobre a criação de cargos efetivos, cargos em comissão e funções comissionadas no Quadro de Pessoal do Conselho Nacional de Justiça.
+resumo: O projeto cria cargos efetivos, cargos em comissão e funções comissionadas no quadro de pessoal do Conselho Nacional de Justiça.
+argumentos_favor:
+- Defensores afirmam que o CNJ ganhou novas atribuições e precisa de pessoal.
+- Apoiadores argumentam que um CNJ estruturado fiscaliza melhor o Judiciário.
+argumentos_contra:
+- Críticos afirmam que a criação de cargos aumenta o gasto com pessoal do Judiciário e do Ministério Público.
+- Opositores argumentam que a produtividade poderia aumentar com tecnologia, sem novos cargos.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direito e Justiça
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5490/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578879
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3034087
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d4ce78353c7b79dea8185d13b3f27cf2829a05b47518c25b664e40ead510c2bd
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui atendimento a pessoas com deficiência na formação de policiais e agentes de defesa civil",
+  "resumo": "O projeto altera o Estatuto da Pessoa com Deficiência para incluir abordagens e atendimentos baseados em direitos humanos às pessoas com deficiência nos cursos de formação e aperfeiçoamento dos órgãos de segurança pública e de defesa civil.",
+  "argumentos_favor": [
+    "Defensores afirmam que abordagens policiais inadequadas a pessoas com deficiência têm causado tragédias.",
+    "Apoiadores argumentam que a capacitação melhora o atendimento em emergências."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei federal interfere nos currículos das academias estaduais.",
+    "Opositores argumentam que o tema poderia ser tratado por normas internas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": -0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

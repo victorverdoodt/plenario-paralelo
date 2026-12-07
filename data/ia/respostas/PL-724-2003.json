@@ -1,0 +1,29 @@
+{
+  "titulo": "Proíbe tratores em rodovias federais à noite e endurece penas por dirigir alcoolizado",
+  "resumo": "O projeto altera o Código de Trânsito para proibir a circulação de tratores em rodovias federais após as 18 horas. Também transforma em reclusão a pena de quem dirige sob influência de álcool e aumenta a pena quando há homicídio ou lesão corporal.",
+  "argumentos_favor": [
+    "Defensores afirmam que tratores lentos à noite causam acidentes graves nas rodovias.",
+    "Apoiadores argumentam que penas mais duras para quem dirige bêbado reduzem mortes no trânsito."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a proibição prejudica produtores rurais que precisam usar a rodovia em época de safra.",
+    "Opositores argumentam que a fiscalização importa mais do que o aumento de penas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

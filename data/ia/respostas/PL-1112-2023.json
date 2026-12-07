@@ -1,0 +1,29 @@
+{
+  "titulo": "Exige 80% da pena para progressão de regime em feminicídio",
+  "resumo": "O projeto altera a Lei de Execução Penal para exigir o cumprimento de 80% da pena antes da progressão de regime nos condenados por homicídio qualificado previsto no inciso VII do parágrafo 2º do artigo 121 do Código Penal.",
+  "argumentos_favor": [
+    "Defensores afirmam que condenados por crimes graves saem cedo demais do regime fechado.",
+    "Apoiadores argumentam que a regra reforça a proteção das vítimas e de suas famílias."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite que o resgate pré-hospitalar dos bombeiros receba emendas parlamentares da saúde",
+  "resumo": "O projeto altera a lei complementar sobre gastos mínimos em saúde para permitir que os serviços de resgate pré-hospitalar dos corpos de bombeiros militares recebam emendas individuais destinadas a ações e serviços públicos de saúde.",
+  "argumentos_favor": [
+    "Defensores afirmam que o resgate feito pelos bombeiros é atendimento de saúde e merece os mesmos recursos.",
+    "Apoiadores argumentam que a medida melhora o atendimento de emergência nos estados."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança desvia recursos do SUS para estruturas de segurança pública.",
+    "Opositores argumentam que ampliar o uso de emendas reduz o planejamento do gasto em saúde."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0.1,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

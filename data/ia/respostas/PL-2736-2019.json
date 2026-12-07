@@ -1,0 +1,29 @@
+{
+  "titulo": "Exige certidão negativa de estelionato e apropriação indébita para transferir veículo",
+  "resumo": "O projeto altera o Código de Trânsito para incluir, entre as exigências para transferir a propriedade de um veículo, a apresentação de certidão negativa dos crimes de estelionato e apropriação indébita.",
+  "argumentos_favor": [
+    "Defensores afirmam que a exigência dificulta golpes na venda de veículos e o uso de carros obtidos por fraude.",
+    "Apoiadores argumentam que a checagem protege compradores de boa-fé."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a exigência cria burocracia e custo para todas as transferências por causa de poucos casos.",
+    "Opositores argumentam que condicionar a venda de um bem a antecedentes criminais restringe o direito de propriedade."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

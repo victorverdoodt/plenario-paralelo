@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4733-2020
+titulo: 'PL 4733/2020: Inclui a economia criativa entre os beneficiários dos fundos constitucionais do Norte, Nordeste e Centro-Oeste'
+ementa: Dispõe sobre incentivos à Economia Criativa na Amazônia, Nordeste e Centro-Oeste.
+resumo: O projeto altera a lei dos fundos constitucionais para incluir empreendimentos da economia criativa, como cultura, design e tecnologia, entre os beneficiários de financiamento do FNO, FNE e FCO.
+argumentos_favor:
+- Defensores afirmam que a economia criativa gera renda e empregos nas regiões menos desenvolvidas.
+- Apoiadores argumentam que o setor tem dificuldade de acesso ao crédito tradicional.
+argumentos_contra:
+- Críticos afirmam que ampliar beneficiários dilui recursos já disputados.
+- Opositores argumentam que o risco de crédito no setor é alto.
+posicao:
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4733/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263446
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1932737
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7ed02263e2c714c33bacf76eff9a3ada26ff335d0b5ae2b132f663f96d3f2b1a
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

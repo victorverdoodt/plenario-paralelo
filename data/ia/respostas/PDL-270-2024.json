@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de cooperação militar com o Benin",
+  "resumo": "O projeto aprova acordo de cooperação em matéria militar entre Brasil e Benin.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo fortalece a presença brasileira na África.",
+    "Apoiadores argumentam que abre espaço para treinamento e indústria de defesa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

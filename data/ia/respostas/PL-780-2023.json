@@ -1,0 +1,31 @@
+{
+  "titulo": "Dá o nome de Heitor Miranda dos Santos ao trecho brasileiro da ponte entre Porto Murtinho e o Paraguai",
+  "resumo": "O projeto denomina Ponte Heitor Miranda dos Santos o trecho brasileiro da ponte sobre o Rio Paraguai entre Porto Murtinho, no Mato Grosso do Sul, e Carmelo Peralta, no Paraguai. É uma homenagem póstuma.",
+  "argumentos_favor": [
+    "Defensores afirmam que a homenagem reconhece um ex-prefeito ligado à luta pela ponte.",
+    "Apoiadores argumentam que a ponte é obra estratégica para a região."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas e títulos comemorativos tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "MS"
+  ],
+  "confianca": "alta"
+}

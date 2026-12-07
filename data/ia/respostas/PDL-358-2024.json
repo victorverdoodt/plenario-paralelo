@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de serviços aéreos com a República Dominicana",
+  "resumo": "O projeto aprova protocolo que altera o acordo de serviços aéreos entre Brasil e República Dominicana.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo facilita a criação de rotas aéreas.",
+    "Apoiadores argumentam que estimula turismo e comércio."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Impede a desapropriação para reforma agrária de propriedades produtivas mesmo sem função social",
+  "resumo": "O projeto altera a Lei da Reforma Agrária para impedir a desapropriação por interesse social de propriedades produtivas, mesmo quando descumprirem outros requisitos da função social, como os ambientais e trabalhistas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida dá segurança jurídica a quem produz e evita invasões.",
+    "Apoiadores argumentam que a Constituição já protege a propriedade produtiva da desapropriação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança permite que propriedades com trabalho escravo ou crime ambiental escapem da desapropriação.",
+    "Opositores argumentam que a função social da propriedade inclui obrigações além da produtividade."
+  ],
+  "posicao": {
+    "economica": 0.4,
+    "distribuicao": 0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

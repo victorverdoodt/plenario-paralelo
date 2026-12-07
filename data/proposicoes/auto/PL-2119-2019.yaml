@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2119-2019
+titulo: 'PL 2119/2019: Cria o título de Cidade Amiga do Idoso para municípios com boas políticas para a velhice'
+ementa: Fica criado o Título de "Cidade Amiga do Idoso", a ser conferido às cidades que se destacarem na adoção de políticas e iniciativas que visam assegurar um tratamento mais digno as pessoas idosas.
+resumo: O projeto cria o título de Cidade Amiga do Idoso, concedido a municípios que se destacarem em políticas de inclusão e qualidade de vida das pessoas idosas.
+argumentos_favor:
+- Defensores afirmam que o título estimula prefeituras a investir em envelhecimento ativo.
+- Apoiadores argumentam que reconhecer boas práticas incentiva sua difusão.
+argumentos_contra:
+- Críticos afirmam que a criação de datas e títulos comemorativos tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2119/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2160480
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1618582
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 46630bf9fa9eb73ad930622906d931efc77d1399bf35ac86354223f5a096af70
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

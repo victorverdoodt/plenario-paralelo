@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-571-2026
+titulo: 'PDL 571/2026: Aprova o acordo de livre comércio entre o Mercosul e Singapura'
+ementa: Aprova o texto do Acordo de Livre Comércio entre o Mercado Comum do Sul (MERCOSUL) e a República de Singapura, assinado no Rio de Janeiro, em 7 de dezembro de 2023.
+resumo: O projeto aprova o acordo de livre comércio entre o Mercosul e Singapura, assinado em 2023. O acordo reduz tarifas e trata de comércio de serviços, investimentos e compras governamentais.
+argumentos_favor:
+- Defensores afirmam que Singapura é porta de entrada para a Ásia e o acordo amplia o acesso de empresas brasileiras.
+- Apoiadores argumentam que acordos comerciais aumentam a competitividade e atraem investimentos.
+argumentos_contra:
+- Críticos afirmam que o ganho comercial com um mercado pequeno é limitado.
+- Opositores argumentam que regras sobre compras públicas e serviços reduzem a margem de política nacional.
+posicao:
+  economica: 0.3
+  mundo: -0.6
+efeitos: []
+locais: []
+temas:
+- Economia
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 571/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630626
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143292
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b49835458588600fa764cdeac5fe9bbcd140a843cfc583a11d88a49f43e613d9
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1-2025
+titulo: 'PL 1/2025: Cria varas federais em Santa Catarina e cargos de juiz'
+ementa: Dispõe sobre a criação de oito varas federais no Estado de Santa Catarina, a transformação de cargos de juiz federal substituto na Justiça Federal da 4ª Região e a criação de cargos de juízes federais e dá outras providências.
+resumo: O projeto cria oito varas federais em Santa Catarina, transforma cargos de juiz federal substituto na 4ª Região e cria cargos de juízes federais.
+argumentos_favor:
+- Defensores afirmam que a Justiça Federal no estado está sobrecarregada.
+- Apoiadores argumentam que mais varas reduzem o tempo dos processos.
+argumentos_contra:
+- Críticos afirmam que a ampliação da estrutura do Judiciário aumenta o gasto com pessoal.
+- Opositores argumentam que o momento fiscal pede contenção de despesas.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais:
+- SC
+temas:
+- Administração Pública
+- Direito e Justiça
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481874
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2847328
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1b5f94d04e90fb6f68c30dce30613c78b819f9396ddaed3dba59c3c693eb3385
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

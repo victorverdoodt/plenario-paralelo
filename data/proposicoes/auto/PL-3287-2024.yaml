@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3287-2024
+titulo: 'PL 3287/2024: Cria protocolo de proteção a crianças em casos de violência virtual'
+ementa: Institui o Protocolo de Atendimento e Intervenção Imediata para Prevenção e Proteção de Crianças e Adolescentes em Casos de Suspeita de Violência em Ambientes Virtuais.
+resumo: O projeto institui um protocolo de atendimento e intervenção imediata para prevenir e proteger crianças e adolescentes quando houver suspeita de violência em ambientes virtuais.
+argumentos_favor:
+- Defensores afirmam que aliciamento e abuso pela internet exigem resposta rápida e coordenada.
+- Apoiadores argumentam que um protocolo único orienta escolas, conselhos tutelares e polícia.
+argumentos_contra:
+- Críticos afirmam que protocolos definidos em lei engessam a atuação dos órgãos.
+- Opositores argumentam que faltam estrutura e pessoal para aplicá-lo.
+posicao:
+  seguranca: 0.2
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3287/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454687
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2468591
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3565143c902deed3369927dec8185d6ca7011880d3d9b0aff3327513a8d48641
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

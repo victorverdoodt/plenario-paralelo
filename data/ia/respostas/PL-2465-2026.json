@@ -1,0 +1,29 @@
+{
+  "titulo": "Fixa regras para empréstimos do FGTS a hospitais filantrópicos que atendem pelo SUS",
+  "resumo": "O projeto altera a lei do FGTS para fixar prazo máximo e regras de uso de recursos do fundo em operações de crédito a hospitais filantrópicos e entidades beneficentes que atendem pelo SUS e pessoas com deficiência.",
+  "argumentos_favor": [
+    "Defensores afirmam que os hospitais filantrópicos são responsáveis por boa parte do atendimento do SUS e precisam de crédito barato.",
+    "Apoiadores argumentam que a linha do FGTS evita o fechamento de leitos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o FGTS é dinheiro do trabalhador e não deve ser usado em empréstimos de risco.",
+    "Opositores argumentam que o problema dos filantrópicos é a tabela de pagamento do SUS, não a falta de crédito."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

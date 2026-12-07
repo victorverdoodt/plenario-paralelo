@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4500-2025
+titulo: 'PL 4500/2025: Endurece a repressão a organizações criminosas'
+ementa: Altera a legislação para aumentar a repressão aos crimes praticados por organizações criminosas, e dá outras providências.
+resumo: O projeto altera o Código Penal, o Código de Processo Penal, a Lei de Crimes Hediondos e a Lei das Organizações Criminosas para aumentar penas e ampliar instrumentos de investigação e prisão contra membros de organizações criminosas.
+argumentos_favor:
+- Defensores afirmam que facções controlam territórios e precisam de resposta penal mais dura.
+- Apoiadores argumentam que penas maiores e regras processuais mais rígidas dificultam o comando do crime a partir das prisões.
+argumentos_contra:
+- Críticos afirmam que o endurecimento aumenta a superlotação carcerária, que fortalece as próprias facções.
+- Opositores argumentam que regras processuais mais duras podem atingir garantias de defesa.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.6
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4500/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2558775
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2995817
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3891bcc71cbf8a2aac55b3507d6ef9701ddafc7df852384890d79b07906e66a1
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

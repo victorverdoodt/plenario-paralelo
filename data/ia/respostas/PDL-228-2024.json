@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova a Convenção de Singapura sobre mediação",
+  "resumo": "O projeto aprova a Convenção da ONU sobre Acordos Internacionais Resultantes de Mediação, que facilita a execução desses acordos entre países, com reserva que exclui o Estado brasileiro e seus órgãos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a convenção dá segurança a empresas que resolvem disputas por mediação.",
+    "Apoiadores argumentam que reduz custos e tempo de litígios internacionais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

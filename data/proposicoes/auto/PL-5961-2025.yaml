@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5961-2025
+titulo: 'PL 5961/2025: Cria o Fundo de Crédito à Exportação e autoriza subsidiárias do BNDES'
+ementa: Autoriza a criação do Fundo de Crédito à Exportação (FCE), e altera a Lei nº 5.662, de 21 de junho de 1971, para autorizar a constituição de subsidiárias e controladas pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), e a Lei nº 12.712, de 30 de agosto de 2012, para adequar normas operacionais de garantia para operações de Seguro de Crédito à Exportação
+resumo: O projeto autoriza a criação do Fundo de Crédito à Exportação, permite que o BNDES constitua subsidiárias e controladas e ajusta as regras de garantia do Seguro de Crédito à Exportação.
+argumentos_favor:
+- Defensores afirmam que o exportador brasileiro tem menos crédito oficial que os concorrentes.
+- Apoiadores argumentam que o fundo ajuda a vender serviços e bens industriais no exterior.
+argumentos_contra:
+- Críticos afirmam que o crédito subsidiado a exportadores já causou prejuízos ao Tesouro.
+- Opositores argumentam que a ampliação do BNDES aumenta o papel do Estado no crédito.
+posicao:
+  economica: -0.3
+  mundo: -0.1
+efeitos: []
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5961/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625609
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131944
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 59f6b15c27ccbd367be902ba6af0198b5e9bb4fb39c633ae20b6454d3e765e57
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

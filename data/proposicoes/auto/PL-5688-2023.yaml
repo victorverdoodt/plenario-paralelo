@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5688-2023
+titulo: 'PL 5688/2023: Cria política nacional de testagem molecular do HPV'
+ementa: Institui a Política Nacional de Diagnóstico e Combate do Papilomavírus Humano (HPV) através do teste molecular PCR HPV DNA.
+resumo: O projeto institui a Política Nacional de Diagnóstico e Combate do HPV, com o uso do teste molecular de DNA do vírus no rastreamento do câncer do colo do útero.
+argumentos_favor:
+- Defensores afirmam que o teste molecular detecta o risco mais cedo que o Papanicolau.
+- Apoiadores argumentam que o rastreamento eficaz salva vidas e reduz custos de tratamento.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos.
+- Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5688/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406422
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2363991
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: abb4d555a24bf8f7a86c92f91e094b022dbd59bf7cfeb29e4bbe70918aab15ca
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

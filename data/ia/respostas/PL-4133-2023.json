@@ -1,0 +1,29 @@
+{
+  "titulo": "Define diretrizes para a política industrial, tecnológica e de comércio exterior",
+  "resumo": "O projeto estabelece diretrizes para a formulação da política industrial, tecnológica e de comércio exterior do país, com foco em desenvolvimento produtivo, inovação, descarbonização e transição energética.",
+  "argumentos_favor": [
+    "Defensores afirmam que o país precisa de uma política industrial estável para recuperar a indústria e gerar empregos qualificados.",
+    "Apoiadores argumentam que diretrizes em lei dão continuidade às políticas entre governos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que políticas industriais costumam favorecer setores escolhidos e gerar custos fiscais.",
+    "Opositores argumentam que a melhor política industrial é melhorar o ambiente de negócios para todos."
+  ],
+  "posicao": {
+    "economica": -0.4,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

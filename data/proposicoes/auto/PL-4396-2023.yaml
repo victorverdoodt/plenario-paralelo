@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4396-2023
+titulo: 'PL 4396/2023: Inclui pessoas com deficiência na política de difusão de direitos humanos'
+ementa: Altera os artigos 1º, 2º, 3º e 4º da Lei nº 14.583, de 16 de maio de 2023, incluindo as pessoas com deficiência nas políticas de difusão dos direitos fundamentais e dos direitos humanos.
+resumo: O projeto altera a lei de difusão dos direitos fundamentais e humanos para incluir conteúdos sobre os direitos das pessoas com deficiência.
+argumentos_favor:
+- Defensores afirmam que a informação sobre direitos reduz a discriminação.
+- Apoiadores argumentam que pessoas com deficiência precisam ser incluídas nas políticas existentes.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação não vem acompanhada de recursos.
+- Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Comunicações
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4396/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386661
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2326219
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 49bee6dfe4b97c599e06f8442c5fcba2e2420fa95b3d402c2aec24b3fd0ba34f
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

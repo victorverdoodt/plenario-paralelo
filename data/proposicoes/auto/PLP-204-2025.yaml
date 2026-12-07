@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-204-2025
+titulo: 'PLP 204/2025: Cria regras para projetos estratégicos de defesa nacional'
+ementa: Dispõe sobre projetos estratégicos em defesa nacional.
+resumo: O projeto define o que são projetos estratégicos de defesa nacional e cria regras para dar previsibilidade ao seu financiamento ao longo dos anos, como os programas de submarinos, caças e blindados.
+argumentos_favor:
+- Defensores afirmam que cortes anuais atrasam projetos de defesa e encarecem os contratos.
+- Apoiadores argumentam que a indústria de defesa gera tecnologia e empregos qualificados.
+argumentos_contra:
+- Críticos afirmam que blindar gastos de defesa reduz a flexibilidade do orçamento.
+- Opositores argumentam que a medida cria privilégio para um setor em meio a cortes sociais.
+posicao:
+  mundo: 0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 204/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576234
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3029917
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1029c03d5c250b3eeff4d6051dab9af715946241aedc65d51e15bf80556d3c02
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: media
+  ajustes: []

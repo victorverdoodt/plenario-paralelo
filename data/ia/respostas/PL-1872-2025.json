@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria fundo para o Ministério Público da União",
+  "resumo": "O projeto cria e estrutura o Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União, com receitas próprias para financiar a instituição.",
+  "argumentos_favor": [
+    "Defensores afirmam que o fundo dá ao órgão recursos estáveis para modernização.",
+    "Apoiadores argumentam que outros órgãos de Justiça já têm fundos semelhantes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que fundos próprios fogem do controle do orçamento geral.",
+    "Opositores argumentam que a medida amplia privilégios de uma carreira já bem remunerada."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

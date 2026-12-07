@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-793-2026
+titulo: 'PL 793/2026: Antecipa benefícios e prevê auxílio emergencial para a população da Zona da Mata mineira em calamidade'
+ementa: Estabelece medida excepcional de proteção social a ser adotada no contexto do estado de calamidade pública reconhecido na Zona da Mata do Estado de Minas Gerais em decorrência dos graves eventos climáticos que atingiram a região.
+resumo: O projeto estabelece medida excepcional de proteção social para a Zona da Mata de Minas Gerais, em calamidade pública por eventos climáticos. Prevê auxílio emergencial e antecipação do pagamento de benefícios como o BPC e o auxílio-doença.
+argumentos_favor:
+- Defensores afirmam que famílias atingidas precisam de renda imediata para sobreviver e reconstruir.
+- Apoiadores argumentam que antecipar benefícios já devidos tem custo fiscal baixo.
+argumentos_contra:
+- Críticos afirmam que auxílios aprovados por lei para cada desastre criam tratamento desigual entre regiões.
+- Opositores argumentam que o tema deveria ser tratado por regras gerais de calamidade.
+posicao:
+  distribuicao: -0.2
+  orcamento: -0.1
+efeitos: []
+locais:
+- MG
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+- Previdência e Assistência Social
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 793/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605055
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088914
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 91dec534fcaccd222ff2155c2a5c536bcab55c8e69a86d19f76d7a72633f52f3
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

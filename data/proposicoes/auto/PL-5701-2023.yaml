@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5701-2023
+titulo: 'PL 5701/2023: Agrava a injúria racial contra mulheres e idosos'
+ementa: Altera a Lei n.º 7.716, de 5 de janeiro de 1989, para prever pena  mais gravosa ao crime de injúria racial quando praticado contra mulheres ou pessoas idosas.
+resumo: O projeto altera a Lei do Racismo para aumentar a pena do crime de injúria racial quando praticado contra mulheres ou pessoas idosas.
+argumentos_favor:
+- Defensores afirmam que mulheres negras e idosos sofrem discriminação agravada.
+- Apoiadores argumentam que a pena deve refletir a vulnerabilidade da vítima.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional.
+posicao:
+  social: -0.1
+  seguranca: 0.1
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5701/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406642
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2364443
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 35dba7ae62bdee83b157a9bf2ea405787eca45dadb68e559cbdb2356b0149b0a
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

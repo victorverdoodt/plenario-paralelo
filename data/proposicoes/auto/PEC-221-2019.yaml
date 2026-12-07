@@ -1,0 +1,41 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-221-2019
+titulo: 'PEC 221/2019: Reduz a jornada máxima de trabalho de 44 para 36 horas semanais ao longo de 10 anos'
+ementa: Altera o Art. 7º inciso XII da constituição Federal, reduzindo a jornada de trabalho a 36 horas semanais em 10 anos.
+resumo: A proposta altera a Constituição para reduzir a jornada de trabalho a 36 horas semanais, de forma gradual ao longo de dez anos. A redução vale para os trabalhadores com direitos previstos no artigo 7º da Constituição.
+argumentos_favor:
+- Defensores afirmam que a jornada menor melhora a saúde e a qualidade de vida dos trabalhadores e pode distribuir melhor o trabalho disponível.
+- Apoiadores argumentam que a transição de dez anos dá tempo às empresas para se adaptar com ganhos de produtividade.
+argumentos_contra:
+- Críticos afirmam que a redução obrigatória eleva o custo do trabalho e pode levar a demissões, informalidade ou repasse a preços.
+- Opositores argumentam que a jornada deveria ser negociada entre empregados e empregadores conforme cada setor, e não fixada na Constituição.
+posicao:
+  economica: -0.5
+  distribuicao: -0.4
+efeitos:
+- indicador: produtividade
+  tipo: relativo
+  valor: 0.01
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Direito Constitucional
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 221/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2233802
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1845483
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 01106e2976e7301bfe9532c7cac005117a2c0b0abf8d2893e30c6b827d3c8369
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: baixa
+  ajustes: []

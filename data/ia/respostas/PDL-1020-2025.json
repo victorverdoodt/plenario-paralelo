@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova a adesão ao acordo da OMC sobre comércio de aeronaves civis",
+  "resumo": "O projeto aprova o texto do Acordo sobre o Comércio de Aeronaves Civis da Organização Mundial do Comércio, de 1979, e do protocolo que atualizou seu anexo em 2015. O acordo elimina tarifas de importação sobre aeronaves civis, peças e componentes entre os participantes.",
+  "argumentos_favor": [
+    "Defensores afirmam que a adesão favorece a indústria aeronáutica brasileira, que exporta para os países do acordo.",
+    "Apoiadores argumentam que eliminar tarifas sobre peças reduz custos de companhias aéreas e fabricantes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o acordo limita a margem para proteger e apoiar a indústria nacional.",
+    "Opositores argumentam que a renúncia de tarifas reduz a arrecadação."
+  ],
+  "posicao": {
+    "economica": 0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.5,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

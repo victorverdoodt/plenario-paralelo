@@ -1,0 +1,43 @@
+{
+  "titulo": "Cria novas regras de controle da origem, venda e transporte de ouro",
+  "resumo": "O projeto estabelece normas para controlar a origem, a compra, a venda e o transporte de ouro no país. Exige nota fiscal eletrônica, guia de transporte e custódia, regras de gestão de risco para instituições financeiras compradoras e revoga dispositivos que permitiam presumir a boa-fé na compra de ouro de garimpo.",
+  "argumentos_favor": [
+    "Defensores afirmam que o fim da presunção de boa-fé fecha uma brecha usada para legalizar ouro de garimpo ilegal em terras indígenas e áreas protegidas.",
+    "Apoiadores argumentam que a rastreabilidade protege o mercado legal e a imagem do ouro brasileiro no exterior."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as novas exigências encarecem a atividade de garimpeiros legalizados e cooperativas.",
+    "Opositores argumentam que a burocracia pode empurrar parte da produção para a informalidade em vez de reduzi-la."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0.2,
+    "ambiente": -0.5,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "meio_ambiente",
+      "tipo": "absoluto",
+      "valor": 0.3,
+      "defasagem_dias": 180,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [
+    "PA",
+    "MT",
+    "AM",
+    "RR"
+  ],
+  "confianca": "baixa"
+}

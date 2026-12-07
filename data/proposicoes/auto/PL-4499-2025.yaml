@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4499-2025
+titulo: 'PL 4499/2025: Cria o crime de domínio de cidades'
+ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, para tipificar o crime de Domínio de Cidades, e altera a Lei nº 8.072, de 25 de julho de 1990 (Lei de Crimes Hediondos).
+resumo: O projeto tipifica no Código Penal o crime de domínio de cidades, ataques em que grupos armados cercam municípios para roubar bancos e bloquear forças de segurança, e o inclui entre os crimes hediondos.
+argumentos_favor:
+- Defensores afirmam que a lei atual não tem resposta proporcional a ataques que aterrorizam cidades inteiras.
+- Apoiadores argumentam que o tipo penal específico facilita a investigação e a punição dos grupos.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional.
+posicao:
+  seguranca: 0.5
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4499/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2558722
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2995759
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9d9efbed9cac3cc4f053b00667650b544384955b3c219c27ee0fdf99e9202317
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

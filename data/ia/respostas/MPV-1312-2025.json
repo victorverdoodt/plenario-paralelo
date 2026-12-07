@@ -1,0 +1,29 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 83,5 milhões para emergências sanitárias na agropecuária",
+  "resumo": "A medida abre crédito extraordinário de R$ 83,5 milhões para o Ministério da Agricultura enfrentar emergências zoossanitárias e fitossanitárias, como pragas em animais e lavouras.",
+  "argumentos_favor": [
+    "Defensores afirmam que conter rapidamente uma praga evita prejuízos enormes à produção e às exportações.",
+    "Apoiadores argumentam que emergências sanitárias são imprevisíveis e exigem resposta imediata."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal.",
+    "Opositores argumentam que a defesa sanitária precisa de orçamento regular e não de recursos emergenciais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

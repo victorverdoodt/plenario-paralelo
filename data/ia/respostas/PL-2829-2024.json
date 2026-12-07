@@ -1,0 +1,31 @@
+{
+  "titulo": "Dá o nome de Severo Eulálio Filho a viaduto em Teresina",
+  "resumo": "O projeto denomina Viaduto Severo Eulálio Filho o viaduto da BR-343 na Ladeira do Uruguai, em Teresina, Piauí.",
+  "argumentos_favor": [
+    "Defensores afirmam que a homenagem reconhece uma figura pública do estado.",
+    "Apoiadores argumentam que a medida não gera custo relevante."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que homenagens desse tipo têm pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "PI"
+  ],
+  "confianca": "alta"
+}

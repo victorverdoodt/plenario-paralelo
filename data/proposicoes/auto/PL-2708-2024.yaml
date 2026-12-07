@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2708-2024
+titulo: 'PL 2708/2024: Prioriza municípios em calamidade no Programa de Aquisição de Alimentos'
+ementa: Altera a Lei nº 14.628, de 20 de julho de 2023, para prever prioridade de aquisição e distribuição de produtos do Programa de Aquisição de Alimentos (PAA) aos Municípios em situação de emergência ou estado de calamidade pública.
+resumo: O projeto altera a lei do Programa de Aquisição de Alimentos para dar prioridade de compra e distribuição de alimentos a municípios em situação de emergência ou calamidade pública.
+argumentos_favor:
+- Defensores afirmam que a população atingida por desastres precisa de alimento rápido.
+- Apoiadores argumentam que a compra local ajuda produtores atingidos.
+argumentos_contra:
+- Críticos afirmam que a prioridade pode tirar alimentos de outras regiões vulneráveis.
+- Opositores argumentam que o programa já pode atender emergências.
+posicao:
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2708/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456263
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2471973
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 23a0c02f49342117be875f23e041a88af7b483c5c815fa1e7410137e3bd47aff
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

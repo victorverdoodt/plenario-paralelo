@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-143-2020
+titulo: 'PLP 143/2020: Exclui servidores da educação das restrições da lei de socorro na pandemia'
+ementa: '"Altera a Lei Complementar nº 173, de 27 de 2020, que estabelece o Programa Federativo de Enfrentamento ao Coronavírus SARS-CoV-2 (Covid-19), altera a",", e dá outras providências, para ressalvar os servidores da educação pública das restrições contidas na lei ."'
+resumo: O projeto altera a Lei Complementar 173/2020, que congelou vantagens de servidores durante a pandemia, para excluir os profissionais da educação pública dessas restrições, inclusive a contagem de tempo para adicionais.
+argumentos_favor:
+- Defensores afirmam que os profissionais da educação trabalharam durante a pandemia e não deveriam ser punidos.
+- Apoiadores argumentam que a medida corrige perdas na carreira do magistério.
+argumentos_contra:
+- Críticos afirmam que a medida eleva o gasto de estados e municípios.
+- Opositores argumentam que abrir exceção a uma categoria incentiva pedidos de outras.
+posicao:
+  federacao: 0.1
+  orcamento: -0.4
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Educação
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 143/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2253943
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1898591
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 67f6a2d646fbb62ba1de980ad9521353f283b4daa157b1e75b1db679e2b16b09
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

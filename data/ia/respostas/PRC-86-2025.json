@@ -1,0 +1,29 @@
+{
+  "titulo": "Declara a perda do mandato de um deputado por quebra de decoro parlamentar",
+  "resumo": "O projeto de resolução declara a perda do mandato de um deputado federal por procedimento incompatível com o decoro parlamentar, conforme parecer do Conselho de Ética.",
+  "argumentos_favor": [
+    "Defensores afirmam que a cassação é a resposta adequada à conduta incompatível com o mandato.",
+    "Apoiadores argumentam que a Câmara precisa preservar sua credibilidade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a cassação substitui a vontade dos eleitores e pode ter motivação política.",
+    "Opositores argumentam que a punição é desproporcional à conduta."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

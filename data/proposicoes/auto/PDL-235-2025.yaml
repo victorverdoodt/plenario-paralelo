@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-235-2025
+titulo: 'PDL 235/2025: Aprova tratado de cooperação jurídica em matéria civil entre Brasil e Guiana'
+ementa: Aprova o texto do Tratado entre a República Federativa do Brasil e a República Cooperativa da Guiana sobre Cooperação Jurídica Internacional em Matéria Civil, assinado em Georgetown, em 6 de maio de 2022.
+resumo: O projeto aprova o tratado entre Brasil e Guiana sobre cooperação jurídica internacional em matéria civil, assinado em 2022. O tratado facilita pedidos de citação, produção de provas e execução de decisões judiciais entre os dois países.
+argumentos_favor:
+- Defensores afirmam que o tratado agiliza processos que envolvem pessoas e empresas dos dois lados da fronteira.
+- Apoiadores argumentam que a cooperação fortalece a relação com um país vizinho.
+argumentos_contra:
+- Críticos afirmam que o impacto prático é pequeno diante do baixo volume de casos.
+- Opositores argumentam que tratados bilaterais exigem estrutura administrativa para funcionar.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais:
+- RR
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Direito Civil e Processual Civil
+- Direito e Justiça
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 235/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2516578
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2918125
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: cd66ab1231af5178dccd5fbfbf6a0a9f4f7680e965e26ce8c4239da8fe109c4e
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

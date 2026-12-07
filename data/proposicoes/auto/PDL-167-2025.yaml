@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-167-2025
+titulo: 'PDL 167/2025: Aprova o protocolo internacional de responsabilidade civil por poluição por óleo no mar'
+ementa: Aprova os textos do Protocolo de 1992 à Convenção Internacional sobre Responsabilidade Civil por Danos Causados por Poluição por Óleo (CLC PROT 1992) e das Emendas ao CLC PROT 1992, adotadas pela Resolução LEG.1(82), de 18 de outubro de 2000.
+resumo: O projeto aprova o Protocolo de 1992 à Convenção Internacional sobre Responsabilidade Civil por Danos Causados por Poluição por Óleo e suas emendas de 2000. O protocolo eleva os limites de indenização a cargo dos donos de navios petroleiros em caso de vazamento.
+argumentos_favor:
+- Defensores afirmam que o protocolo garante indenizações maiores às vítimas de vazamentos de óleo.
+- Apoiadores argumentam que a adesão alinha o Brasil às regras seguidas pela maioria dos países com costa.
+argumentos_contra:
+- Críticos afirmam que os limites de responsabilidade podem ser menores que o dano real de grandes vazamentos.
+- Opositores argumentam que a adesão pode encarecer o transporte marítimo de petróleo.
+posicao:
+  ambiente: -0.3
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Meio Ambiente e Desenvolvimento Sustentável
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 167/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500526
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2892140
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ef093533d67fa33c9f5e8e0082dd1b70dfbd005100ab068c1f8365d974e6043a
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

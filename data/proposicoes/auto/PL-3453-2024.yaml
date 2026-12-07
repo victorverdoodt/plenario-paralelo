@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3453-2024
+titulo: 'PL 3453/2024: Define prazo de prescrição para punições administrativas a donos de cartório'
+ementa: Altera a Lei nº 8.935, de 18 de novembro de 1994, que regulamenta os serviços notariais e de registro, para incluir a responsabilidade administrativa dos notários e registradores.
+resumo: O projeto altera a lei dos cartórios para incluir regras de responsabilidade administrativa de notários e registradores, com prazos de prescrição para a aplicação de penalidades.
+argumentos_favor:
+- Defensores afirmam que prazos claros dão segurança jurídica e evitam processos que se arrastam indefinidamente.
+- Apoiadores argumentam que a regra iguala o tratamento ao de outros agentes públicos.
+argumentos_contra:
+- Críticos afirmam que prazos curtos de prescrição podem levar à impunidade de irregularidades.
+- Opositores argumentam que a fiscalização dos cartórios já é fraca.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3453/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456613
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2472842
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ba01516c969ca96b5c607d334ba1dd4e47e1208a55b653f7d6843cefda3cf08a
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

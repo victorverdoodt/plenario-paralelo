@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o regime de resolução de bancos e instituições financeiras",
+  "resumo": "O projeto define os regimes de resolução de instituições supervisionadas pelo Banco Central, Susep e CVM, com instrumentos para lidar com a quebra de bancos, seguradoras e corretoras e reduzir o uso de dinheiro público.",
+  "argumentos_favor": [
+    "Defensores afirmam que o país precisa de regras modernas para evitar crises bancárias.",
+    "Apoiadores argumentam que o modelo segue padrões internacionais e protege depositantes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o texto dá poder demais ao Banco Central sobre os credores.",
+    "Opositores argumentam que a lei pode permitir socorro a bancos com dinheiro público."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0.2,
+    "orcamento": 0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

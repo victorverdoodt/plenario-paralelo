@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-800-2024
+titulo: 'PL 800/2024: Cria indicadores para orientar o sistema de segurança alimentar'
+ementa: Altera a Lei nº 11.346, de 15 de setembro de 2006, que cria o Sistema Nacional de Segurança Alimentar e Nutricional (Sisan), para dispor sobre indicadores de segurança alimentar e nutricional que orientem a priorização das atividades do referido Sistema.
+resumo: O projeto altera a lei do Sistema Nacional de Segurança Alimentar e Nutricional para prever indicadores que orientem a priorização de suas ações.
+argumentos_favor:
+- Defensores afirmam que indicadores permitem focar nas regiões com mais fome.
+- Apoiadores argumentam que a medida melhora a avaliação das políticas.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação não vem acompanhada de recursos.
+- Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 800/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459610
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2480561
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 669d1b11897a12ae11ea4aed4150a4c61b51ad631858d62329a9de967b6033d3
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

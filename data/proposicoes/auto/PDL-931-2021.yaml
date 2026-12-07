@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-931-2021
+titulo: 'PDL 931/2021: Aprova acordo com a Argentina para atendimento de emergência e defesa civil em cidades de fronteira'
+ementa: Aprova o texto do Do Ajuste Complementar ao Acordo entre a República Federativa do Brasil e a República Argentina sobre Localidades Fronteiriças Vinculadas, para a Prestação de Serviços de Assistência de Emergência e Cooperação em Defesa Civil, assinado em Brasília, em 7 de fevereiro de 2017.
+resumo: O projeto aprova o ajuste complementar ao acordo entre Brasil e Argentina sobre localidades fronteiriças vinculadas. O ajuste permite a prestação conjunta de serviços de assistência de emergência e de cooperação em defesa civil entre cidades dos dois lados da fronteira.
+argumentos_favor:
+- Defensores afirmam que cidades vizinhas podem socorrer emergências mais rápido que serviços distantes do próprio país.
+- Apoiadores argumentam que o acordo formaliza uma cooperação que já ocorre na prática.
+argumentos_contra:
+- Críticos afirmam que o acordo precisa de regras claras sobre custos e responsabilidades.
+- Opositores argumentam que o impacto é limitado a poucas localidades.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais:
+- RS
+- SC
+- PR
+temas:
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 931/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305155
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2098121
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0ad2e0bfa64066cdba48d3cdf1a00394f4c8cad314b26e264d399e86e4f516d6
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2205-2022
+titulo: 'PL 2205/2022: Exige que alimentos da merenda escolar sejam entregues com mais da metade da validade'
+ementa: Altera a Lei nº 11.947, de 16 de junho de 2009, que dispõe sobre o atendimento da alimentação escolar e do Programa Dinheiro Direto na Escola aos alunos da educação básica e dá outras providências, para estabelecer que os gêneros alimentícios adquiridos no âmbito do PNAE deverão ser entregues pelos contratados no prazo de validade igual ou inferior à metade do tempo total de validade dos referidos alimentos.
+resumo: O projeto altera a lei da alimentação escolar para que os alimentos comprados pelo PNAE sejam entregues pelos fornecedores com, no máximo, metade do prazo de validade já decorrido.
+argumentos_favor:
+- Defensores afirmam que a regra evita que escolas recebam alimentos perto de vencer e que acabam desperdiçados.
+- Apoiadores argumentam que a medida melhora a qualidade da merenda servida aos alunos.
+argumentos_contra:
+- Críticos afirmam que a exigência pode dificultar a participação de pequenos fornecedores e da agricultura familiar.
+- Opositores argumentam que a regra pode encarecer as compras de produtos com validade curta.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2205/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2075821
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1425631
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bdaad678d7eae08fdd74ae495bdc561446c8c433f764dad17642a62f546730c2
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: alta
+  ajustes: []

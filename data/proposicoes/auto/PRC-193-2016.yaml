@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-193-2016
+titulo: 'PRC 193/2016: Cria o Grupo Parlamentar Brasil - União Africana'
+ementa: Cria o Grupo Parlamentar Brasil - União Africana.
+resumo: O projeto de resolução cria na Câmara dos Deputados o Grupo Parlamentar Brasil - União Africana, para promover o relacionamento com os países africanos.
+argumentos_favor:
+- Defensores afirmam que o grupo aproxima os parlamentos e abre canais de diálogo.
+- Apoiadores argumentam que a diplomacia parlamentar ajuda comércio e cooperação.
+argumentos_contra:
+- Críticos afirmam que grupos parlamentares têm pouco efeito prático.
+- Opositores argumentam que a multiplicação de grupos dispersa a atuação da Casa.
+posicao:
+  mundo: -0.1
+efeitos: []
+locais: []
+temas:
+- Processo Legislativo e Atuação Parlamentar
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 193/2016 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2120752
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1516545
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0419e2cf8ae099186b4d047dc2f68fcbaf97b6391a3065050b68e9dbe1c2517e
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-981-2024
+titulo: 'PL 981/2024: Inclui o cadastro de pessoas com deficiência nos sistemas de informação em saúde'
+ementa: Altera a Lei nº 8.080, de 19 de setembro de 1990, para dispor sobre o cadastramento das pessoas com deficiência no âmbito dos sistemas nacionais de informação em saúde.
+resumo: O projeto altera a Lei Orgânica da Saúde para prever o cadastramento das pessoas com deficiência nos sistemas nacionais de informação em saúde, para orientar políticas e atendimento especializado.
+argumentos_favor:
+- Defensores afirmam que faltam dados confiáveis sobre pessoas com deficiência para planejar o atendimento.
+- Apoiadores argumentam que o cadastro facilita o acesso a serviços especializados.
+argumentos_contra:
+- Críticos alertam para riscos de privacidade no registro de informações sensíveis.
+- Opositores argumentam que o cadastro gera trabalho extra para as equipes de saúde.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 981/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423652
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400723
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b5d650cc902619afd0bc7545e2b3674b61bf7f9e932f565e7ac476560ec11fdd
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1323-2025
+titulo: 'MPV 1323/2025: Endurece as regras de acesso ao seguro-defeso do pescador artesanal'
+ementa: Altera a Lei nº 10.779, de 25 de novembro de 2003, que dispõe sobre a concessão do benefício de seguro-desemprego, durante o período de defeso, ao pescador profissional que exerce a atividade pesqueira de forma artesanal.
+resumo: A medida altera a lei do seguro-desemprego pago ao pescador artesanal no período de defeso. Passa a exigir inscrição no CadÚnico e no Registro Geral da Atividade Pesqueira, identificação biométrica e cruzamento de dados, e transfere a competência pelo benefício para o Ministério do Trabalho e Emprego.
+argumentos_favor:
+- Defensores afirmam que as novas exigências combatem fraudes e direcionam o benefício a quem de fato vive da pesca.
+- Apoiadores argumentam que o cruzamento de dados e a biometria dão mais controle sobre um gasto público relevante.
+argumentos_contra:
+- Críticos alertam que pescadores de comunidades isoladas têm dificuldade de cumprir exigências de cadastro e biometria e podem perder o benefício.
+- Opositores afirmam que o problema de fraude deve ser resolvido com fiscalização, sem impor barreiras a quem tem direito.
+posicao:
+  distribuicao: 0.1
+  orcamento: 0.4
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Previdência e Assistência Social
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1323/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581700
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055048
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 61991b383f80a4ff99c547e79dc186f1774274bee177fecfc88e097000f06078
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

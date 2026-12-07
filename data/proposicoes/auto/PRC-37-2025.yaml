@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-37-2025
+titulo: 'PRC 37/2025: Cria novos órgãos parlamentares na Câmara'
+ementa: Cria órgãos parlamentares na estrutura da Câmara dos Deputados e dá outras providências.
+resumo: O projeto de resolução altera o Regimento Interno e a estrutura administrativa da Câmara dos Deputados para criar novos órgãos parlamentares.
+argumentos_favor:
+- Defensores afirmam que os órgãos dão representação a temas e grupos na Casa.
+- Apoiadores argumentam que a estrutura organiza o trabalho parlamentar.
+argumentos_contra:
+- Críticos afirmam que novos órgãos aumentam cargos e gastos da Câmara.
+- Opositores argumentam que a medida serve para distribuir espaços de poder.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 37/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2496596
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2884321
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7d8896b14d6cbdefe7353e17441b16b1e24bcda5868c00bb02b2f3334c2cf462
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: baixa
+  ajustes: []

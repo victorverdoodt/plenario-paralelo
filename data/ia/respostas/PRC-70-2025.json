@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria na Câmara o Prêmio César Lattes de ciência, tecnologia e inovação",
+  "resumo": "O projeto de resolução institui o Prêmio César Lattes, da Câmara dos Deputados, para pessoas e instituições que se destaquem em ciência, tecnologia e inovação.",
+  "argumentos_favor": [
+    "Defensores afirmam que o prêmio valoriza a ciência brasileira.",
+    "Apoiadores argumentam que o nome homenageia um dos maiores físicos do país."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas, títulos e prêmios comemorativos tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

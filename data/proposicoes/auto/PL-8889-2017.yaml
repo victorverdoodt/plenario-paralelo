@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-8889-2017
+titulo: 'PL 8889/2017: Regula os serviços de streaming e cria contribuição e cota para produção audiovisual nacional'
+ementa: Dispõe sobre a provisão de conteúdo audiovisual por demanda (CAvD) e dá outras providências.
+resumo: O projeto regula a oferta de conteúdo audiovisual por demanda, como os serviços de streaming. Prevê a cobrança da Condecine dessas plataformas, regras de destaque e oferta de conteúdo brasileiro, classificação indicativa e penalidades.
+argumentos_favor:
+- Defensores afirmam que as plataformas faturam no Brasil e devem contribuir para o audiovisual nacional, como a TV paga já contribui.
+- Apoiadores argumentam que a cota e o destaque de conteúdo local fortalecem a produção e a cultura brasileiras.
+argumentos_contra:
+- Críticos afirmam que a nova contribuição será repassada ao preço das assinaturas.
+- Opositores argumentam que cotas de conteúdo interferem na escolha do consumidor e afastam investimentos.
+posicao:
+  economica: -0.3
+  mundo: 0.4
+efeitos: []
+locais: []
+temas:
+- Comunicações
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 8889/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2157806
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1612085
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9e6f8e0faa717e99b7b30d72b8ad5568a6484fd68c6ed1bb678796133671117f
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

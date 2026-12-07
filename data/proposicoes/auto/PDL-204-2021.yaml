@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-204-2021
+titulo: 'PDL 204/2021: Aprova tratado de extradição com os Emirados Árabes Unidos'
+ementa: Aprova o texto do Tratado sobre Extradição entre a República Federativa do Brasil e os Emirados Árabes Unidos, assinado em Brasília, em 15 de março de 2019.
+resumo: O projeto aprova o tratado de extradição entre Brasil e Emirados Árabes Unidos.
+argumentos_favor:
+- Defensores afirmam que o tratado impede que criminosos usem o país como refúgio.
+- Apoiadores argumentam que facilita trazer de volta foragidos da Justiça brasileira.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  seguranca: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Direito e Justiça
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 204/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2283136
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2012392
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1a35fe4846c1bd2f0033210082501e96c6d84488a0cb6a141f59a15eb88c96e5
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

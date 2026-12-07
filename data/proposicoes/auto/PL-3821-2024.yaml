@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3821-2024
+titulo: 'PL 3821/2024: Cria o crime de manipulação de imagens por inteligência artificial'
+ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para tipificar o crime de manipulação digital de imagens por inteligência artificial, e agravar a pena em casos de crimes contra mulheres e candidaturas em período eleitoral, e dá outras providências.
+resumo: O projeto altera o Código Penal e a Lei das Eleições para criar o crime de manipulação digital de imagens por inteligência artificial e agravar a pena quando a vítima for mulher ou candidata em período eleitoral.
+argumentos_favor:
+- Defensores afirmam que montagens com IA, como falsos nus, causam danos graves às vítimas.
+- Apoiadores argumentam que deepfakes ameaçam a integridade das eleições.
+argumentos_contra:
+- Críticos afirmam que a definição ampla pode atingir sátira e humor.
+- Opositores argumentam que a criminalização pode ser usada contra críticos de políticos.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.2
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+- Política, Partidos e Eleições
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3821/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2482757
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e5dd0fd5e95631bdd8ca9529eaa6e4651203bd534e5c4c93cc5c0354adfe68f5
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Fundo de Crédito à Exportação e autoriza subsidiárias do BNDES",
+  "resumo": "O projeto autoriza a criação do Fundo de Crédito à Exportação, permite que o BNDES constitua subsidiárias e controladas e ajusta as regras de garantia do Seguro de Crédito à Exportação.",
+  "argumentos_favor": [
+    "Defensores afirmam que o exportador brasileiro tem menos crédito oficial que os concorrentes.",
+    "Apoiadores argumentam que o fundo ajuda a vender serviços e bens industriais no exterior."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o crédito subsidiado a exportadores já causou prejuízos ao Tesouro.",
+    "Opositores argumentam que a ampliação do BNDES aumenta o papel do Estado no crédito."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.1,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda as regras de penhora do faturamento de empresas na Justiça do Trabalho",
+  "resumo": "O projeto altera a CLT para disciplinar a penhora sobre o faturamento da empresa na execução trabalhista.",
+  "argumentos_favor": [
+    "Defensores afirmam que regras claras evitam penhoras que inviabilizam a empresa.",
+    "Apoiadores argumentam que a medida preserva empregos de empresas em dificuldade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que limitar a penhora atrasa o pagamento dos trabalhadores.",
+    "Opositores argumentam que a Justiça já pondera a capacidade da empresa."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

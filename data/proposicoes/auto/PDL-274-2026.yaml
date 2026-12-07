@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-274-2026
+titulo: 'PDL 274/2026: Aprova acordo do Mercosul para reconhecimento mútuo de medidas protetivas a mulheres'
+ementa: Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre os Estados Partes do MERCOSUL e Estados Associados, assinado na cidade de Assunção, República do Paraguai, em 20 de julho de 2022
+resumo: O projeto aprova o acordo entre os países do Mercosul e associados para o reconhecimento mútuo de medidas de proteção a mulheres em situação de violência de gênero, assinado em 2022. Uma medida protetiva concedida em um país passa a valer nos demais.
+argumentos_favor:
+- Defensores afirmam que a mulher protegida não pode perder a proteção ao cruzar a fronteira.
+- Apoiadores argumentam que o acordo dificulta a fuga de agressores para países vizinhos.
+argumentos_contra:
+- Críticos afirmam que a aplicação depende de estruturas de comunicação entre países que ainda não existem.
+- Opositores argumentam que decisões judiciais estrangeiras devem passar por análise antes de valer no país.
+posicao:
+  seguranca: 0.1
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 274/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620905
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3122361
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 637f98cad52295e852344e0b2320dd1f837c7c5426bd09cf611927f1dd4756de
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

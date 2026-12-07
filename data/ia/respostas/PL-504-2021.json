@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a política nacional de residência para profissionais da saúde",
+  "resumo": "O projeto institui a Política Nacional de Residência em Área Profissional da Saúde, que organiza a pós-graduação em serviço de profissionais de saúde não médicos no SUS. Define competências dos ministérios da Saúde e da Educação e renomeia a comissão nacional responsável.",
+  "argumentos_favor": [
+    "Defensores afirmam que a residência forma profissionais qualificados para o SUS.",
+    "Apoiadores argumentam que a política dá estabilidade a programas que hoje dependem de normas infralegais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a política pode criar despesas permanentes com bolsas.",
+    "Opositores argumentam que a regulação deveria continuar em normas dos ministérios, mais fáceis de ajustar."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

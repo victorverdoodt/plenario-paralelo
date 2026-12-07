@@ -1,0 +1,32 @@
+{
+  "titulo": "Define percentual mínimo de cacau nos chocolates e obriga informar o teor no rótulo",
+  "resumo": "O projeto define o que são os produtos derivados de cacau, fixa percentual mínimo de cacau para que um produto seja chamado de chocolate e obriga a informar o percentual total de cacau no rótulo, para produtos nacionais e importados.",
+  "argumentos_favor": [
+    "Defensores afirmam que o consumidor tem direito de saber quanto cacau há no chocolate que compra.",
+    "Apoiadores argumentam que a regra valoriza o cacau produzido no Brasil."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o percentual mínimo pode encarecer o chocolate para o consumidor.",
+    "Opositores argumentam que a regra interfere na formulação dos produtos e deveria ficar com a Anvisa."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "BA",
+    "PA"
+  ],
+  "confianca": "alta"
+}

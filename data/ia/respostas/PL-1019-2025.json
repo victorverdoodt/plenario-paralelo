@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite registrar a surdez na carteira de identidade",
+  "resumo": "O projeto altera a lei da carteira de identidade para permitir, a pedido da pessoa, que o documento traga o registro de que ela é surda.",
+  "argumentos_favor": [
+    "Defensores afirmam que o registro facilita a comunicação e o atendimento de pessoas surdas em serviços e abordagens policiais.",
+    "Apoiadores argumentam que a medida é opcional e não cria custo relevante."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o registro de deficiência em documento pode expor a pessoa a discriminação.",
+    "Opositores argumentam que já existem outros meios de comprovar a deficiência."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Exige notificação prévia e direito de defesa antes de medidas cautelares da fiscalização ambiental",
+  "resumo": "O projeto altera a Lei de Crimes Ambientais para regular medidas administrativas cautelares, como embargos, aplicadas pela fiscalização. Exige notificação prévia em certos casos, como supressão de vegetação, e garante ampla defesa e contraditório.",
+  "argumentos_favor": [
+    "Defensores afirmam que produtores têm atividades embargadas sem chance de se defender, com grande prejuízo.",
+    "Apoiadores argumentam que o direito de defesa é garantia constitucional que vale também na fiscalização ambiental."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a notificação prévia avisa o infrator e reduz a eficácia de medidas urgentes contra o desmatamento.",
+    "Opositores argumentam que a mudança enfraquece a fiscalização ambiental."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.2,
+    "seguranca": 0,
+    "ambiente": 0.4,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

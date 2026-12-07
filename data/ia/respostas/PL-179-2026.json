@@ -1,0 +1,29 @@
+{
+  "titulo": "Reestrutura a carreira e a remuneração dos servidores da Câmara com base em desempenho",
+  "resumo": "O projeto reestrutura a carreira legislativa da Câmara dos Deputados. Extingue a gratificação de representação, cria uma gratificação de desempenho e alinhamento estratégico, aumenta o vencimento básico e muda regras de adicionais e licença compensatória.",
+  "argumentos_favor": [
+    "Defensores afirmam que ligar parte da remuneração a metas e resultados melhora a gestão da Câmara.",
+    "Apoiadores argumentam que a carreira precisava ser modernizada para reter servidores qualificados."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a reestruturação aumenta o gasto com servidores que já estão entre os mais bem pagos.",
+    "Opositores argumentam que gratificações de desempenho no setor público costumam ser pagas a quase todos, sem avaliação real."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

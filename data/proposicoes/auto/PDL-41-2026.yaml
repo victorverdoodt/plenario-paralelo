@@ -1,0 +1,42 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-41-2026
+titulo: 'PDL 41/2026: Aprova o acordo provisório de comércio entre o Mercosul e a União Europeia'
+ementa: Aprova o texto do Acordo Provisório de Comércio entre o Mercado Comum do Sul (MERCOSUL) e seus Estados-Partes, de um lado, e a União Europeia (UE), de outro, assinado em Assunção, Paraguai, em 17 de janeiro de 2026.
+resumo: O projeto aprova o acordo provisório de comércio entre o Mercosul e a União Europeia, assinado em janeiro de 2026. O acordo reduz gradualmente tarifas sobre a maior parte do comércio entre os blocos e cria regras sobre temas como compras públicas, indicações geográficas e desenvolvimento sustentável.
+argumentos_favor:
+- Defensores afirmam que o acordo abre o maior mercado de alta renda do mundo para produtos brasileiros, especialmente do agronegócio.
+- Apoiadores argumentam que a importação mais barata de máquinas e insumos aumenta a produtividade da economia.
+argumentos_contra:
+- Críticos afirmam que a indústria brasileira ficará exposta à concorrência europeia e pode perder empregos.
+- Opositores argumentam que regras ambientais e de compras públicas limitam a autonomia do país.
+posicao:
+  economica: 0.5
+  mundo: -0.8
+efeitos:
+- indicador: produtividade
+  tipo: relativo
+  valor: 0.003
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Economia
+- Homenagens e Datas Comemorativas
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 41/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604013
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3086639
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 25724334953b1c59661876928f40ceae6d2a3ebe81cffe999036cc68f8dc61ea
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: baixa
+  ajustes: []

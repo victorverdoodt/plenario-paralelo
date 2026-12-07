@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria incentivos fiscais permanentes para projetos esportivos",
+  "resumo": "O projeto regulamenta incentivos e benefícios fiscais para fomentar o esporte. Pessoas físicas e empresas podem deduzir do imposto de renda valores doados ou investidos em patrocínio de projetos esportivos e paradesportivos aprovados pelo Ministério do Esporte.",
+  "argumentos_favor": [
+    "Defensores afirmam que o incentivo fiscal viabiliza projetos esportivos e sociais que dependem de patrocínio.",
+    "Apoiadores argumentam que o esporte tem impacto na saúde, educação e inclusão de jovens."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a renúncia fiscal reduz a arrecadação e beneficia mais projetos em regiões ricas.",
+    "Opositores argumentam que o investimento no esporte deveria estar no orçamento, com controle direto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

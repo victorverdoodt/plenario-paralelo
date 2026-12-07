@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-672-2025
+titulo: 'PL 672/2025: Garante o piso do magistério a professores temporários'
+ementa: Altera a Lei nº 11.738, de 16 de julho de 2008, para assegurar o direito ao piso salarial profissional nacional para os profissionais do magistério público da educação básica aos professores temporários, contratados com base no art. 37, inciso IX, da Constituição Federal.
+resumo: O projeto altera a lei do piso salarial do magistério para assegurar o piso nacional também aos professores da educação básica contratados temporariamente.
+argumentos_favor:
+- Defensores afirmam que temporários fazem o mesmo trabalho e recebem menos.
+- Apoiadores argumentam que a medida reduz o uso de contratos temporários para pagar menos.
+argumentos_contra:
+- Críticos afirmam que a medida pesa nas contas de estados e municípios.
+- Opositores argumentam que a União impõe gasto sem oferecer a fonte de recursos.
+posicao:
+  distribuicao: -0.3
+  federacao: -0.2
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Educação
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 672/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485355
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2860690
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 84e6b1da06b75c77a822e083ae675249bf50b9661626777e4866708e6c5054bf
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

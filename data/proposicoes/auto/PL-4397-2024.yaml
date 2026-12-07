@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4397-2024
+titulo: 'PL 4397/2024: Proíbe condomínios de vetar o aluguel de salas comerciais a partidos políticos'
+ementa: Veda a disposição em convenção condominial de cláusula que restrinja, de qualquer forma, a locação de imóveis comerciais para agremiações partidárias.
+resumo: O projeto altera o Código Civil e a lei de condomínios para proibir que convenções condominiais restrinjam a locação de imóveis comerciais a partidos políticos.
+argumentos_favor:
+- Defensores afirmam que partidos são parte da vida democrática e não podem ser discriminados na locação.
+- Apoiadores argumentam que vetos a partidos costumam ter motivação política.
+argumentos_contra:
+- Críticos afirmam que a lei interfere na autonomia dos condôminos para decidir o uso do prédio.
+- Opositores argumentam que sedes partidárias podem gerar movimentação e conflitos no condomínio.
+posicao:
+  economica: -0.1
+  liberdades: -0.1
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Política, Partidos e Eleições
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4397/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2469569
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2821681
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 348c9810d51d4569912855732ebc67490f7378945003827c561ec525a8528bad
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

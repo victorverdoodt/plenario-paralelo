@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-80-2025
+titulo: 'PRC 80/2025: Permite que membros da Mesa da Câmara participem de lideranças e comissões'
+ementa: Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias.
+resumo: O projeto de resolução altera o Regimento Interno da Câmara para permitir que membros efetivos da Mesa Diretora façam parte de lideranças partidárias e de comissões permanentes e temporárias.
+argumentos_favor:
+- Defensores afirmam que a regra atual afasta parlamentares experientes do trabalho das comissões.
+- Apoiadores argumentam que a mudança aproveita melhor os deputados.
+argumentos_contra:
+- Críticos afirmam que a mudança concentra poder em quem já controla a Mesa.
+- Opositores argumentam que a separação entre a Mesa e as comissões garante equilíbrio interno.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 80/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582523
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3041335
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0e829b356850863b467f10c35bdd4b08de90147a5cc6a48c16f11bc30836c0a2
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

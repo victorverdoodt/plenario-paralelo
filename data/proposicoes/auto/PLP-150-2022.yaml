@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-150-2022
+titulo: 'PLP 150/2022: Cria a política nacional de bioeconomia com crédito mais barato para projetos sustentáveis'
+ementa: Institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, e altera a Lei nº 10.177, de 12 de janeiro de 2001, a Lei Complementar nº 124, de 3 de janeiro de 2007, a Lei Complementar nº 125, de 3 de janeiro de 2007, a Lei Complementar nº 129, de 8 de janeiro de 2009, e a Lei nº 12.187, de 29 de dezembro de 2009.
+resumo: O projeto institui a Política Nacional de Bioeconomia, ligada ao planejamento do desenvolvimento nacional. Reduz encargos do crédito dos fundos constitucionais para projetos de conservação ambiental e bioeconomia e inclui a estratégia nos planos regionais da Amazônia, do Nordeste e do Centro-Oeste e na política de mudança do clima.
+argumentos_favor:
+- Defensores afirmam que a bioeconomia gera renda mantendo a floresta em pé.
+- Apoiadores argumentam que crédito mais barato direciona investimento a atividades sustentáveis.
+argumentos_contra:
+- Críticos afirmam que juros subsidiados têm custo para os fundos públicos.
+- Opositores argumentam que o conceito de bioeconomia é amplo e pode beneficiar projetos sem ganho ambiental real.
+posicao:
+  economica: -0.2
+  ambiente: -0.4
+efeitos: []
+locais: []
+temas:
+- Economia
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 150/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2341099
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2221184
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d5b96056f6ad0010801645d86a3e388d6d8f3050ec62d7aaf5c19967a78712d5
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: baixa
+  ajustes: []

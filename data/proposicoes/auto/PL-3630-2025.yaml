@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3630-2025
+titulo: 'PL 3630/2025: Permite que lojas divulguem imagens de pessoas flagradas cometendo crimes'
+ementa: Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir a divulgação de imagens de pessoas flagradas cometendo crimes dentro de estabelecimentos comerciais.
+resumo: O projeto altera a Lei Geral de Proteção de Dados para permitir a divulgação de imagens de pessoas flagradas cometendo crimes dentro de estabelecimentos comerciais.
+argumentos_favor:
+- Defensores afirmam que a divulgação ajuda a identificar criminosos e desestimula furtos e roubos.
+- Apoiadores argumentam que comerciantes vítimas de crimes têm o direito de alertar outros.
+argumentos_contra:
+- Críticos afirmam que a medida permite linchamentos virtuais e expõe pessoas ainda não julgadas.
+- Opositores alertam que erros de identificação podem destruir a reputação de inocentes.
+posicao:
+  liberdades: 0.3
+  seguranca: 0.3
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito e Justiça
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3630/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538782
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2962459
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 306ddc6283b1e06522e3d2a5641a79b9df2abf7c907971cd54b5702a1d41b3ff
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: media
+  ajustes: []

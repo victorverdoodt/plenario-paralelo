@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2951-2024
+titulo: 'PL 2951/2024: Aperfeiçoa as regras do seguro rural e da subvenção ao prêmio'
+ementa: Altera a Lei nº 8.171, de 17 de janeiro de 1991, a Lei nº 10.823, de 19 de dezembro de 2003, e a Lei Complementar nº 137, de 26 de agosto de 2010, para aperfeiçoar os marcos legais do seguro rural.
+resumo: O projeto altera a Lei da Política Agrícola, a lei do seguro rural e a lei complementar do fundo de catástrofe para aperfeiçoar o seguro rural, incluindo regras da subvenção econômica ao prêmio pago pelos produtores.
+argumentos_favor:
+- Defensores afirmam que o seguro rural protege produtores de perdas climáticas e reduz a necessidade de renegociar dívidas.
+- Apoiadores argumentam que regras mais estáveis atraem seguradoras e ampliam a cobertura.
+argumentos_contra:
+- Críticos apontam que a subvenção ao seguro tem custo crescente para o Tesouro.
+- Opositores argumentam que o subsídio beneficia mais os grandes produtores.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2951/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596615
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3067644
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1a5e403d0a407306c0b2b84060ed0a116ed6e5357156c2d1ca3c853f64ff83b8
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

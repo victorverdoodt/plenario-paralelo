@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o título de Cidade Amiga do Idoso para municípios com boas políticas para a velhice",
+  "resumo": "O projeto cria o título de Cidade Amiga do Idoso, concedido a municípios que se destacarem em políticas de inclusão e qualidade de vida das pessoas idosas.",
+  "argumentos_favor": [
+    "Defensores afirmam que o título estimula prefeituras a investir em envelhecimento ativo.",
+    "Apoiadores argumentam que reconhecer boas práticas incentiva sua difusão."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas e títulos comemorativos tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

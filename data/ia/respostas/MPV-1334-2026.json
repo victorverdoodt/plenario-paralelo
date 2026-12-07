@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda a regra de reajuste do piso salarial nacional dos professores da educação básica",
+  "resumo": "A medida altera a lei do piso salarial profissional nacional do magistério público da educação básica, mudando a forma de cálculo e de atualização do piso dos professores.",
+  "argumentos_favor": [
+    "Defensores afirmam que a nova regra garante valorização real dos professores e previsibilidade para as redes.",
+    "Apoiadores argumentam que salários melhores atraem e mantêm bons profissionais na educação pública."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que reajustes do piso pesam nas contas de estados e municípios, que pagam a maior parte dos professores.",
+    "Opositores argumentam que a regra nacional ignora as diferenças de capacidade fiscal entre as redes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": -0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

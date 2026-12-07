@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3914-2023
+titulo: 'PL 3914/2023: Cria o crime de violência patrimonial contra crianças e adolescentes'
+ementa: Acrescenta o artigo 244-C à Lei nº 8.069, de 13 de julho de 1990, que dispõe sobre o Estatuto da Criança e do Adolescente, para instituir o crime de violência patrimonial contra a criança e o adolescente.
+resumo: O projeto acrescenta ao ECA o crime de violência patrimonial contra criança e adolescente, como a apropriação ou destruição de bens, documentos e recursos que lhes pertencem.
+argumentos_favor:
+- Defensores afirmam que responsáveis se apropriam de pensões e bens de crianças sem punição.
+- Apoiadores argumentam que o crime específico protege o patrimônio de quem não pode se defender.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de crimes novos caso a caso fragmenta a legislação penal.
+posicao:
+  seguranca: 0.1
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3914/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2379209
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2312084
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f53900550646810d84b44849cc2b871b6c2750d9219692fcb6d6f37a7c16f0c7
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta a pena de estupro de vulnerável com lesão grave no Código Penal Militar",
+  "resumo": "O projeto altera o Código Penal Militar para aumentar a pena do estupro de vulnerável quando resultar em lesão corporal grave, alinhando-o ao Código Penal comum.",
+  "argumentos_favor": [
+    "Defensores afirmam que o Código Penal Militar está desatualizado em relação ao comum nesses crimes.",
+    "Apoiadores argumentam que não pode haver pena menor por o crime ser julgado na justiça militar."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sobre a criminalidade sem investigação e fiscalização.",
+    "Opositores argumentam que leis penais aprovadas caso a caso tornam o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria diretrizes para o direito de crianças e adolescentes à natureza",
+  "resumo": "O projeto define princípios e diretrizes para políticas públicas que garantam a crianças e adolescentes o contato com a natureza, e altera a Política Nacional do Meio Ambiente, o ECA, o Estatuto da Cidade e a Política Nacional sobre Mudança do Clima.",
+  "argumentos_favor": [
+    "Defensores afirmam que o contato com a natureza melhora a saúde física e mental de crianças.",
+    "Apoiadores argumentam que o planejamento urbano deve prever áreas verdes acessíveis."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação para estados e municípios não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de princípios e diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.3,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

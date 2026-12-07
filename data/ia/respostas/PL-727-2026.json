@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite que mulheres comprem e portem spray de pimenta para defesa pessoal",
+  "resumo": "O projeto regula a venda, compra, posse e porte de aerossol de extratos vegetais, como o spray de pimenta, por mulheres para defesa pessoal. Estabelece penalidades pelo uso indevido e altera o Estatuto do Desarmamento.",
+  "argumentos_favor": [
+    "Defensores afirmam que o spray é um meio não letal que dá às mulheres uma chance de se defender de agressões.",
+    "Apoiadores argumentam que a regra tira da ilegalidade um produto já usado."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o spray pode ser usado contra a própria vítima ou em agressões e brigas.",
+    "Opositores argumentam que restringir o direito a mulheres cria tratamento desigual e não resolve a violência."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.3,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

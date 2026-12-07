@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3675-2025
+titulo: 'PL 3675/2025: Cria o Dia Nacional do Concessionário de Veículos'
+ementa: Institui o Dia Nacional do Concessionário de Veículos Automotores de Via Terrestre.
+resumo: O projeto institui o Dia Nacional do Concessionário de Veículos Automotores de Via Terrestre, em março. A data é comemorativa.
+argumentos_favor:
+- Defensores afirmam que o setor gera muitos empregos e merece reconhecimento.
+- Apoiadores argumentam que a data dá visibilidade ao comércio de veículos.
+argumentos_contra:
+- Críticos afirmam que a criação de datas, títulos e prêmios comemorativos tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3675/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539231
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2965180
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c4c0cdbb55086eecfd66effeb93f426e86bc7463e4de8bac68a736ea3eabf05c
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-655-2025
+titulo: 'PDL 655/2025: Aprova a Convenção TIR de transporte internacional de mercadorias'
+ementa: Aprova o texto da Convenção Aduaneira sobre o Transporte Internacional de Mercadorias ao Abrigo das Cadernetas TIR (Convenção TIR de 1975), celebrada em Genebra, em 14 de novembro de 1975.
+resumo: O projeto aprova a Convenção TIR de 1975, que simplifica o trânsito aduaneiro de cargas entre países com o uso de cadernetas de garantia internacional.
+argumentos_favor:
+- Defensores afirmam que a convenção reduz o tempo e o custo de passagem de cargas nas fronteiras.
+- Apoiadores argumentam que o sistema é usado por dezenas de países e facilita exportações por rodovia.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  economica: 0.2
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Economia
+- Indústria, Comércio e Serviços
+- Relações Internacionais e Comércio Exterior
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 655/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2554712
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2988611
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 92139912adabdcad198e2e303f34ad924be70397e320236c3286baac13e1d28e
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,38 @@
+{
+  "titulo": "Isenta de imposto de renda quem ganha até R$ 5 mil e cria imposto mínimo para altas rendas",
+  "resumo": "O projeto reduz o imposto de renda devido por pessoas físicas, zerando o imposto para rendas de até R$ 5 mil mensais e reduzindo para faixas próximas. Para compensar, cria uma tributação mínima para pessoas físicas de altas rendas, incluindo dividendos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mudança alivia a classe média e os trabalhadores e torna o imposto de renda mais progressivo.",
+    "Apoiadores argumentam que quem tem renda muito alta hoje paga proporcionalmente menos imposto que um assalariado."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que a compensação pode não cobrir a perda de arrecadação e pressionar as contas públicas.",
+    "Opositores afirmam que tributar dividendos desestimula o investimento e pode levar empresas e pessoas a buscar outros países."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.6,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [
+    {
+      "indicador": "desigualdade",
+      "tipo": "absoluto",
+      "valor": -0.002,
+      "defasagem_dias": 60,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "media"
+}

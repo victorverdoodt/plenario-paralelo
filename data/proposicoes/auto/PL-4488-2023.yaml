@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4488-2023
+titulo: 'PL 4488/2023: Cria política nacional contra o assoreamento de rios com recomposição de matas ciliares'
+ementa: Institui a Política Nacional de Prevenção ao Assoreamento de Rios, por meio da Recomposição de Matas Ciliares e do Controle da Erosão, e dá outras providências.
+resumo: O projeto institui a Política Nacional de Prevenção ao Assoreamento de Rios, com recomposição de matas ciliares e controle da erosão, e prevê um plano nacional elaborado pelos órgãos ambientais.
+argumentos_favor:
+- Defensores afirmam que o assoreamento reduz a água disponível e agrava enchentes e secas.
+- Apoiadores argumentam que recuperar matas ciliares protege rios e a produção agrícola.
+argumentos_contra:
+- Críticos afirmam que a recomposição pode impor custos a produtores rurais.
+- Opositores argumentam que o Código Florestal já trata das áreas de preservação ao longo dos rios.
+posicao:
+  ambiente: -0.4
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: 0.1
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4488/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387999
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2328748
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 059be3d4342ce9e953ca1a3c00884c88dfa4a5dc3a1e97d8c49108df8e93f35e
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria regime especial de tributação para atrair datacenters ao Brasil",
+  "resumo": "O projeto cria o REDATA, regime especial que suspende ou isenta PIS/Cofins, IPI e Imposto de Importação na compra de equipamentos de tecnologia para datacenters. Em contrapartida, as empresas devem investir em pesquisa e desenvolvimento e cumprir requisitos de sustentabilidade. Também destina multas do Estatuto Digital da Criança e do Adolescente a um fundo da infância.",
+  "argumentos_favor": [
+    "Defensores afirmam que o incentivo atrai investimentos em infraestrutura digital que hoje vão para outros países.",
+    "Apoiadores argumentam que o Brasil tem energia renovável abundante e pode ser polo de datacenters."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a renúncia fiscal beneficia grandes empresas de tecnologia estrangeiras.",
+    "Opositores alertam que datacenters consomem muita energia e água, com impacto ambiental local."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.1,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

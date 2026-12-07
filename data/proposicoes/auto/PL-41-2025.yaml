@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-41-2025
+titulo: 'PL 41/2025: Autoriza a criação da Carteira Nacional de Docente'
+ementa: Autoriza a criação da Carteira Nacional de Docente no Brasil (CNDB).
+resumo: O projeto autoriza a criação da Carteira Nacional de Docente, documento de identificação de professores com acesso a benefícios.
+argumentos_favor:
+- Defensores afirmam que a carteira valoriza a profissão docente.
+- Apoiadores argumentam que facilita o acesso a descontos em eventos culturais.
+argumentos_contra:
+- Críticos afirmam que projetos autorizativos têm pouco efeito prático.
+- Opositores argumentam que a valorização do professor exige salário e condições de trabalho.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Educação
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 41/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503832
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2897991
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 50b4aa3ff40016b389615d507a3b4c909721281f5df2dffdd8909a1be652ca59
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

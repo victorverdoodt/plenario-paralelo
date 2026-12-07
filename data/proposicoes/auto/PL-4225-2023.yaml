@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4225-2023
+titulo: 'PL 4225/2023: Define direitos das pessoas com TDAH e cria o dia de conscientização sobre o transtorno'
+ementa: Dispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da conscientização das pessoas com TDAH e altera a Lei 14.420, de 20 de julho de 2022.
+resumo: O projeto define direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade, como apoio na educação e atenção integral à saúde no SUS, com avaliação do grau de dificuldade. Também cria o dia nacional de conscientização sobre o TDAH.
+argumentos_favor:
+- Defensores afirmam que estudantes com TDAH têm desempenho prejudicado sem adaptações simples.
+- Apoiadores argumentam que a lei dá segurança jurídica para pedir apoio nas escolas e no SUS.
+argumentos_contra:
+- Críticos afirmam que a lei pode estimular diagnósticos excessivos.
+- Opositores argumentam que escolas e SUS não têm estrutura para cumprir as novas obrigações.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Educação
+- Homenagens e Datas Comemorativas
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4225/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2384370
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2321012
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 93a9d982721b4ae22c7bf76a02edb9b16c07252b115c8fd9147a8bbe80c44d93
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

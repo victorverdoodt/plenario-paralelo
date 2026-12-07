@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-352-2025
+titulo: 'PL 352/2025: Obriga operadoras a reforçar a identificação de chamadas e a ativação de chips contra golpes'
+ementa: Dispõe sobre medidas de segurança na identificação de chamadas e na ativação de chips de telefonia móvel para prevenir fraudes e golpes.
+resumo: O projeto obriga as operadoras de telefonia móvel a adotar medidas de segurança na identificação de chamadas e na ativação de chips de celular, para prevenir fraudes e golpes, com regulamentação da Anatel.
+argumentos_favor:
+- Defensores afirmam que golpes por telefone causam prejuízos bilionários e as operadoras precisam agir.
+- Apoiadores argumentam que a verificação na ativação dificulta o uso de chips por criminosos.
+argumentos_contra:
+- Críticos afirmam que exigências na ativação podem dificultar o acesso de pessoas sem documentos à telefonia.
+- Opositores argumentam que o custo das medidas será repassado aos clientes.
+posicao:
+  liberdades: 0.1
+  seguranca: 0.2
+efeitos: []
+locais: []
+temas:
+- Comunicações
+- Defesa e Segurança
+- Direito e Defesa do Consumidor
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 352/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483420
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2853164
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0adda8b023afc7357ade2aa4f195bd32a0043fc01b131df44b3365aa6c732c94
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite usar recursos públicos em drenagem urbana em emergências",
+  "resumo": "O projeto altera a Lei do Saneamento Básico para permitir o uso de recursos públicos em serviços de drenagem e manejo de águas pluviais urbanas em situações emergenciais.",
+  "argumentos_favor": [
+    "Defensores afirmam que enchentes exigem obras rápidas de drenagem.",
+    "Apoiadores argumentam que a lei atual dificulta o uso de recursos nessas situações."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que situações de emergência são usadas para fugir de controles.",
+    "Opositores argumentam que o investimento deveria ser planejado, não emergencial."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

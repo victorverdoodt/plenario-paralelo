@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o Plano Nacional de Educação para 2024 a 2034",
+  "resumo": "O projeto aprova o Plano Nacional de Educação para o decênio, com metas e estratégias para a educação básica e superior, avaliação e financiamento, incluindo metas de investimento público em educação.",
+  "argumentos_favor": [
+    "Defensores afirmam que o plano dá rumo e metas de longo prazo para a educação, acima dos governos.",
+    "Apoiadores argumentam que metas de financiamento são essenciais para melhorar a qualidade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que planos anteriores tiveram a maioria das metas descumpridas.",
+    "Opositores argumentam que metas de gasto vinculado pressionam o orçamento sem garantir resultados."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

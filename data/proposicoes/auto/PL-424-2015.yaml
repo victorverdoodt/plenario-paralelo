@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-424-2015
+titulo: 'PL 424/2015: Permite comprar hemoderivados da Hemobrás sem licitação'
+ementa: Acrescenta o Inciso XXXII ao art. 24 da Lei nº 8.666, de 21 de junho de 1993, e altera o art. 3º da Lei nº 10.972, de 2 de dezembro de 2004, permitindo a dispensa de licitação para aquisição de hemoderivados pelo Sistema Único de Saúde - SUS.
+resumo: O projeto altera a lei de licitações e a lei da Hemobrás para permitir a dispensa de licitação na compra de medicamentos hemoderivados e biotecnológicos pelo SUS, inclusive em contratos com a estatal.
+argumentos_favor:
+- Defensores afirmam que a medida garante mercado para a produção nacional de hemoderivados e reduz a dependência de importações.
+- Apoiadores argumentam que a compra direta dá estabilidade ao abastecimento de pacientes como hemofílicos.
+argumentos_contra:
+- Críticos afirmam que a dispensa de licitação pode levar a preços mais altos que os do mercado internacional.
+- Opositores argumentam que a reserva de mercado protege a ineficiência da estatal.
+posicao:
+  economica: -0.3
+  mundo: 0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 424/2015 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=947810
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1303000
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f27157727c71e944506c7c519518bc31168bdfcdc1b6c4ecf6f6c2e9ecdaa20f
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

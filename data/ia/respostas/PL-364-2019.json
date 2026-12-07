@@ -1,0 +1,36 @@
+{
+  "titulo": "Protege os campos de altitude da Mata Atlântica",
+  "resumo": "O projeto define regras de uso e proteção da vegetação nativa dos campos de altitude associados ao bioma Mata Atlântica, com restrições ao desmatamento.",
+  "argumentos_favor": [
+    "Defensores afirmam que os campos de altitude abrigam espécies que só existem neles.",
+    "Apoiadores argumentam que a lei dá segurança jurídica sobre o que pode ser feito nessas áreas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a restrição prejudica produtores que usam os campos há gerações.",
+    "Opositores argumentam que a lei da Mata Atlântica já trata do tema."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.5,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "SC",
+    "RS",
+    "PR",
+    "MG",
+    "RJ",
+    "SP"
+  ],
+  "confianca": "alta"
+}

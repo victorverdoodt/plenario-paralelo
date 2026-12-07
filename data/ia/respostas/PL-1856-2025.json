@@ -1,0 +1,31 @@
+{
+  "titulo": "Dá o nome de Papa Francisco a viaduto em Aparecida",
+  "resumo": "O projeto denomina Viaduto Papa Francisco o viaduto no quilômetro 2,3 da BR-488, em Aparecida, São Paulo.",
+  "argumentos_favor": [
+    "Defensores afirmam que a homenagem combina com a importância religiosa da cidade.",
+    "Apoiadores argumentam que o papa teve ligação com o santuário de Aparecida."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que nomes religiosos em bens públicos conflitam com o Estado laico.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0.2,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "SP"
+  ],
+  "confianca": "alta"
+}

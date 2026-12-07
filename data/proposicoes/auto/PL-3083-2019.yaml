@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3083-2019
+titulo: 'PL 3083/2019: Muda as regras de penhora do faturamento de empresas na Justiça do Trabalho'
+ementa: Altera os arts. 642-A e 883 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-lei nº 5.452, de 1º de maio de 1943, para dispor sobre a penhora sobre o faturamento da empresa.
+resumo: O projeto altera a CLT para disciplinar a penhora sobre o faturamento da empresa na execução trabalhista.
+argumentos_favor:
+- Defensores afirmam que regras claras evitam penhoras que inviabilizam a empresa.
+- Apoiadores argumentam que a medida preserva empregos de empresas em dificuldade.
+argumentos_contra:
+- Críticos afirmam que limitar a penhora atrasa o pagamento dos trabalhadores.
+- Opositores argumentam que a Justiça já pondera a capacidade da empresa.
+posicao:
+  economica: 0.2
+efeitos: []
+locais: []
+temas:
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3083/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204445
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1751360
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bd6b107e6df68b93ed09446f4f500ebbe2b492df5bb5682452728db4ebcac007
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: baixa
+  ajustes: []

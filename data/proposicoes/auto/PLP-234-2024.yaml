@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-234-2024
+titulo: 'PLP 234/2024: Cria incentivos fiscais permanentes para projetos esportivos'
+ementa: Dispõe sobre incentivos e benefícios para fomentar as atividades de caráter desportivo e dá outras providências.
+resumo: O projeto regulamenta incentivos e benefícios fiscais para fomentar o esporte. Pessoas físicas e empresas podem deduzir do imposto de renda valores doados ou investidos em patrocínio de projetos esportivos e paradesportivos aprovados pelo Ministério do Esporte.
+argumentos_favor:
+- Defensores afirmam que o incentivo fiscal viabiliza projetos esportivos e sociais que dependem de patrocínio.
+- Apoiadores argumentam que o esporte tem impacto na saúde, educação e inclusão de jovens.
+argumentos_contra:
+- Críticos apontam que a renúncia fiscal reduz a arrecadação e beneficia mais projetos em regiões ricas.
+- Opositores argumentam que o investimento no esporte deveria estar no orçamento, com controle direto.
+posicao:
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Economia
+- Esporte e Lazer
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 234/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2480979
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2844628
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 046a8beeb3fdf0557b453e86f85fe61ac85b6a672a91f4840d03ee35b671ab47
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

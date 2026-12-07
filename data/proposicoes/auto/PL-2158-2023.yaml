@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2158-2023
+titulo: 'PL 2158/2023: Permite farmácias dentro de supermercados'
+ementa: Altera a Lei nº 5.991, de 17 de dezembro de 1973, que “dispõe sobre o Controle Sanitário do Comércio de Drogas, Medicamentos, Insumos Farmacêuticos e Correlatos, e dá outras Providências”, para dispor sobre a comercialização de medicamentos em farmácia ou drogaria instalada na área de venda de supermercados.
+resumo: O projeto altera a lei de controle sanitário de medicamentos para permitir farmácias e drogarias instaladas na área de venda de supermercados, em espaço exclusivo, com farmacêutico presente e regras para medicamentos controlados e vendas por plataformas digitais.
+argumentos_favor:
+- Defensores afirmam que a medida amplia a concorrência e o acesso a medicamentos, com preços menores.
+- Apoiadores argumentam que a exigência de farmacêutico e espaço exclusivo mantém a segurança sanitária.
+argumentos_contra:
+- Críticos afirmam que a medida estimula a automedicação ao tratar remédio como mercadoria comum.
+- Opositores argumentam que pequenas farmácias de bairro podem fechar diante da concorrência das redes.
+posicao:
+  economica: 0.4
+efeitos: []
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Indústria, Comércio e Serviços
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2158/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567351
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3013027
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: eb57229e7609b8c367393d73a0945c0717553f2359080ec8ccdc16ede5708b55
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: media
+  ajustes: []

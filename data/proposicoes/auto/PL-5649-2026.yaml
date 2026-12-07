@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5649-2026
+titulo: 'PL 5649/2026: Autoriza apoio financeiro a produtores de cana do Nordeste e crédito para renovar caminhões'
+ementa: Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos para linhas de financiamento reembolsável destinadas à renovação de frota e altera as Leis nºs 9.818, de 23 de agosto de 1999, 11.540, de 12 de novembro de 2007, e 14.947, de 2 de agosto de 2024.
+resumo: O projeto autoriza apoio financeiro, em 2026, aos produtores independentes de cana-de-açúcar do Nordeste afetados por prejuízos e pelas tarifas dos Estados Unidos. Também destina recursos de fundos federais a linhas de financiamento para renovação de frota de caminhões.
+argumentos_favor:
+- Defensores afirmam que os produtores do Nordeste foram atingidos por clima adverso e tarifas externas e precisam de ajuda.
+- Apoiadores argumentam que renovar a frota reduz custos e poluição no transporte.
+argumentos_contra:
+- Críticos apontam que o apoio a um setor específico tem custo para o Tesouro.
+- Opositores argumentam que usar recursos de fundos de ciência e exportação para outros fins desvia sua finalidade.
+posicao:
+  economica: -0.3
+  orcamento: -0.2
+efeitos: []
+locais:
+- PE
+- AL
+- PB
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5649/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648807
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185833
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 69fb755d67f8f304aea1ba6d6bb3f8043da2e40ea5227ea0820be82bac2797f4
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: media
+  ajustes: []

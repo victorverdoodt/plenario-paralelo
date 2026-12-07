@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-261-2024
+titulo: 'PDL 261/2024: Aprova acordo para evitar a dupla tributação com a Polônia'
+ementa: Aprova o texto do Acordo entre a República Federativa do Brasil e a República da Polônia para a Eliminação da Dupla Tributação em Relação aos Tributos sobre a Renda e a Prevenção da Evasão e da Elisão Fiscais e o texto de seu Protocolo, assinados em Nova York, em 20 de setembro de 2022.
+resumo: O projeto aprova o acordo e seu protocolo entre Brasil e a Polônia para eliminar a dupla tributação da renda e prevenir a evasão e a elisão fiscais.
+argumentos_favor:
+- Defensores afirmam que o acordo dá segurança a empresas que investem nos dois países.
+- Apoiadores argumentam que a troca de informações ajuda a combater a evasão fiscal.
+argumentos_contra:
+- Críticos afirmam que acordos tributários reduzem a arrecadação sobre rendimentos enviados ao exterior.
+- Opositores argumentam que os benefícios dependem da aplicação pelas administrações tributárias.
+posicao:
+  economica: 0.2
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 261/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433069
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2422492
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 74cc01b7ad880aa1893017d0636dcff32d4bf847224bda6a7e7a5eb7e00ae7e9
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2583-2020
+titulo: 'PL 2583/2020: Cria estratégia de incentivo à indústria nacional da saúde'
+ementa: Institui a Estratégia Nacional de Saúde objetivando estabelecer uma estratégia nacional para incentivo às indústrias nacionais que produzam itens essenciais ao sistema de saúde nacional, bem como  a pesquisa e desenvolvimento de produtos, insumos, medicamentos e materiais, com vistas a dar autonomia ao nosso país quanto a produção destes itens.
+resumo: O projeto institui a Estratégia Nacional de Saúde para incentivar indústrias nacionais que produzam insumos, medicamentos e equipamentos essenciais e a pesquisa nessa área, com o objetivo de reduzir a dependência de importações.
+argumentos_favor:
+- Defensores afirmam que a pandemia mostrou o risco de depender de importações em saúde.
+- Apoiadores argumentam que a política gera emprego e tecnologia no país.
+argumentos_contra:
+- Críticos afirmam que incentivos à produção nacional encarecem produtos e protegem empresas pouco competitivas.
+- Opositores argumentam que a política gera renúncia fiscal sem metas claras.
+posicao:
+  economica: -0.3
+  mundo: 0.3
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2583/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2252295
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1892820
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1a75be7169483d0a0b59bade4862accb56a9ee78d11064a78ce6bb832851409c
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

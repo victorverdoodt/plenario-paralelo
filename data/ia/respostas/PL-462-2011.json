@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite pagar o aluguel residencial com desconto em folha de pagamento",
+  "resumo": "O projeto altera a Lei do Inquilinato para autorizar que servidores e empregados paguem o aluguel residencial por consignação em folha, com limite percentual do salário líquido e repasse do empregador ao locador.",
+  "argumentos_favor": [
+    "Defensores afirmam que o desconto em folha reduz o risco do locador e pode dispensar fiador ou caução.",
+    "Apoiadores argumentam que a medida facilita o acesso à moradia alugada."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o desconto compromete a renda do trabalhador e reduz sua margem para outras despesas.",
+    "Opositores argumentam que a obrigação de repasse cria custos e responsabilidades para o empregador."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

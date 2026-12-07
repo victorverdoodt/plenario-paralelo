@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-10273-2018
+titulo: 'PL 10273/2018: Ajusta a cobrança da taxa de fiscalização ambiental'
+ementa: Altera a Lei nº 6.938, de 31 de agosto de 1981, que "Dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, e dá outras providências", para adequar a incidência da Taxa de Controle e Fiscalização Ambiental - TCFA.
+resumo: O projeto altera a Política Nacional do Meio Ambiente para mudar a incidência da Taxa de Controle e Fiscalização Ambiental (TCFA), cobrada pelo Ibama de atividades potencialmente poluidoras.
+argumentos_favor:
+- Defensores afirmam que a cobrança atual é desproporcional para pequenos empreendimentos.
+- Apoiadores argumentam que o ajuste reduz disputas judiciais sobre a taxa.
+argumentos_contra:
+- Críticos afirmam que a mudança reduz recursos do Ibama.
+- Opositores argumentam que a fiscalização ambiental já é subfinanciada.
+posicao:
+  economica: 0.2
+  ambiente: 0.1
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 10273/2018 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2175977
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1661921
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6eca878b81c11ced7e0032fbeb74707209ae324e8ba177874c566b3ddc52a445
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: baixa
+  ajustes: []

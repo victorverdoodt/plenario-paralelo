@@ -1,0 +1,31 @@
+{
+  "titulo": "Transforma cargos vagos no TRT de Mato Grosso sem aumento de despesa",
+  "resumo": "O projeto transforma cargos vagos do quadro permanente do Tribunal Regional do Trabalho da 23ª Região, em Mato Grosso, em cargos de desembargador, sem aumento de despesa.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tribunal precisa de mais desembargadores para julgar os recursos.",
+    "Apoiadores argumentam que a mudança não aumenta a despesa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que transformar cargos de menor custo em cargos de desembargador tende a gerar gastos futuros.",
+    "Opositores argumentam que a Justiça do Trabalho deveria reduzir sua estrutura."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "MT"
+  ],
+  "confianca": "alta"
+}

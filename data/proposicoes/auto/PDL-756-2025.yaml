@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-756-2025
+titulo: 'PDL 756/2025: Aprova tratado de assistência jurídica mútua em matéria penal entre Brasil e Japão'
+ementa: Aprova o texto do Tratado de Assistência Jurídica Mútua em Matéria Penal entre a República Federativa do Brasil e o Japão, assinado em Tóquio, em 25 de janeiro de 2024.
+resumo: O projeto aprova o tratado de assistência jurídica mútua em matéria penal entre Brasil e Japão, assinado em 2024. O tratado prevê colaboração em investigações e processos penais, com troca de provas e informações.
+argumentos_favor:
+- Defensores afirmam que o tratado facilita investigações de crimes que envolvem os dois países, onde vivem grandes comunidades de origem brasileira e japonesa.
+- Apoiadores argumentam que a cooperação acelera pedidos que hoje dependem de canais diplomáticos lentos.
+argumentos_contra:
+- Críticos afirmam que o compartilhamento de dados precisa de garantias de proteção de direitos.
+- Opositores argumentam que o tratado tem efeito prático limitado.
+posicao:
+  seguranca: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 756/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565161
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3008880
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3cb3c77a9156138905c0ead0fbb879e960f250b5952c0f5b5a14f4fe9ae412fe
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

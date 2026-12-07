@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1765-2019
+titulo: 'PL 1765/2019: Prorroga a isenção do adicional de frete da marinha mercante para cargas do Norte e do Nordeste'
+ementa: Altera a Lei nº 11.482, de 31 de maio de 2007, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) previsto no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997.
+resumo: O projeto prorroga o prazo da não incidência do Adicional ao Frete para Renovação da Marinha Mercante sobre mercadorias transportadas em navegação de cabotagem, interior e lacustre com origem ou destino nas regiões Norte e Nordeste.
+argumentos_favor:
+- Defensores afirmam que a isenção reduz o custo do frete para regiões distantes dos grandes centros.
+- Apoiadores argumentam que o benefício estimula a navegação e o desenvolvimento regional.
+argumentos_contra:
+- Críticos afirmam que a renúncia reduz recursos do fundo que financia a indústria naval.
+- Opositores argumentam que benefícios temporários prorrogados indefinidamente viram privilégio permanente.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1765/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2195468
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1724106
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 67e1ad54f34d1f3d93d1bef6b3d39befd0123a984c6c5bdaca7d8c5375396c6a
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

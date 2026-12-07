@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova a convenção internacional sobre remoção de destroços de navios",
+  "resumo": "O projeto aprova a Convenção Internacional de Nairóbi sobre Remoção de Destroços, adotada pela Organização Marítima Internacional em 2007, que responsabiliza armadores pela retirada de destroços perigosos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a convenção protege a navegação e o meio ambiente marinho.",
+    "Apoiadores argumentam que transfere o custo da remoção ao responsável pelo navio."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.1,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

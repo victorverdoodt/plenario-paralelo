@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1749-2022
+titulo: 'PL 1749/2022: Inclui a prevenção do câncer colorretal na atenção integral à saúde do homem'
+ementa: Altera a Lei nº 10.289, de 20 de setembro de 2001, para dispor sobre a atenção integral ao homem na prevenção e controle do câncer colorretal.
+resumo: O projeto altera a lei do programa de controle do câncer de próstata para incluir ações de prevenção, detecção e tratamento do câncer colorretal na atenção integral à saúde do homem no SUS.
+argumentos_favor:
+- Defensores afirmam que o câncer colorretal é comum e tem alta chance de cura quando detectado cedo.
+- Apoiadores argumentam que homens procuram pouco o sistema de saúde e precisam de ações específicas.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos, profissionais e equipamentos.
+- Opositores argumentam que protocolos clínicos deveriam ser definidos por normas técnicas, não por lei.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1749/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2330136
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2191168
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3ded57f9b9369f94f6d7d6d561b15232951026dade27c888017d6c64cbac7d0a
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

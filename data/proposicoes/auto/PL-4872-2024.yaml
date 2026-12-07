@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4872-2024
+titulo: 'PL 4872/2024: Aumenta as penas de furto e receptação de cabos de energia e telecomunicações'
+ementa: Altera os artigos 155, 157, 180 e 266 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.
+resumo: O projeto altera o Código Penal para punir com mais rigor o furto, o roubo e a receptação de cabos de energia e de fibra óptica e a interrupção de serviços de telecomunicação.
+argumentos_favor:
+- Defensores afirmam que o furto de cabos deixa bairros inteiros sem luz e internet.
+- Apoiadores argumentam que o crime causa prejuízos muito maiores que o valor do cobre.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de crimes novos caso a caso fragmenta a legislação penal.
+posicao:
+  seguranca: 0.3
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4872/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092056
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1477337
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4d54f42774b05399ca73d71fc5cf3074453c11ec8a5ba31e445d274ac7f13b0a
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

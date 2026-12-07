@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1317-2025
+titulo: 'MPV 1317/2025: Transforma a autoridade de proteção de dados em agência reguladora e cria carreira própria'
+ementa: Altera a Lei nº 13.709, de 14 de agosto de 2018, para tratar da Agência Nacional de Proteção de Dados, a Lei nº 10.871, de 20 de maio de 2004, para criar a Carreira de Regulação e Fiscalização de Proteção de Dados, transforma cargos no âmbito do Poder Executivo federal, e dá outras providências.
+resumo: A medida altera a Lei Geral de Proteção de Dados para transformar a Autoridade Nacional de Proteção de Dados em Agência Nacional de Proteção de Dados, com status de agência reguladora. Cria a carreira de regulação e fiscalização de proteção de dados e dá à agência funções ligadas ao Estatuto Digital da Criança e do Adolescente.
+argumentos_favor:
+- Defensores afirmam que uma agência com autonomia e pessoal próprio protege melhor os dados pessoais dos cidadãos.
+- Apoiadores argumentam que a fiscalização de grandes plataformas exige um regulador forte.
+argumentos_contra:
+- Críticos afirmam que a nova agência cria custos e amplia o poder regulatório sobre empresas de tecnologia.
+- Opositores alertam para o risco de a agência ser usada para controlar conteúdos na internet.
+posicao:
+  economica: -0.2
+  liberdades: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1317/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562173
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055040
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b92f862c8cdd00a20132d6e2e14741d94aece9589b7489bb2d5dd63ec7eb4fbe
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: media
+  ajustes: []

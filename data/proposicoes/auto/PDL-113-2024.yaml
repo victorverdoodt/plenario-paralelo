@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-113-2024
+titulo: 'PDL 113/2024: Aprova o acordo da OMC sobre subsídios à pesca'
+ementa: Aprova o texto do Acordo sobre Subsídios à Pesca da Organização Mundial do Comércio (OMC), assinado pelo Brasil em Genebra, Suíça, em 17 de junho de 2022.
+resumo: O projeto aprova o Acordo sobre Subsídios à Pesca da Organização Mundial do Comércio, que proíbe subsídios à pesca ilegal, à pesca de estoques sobreexplorados e à pesca em alto-mar não regulada.
+argumentos_favor:
+- Defensores afirmam que o acordo protege os estoques de peixes do mundo.
+- Apoiadores argumentam que subsídios a frotas de outros países prejudicam pescadores brasileiros.
+argumentos_contra:
+- Críticos afirmam que o acordo pode limitar o apoio do governo a pescadores nacionais.
+- Opositores argumentam que regras globais reduzem a autonomia da política pesqueira.
+posicao:
+  economica: 0.1
+  ambiente: -0.3
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 113/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426321
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2406286
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2a9042c1c1646d001a9b0fe97be04b7d5d904b0947c590321bb4c7e88890ffa5
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

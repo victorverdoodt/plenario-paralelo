@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Medalha do Mérito Evangélico na Câmara",
+  "resumo": "O projeto de resolução institui na Câmara a Medalha do Mérito Evangélico Daniel Berg e Gunnar Vingren, em homenagem aos fundadores da Assembleia de Deus no Brasil.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medalha reconhece a contribuição das igrejas evangélicas ao país.",
+    "Apoiadores argumentam que outras tradições já recebem homenagens semelhantes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que honrarias religiosas no Parlamento conflitam com o Estado laico.",
+    "Opositores argumentam que a medalha favorece uma denominação específica."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0.5,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

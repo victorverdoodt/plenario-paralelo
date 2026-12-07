@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de cooperação e facilitação de investimentos entre Brasil e Índia",
+  "resumo": "O projeto aprova o texto do acordo de cooperação e facilitação de investimentos assinado entre Brasil e Índia em 2020. O acordo estabelece regras de proteção e facilitação para investimentos de um país no outro.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo dá segurança a empresas brasileiras e indianas e estimula investimentos entre duas grandes economias.",
+    "Apoiadores argumentam que o modelo de facilitação de investimentos evita os litígios caros dos tratados tradicionais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos de investimento limitam a margem do Estado para regular setores estratégicos.",
+    "Opositores argumentam que os benefícios concretos para o Brasil não estão claros."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.5,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

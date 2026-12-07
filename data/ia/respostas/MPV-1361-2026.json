@@ -1,0 +1,31 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 75 milhões para auxílio a famílias da Zona da Mata mineira atingidas por desastre",
+  "resumo": "A medida abre crédito extraordinário de cerca de R$ 75 milhões para o Ministério da Integração e do Desenvolvimento Regional pagar auxílio financeiro a famílias de municípios da Zona da Mata, em Minas Gerais, em calamidade pública por evento climático.",
+  "argumentos_favor": [
+    "Defensores afirmam que as famílias atingidas precisam de renda imediata para se reerguer.",
+    "Apoiadores argumentam que o auxílio direto chega rápido a quem perdeu tudo."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.",
+    "Opositores argumentam que a resposta a eventos recorrentes deveria estar prevista no orçamento regular."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "MG"
+  ],
+  "confianca": "alta"
+}

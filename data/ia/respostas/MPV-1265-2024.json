@@ -1,0 +1,29 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 383 milhões para a Integração Regional",
+  "resumo": "A medida provisória abre crédito extraordinário de R$ 383 milhões em favor do Ministério da Integração e do Desenvolvimento Regional.",
+  "argumentos_favor": [
+    "Defensores afirmam que o crédito atende a situações urgentes, como desastres.",
+    "Apoiadores argumentam que o valor é pequeno diante do orçamento federal."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que créditos extraordinários ficam fora das regras fiscais.",
+    "Opositores argumentam que o instrumento é usado para despesas previsíveis."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

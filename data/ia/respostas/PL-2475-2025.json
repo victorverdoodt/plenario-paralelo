@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna hediondo o crime de maus-tratos a animais que resulte em morte",
+  "resumo": "O projeto altera a Lei dos Crimes Hediondos para incluir o crime de maus-tratos a animais quando resultar na morte do animal.",
+  "argumentos_favor": [
+    "Defensores afirmam que a crueldade contra animais é grave e indica risco de violência contra pessoas.",
+    "Apoiadores argumentam que penas brandas não têm coibido os casos de maus-tratos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que equiparar maus-tratos a animais a crimes hediondos contra pessoas é desproporcional.",
+    "Opositores argumentam que o endurecimento pode atingir produtores e situações de manejo rural."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-3-2025
+titulo: 'PDL 3/2025: Susta resolução do Conanda sobre atendimento a crianças e adolescentes vítimas de violência sexual'
+ementa: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA).
+resumo: O projeto susta a Resolução nº 258/2024 do Conselho Nacional dos Direitos da Criança e do Adolescente, que define diretrizes para o atendimento a crianças e adolescentes vítimas de violência sexual, inclusive o acesso ao aborto nos casos previstos em lei.
+argumentos_favor:
+- Defensores afirmam que o conselho extrapolou sua competência ao tratar de tema que cabe ao Congresso.
+- Apoiadores argumentam que a resolução reduzia o papel dos pais nas decisões sobre os filhos.
+argumentos_contra:
+- Críticos afirmam que a sustação dificulta o atendimento de meninas vítimas de estupro a direitos já previstos em lei.
+- Opositores argumentam que a resolução apenas organizava o atendimento da rede de proteção e não criava direitos novos.
+posicao:
+  social: 0.6
+  religiao: 0.4
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 3/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2849640
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b7ca3c0db765696f80cbf0bc36b66087fb223853e1d34c37d24dae21ffaab993
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []

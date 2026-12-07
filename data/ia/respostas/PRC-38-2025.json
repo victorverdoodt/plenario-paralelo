@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Medalha Prefeitos pela Alfabetização das Crianças",
+  "resumo": "O projeto de resolução institui na Câmara a Medalha Prefeitos pela Alfabetização das Crianças, para reconhecer municípios com bons resultados na alfabetização.",
+  "argumentos_favor": [
+    "Defensores afirmam que o reconhecimento estimula prefeitos a priorizar a alfabetização.",
+    "Apoiadores argumentam que divulga boas práticas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que medalhas têm pouco efeito prático.",
+    "Opositores argumentam que a homenagem pode ser usada politicamente."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

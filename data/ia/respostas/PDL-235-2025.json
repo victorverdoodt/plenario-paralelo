@@ -1,0 +1,31 @@
+{
+  "titulo": "Aprova tratado de cooperação jurídica em matéria civil entre Brasil e Guiana",
+  "resumo": "O projeto aprova o tratado entre Brasil e Guiana sobre cooperação jurídica internacional em matéria civil, assinado em 2022. O tratado facilita pedidos de citação, produção de provas e execução de decisões judiciais entre os dois países.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tratado agiliza processos que envolvem pessoas e empresas dos dois lados da fronteira.",
+    "Apoiadores argumentam que a cooperação fortalece a relação com um país vizinho."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o impacto prático é pequeno diante do baixo volume de casos.",
+    "Opositores argumentam que tratados bilaterais exigem estrutura administrativa para funcionar."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "RR"
+  ],
+  "confianca": "alta"
+}

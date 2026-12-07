@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2826-2024
+titulo: 'PL 2826/2024: Cria crimes de uso de aeronaves e embarcações para violência e de pilotar sem licença'
+ementa: Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências.
+resumo: O projeto altera o Código Penal para punir a aquisição, preparação ou uso de embarcação ou aeronave para atos de violência, cria o crime de pilotar aeronave sem licença e revoga contravenções sobre o tema.
+argumentos_favor:
+- Defensores afirmam que aeronaves clandestinas são usadas pelo tráfico e pelo garimpo ilegal.
+- Apoiadores argumentam que a contravenção atual tem pena irrisória.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional.
+posicao:
+  seguranca: 0.3
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2826/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448532
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2453342
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d159d12871ef599084d8f5c2623d06549241536561fb491c6f0455e947521ad8
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Define atendimento policial a mulheres indígenas vítimas de violência",
+  "resumo": "O projeto regulamenta procedimentos das delegacias e outros órgãos no atendimento a mulheres indígenas vítimas de violência, nas medidas protetivas da Lei Maria da Penha, com respeito à língua e à cultura.",
+  "argumentos_favor": [
+    "Defensores afirmam que mulheres indígenas enfrentam barreiras de língua e distância para denunciar.",
+    "Apoiadores argumentam que o atendimento adequado aumenta a proteção."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as delegacias não têm estrutura para cumprir as exigências.",
+    "Opositores argumentam que o tema poderia ser tratado por norma administrativa."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": -0.1,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

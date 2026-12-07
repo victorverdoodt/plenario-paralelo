@@ -1,0 +1,29 @@
+{
+  "titulo": "Define volumes mínimos de estoques públicos de alimentos e permite restringir exportações em caso de falta",
+  "resumo": "O projeto define critérios complementares para a política de estoques públicos de alimentos ligada ao programa de preços mínimos. Fixa volumes mínimos, atribui competências à Conab e a ministérios e autoriza restringir exportações quando houver déficit do produto no país.",
+  "argumentos_favor": [
+    "Defensores afirmam que estoques públicos evitam disparadas de preço dos alimentos e garantem o abastecimento.",
+    "Apoiadores argumentam que a segurança alimentar justifica intervir quando falta comida no mercado interno."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que manter estoques públicos é caro e sujeito a perdas e uso político.",
+    "Opositores argumentam que restringir exportações prejudica produtores e a credibilidade do país como fornecedor."
+  ],
+  "posicao": {
+    "economica": -0.5,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

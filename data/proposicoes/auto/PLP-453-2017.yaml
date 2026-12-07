@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-453-2017
+titulo: 'PLP 453/2017: Permite que o Exército execute obras de engenharia sem licitação em casos específicos'
+ementa: Altera a Lei Complementar Nº 97, de 9 de junho de 1999, atribuindo ao Exército a execução de obras e serviços de engenharia sem necessidade de licitação pública nos casos que especifica.
+resumo: O projeto altera a lei complementar das Forças Armadas para permitir que o Exército execute obras e serviços de engenharia sem licitação, em casos como obras públicas inacabadas, infraestrutura de transporte e energia.
+argumentos_favor:
+- Defensores afirmam que o Exército tem capacidade técnica e pode concluir obras paradas há anos.
+- Apoiadores argumentam que a medida reduz custos e evita abandono de obras.
+argumentos_contra:
+- Críticos afirmam que a dispensa de licitação reduz a concorrência e a transparência.
+- Opositores argumentam que o papel das Forças Armadas não é competir com empresas de engenharia.
+posicao:
+  economica: -0.3
+  liberdades: 0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 453/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2164336
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1628747
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d529aef5a881b5833594d2e56708f6f08f29f4ad318b63f8c6e45a6c96067778
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: media
+  ajustes: []

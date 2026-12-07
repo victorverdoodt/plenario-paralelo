@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-699-2023
+titulo: 'PL 699/2023: Cria programa de incentivo à indústria nacional de fertilizantes com redução de tributos'
+ementa: Institui o Programa de Desenvolvimento da Indústria de Fertilizantes (Profert), altera as Leis nº 10.925, de 23 de julho de 2004, nº 9.430, de 27 de dezembro de 1996, e nº 12.431, de 24 de junho de 2011, e dá outras providências.
+resumo: O projeto institui o Programa de Desenvolvimento da Indústria de Fertilizantes (Profert), voltado a empresas com projetos aprovados para implantar, ampliar ou modernizar a produção de fertilizantes. Os participantes têm redução de PIS/Cofins e de outros tributos na compra de insumos e equipamentos.
+argumentos_favor:
+- Defensores afirmam que o país importa a maior parte dos fertilizantes que usa e que produzir aqui reduz a vulnerabilidade do agronegócio.
+- Apoiadores argumentam que o incentivo atrai investimentos e gera empregos na indústria.
+argumentos_contra:
+- Críticos apontam que os benefícios fiscais reduzem a arrecadação sem garantia de que a produção nacional se torne competitiva.
+- Opositores argumentam que o incentivo setorial distorce a economia e beneficia poucas empresas.
+posicao:
+  economica: -0.3
+  ambiente: 0.2
+  mundo: 0.4
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 699/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422907
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2398481
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: dba7eeb167efb4291ee9b2993bab0a8a4dcbe945cc95f5148a334b051995719d
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: baixa
+  ajustes: []

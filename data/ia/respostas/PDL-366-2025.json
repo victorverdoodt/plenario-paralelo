@@ -1,0 +1,31 @@
+{
+  "titulo": "Aprova tratado de auxílio jurídico mútuo em matéria penal entre Brasil e Guiana",
+  "resumo": "O projeto aprova o tratado entre Brasil e Guiana sobre auxílio jurídico mútuo em matéria penal, assinado em 2022. O tratado prevê cooperação em investigações e processos criminais, como troca de provas e informações.",
+  "argumentos_favor": [
+    "Defensores afirmam que a cooperação ajuda a combater crimes na fronteira, como tráfico e contrabando.",
+    "Apoiadores argumentam que o tratado dá base legal para a troca de provas entre os dois países."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o tratado precisa de garantias para que dados pessoais compartilhados sejam protegidos.",
+    "Opositores argumentam que o impacto prático depende de estrutura que ainda não existe."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "RR"
+  ],
+  "confianca": "alta"
+}

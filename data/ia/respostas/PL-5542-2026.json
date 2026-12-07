@@ -1,0 +1,29 @@
+{
+  "titulo": "Define regras mínimas para a tornozeleira eletrônica em medidas protetivas da Lei Maria da Penha",
+  "resumo": "O projeto altera a Lei Maria da Penha para estabelecer garantias mínimas na monitoração eletrônica de agressores como medida protetiva. Prevê alertas sonoros e luminosos, uso excepcional de mecanismo de contenção física remota e regras de proteção à vítima e de tratamento de dados.",
+  "argumentos_favor": [
+    "Defensores afirmam que muitas mulheres são mortas mesmo com medida protetiva e que o monitoramento precisa funcionar de verdade.",
+    "Apoiadores argumentam que alertas imediatos dão tempo à vítima e à polícia para agir."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que a contenção física remota levanta questões de integridade física e direitos do monitorado.",
+    "Opositores argumentam que a eficácia depende de centrais de monitoramento que muitos estados não têm."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.3,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

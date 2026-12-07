@@ -1,0 +1,29 @@
+{
+  "titulo": "Condiciona benefícios penais à coleta de DNA do preso",
+  "resumo": "O projeto altera o Código Penal e a Lei de Execução Penal para condicionar livramento condicional, progressão de regime, saída temporária, substituição de pena e sursis à coleta de material genético do preso.",
+  "argumentos_favor": [
+    "Defensores afirmam que o banco de perfis genéticos ajuda a resolver crimes.",
+    "Apoiadores argumentam que a coleta é simples e não fere direitos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a coleta compulsória viola o direito de não produzir prova contra si.",
+    "Opositores argumentam que o banco genético pode ser usado de forma abusiva."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.3,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Reestrutura o plano de carreira dos servidores do Tribunal de Contas da União",
+  "resumo": "O projeto altera a lei do quadro de pessoal e do plano de carreira do Tribunal de Contas da União, mudando regras de cargos, funções comissionadas, competências e vencimentos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a carreira precisa ser atualizada para manter auditores qualificados.",
+    "Apoiadores argumentam que um TCU forte fiscaliza melhor o gasto público."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de cargos aumenta o gasto com pessoal do Judiciário e do Ministério Público.",
+    "Opositores argumentam que a produtividade poderia aumentar com tecnologia, sem novos cargos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

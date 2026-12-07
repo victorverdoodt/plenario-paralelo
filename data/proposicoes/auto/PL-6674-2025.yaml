@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6674-2025
+titulo: 'PL 6674/2025: Cria o programa Antes que Aconteça de prevenção à violência contra a mulher'
+ementa: Institui o Programa “Antes que Aconteça”.
+resumo: O projeto institui o Programa Antes que Aconteça, com ações integradas entre os Poderes, o Ministério Público, o setor privado e a sociedade civil. Prevê atendimento e monitoramento de vítimas, recuperação de agressores, campanhas educativas nas escolas, produção de dados e premiação de iniciativas de enfrentamento ao feminicídio.
+argumentos_favor:
+- Defensores afirmam que a prevenção e a ação integrada evitam que casos de violência cheguem ao feminicídio.
+- Apoiadores argumentam que dar status de lei ao programa garante sua continuidade entre governos.
+argumentos_contra:
+- Críticos afirmam que o programa cria obrigações sem fonte de recursos definida.
+- Opositores argumentam que já existem políticas semelhantes e que a sobreposição dificulta a gestão.
+posicao:
+  seguranca: -0.4
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6674/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609001
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097816
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1725cf4c4eb8d997bd13fe6c847abbfd9374094c3cfe397a1f17e7241ca6be08
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

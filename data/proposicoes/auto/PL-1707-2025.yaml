@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1707-2025
+titulo: 'PL 1707/2025: Flexibiliza parcerias com ONGs em situações de calamidade'
+ementa: Dispõe sobre medidas excepcionais destinadas ao enfrentamento de impactos decorrentes de estado de calamidade pública, aplicáveis às parcerias entre a administração pública e as organizações da sociedade civil.
+resumo: O projeto cria medidas excepcionais para parcerias entre a administração pública e organizações da sociedade civil durante estado de calamidade pública, como prorrogação de prazos e ajustes de planos de trabalho.
+argumentos_favor:
+- Defensores afirmam que as entidades precisam de flexibilidade para continuar atendendo em desastres.
+- Apoiadores argumentam que a experiência das enchentes no Rio Grande do Sul mostrou a necessidade.
+argumentos_contra:
+- Críticos afirmam que a flexibilização reduz o controle sobre o uso de recursos públicos.
+- Opositores argumentam que regras excepcionais podem ser usadas fora de emergências reais.
+posicao:
+  decisao: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Cidades e Desenvolvimento Urbano
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1707/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497990
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2887411
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b807d7f42337361c1942c205656a99e6d3a9cf2a55222a33a3ec1f0153563cdd
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

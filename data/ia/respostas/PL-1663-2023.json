@@ -1,0 +1,29 @@
+{
+  "titulo": "Revoga dispositivos antigos da CLT sobre controle estatal de sindicatos e outros temas obsoletos",
+  "resumo": "O projeto revoga dispositivos da CLT considerados obsoletos ou incompatíveis com a Constituição de 1988. Entre eles, regras que permitiam ao Ministério do Trabalho intervir em sindicatos, destituir diretorias e controlar eleições sindicais, além de normas sobre juízes classistas e proporção de empregados estrangeiros.",
+  "argumentos_favor": [
+    "Defensores afirmam que a limpeza da CLT dá segurança jurídica ao retirar regras que já não são aplicadas.",
+    "Apoiadores argumentam que os dispositivos de intervenção em sindicatos ferem a liberdade sindical garantida pela Constituição."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que revogações em bloco podem eliminar proteções ainda úteis sem debate específico.",
+    "Opositores argumentam que alguns dispositivos ainda servem de referência em decisões judiciais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.2,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

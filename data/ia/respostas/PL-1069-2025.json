@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria cadastro nacional de clubes punidos por racismo no futebol",
+  "resumo": "O projeto cria o Cadastro Nacional de Equipes de Futebol e entidades esportivas punidas pela justiça desportiva por racismo em partidas, conhecido como Lista Suja do Racismo no Futebol.",
+  "argumentos_favor": [
+    "Defensores afirmam que expor os clubes punidos pressiona dirigentes e torcidas a combater o racismo.",
+    "Apoiadores argumentam que a lista dá transparência a decisões que hoje passam despercebidas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que punir o clube pela conduta de parte da torcida é injusto.",
+    "Opositores argumentam que a lista pode afetar patrocínios de forma desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

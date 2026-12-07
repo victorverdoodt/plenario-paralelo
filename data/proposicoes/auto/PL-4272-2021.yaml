@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4272-2021
+titulo: 'PL 4272/2021: Cria sistema de acompanhamento de pacientes com câncer no SUS'
+ementa: Altera a Lei nº 14.238, de 19 de novembro de 2021, que institui o Estatuto da Pessoa com Câncer, para criar o sistema nacional de acompanhamento da pessoa com suspeita ou diagnóstico de câncer, com o objetivo de realizar a navegação desses pacientes no Sistema Único de Saúde.
+resumo: O projeto altera o Estatuto da Pessoa com Câncer para criar um sistema nacional de navegação, que acompanha o paciente com suspeita ou diagnóstico de câncer em cada etapa do atendimento no SUS.
+argumentos_favor:
+- Defensores afirmam que a demora entre diagnóstico e tratamento reduz as chances de cura.
+- Apoiadores argumentam que a navegação de pacientes funciona em outros países.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação para o SUS não vem acompanhada de recursos.
+- Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4272/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2310232
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2117148
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4477ee3d9cf04e76b5425087032e798f6839323e5a4cfdd02496f384f8b24a2a
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

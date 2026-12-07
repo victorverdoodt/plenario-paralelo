@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3118-2024
+titulo: 'PL 3118/2024: Usa o Fundo Social para assistência estudantil'
+ementa: Altera a Lei nº 12.858, de 9 de setembro de 2013, para incluir as políticas de assistência aos estudantes da educação superior e da educação profissional, científica e tecnológica entre as prioridades para recebimento de recursos do Fundo Social, e a Lei nº 14.914, de 3 de julho de 2024, para dispor sobre a aplicação de receitas para o atendimento a estudantes beneficiados por políticas de ação afirmativa de reserva de vagas da educação superior e da educação profissional, científica e tecnológica pública federal.
+resumo: O projeto inclui a assistência a estudantes do ensino superior e da educação profissional entre as prioridades do Fundo Social, abastecido pelo pré-sal, e destina receitas ao atendimento de estudantes cotistas.
+argumentos_favor:
+- Defensores afirmam que a assistência estudantil evita que alunos pobres abandonem o curso.
+- Apoiadores argumentam que o pré-sal deve financiar a educação.
+argumentos_contra:
+- Críticos afirmam que vincular receitas engessa o orçamento.
+- Opositores argumentam que o fundo deveria poupar recursos para as gerações futuras.
+posicao:
+  distribuicao: -0.3
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Educação
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3118/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465240
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2531525
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c9b297d0001aaed3df7a02de7bf0ac77f5fdcf0aa55ce1f9a504646e2af5279e
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

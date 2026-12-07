@@ -1,0 +1,29 @@
+{
+  "titulo": "Usa o Fundo Social para assistência estudantil",
+  "resumo": "O projeto inclui a assistência a estudantes do ensino superior e da educação profissional entre as prioridades do Fundo Social, abastecido pelo pré-sal, e destina receitas ao atendimento de estudantes cotistas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a assistência estudantil evita que alunos pobres abandonem o curso.",
+    "Apoiadores argumentam que o pré-sal deve financiar a educação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que vincular receitas engessa o orçamento.",
+    "Opositores argumentam que o fundo deveria poupar recursos para as gerações futuras."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

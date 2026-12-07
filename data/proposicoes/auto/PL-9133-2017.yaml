@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-9133-2017
+titulo: 'PL 9133/2017: Prevê suspensão do credenciamento de escolas privadas que negarem matrícula a alunos com deficiência'
+ementa: Acrescenta parágrafo único ao art. 7º da Lei nº 9.394, de 20 de dezembro de 1996, de forma a prever a suspensão de credenciamento pra instituições que negarem matrícula de educandos.
+resumo: O projeto altera a LDB para prever a suspensão do credenciamento de instituições de ensino privadas que recusarem a matrícula de estudantes, com foco em alunos com deficiência.
+argumentos_favor:
+- Defensores afirmam que a recusa de matrícula a alunos com deficiência é discriminação e precisa de sanção efetiva.
+- Apoiadores argumentam que a lei de inclusão já proíbe a recusa, mas falta punição.
+argumentos_contra:
+- Críticos afirmam que a sanção é desproporcional e pode fechar escolas por casos isolados.
+- Opositores argumentam que escolas pequenas não têm estrutura para atender todas as deficiências.
+posicao:
+  economica: -0.1
+  distribuicao: -0.2
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 9133/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2162802
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1624451
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d45e3c936c1b5e80b7e9c7efee2d44455a85f190e8823693c8b9bfb86bb6e87a
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: media
+  ajustes: []

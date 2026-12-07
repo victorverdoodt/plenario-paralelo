@@ -1,0 +1,31 @@
+{
+  "titulo": "Declara Porto Alegre a Capital Nacional do Skate",
+  "resumo": "O projeto declara a cidade de Porto Alegre, no Rio Grande do Sul, Capital Nacional do Skate. É um título simbólico.",
+  "argumentos_favor": [
+    "Defensores afirmam que a cidade tem tradição no skate e formou atletas importantes.",
+    "Apoiadores argumentam que o título estimula o esporte e o turismo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas, títulos e semanas comemorativas tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "RS"
+  ],
+  "confianca": "alta"
+}

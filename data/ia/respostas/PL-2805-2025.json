@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Dia Nacional da Mulher Rural",
+  "resumo": "O projeto institui no calendário oficial o Dia Nacional da Mulher Rural, em outubro. A data é comemorativa e não cria obrigações nem despesas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a data dá visibilidade ao trabalho das mulheres do campo.",
+    "Apoiadores argumentam que datas comemorativas estimulam debates e ações sobre o tema."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar medidas concretas para as trabalhadoras rurais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

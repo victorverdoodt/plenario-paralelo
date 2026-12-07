@@ -1,0 +1,46 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 6,6 bilhões para subsidiar a produção e a importação de diesel",
+  "resumo": "A medida abre crédito extraordinário de cerca de R$ 6,6 bilhões para o Ministério de Minas e Energia. Os recursos pagam subvenção econômica à produção e à importação de óleo diesel, para garantir o abastecimento e conter o preço no mercado interno.",
+  "argumentos_favor": [
+    "Defensores afirmam que o diesel move o transporte de cargas e que conter seu preço evita alta generalizada nos alimentos e produtos.",
+    "Apoiadores argumentam que a subvenção é temporária e protege a economia de choques externos no petróleo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que subsidiar combustível fóssil é caro, beneficia mais quem consome mais e contraria a transição energética.",
+    "Opositores apontam que o crédito extraordinário aumenta a dívida pública fora da meta fiscal."
+  ],
+  "posicao": {
+    "economica": -0.4,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.3,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.3
+  },
+  "efeitos": [
+    {
+      "indicador": "divida_publica",
+      "tipo": "absoluto",
+      "valor": 0.05,
+      "defasagem_dias": 0,
+      "duracao_dias": 1095,
+      "persistente": true
+    },
+    {
+      "indicador": "inflacao",
+      "tipo": "absoluto",
+      "valor": -0.05,
+      "defasagem_dias": 30,
+      "duracao_dias": 365,
+      "persistente": false
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

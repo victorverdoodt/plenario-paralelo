@@ -1,0 +1,29 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 285 milhões para recuperação de municípios atingidos por desastres",
+  "resumo": "A medida abre crédito extraordinário de R$ 285 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos vão para ações de resposta e recuperação econômica em municípios em situação de emergência ou calamidade por eventos climáticos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a ajuda rápida a cidades atingidas acelera a reconstrução.",
+    "Apoiadores argumentam que eventos climáticos extremos são imprevisíveis e justificam gasto emergencial."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.",
+    "Opositores argumentam que a resposta a desastres recorrentes deveria estar prevista no orçamento regular."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

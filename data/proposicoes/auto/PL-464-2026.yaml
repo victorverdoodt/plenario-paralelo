@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-464-2026
+titulo: 'PL 464/2026: Responsabiliza quem pede interdição abusiva de idosos'
+ementa: Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei  nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa) para dispor sobre a responsabilização por interdição abusiva
+resumo: O projeto altera o Código Civil e o Estatuto da Pessoa Idosa para responsabilizar quem promove a interdição abusiva de pessoa idosa, usada para tomar o controle de seus bens.
+argumentos_favor:
+- Defensores afirmam que familiares usam a interdição para se apropriar do patrimônio de idosos.
+- Apoiadores argumentam que a medida protege a autonomia de idosos capazes.
+argumentos_contra:
+- Críticos afirmam que o medo de punição pode inibir pedidos legítimos de interdição.
+- Opositores argumentam que o juiz já pode rejeitar pedidos abusivos.
+posicao:
+  liberdades: -0.1
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 464/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602370
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081501
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c632306c0e8337244c6e0ba2d8fcacc40c47a90fb207925fba32942f7449c182
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2213-2025
+titulo: 'PL 2213/2025: Permite usar recursos do FGO para garantir crédito do Pronaf'
+ementa: Altera a Lei nº 13.999, de 18 de maio de 2020, para autorizar a utilização de recursos não comprometidos do Fundo Garantidor de Operações (FGO) para a cobertura de operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf).
+resumo: O projeto autoriza o uso de recursos não comprometidos do Fundo Garantidor de Operações para cobrir operações de crédito do Pronaf, o programa de crédito à agricultura familiar.
+argumentos_favor:
+- Defensores afirmam que a garantia amplia o crédito para pequenos agricultores.
+- Apoiadores argumentam que o fundo tem recursos parados.
+argumentos_contra:
+- Críticos afirmam que o fundo foi criado para pequenas empresas urbanas.
+- Opositores argumentam que o risco de inadimplência pode consumir os recursos.
+posicao:
+  economica: -0.1
+  distribuicao: -0.1
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2213/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532468
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2950000
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 02d6920674420687d2322210810114d6dfc8b319ed60efe39f4f85592ae4b08b
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

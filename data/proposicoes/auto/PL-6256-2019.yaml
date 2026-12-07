@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6256-2019
+titulo: 'PL 6256/2019: Cria a Política Nacional de Linguagem Simples na administração pública'
+ementa: >-
+  Institui a Política Nacional de Linguagem Simples nos órgãos e entidades da administração pública direta e indireta.
+
+
+  NOVA EMENTA: Institui a Política Nacional de Linguagem Simples nos órgãos e entidades da administração pública direta e indireta de todos os entes federativos.
+resumo: O projeto institui a Política Nacional de Linguagem Simples, que obriga órgãos e entidades da administração pública de todos os entes federativos a comunicar-se com o cidadão em linguagem clara e acessível.
+argumentos_favor:
+- Defensores afirmam que textos claros facilitam o acesso a serviços e direitos.
+- Apoiadores argumentam que a linguagem simples reduz erros, recursos e atendimentos desnecessários.
+argumentos_contra:
+- Críticos afirmam que a obrigação nacional interfere na organização de estados e municípios.
+- Opositores argumentam que a simplificação pode prejudicar a precisão de documentos técnicos e jurídicos.
+posicao:
+  decisao: 0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6256/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2231632
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1840407
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4e11aa056b35929e58f08c99bc41ea7f0f1c407a96ce699a02d53c92a83eea09
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4413-2021
+titulo: 'PL 4413/2021: Regula a organização dos conselhos de enfermagem'
+ementa: Dispõe sobre a organização e funcionamento dos Conselhos Federal e Regionais de Enfermagem.
+resumo: O projeto dispõe sobre a organização e o funcionamento do Conselho Federal e dos conselhos regionais de enfermagem, com regras de eleição, competências e gestão.
+argumentos_favor:
+- Defensores afirmam que a lei atual, dos anos 1970, está desatualizada.
+- Apoiadores argumentam que regras claras dão transparência às eleições dos conselhos.
+argumentos_contra:
+- Críticos afirmam que a lei pode concentrar poder no conselho federal.
+- Opositores argumentam que a categoria deveria ser mais ouvida.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Saúde
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4413/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2312231
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2123981
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: af1a706f78ce73e043fb153f864c4884656e8b7723bfca45799919b9bee09625
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

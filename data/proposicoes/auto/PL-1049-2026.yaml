@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1049-2026
+titulo: 'PL 1049/2026: Cria política nacional e cadastro de estudantes com altas habilidades ou superdotação'
+ementa: Institui a Política Nacional para Estudantes com Altas Habilidades ou Superdotação, cria o Cadastro Nacional de Estudantes com Altas Habilidades ou Superdotação, e altera a Lei nº 11.578, de 26 de novembro de 2007.
+resumo: O projeto institui a Política Nacional para Estudantes com Altas Habilidades ou Superdotação e cria um cadastro nacional desses estudantes. Prevê identificação, atendimento educacional especializado nas escolas públicas e possibilidade de financiamento com recursos federais.
+argumentos_favor:
+- Defensores afirmam que estudantes superdotados costumam passar despercebidos e precisam de atendimento próprio para desenvolver seu potencial.
+- Apoiadores argumentam que um cadastro nacional permite planejar recursos e acompanhar esses alunos ao longo da vida escolar.
+argumentos_contra:
+- Críticos afirmam que as escolas públicas ainda não atendem necessidades básicas e que a política disputa recursos escassos.
+- Opositores alertam que um cadastro nacional de crianças levanta questões de privacidade e de rotulação precoce.
+posicao:
+  distribuicao: 0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1049/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607606
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094366
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e6bda6735d0598c51fb9f180381f959305ebee272f117fe86a4b5869427fdff3
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

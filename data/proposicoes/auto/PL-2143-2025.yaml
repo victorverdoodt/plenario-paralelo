@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2143-2025
+titulo: 'PL 2143/2025: Amplia o prazo de proteção de novas variedades de plantas'
+ementa: Altera a Lei nº 9.456, de 25 de abril de 1997 (Lei de Proteção de Cultivares), para aumentar o prazo de vigência do direito de proteção de novas cultivares, e dá outras providências.
+resumo: O projeto altera a Lei de Proteção de Cultivares para aumentar o prazo de vigência do direito de proteção sobre novas variedades vegetais desenvolvidas por melhoramento.
+argumentos_favor:
+- Defensores afirmam que prazos maiores estimulam investimento em pesquisa de sementes mais produtivas.
+- Apoiadores argumentam que o desenvolvimento de cultivares leva muitos anos e precisa de retorno.
+argumentos_contra:
+- Críticos afirmam que a proteção mais longa encarece sementes para os agricultores.
+- Opositores argumentam que a medida favorece grandes empresas de sementes em detrimento da agricultura familiar.
+posicao:
+  economica: 0.3
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2143/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504793
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2899446
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ce68d4f4bf39ce791fe72017f0f6dd1cdbb28be531ce5372829a3fa16ca82496
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

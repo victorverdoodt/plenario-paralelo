@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2-2025
+titulo: 'PL 2/2025: Reestrutura a Justiça Federal da 1ª Região e cria turma recursal no Piauí'
+ementa: >-
+  Dispõe sobre a reestruturação de cargos da magistratura no quadro permanente da Justiça
+
+  Federal da 1ª Região e sobre a criação da 2ª Turma Recursal dos Juizados Especiais Federais
+
+  da Seção Judiciária do Piauí.
+resumo: O projeto reestrutura cargos da magistratura da Justiça Federal da 1ª Região e cria a 2ª Turma Recursal dos Juizados Especiais Federais no Piauí.
+argumentos_favor:
+- Defensores afirmam que a turma recursal reduz a espera dos processos de juizados no estado.
+- Apoiadores argumentam que a reestruturação ajusta a estrutura à demanda.
+argumentos_contra:
+- Críticos afirmam que a ampliação da estrutura do Judiciário aumenta o gasto com pessoal.
+- Opositores argumentam que o momento fiscal pede contenção de despesas.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais:
+- PI
+temas:
+- Administração Pública
+- Direito e Justiça
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481875
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2847330
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: af47effaf1a64e2d9244a7b46da4038257ab57785c3d9c96f714ccc61f71caa1
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

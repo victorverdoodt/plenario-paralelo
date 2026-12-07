@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-113-2023
+titulo: 'PRC 113/2023: Dá o nome de José Richa ao túnel entre os anexos II e IV da Câmara'
+ementa: Dá ao túnel que conecta os anexos II e IV da Câmara dos Deputados a denominação José Richa.
+resumo: O projeto de resolução denomina José Richa o túnel que liga os anexos II e IV da Câmara dos Deputados. É uma homenagem sem efeitos práticos fora da Casa.
+argumentos_favor:
+- Defensores afirmam que a homenagem reconhece a trajetória de um político importante.
+- Apoiadores argumentam que dar nomes a espaços preserva a memória do Legislativo.
+argumentos_contra:
+- Críticos afirmam que a medida tem pouca relevância para a população.
+- Opositores argumentam que o tempo do plenário deveria ir para temas de interesse geral.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 113/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389679
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2331762
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 54286c5ed05005cbe3c751f53fe6282b020bf94b7408674dff11d69d9939ff27
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

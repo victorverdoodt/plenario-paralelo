@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de cooperação em defesa com a Eslovênia",
+  "resumo": "O projeto aprova acordo de cooperação em defesa entre Brasil e Eslovênia, com troca de experiências, treinamento e cooperação na indústria de defesa.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo abre mercado para a indústria de defesa brasileira.",
+    "Apoiadores argumentam que amplia a troca de experiência militar."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

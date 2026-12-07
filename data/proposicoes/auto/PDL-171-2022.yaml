@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-171-2022
+titulo: 'PDL 171/2022: Aprova emenda ao protocolo de comércio de serviços do Mercosul'
+ementa: Aprova o texto da Emenda ao Protocolo de Montevidéu sobre o Comércio de Serviços do MERCOSUL, assinado em Bento Gonçalves, em 5 de dezembro de 2019.
+resumo: O projeto aprova emenda ao Protocolo de Montevidéu, que liberaliza o comércio de serviços entre os países do Mercosul.
+argumentos_favor:
+- Defensores afirmam que a emenda amplia a abertura do comércio de serviços no bloco.
+- Apoiadores argumentam que empresas brasileiras ganham acesso a mercados vizinhos.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  economica: 0.2
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Indústria, Comércio e Serviços
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 171/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324992
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2176828
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5a76303cd0386dadee36f5befede7d9e2d8f2527c1c5e0ecd1968dadb6b83480
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

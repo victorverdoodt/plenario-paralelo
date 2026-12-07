@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3987-2023
+titulo: 'PL 3987/2023: Altera dispositivos do Código de Processo Civil'
+ementa: Altera a Lei nº 13.105 de 16 de março de 2015 para introduzir modificações no Código de Processo Civil.
+resumo: O projeto modifica dispositivos do Código de Processo Civil.
+argumentos_favor:
+- Defensores afirmam que os ajustes tornam o processo mais rápido.
+- Apoiadores argumentam que a experiência de aplicação do código mostrou pontos a corrigir.
+argumentos_contra:
+- Críticos afirmam que mudanças frequentes no código geram insegurança jurídica.
+- Opositores argumentam que alterações pontuais fragmentam a lei.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3987/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380679
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314659
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b9466d24c4a50090e20762ef5f0f0c29fba69f70e4e60d24245f08274d2c5ddc
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1351-2026
+titulo: 'MPV 1351/2026: Abre crédito extraordinário de R$ 330 milhões para subsidiar a importação de gás de cozinha'
+ementa: Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 330.000.000,00, para o fim que especifica.
+resumo: A medida abre crédito extraordinário de R$ 330 milhões para o Ministério de Minas e Energia pagar subvenção econômica à importação de gás liquefeito de petróleo (GLP), o gás de cozinha.
+argumentos_favor:
+- Defensores afirmam que o subsídio evita alta do botijão, que pesa muito no orçamento das famílias pobres.
+- Apoiadores argumentam que a medida garante o abastecimento num momento de crise no mercado internacional.
+argumentos_contra:
+- Críticos afirmam que o subsídio geral beneficia também quem não precisa, ao contrário de um auxílio focalizado.
+- Opositores apontam que o crédito extraordinário fica fora da meta fiscal.
+posicao:
+  economica: -0.3
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Economia
+- Energia, Recursos Hídricos e Minerais
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1351/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618769
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3122672
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 375c362f2ec981cf5425036bbb887992b8ee9cd41cdf965ce9cba22202a1b290
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

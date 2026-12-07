@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1087-2025
+titulo: 'PL 1087/2025: Isenta de imposto de renda quem ganha até R$ 5 mil e cria imposto mínimo para altas rendas'
+ementa: Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.
+resumo: O projeto reduz o imposto de renda devido por pessoas físicas, zerando o imposto para rendas de até R$ 5 mil mensais e reduzindo para faixas próximas. Para compensar, cria uma tributação mínima para pessoas físicas de altas rendas, incluindo dividendos.
+argumentos_favor:
+- Defensores afirmam que a mudança alivia a classe média e os trabalhadores e torna o imposto de renda mais progressivo.
+- Apoiadores argumentam que quem tem renda muito alta hoje paga proporcionalmente menos imposto que um assalariado.
+argumentos_contra:
+- Críticos alertam que a compensação pode não cobrir a perda de arrecadação e pressionar as contas públicas.
+- Opositores afirmam que tributar dividendos desestimula o investimento e pode levar empresas e pessoas a buscar outros países.
+posicao:
+  distribuicao: -0.6
+efeitos:
+- indicador: desigualdade
+  tipo: absoluto
+  valor: -0.002
+  defasagem_dias: 60
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1087/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487436
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868788
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8201e9ca484a766d1ce9bab10ca756c37767457020cd8fde34c62c40e82d2c19
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

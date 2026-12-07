@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria na Câmara o Selo de Respeito à Voz do Cidadão para ouvidorias",
+  "resumo": "O projeto de resolução institui na Câmara dos Deputados o Selo Câmara de Respeito à Voz do Cidadão, para reconhecer ouvidorias e iniciativas de escuta ativa da população.",
+  "argumentos_favor": [
+    "Defensores afirmam que o selo estimula órgãos a ouvir e responder melhor o cidadão.",
+    "Apoiadores argumentam que reconhecer boas práticas incentiva a sua difusão."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que selos e prêmios têm pouco efeito prático.",
+    "Opositores argumentam que a Câmara deveria fortalecer sua própria ouvidoria em vez de criar selos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": -0.1,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

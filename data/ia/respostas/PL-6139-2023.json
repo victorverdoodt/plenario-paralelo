@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o sistema brasileiro de apoio oficial ao crédito à exportação",
+  "resumo": "O projeto estabelece o sistema brasileiro de apoio oficial ao crédito à exportação, reorganizando instrumentos como o Proex, o Seguro de Crédito à Exportação e o fundo garantidor.",
+  "argumentos_favor": [
+    "Defensores afirmam que a organização do sistema torna o apoio mais eficiente.",
+    "Apoiadores argumentam que países concorrentes têm sistemas robustos de crédito à exportação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o crédito oficial subsidiado gera riscos ao Tesouro.",
+    "Opositores argumentam que o apoio beneficia principalmente grandes empresas."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.1,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

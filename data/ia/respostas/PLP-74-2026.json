@@ -1,0 +1,29 @@
+{
+  "titulo": "Afasta regras da LDO de 2026 para garantir benefícios tributários como o regime de datacenters",
+  "resumo": "O projeto define regras sobre benefícios tributários e despesas obrigatórias em 2026, afastando exigências da Lei de Diretrizes Orçamentárias para dar segurança jurídica a benefícios como o regime especial de datacenters.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida dá segurança a investimentos já anunciados.",
+    "Apoiadores argumentam que o regime de datacenters atrai investimento em tecnologia."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que afastar regras fiscais para criar benefícios enfraquece o controle do orçamento.",
+    "Opositores apontam que a renúncia reduz a arrecadação."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.3
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

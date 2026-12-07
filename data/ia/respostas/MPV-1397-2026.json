@@ -1,0 +1,38 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 6,5 bilhões para financiar exportadores afetados por tarifas dos Estados Unidos",
+  "resumo": "A medida abre crédito extraordinário de cerca de R$ 6,5 bilhões em Encargos Financeiros da União. Os recursos financiam pessoas e empresas exportadoras de bens e serviços afetadas por tarifas impostas pelos Estados Unidos, no âmbito do Plano Brasil Soberano, incluindo o Fundo de Garantia à Exportação.",
+  "argumentos_favor": [
+    "Defensores afirmam que o crédito preserva empresas e empregos atingidos por uma medida externa que elas não controlam.",
+    "Apoiadores argumentam que a resposta rápida evita falências e a perda de mercados conquistados pelos exportadores."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o crédito extraordinário fica fora da meta fiscal e aumenta a dívida pública.",
+    "Opositores argumentam que o subsídio beneficia setores específicos e não resolve a questão comercial, que depende de negociação."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.3
+  },
+  "efeitos": [
+    {
+      "indicador": "divida_publica",
+      "tipo": "absoluto",
+      "valor": 0.05,
+      "defasagem_dias": 0,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "media"
+}

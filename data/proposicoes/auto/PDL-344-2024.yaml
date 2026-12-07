@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-344-2024
+titulo: 'PDL 344/2024: Aprova acordo de cooperação em educação com a Croácia'
+ementa: Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República da Croácia sobre Cooperação na Área de Educação, assinado em Zagreb, em 14 de fevereiro de 2023
+resumo: O projeto aprova acordo de cooperação na área de educação entre Brasil e Croácia.
+argumentos_favor:
+- Defensores afirmam que o acordo facilita intercâmbio de estudantes e professores.
+- Apoiadores argumentam que aproxima os sistemas de ensino dos dois países.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  mundo: -0.2
+efeitos: []
+locais: []
+temas:
+- Ciência, Tecnologia e Inovação
+- Educação
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 344/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456110
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2471632
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 41d1b14b71b6dca1adf4a3fa0beddeea764a2fc024fa3944be7be4a266002e96
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

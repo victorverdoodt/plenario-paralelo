@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4578-2025
+titulo: 'PL 4578/2025: Define diretrizes para o desenvolvimento do futebol feminino'
+ementa: Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino na República Federativa do Brasil e dá outras providências.
+resumo: O projeto altera a Lei Geral do Esporte para estabelecer diretrizes de desenvolvimento do futebol feminino. Trata de contratos, formação de atletas, infraestrutura, capacitação de comissões técnicas e protocolos contra discriminação e violência de gênero.
+argumentos_favor:
+- Defensores afirmam que o futebol feminino recebe muito menos investimento e precisa de regras para crescer.
+- Apoiadores argumentam que protocolos contra assédio e discriminação protegem as atletas.
+argumentos_contra:
+- Críticos afirmam que a lei interfere na gestão de clubes e entidades privadas.
+- Opositores argumentam que o crescimento do esporte depende de público e patrocínio, não de lei.
+posicao:
+  distribuicao: -0.2
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Esporte e Lazer
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4578/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560976
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3000322
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 53086d801cfe826688647be7f6c0f0c8a42dffd3e7bb6b22f8c3a3693e629168
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

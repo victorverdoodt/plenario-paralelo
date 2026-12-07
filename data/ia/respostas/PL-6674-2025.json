@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o programa Antes que Aconteça de prevenção à violência contra a mulher",
+  "resumo": "O projeto institui o Programa Antes que Aconteça, com ações integradas entre os Poderes, o Ministério Público, o setor privado e a sociedade civil. Prevê atendimento e monitoramento de vítimas, recuperação de agressores, campanhas educativas nas escolas, produção de dados e premiação de iniciativas de enfrentamento ao feminicídio.",
+  "argumentos_favor": [
+    "Defensores afirmam que a prevenção e a ação integrada evitam que casos de violência cheguem ao feminicídio.",
+    "Apoiadores argumentam que dar status de lei ao programa garante sua continuidade entre governos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o programa cria obrigações sem fonte de recursos definida.",
+    "Opositores argumentam que já existem políticas semelhantes e que a sobreposição dificulta a gestão."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": -0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

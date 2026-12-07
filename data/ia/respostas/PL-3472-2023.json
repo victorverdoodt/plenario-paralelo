@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna o laudo de diabetes tipo 1 válido por prazo indeterminado",
+  "resumo": "O projeto define a validade do laudo médico pericial que atesta diabetes mellitus tipo 1, para fins de benefícios e direitos, por ser doença crônica sem cura.",
+  "argumentos_favor": [
+    "Defensores afirmam que exigir laudos repetidos para uma doença incurável é burocracia inútil.",
+    "Apoiadores argumentam que a medida poupa tempo de pacientes e do sistema de saúde."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a validade indefinida dificulta revisar a situação de quem recebe benefícios.",
+    "Opositores argumentam que o tema deveria ser tratado em norma do INSS."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Exige que alimentos da merenda escolar sejam entregues com mais da metade da validade",
+  "resumo": "O projeto altera a lei da alimentação escolar para que os alimentos comprados pelo PNAE sejam entregues pelos fornecedores com, no máximo, metade do prazo de validade já decorrido.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra evita que escolas recebam alimentos perto de vencer e que acabam desperdiçados.",
+    "Apoiadores argumentam que a medida melhora a qualidade da merenda servida aos alunos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a exigência pode dificultar a participação de pequenos fornecedores e da agricultura familiar.",
+    "Opositores argumentam que a regra pode encarecer as compras de produtos com validade curta."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

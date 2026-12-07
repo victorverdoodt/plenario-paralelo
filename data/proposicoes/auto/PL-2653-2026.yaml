@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2653-2026
+titulo: 'PL 2653/2026: Concede prêmio às jogadoras da Seleção na Copa do Mundo de 1995'
+ementa: Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.
+resumo: O projeto concede prêmio em dinheiro às jogadoras que integraram a Seleção Brasileira na Copa do Mundo Feminina de 1995.
+argumentos_favor:
+- Defensores afirmam que as pioneiras do futebol feminino nunca foram reconhecidas.
+- Apoiadores argumentam que a seleção masculina recebeu homenagens semelhantes.
+argumentos_contra:
+- Críticos afirmam que prêmios individuais pagos pelo governo abrem precedente.
+- Opositores argumentam que o recurso seria melhor usado no fomento ao esporte feminino.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Esporte e Lazer
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2653/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629121
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3139571
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4779baa01584ecb3b64072d5eb6258e4444158243474c4fec2a743b56ef3aa4b
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

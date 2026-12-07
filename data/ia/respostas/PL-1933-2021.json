@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria cadastro nacional de pessoas com Alzheimer e demências",
+  "resumo": "O projeto cria o Cadastro Nacional de Pessoas com Doença de Alzheimer e outras doenças demenciais, para orientar políticas de saúde e assistência.",
+  "argumentos_favor": [
+    "Defensores afirmam que dados sobre a doença orientam o planejamento da saúde.",
+    "Apoiadores argumentam que o envelhecimento da população exige preparação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que cadastros de saúde ameaçam a privacidade dos pacientes.",
+    "Opositores argumentam que o SUS já tem sistemas de informação para isso."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

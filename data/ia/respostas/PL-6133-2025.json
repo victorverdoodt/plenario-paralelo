@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Universidade Federal do Esporte",
+  "resumo": "O projeto cria a Universidade Federal do Esporte, autarquia ligada ao Ministério da Educação, voltada a ensino, pesquisa e extensão em ciências do esporte e educação física, com ações de igualdade de gênero e racial no esporte.",
+  "argumentos_favor": [
+    "Defensores afirmam que o país precisa de formação e pesquisa de excelência em esporte.",
+    "Apoiadores argumentam que a universidade amplia o acesso gratuito à educação superior."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que criar uma universidade temática aumenta despesas quando as federais existentes têm falta de recursos.",
+    "Opositores argumentam que cursos de educação física já existem em muitas universidades públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

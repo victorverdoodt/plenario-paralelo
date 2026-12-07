@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria programa nacional de assistência integral às pessoas com epilepsia",
+  "resumo": "O projeto institui o Programa Nacional de Assistência Integral às Pessoas com Epilepsia no SUS, com diretrizes para diagnóstico, tratamento e acompanhamento.",
+  "argumentos_favor": [
+    "Defensores afirmam que muitas pessoas com epilepsia ficam sem diagnóstico e tratamento adequados.",
+    "Apoiadores argumentam que o programa reduz o preconceito e melhora a qualidade de vida dos pacientes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que programas por doença fragmentam o SUS.",
+    "Opositores argumentam que a lei não indica de onde virão os recursos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

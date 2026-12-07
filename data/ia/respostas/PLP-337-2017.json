@@ -1,0 +1,29 @@
+{
+  "titulo": "Reorganiza a estrutura da Advocacia-Geral da União",
+  "resumo": "O projeto altera a Lei Orgânica da Advocacia-Geral da União para incluir a Procuradoria-Geral Federal e a Procuradoria-Geral do Banco Central entre seus órgãos de direção superior e para definir cargos, critérios de nomeação e atribuições de sua cúpula.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mudança atualiza uma lei de 1993 e organiza a defesa jurídica da União.",
+    "Apoiadores argumentam que a integração das procuradorias melhora a coordenação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a reestruturação pode criar cargos e despesas.",
+    "Opositores argumentam que a integração reduz a autonomia da procuradoria do Banco Central."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna obrigatório o monitoramento eletrônico de agressores em casos de violência doméstica",
+  "resumo": "O projeto determina a aplicação de monitoramento eletrônico, como tornozeleira, a agressores em casos de violência doméstica, como medida de proteção às vítimas e de prevenção de novas agressões.",
+  "argumentos_favor": [
+    "Defensores afirmam que o monitoramento permite saber se o agressor se aproxima e salva vidas.",
+    "Apoiadores argumentam que medidas protetivas sem fiscalização são frequentemente descumpridas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a obrigatoriedade retira do juiz a análise do caso concreto.",
+    "Opositores argumentam que faltam equipamentos e centrais de monitoramento nos estados."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0.4,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

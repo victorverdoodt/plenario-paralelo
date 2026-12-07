@@ -1,0 +1,29 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 330 milhões para subsidiar a importação de gás de cozinha",
+  "resumo": "A medida abre crédito extraordinário de R$ 330 milhões para o Ministério de Minas e Energia pagar subvenção econômica à importação de gás liquefeito de petróleo (GLP), o gás de cozinha.",
+  "argumentos_favor": [
+    "Defensores afirmam que o subsídio evita alta do botijão, que pesa muito no orçamento das famílias pobres.",
+    "Apoiadores argumentam que a medida garante o abastecimento num momento de crise no mercado internacional."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o subsídio geral beneficia também quem não precisa, ao contrário de um auxílio focalizado.",
+    "Opositores apontam que o crédito extraordinário fica fora da meta fiscal."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

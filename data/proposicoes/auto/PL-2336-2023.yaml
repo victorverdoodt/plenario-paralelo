@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2336-2023
+titulo: 'PL 2336/2023: Regulamenta a atividade de condutor de ambulância'
+ementa: Dispõe sobre o exercício da atividade de condutor de ambulância da administração pública e iniciativa privada.
+resumo: O projeto regulamenta a profissão de condutor de ambulância no setor público e privado, com requisitos de formação e atribuições.
+argumentos_favor:
+- Defensores afirmam que a regulamentação melhora a segurança no transporte de pacientes.
+- Apoiadores argumentam que a categoria precisa de reconhecimento e qualificação.
+argumentos_contra:
+- Críticos afirmam que a regulamentação cria barreiras de entrada na profissão.
+- Opositores argumentam que exigências novas pesam sobre municípios pequenos.
+posicao:
+  economica: -0.2
+efeitos: []
+locais: []
+temas:
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2336/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359820
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2267897
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 64f53cd690dbc3953777279d5873890c476fd25e370bf498d66a4ec912e40d99
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

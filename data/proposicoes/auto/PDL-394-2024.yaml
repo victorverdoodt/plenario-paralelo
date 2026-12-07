@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-394-2024
+titulo: 'PDL 394/2024: Aprova acordo do Mercosul para exercício temporário de engenheiros e arquitetos'
+ementa: Aprova o texto do Acordo Marco do MERCOSUL de Reconhecimento Recíproco e Outorga de Matrículas para o Exercício Profissional Temporário da Agrimensura, Agronomia, Arquitetura, Geologia e Engenharia, assinado em Montevidéu, em 6 de julho de 2022.
+resumo: O projeto aprova acordo do Mercosul de reconhecimento recíproco de registros para o exercício profissional temporário de agrimensura, agronomia, arquitetura, geologia e engenharia nos países do bloco.
+argumentos_favor:
+- Defensores afirmam que o acordo facilita a circulação de profissionais e serviços na região.
+- Apoiadores argumentam que amplia oportunidades para profissionais brasileiros.
+argumentos_contra:
+- Críticos afirmam que a concorrência estrangeira pode afetar profissionais locais.
+- Opositores argumentam que diferenças de formação entre os países exigem controle maior.
+posicao:
+  economica: 0.2
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 394/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473054
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2828713
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ce5378dd2e25103b5e05e1a057b50b6f2f34e27cb0a96948f22951798679888e
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

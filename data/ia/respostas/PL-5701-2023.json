@@ -1,0 +1,29 @@
+{
+  "titulo": "Agrava a injúria racial contra mulheres e idosos",
+  "resumo": "O projeto altera a Lei do Racismo para aumentar a pena do crime de injúria racial quando praticado contra mulheres ou pessoas idosas.",
+  "argumentos_favor": [
+    "Defensores afirmam que mulheres negras e idosos sofrem discriminação agravada.",
+    "Apoiadores argumentam que a pena deve refletir a vulnerabilidade da vítima."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": -0.1,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

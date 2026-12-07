@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda as regras do seguro habitacional do Sistema Financeiro da Habitação",
+  "resumo": "O projeto altera a lei do Seguro Habitacional do Sistema Financeiro da Habitação, que cobre morte, invalidez e danos ao imóvel em financiamentos antigos, mudando regras de cobertura e de uso do fundo que o garante.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mudança resolve disputas antigas de mutuários com o seguro.",
+    "Apoiadores argumentam que dá segurança jurídica ao fundo garantidor."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a mudança pode transferir custos ao Tesouro.",
+    "Opositores argumentam que mutuários podem perder coberturas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

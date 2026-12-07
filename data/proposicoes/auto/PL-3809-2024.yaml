@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3809-2024
+titulo: 'PL 3809/2024: Dá prioridade de atendimento a pacientes com câncer'
+ementa: Altera a Lei nº 14.758, de 19 de dezembro de 2023, que institui a Política Nacional de Prevenção e Controle do Câncer, para instituir a prioridade no atendimento e na marcação de consultas, exames e tratamentos.
+resumo: O projeto altera a Política Nacional de Prevenção e Controle do Câncer para dar prioridade a pacientes com câncer na marcação de consultas, exames e tratamentos.
+argumentos_favor:
+- Defensores afirmam que a demora no atendimento reduz as chances de cura.
+- Apoiadores argumentam que o câncer exige tratamento rápido.
+argumentos_contra:
+- Críticos afirmam que prioridades legais se multiplicam e deslocam outros pacientes graves.
+- Opositores argumentam que a fila é causada por falta de oferta, não de prioridade.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3809/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461102
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2482561
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 43073c93f85257d4c2f162077a1a3eb1ecd35d6c7df083e3b9e1956d0507a5d5
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

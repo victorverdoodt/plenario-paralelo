@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-580-2023
+titulo: 'PL 580/2023: Exige ação rescisória para desfazer coisa julgada tributária'
+ementa: Submete a desconstituição da coisa julgada tributária, contrária à decisão proferida em controle concentrado ou em sede de repercussão geral, à ação rescisória.
+resumo: O projeto determina que a coisa julgada favorável ao contribuinte só possa ser desfeita por ação rescisória quando o STF decidir em sentido contrário em controle concentrado ou repercussão geral, e não automaticamente.
+argumentos_favor:
+- Defensores afirmam que a medida protege a segurança jurídica de quem venceu na Justiça.
+- Apoiadores argumentam que a perda automática de decisões definitivas surpreende empresas.
+argumentos_contra:
+- Críticos afirmam que a medida mantém por anos vantagens tributárias que o STF considerou indevidas.
+- Opositores argumentam que a regra cria desigualdade entre concorrentes.
+posicao:
+  economica: 0.2
+  liberdades: -0.1
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 580/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348972
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2235963
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7909bf967d87a5f09a09fb0086df918abbaec98d9217e46bddd8dae2bd2ccfdd
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 49 milhões para compra de alimentos da agricultura familiar no Nordeste",
+  "resumo": "A medida abre crédito extraordinário de cerca de R$ 49 milhões para o Ministério do Desenvolvimento Social comprar alimentos da agricultura familiar e distribuí-los a famílias em insegurança alimentar no Nordeste.",
+  "argumentos_favor": [
+    "Defensores afirmam que a compra pública garante renda ao agricultor e comida a quem passa fome.",
+    "Apoiadores argumentam que a seca no Nordeste exige resposta rápida."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso sobre o gasto.",
+    "Opositores argumentam que a resposta a eventos recorrentes deveria estar prevista no orçamento regular."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

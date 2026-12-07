@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-58-2025
+titulo: 'PLP 58/2025: Dá prazo para estados e municípios remanejarem saldos de fundos de saúde e assistência'
+ementa: Altera a Lei Complementar nº 172, de 15 de abril de 2020, para conceder prazo para que os Estados, o Distrito Federal e os Municípios executem atos de transposição e de transferência e atos de transposição e de reprogramação, respectivamente.
+resumo: O projeto altera a Lei Complementar 172/2020 para conceder novo prazo para que estados, Distrito Federal e municípios transponham e reprogramem saldos de repasses federais recebidos em anos anteriores.
+argumentos_favor:
+- Defensores afirmam que a medida libera recursos parados em contas de estados e municípios.
+- Apoiadores argumentam que os entes podem usar o dinheiro onde há necessidade.
+argumentos_contra:
+- Críticos afirmam que o remanejamento desvia recursos da finalidade original.
+- Opositores argumentam que prorrogações sucessivas enfraquecem o planejamento.
+posicao:
+  federacao: 0.2
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Previdência e Assistência Social
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 58/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486199
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2864390
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 35b4629b405dd54d35844bae74d91e0d27348d04443950707f35e84e8307e3b3
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

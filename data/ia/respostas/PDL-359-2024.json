@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova protocolo que atualiza a convenção internacional sobre grandes exposições",
+  "resumo": "O projeto aprova o protocolo de 1972, e emendas posteriores, que altera a Convenção de Paris de 1928 sobre Exposições Internacionais, que regula eventos como as exposições universais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a adesão permite ao Brasil candidatar-se a sediar exposições internacionais.",
+    "Apoiadores argumentam que esses eventos atraem turismo e investimentos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que sediar grandes exposições tem alto custo público.",
+    "Opositores argumentam que o impacto prático da adesão é pequeno."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

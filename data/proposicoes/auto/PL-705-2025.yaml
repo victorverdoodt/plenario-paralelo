@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-705-2025
+titulo: 'PL 705/2025: Obriga unidades de saúde materno-infantil a afixar placas sobre amamentação e doação de leite'
+ementa: Dispõe sobre a afixação de placas, nas unidades de saúde materno-infantil de todo o território nacional, contendo informações sobre a importância da amamentação exclusiva até o sexto mês do bebê, sobre a possibilidade de as lactantes se tornarem doadoras de leite materno, bem como sobre a localização e contato de bancos de leite e postos de coleta situados na unidade federativa.
+resumo: O projeto obriga as unidades de saúde materno-infantil a afixar placas sobre a importância da amamentação exclusiva até o sexto mês, a possibilidade de doar leite materno e a localização dos bancos de leite.
+argumentos_favor:
+- Defensores afirmam que a amamentação reduz doenças e mortes de bebês e que a informação estimula a doação de leite.
+- Apoiadores argumentam que o custo de uma placa é baixo.
+argumentos_contra:
+- Críticos afirmam que campanhas e placas têm efeito limitado sem serviços e recursos para atender a população.
+- Opositores argumentam que a obrigação gera custos para órgãos públicos e empresas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 705/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485565
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2861407
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5dc59e0e39567ca8feaa984526fdb373fa0878866f7faaee6c16a4dcf8abd1a4
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: alta
+  ajustes: []

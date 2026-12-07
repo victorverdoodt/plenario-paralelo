@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-14-2021
+titulo: 'PEC 14/2021: Cria sistema de proteção social e aposentadoria especial para agentes comunitários de saúde e de endemias'
+ementa: Altera o art. 198 da Constituição Federal para estabelecer o Sistema de Proteção Social e Valorização dos Agentes Comunitários de Saúde e Agentes de Combate às Endemias, a aposentadoria especial e exclusiva, e fixar a responsabilidade do gestor local do SUS pela regularidade do vínculo empregatício desses profissionais.
+resumo: A proposta altera a Constituição para criar um sistema de proteção social e valorização dos agentes comunitários de saúde e de combate às endemias. Prevê aposentadoria especial, apoio financeiro da União para o piso salarial e a formação e atribui ao gestor local do SUS a responsabilidade pela regularidade do vínculo de trabalho.
+argumentos_favor:
+- Defensores afirmam que esses profissionais trabalham em condições de desgaste e risco e merecem regras próprias de aposentadoria.
+- Apoiadores argumentam que vínculos regulares e formação melhoram a atenção básica à saúde.
+argumentos_contra:
+- Críticos apontam que a aposentadoria especial aumenta o custo da previdência dos municípios.
+- Opositores argumentam que criar regras para uma categoria na Constituição abre precedente para outras.
+posicao:
+  federacao: -0.2
+  orcamento: -0.4
+efeitos: []
+locais: []
+temas:
+- Previdência e Assistência Social
+- Saúde
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 14/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2284555
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2017826
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 00ebf40c84f03458c02eebb0a1ec112996434eaf9c5d55674dd7c426ff662df8
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

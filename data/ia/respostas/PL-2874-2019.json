@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a política nacional contra o desperdício de alimentos",
+  "resumo": "O projeto institui a Política Nacional de Combate à Perda e ao Desperdício de Alimentos, cria o Selo Doador de Alimentos, amplia a dedução fiscal de doações de alimentos por empresas e revoga a lei emergencial de doações de 2020.",
+  "argumentos_favor": [
+    "Defensores afirmam que o país desperdiça muita comida enquanto milhões passam fome.",
+    "Apoiadores argumentam que a segurança jurídica e o incentivo fiscal estimulam a doação."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a dedução fiscal reduz a arrecadação.",
+    "Opositores argumentam que a política depende de logística que o texto não financia."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.1,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

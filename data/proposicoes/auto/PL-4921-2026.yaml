@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4921-2026
+titulo: 'PL 4921/2026: Transforma cargos vagos no TRT de Goiás sem aumento de despesa'
+ementa: Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18 Região, sem aumento de despesas.
+resumo: O projeto transforma cargos vagos do quadro permanente do Tribunal Regional do Trabalho da 18ª Região, em Goiás, sem aumento de despesa.
+argumentos_favor:
+- Defensores afirmam que a medida adequa a estrutura do tribunal à demanda sem custo adicional.
+- Apoiadores argumentam que a reorganização melhora o funcionamento do tribunal.
+argumentos_contra:
+- Críticos afirmam que transformar cargos pode abrir espaço para posições mais caras no futuro.
+- Opositores argumentam que a Justiça do Trabalho deveria reduzir sua estrutura.
+posicao: {}
+efeitos: []
+locais:
+- GO
+temas:
+- Administração Pública
+- Direito e Justiça
+- Finanças Públicas e Orçamento
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4921/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642167
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169104
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bcb80f67cfddefb55682bc45d5ad3afddff3fb39608a46e2041df2f2facd9260
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

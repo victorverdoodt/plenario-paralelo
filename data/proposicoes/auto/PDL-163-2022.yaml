@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-163-2022
+titulo: 'PDL 163/2022: Aprova acordo do Mercosul sobre bens apreendidos do crime organizado'
+ementa: Aprova o texto do Acordo-Quadro para a Disposição de Bens Apreendidos do Crime Organizado Transnacional no MERCOSUL, assinado em Montevidéu, em 17 de dezembro de 2018.
+resumo: O projeto aprova acordo-quadro do Mercosul sobre a destinação de bens apreendidos do crime organizado transnacional, com regras de partilha entre os países.
+argumentos_favor:
+- Defensores afirmam que o acordo tira recursos do crime organizado que atua na região.
+- Apoiadores argumentam que a partilha incentiva a cooperação nas investigações.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  seguranca: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 163/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324979
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2176789
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b64b04e055a45016f94b5f326a72a3fdc6e16bd96b12aefe88d86d9ce37578ef
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1856-2025
+titulo: 'PL 1856/2025: Dá o nome de Papa Francisco a viaduto em Aparecida'
+ementa: Denomina “Viaduto Papa Francisco” o viaduto rodoviário localizado no Km 2,3 da rodovia BR-488, no Município de Aparecida, Estado de São Paulo.
+resumo: O projeto denomina Viaduto Papa Francisco o viaduto no quilômetro 2,3 da BR-488, em Aparecida, São Paulo.
+argumentos_favor:
+- Defensores afirmam que a homenagem combina com a importância religiosa da cidade.
+- Apoiadores argumentam que o papa teve ligação com o santuário de Aparecida.
+argumentos_contra:
+- Críticos afirmam que nomes religiosos em bens públicos conflitam com o Estado laico.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao:
+  religiao: 0.2
+efeitos: []
+locais:
+- SP
+temas:
+- Arte, Cultura e Religião
+- Homenagens e Datas Comemorativas
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1856/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500260
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891628
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 72ac28ad45324653eb2884f534c22e107e2cac2a3e696e9e1581f406e4889c47
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

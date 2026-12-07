@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria linhas de crédito para renegociar dívidas rurais e fundo garantidor para produtores afetados pelo clima",
+  "resumo": "A medida autoriza linhas de crédito para que produtores rurais quitem ou amortizem dívidas de crédito rural e de Cédulas de Produto Rural. Também autoriza a União a participar de um fundo garantidor para operações de crédito de produtores atingidos por eventos climáticos adversos, e ajusta regras de financiamento ligadas a cooperativas e veículos elétricos.",
+  "argumentos_favor": [
+    "Defensores afirmam que produtores atingidos por secas e enchentes precisam de crédito para não perder a próxima safra.",
+    "Apoiadores argumentam que o fundo garantidor reduz o risco dos bancos e barateia o crédito no campo."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que a União assume riscos e custos com sucessivas renegociações de dívidas rurais.",
+    "Opositores argumentam que o socorro frequente desestimula o seguro rural e a gestão de risco pelos produtores."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.3
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

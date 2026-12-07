@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna inafiançáveis os crimes ligados à pedofilia",
+  "resumo": "O projeto altera o Código de Processo Penal para proibir a fiança em crimes sexuais contra crianças e adolescentes, como corrupção de menores, exploração sexual e divulgação de pornografia infantil.",
+  "argumentos_favor": [
+    "Defensores afirmam que a gravidade desses crimes justifica que o acusado não seja solto mediante pagamento.",
+    "Apoiadores argumentam que a medida protege vítimas de novas agressões e intimidações."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a vedação automática de fiança restringe a análise do juiz caso a caso.",
+    "Opositores argumentam que a prisão preventiva já pode ser decretada quando há risco."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.2,
+    "seguranca": 0.5,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

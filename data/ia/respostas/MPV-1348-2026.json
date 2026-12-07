@@ -1,0 +1,29 @@
+{
+  "titulo": "Amplia as receitas do fundo da Polícia Federal com dinheiro das apostas e cria auxílio-saúde para policiais federais",
+  "resumo": "A medida altera a lei do Fundo para Aparelhamento e Operacionalização da Polícia Federal (Funapol) para mudar suas receitas e a destinação dos recursos, incluindo parte da arrecadação das apostas de quota fixa. Também cria auxílio-saúde para servidores das polícias federais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a Polícia Federal precisa de recursos estáveis para combater o crime organizado.",
+    "Apoiadores argumentam que direcionar parte das apostas à segurança é uma fonte justa de financiamento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que vincular receitas a um órgão reduz a flexibilidade do orçamento.",
+    "Opositores argumentam que o novo auxílio aumenta o gasto com uma categoria já bem remunerada."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

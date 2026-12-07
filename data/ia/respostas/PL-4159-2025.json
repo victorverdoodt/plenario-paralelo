@@ -1,0 +1,32 @@
+{
+  "titulo": "Inscreve o Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria",
+  "resumo": "O projeto inscreve o nome do Padre Inácio de Sousa Rolim, sacerdote e educador, no Livro dos Heróis e Heroínas da Pátria. É uma homenagem póstuma sem efeitos financeiros.",
+  "argumentos_favor": [
+    "Defensores afirmam que o padre teve papel importante na educação no sertão nordestino no século 19.",
+    "Apoiadores argumentam que a homenagem valoriza a memória regional."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o livro tem recebido muitos nomes e perde o caráter excepcional.",
+    "Opositores argumentam que a homenagem a líderes religiosos deve ser feita com cautela num Estado laico."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "PB",
+    "CE"
+  ],
+  "confianca": "alta"
+}

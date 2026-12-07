@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria campanha de avaliação periódica e prevenção em saúde da mulher",
+  "resumo": "O projeto institui campanha para incentivar a avaliação completa e periódica da saúde da mulher por profissional de saúde e para conscientizar sobre a prevenção de doenças.",
+  "argumentos_favor": [
+    "Defensores afirmam que a prevenção e o diagnóstico precoce salvam vidas e reduzem custos.",
+    "Apoiadores argumentam que muitas mulheres só procuram atendimento quando a doença está avançada."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que campanhas têm efeito limitado sem ampliar o acesso a consultas e exames.",
+    "Opositores argumentam que a lei repete ações que o SUS já realiza."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

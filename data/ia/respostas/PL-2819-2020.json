@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante atenção à saúde da população negra em epidemias e calamidades",
+  "resumo": "O projeto estabelece medidas para garantir equidade na atenção à saúde da população negra durante epidemias, pandemias, surtos e calamidades públicas. Aplica o Estatuto da Igualdade Racial e a política de saúde da população negra no combate ao racismo institucional.",
+  "argumentos_favor": [
+    "Defensores afirmam que a população negra teve mortalidade maior na pandemia e precisa de atenção específica.",
+    "Apoiadores argumentam que dados e ações dirigidas reduzem desigualdades no atendimento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o SUS já é universal e que critérios por raça podem gerar divisões.",
+    "Opositores argumentam que a lei repete políticas que já existem."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.3,
+    "social": -0.2,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

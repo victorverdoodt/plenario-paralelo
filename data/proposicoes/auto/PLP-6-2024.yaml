@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-6-2024
+titulo: 'PLP 6/2024: Cria procedimento simplificado de desmembramento de municípios para resolver conflitos de limites'
+ementa: Disciplina o processo de desmembramento simplificado de Municípios com o fim exclusivo de solucionar conflitos territoriais.
+resumo: O projeto disciplina um processo simplificado de desmembramento de municípios, com o fim exclusivo de resolver conflitos territoriais entre eles.
+argumentos_favor:
+- Defensores afirmam que conflitos de limites deixam moradores sem saber a qual município pertencem.
+- Apoiadores argumentam que o procedimento simples resolve casos travados há décadas.
+argumentos_contra:
+- Críticos alertam que a regra pode ser usada para mudanças territoriais motivadas por arrecadação.
+- Opositores argumentam que alterações territoriais exigem consulta ampla à população.
+posicao:
+  federacao: 0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 6/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418774
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2390076
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 0212a5eea28e7cff84ea610ab68e875d2aba6d3b541d96b8360e58684e1ce30f
+  gerado_em: 2026-12-07T22:28:59Z
+  confianca: media
+  ajustes: []

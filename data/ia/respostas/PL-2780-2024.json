@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria política nacional de minerais críticos e estratégicos com incentivos fiscais",
+  "resumo": "O projeto institui a Política Nacional de Minerais Críticos e Estratégicos e cria um comitê ligado ao Conselho Nacional de Política Mineral. Prevê fomento à pesquisa, lavra e processamento desses minerais e concede benefícios tributários, como deduções de IRPJ e CSLL e regimes especiais para investimentos e infraestrutura.",
+  "argumentos_favor": [
+    "Defensores afirmam que o Brasil tem grandes reservas de minerais usados na transição energética e precisa atrair investimento para processá-los no país.",
+    "Apoiadores argumentam que uma política nacional dá segurança ao setor e reduz a dependência de cadeias externas."
+  ],
+  "argumentos_contra": [
+    "Críticos alertam que incentivar a mineração pode aumentar os impactos ambientais e os conflitos em territórios sensíveis.",
+    "Opositores apontam que os benefícios fiscais reduzem a arrecadação sem garantia de que o processamento ocorra no Brasil."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.4,
+    "federacao": 0,
+    "mundo": 0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

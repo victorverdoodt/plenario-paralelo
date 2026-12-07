@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite a empresas do Simples recuperar resíduo tributário de exportações",
+  "resumo": "O projeto altera a lei do Simples Nacional para permitir que micro e pequenas empresas exportadoras apurem crédito na devolução de resíduo tributário remanescente na cadeia de produção de bens exportados.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida evita exportar tributos e torna as pequenas empresas mais competitivas.",
+    "Apoiadores argumentam que grandes exportadores já têm mecanismos parecidos."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que o crédito reduz a arrecadação.",
+    "Opositores argumentam que o Simples já é um regime favorecido."
+  ],
+  "posicao": {
+    "economica": 0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.1,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

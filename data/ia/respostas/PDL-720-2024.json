@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova a convenção da OIT sobre promoção da segurança e saúde no trabalho",
+  "resumo": "O projeto aprova o texto da Convenção nº 187 da Organização Internacional do Trabalho, sobre o marco promocional para a segurança e a saúde no trabalho, adotada em 2006. A convenção prevê políticas nacionais de prevenção de acidentes e doenças ocupacionais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a convenção fortalece a prevenção de acidentes de trabalho, que ainda matam milhares por ano.",
+    "Apoiadores argumentam que a adesão alinha o país às boas práticas internacionais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a convenção pode gerar novas obrigações e custos para empregadores.",
+    "Opositores argumentam que a legislação brasileira já trata do tema e a adesão tem efeito limitado."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

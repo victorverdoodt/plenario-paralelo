@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3758-2024
+titulo: 'PL 3758/2024: Permite doar imóveis ociosos do fundo da Previdência'
+ementa: Altera a Lei n° 13.240, de 30 de dezembro de 2015, para incluir hipóteses de destinação não onerosa de imóveis não operacionais do Fundo do Regime Geral de Previdência Social, geridos pela Secretaria do Patrimônio da União.
+resumo: O projeto amplia as hipóteses em que imóveis não operacionais do Fundo do Regime Geral de Previdência Social, administrados pela Secretaria do Patrimônio da União, podem ser destinados sem cobrança.
+argumentos_favor:
+- Defensores afirmam que imóveis abandonados podem servir a políticas sociais e habitacionais.
+- Apoiadores argumentam que a manutenção desses imóveis custa caro ao governo.
+argumentos_contra:
+- Críticos afirmam que os imóveis pertencem ao fundo dos aposentados e deveriam ser vendidos.
+- Opositores argumentam que a doação reduz recursos da Previdência.
+posicao:
+  distribuicao: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direito Civil e Processual Civil
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3758/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459484
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2480281
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: be784198171769b2a68009a3ffe6f05b58a64e039468a8df9ba3297876242e0c
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

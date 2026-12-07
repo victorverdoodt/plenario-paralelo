@@ -1,0 +1,38 @@
+{
+  "titulo": "Cria o Sistema Nacional de Educação para coordenar União, estados e municípios",
+  "resumo": "O projeto institui o Sistema Nacional de Educação, que organiza a colaboração entre União, estados, Distrito Federal e municípios na educação. Cria comissões de pactuação entre os entes, define diretrizes de financiamento com base no Custo Aluno-Qualidade e integra os sistemas nacionais de avaliação.",
+  "argumentos_favor": [
+    "Defensores afirmam que a coordenação entre os entes reduz desigualdades entre redes de ensino e dá continuidade às políticas.",
+    "Apoiadores argumentam que o padrão de Custo Aluno-Qualidade garante um mínimo de financiamento por estudante."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o sistema cria estruturas burocráticas e reduz a autonomia de estados e municípios.",
+    "Opositores alertam que o Custo Aluno-Qualidade pode gerar obrigações de gasto sem fonte definida."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": -0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [
+    {
+      "indicador": "educacao",
+      "tipo": "absoluto",
+      "valor": 0.05,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Prevê a primeira consulta ginecológica para meninas a partir dos 10 anos no SUS",
+  "resumo": "O projeto prevê a oferta, no SUS, da primeira consulta ginecológica a partir dos 10 anos de idade, para promover a saúde reprodutiva e preventiva de meninas.",
+  "argumentos_favor": [
+    "Defensores afirmam que a consulta precoce orienta sobre saúde, previne doenças e pode identificar abusos.",
+    "Apoiadores argumentam que muitas meninas não têm acesso a orientação em casa."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a idade é precoce e o tema deveria ser decidido pela família.",
+    "Opositores argumentam que a atenção primária já pode fazer essa orientação."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": -0.1,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

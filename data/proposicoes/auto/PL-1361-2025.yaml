@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1361-2025
+titulo: 'PL 1361/2025: Torna permanentes os incentivos fiscais à indústria da reciclagem'
+ementa: Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da reciclagem.
+resumo: O projeto altera a lei de incentivo à reciclagem para tornar permanentes os incentivos de imposto de renda a pessoas físicas e empresas que apoiam projetos de tratamento, reutilização e reciclagem de resíduos sólidos.
+argumentos_favor:
+- Defensores afirmam que a reciclagem reduz o lixo em aterros e gera renda para catadores.
+- Apoiadores argumentam que incentivos permanentes dão segurança para investimentos de longo prazo.
+argumentos_contra:
+- Críticos apontam que a renúncia fiscal permanente reduz a arrecadação sem avaliação periódica de resultados.
+- Opositores argumentam que benefícios fiscais devem ter prazo para serem revistos.
+posicao:
+  ambiente: -0.3
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1361/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491321
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2875978
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a4723482fd2266e19d72c4e49c12263cd7cb5954375314de41e88e8076870b1a
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: media
+  ajustes: []

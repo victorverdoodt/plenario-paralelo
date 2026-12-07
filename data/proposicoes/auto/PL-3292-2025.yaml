@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3292-2025
+titulo: 'PL 3292/2025: Transforma cargos vagos no TRT de Mato Grosso sem aumento de despesa'
+ementa: Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 23ª Região  sem aumento de despesas.
+resumo: O projeto transforma cargos vagos do quadro permanente do Tribunal Regional do Trabalho da 23ª Região, em Mato Grosso, em cargos de desembargador, sem aumento de despesa.
+argumentos_favor:
+- Defensores afirmam que o tribunal precisa de mais desembargadores para julgar os recursos.
+- Apoiadores argumentam que a mudança não aumenta a despesa.
+argumentos_contra:
+- Críticos afirmam que transformar cargos de menor custo em cargos de desembargador tende a gerar gastos futuros.
+- Opositores argumentam que a Justiça do Trabalho deveria reduzir sua estrutura.
+posicao: {}
+efeitos: []
+locais:
+- MT
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3292/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2533204
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2951186
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 76744a93f3c3912f9558343b162453336a155261f5cbe1e69a4f55a0bd748749
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

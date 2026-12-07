@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5894-2025
+titulo: 'PL 5894/2025: Institui o Plano Nacional de Cultura para 2025 a 2035'
+ementa: Institui o Plano Nacional de Cultura para o decênio 2025-2035.
+resumo: O projeto aprova o Plano Nacional de Cultura para o decênio 2025-2035, com diretrizes, objetivos e metas da política cultural.
+argumentos_favor:
+- Defensores afirmam que o plano dá previsibilidade e continuidade às políticas culturais.
+- Apoiadores argumentam que as metas permitem acompanhar e cobrar resultados.
+argumentos_contra:
+- Críticos afirmam que planos decenais costumam ter metas não cumpridas por falta de recursos.
+- Opositores argumentam que o plano direciona recursos públicos a prioridades definidas pelo governo da vez.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Arte, Cultura e Religião
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5894/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2586419
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3049235
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e1751480a656b0be5cd8725b5174e64f2ca7ce4537b0e1c37c3bfb6236d6302c
+  gerado_em: 2026-12-07T22:22:53Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-330-2022
+titulo: 'PDL 330/2022: Susta a norma que permite importar amêndoas de cacau da Costa do Marfim'
+ementa: Susta a Instrução Normativa nº 125, de 23 de março de 2021, da Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento, que atualiza os requisitos fitossanitários para a importação de amêndoas fermentadas e secas de cacau produzidas na Costa do Marfim.
+resumo: O projeto susta a instrução normativa do Ministério da Agricultura que atualizou os requisitos fitossanitários para importar amêndoas de cacau fermentadas e secas da Costa do Marfim. Com isso, a importação do produto daquele país deixa de ser autorizada nas condições definidas pela norma.
+argumentos_favor:
+- Defensores afirmam que a importação traz risco de entrada de pragas que podem atingir as lavouras de cacau brasileiras.
+- Apoiadores argumentam que a medida protege os produtores nacionais de cacau, concentrados na Bahia e no Pará.
+argumentos_contra:
+- Críticos afirmam que a decisão sobre requisitos fitossanitários é técnica e cabe ao órgão especializado, não ao Congresso.
+- Opositores apontam que a restrição encarece a matéria-prima da indústria de chocolate e pode gerar disputas comerciais.
+posicao:
+  economica: -0.2
+  mundo: 0.6
+efeitos: []
+locais:
+- BA
+- PA
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 330/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334815
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2205718
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 394a9368c198b6607258b755dab60e9a7533cc26881e43f2f8d877866553a733
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

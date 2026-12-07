@@ -1,0 +1,31 @@
+{
+  "titulo": "Reestrutura a Justiça Federal da 1ª Região e cria turma recursal no Piauí",
+  "resumo": "O projeto reestrutura cargos da magistratura da Justiça Federal da 1ª Região e cria a 2ª Turma Recursal dos Juizados Especiais Federais no Piauí.",
+  "argumentos_favor": [
+    "Defensores afirmam que a turma recursal reduz a espera dos processos de juizados no estado.",
+    "Apoiadores argumentam que a reestruturação ajusta a estrutura à demanda."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a ampliação da estrutura do Judiciário aumenta o gasto com pessoal.",
+    "Opositores argumentam que o momento fiscal pede contenção de despesas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "PI"
+  ],
+  "confianca": "alta"
+}

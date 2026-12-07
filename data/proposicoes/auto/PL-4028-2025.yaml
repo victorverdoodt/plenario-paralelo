@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4028-2025
+titulo: 'PL 4028/2025: Dá atenção especial a crianças com deficiência na prevenção da violência nas escolas'
+ementa: Altera a Lei nº 14.811, de 12 de janeiro de 2024, para dispor sobre a atenção especial à prevenção e combate à violência contra crianças e adolescentes com deficiência na implementação de medidas de proteção à criança e ao adolescente contra a violência nos estabelecimentos educacionais ou similares
+resumo: O projeto altera a lei de proteção de crianças e adolescentes contra a violência em escolas para dar atenção especial à prevenção e ao combate à violência contra estudantes com deficiência.
+argumentos_favor:
+- Defensores afirmam que estudantes com deficiência são mais vulneráveis a violência e bullying.
+- Apoiadores argumentam que a medida reforça a educação inclusiva.
+argumentos_contra:
+- Críticos afirmam que a lei acrescenta pouco às regras existentes.
+- Opositores argumentam que as escolas não têm profissionais suficientes para cumprir as obrigações.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4028/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2547131
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2976680
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: cfa48e57f714ad7669203cea06d43cfd4a86a8928ac43bcf2016e3f4e5066271
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

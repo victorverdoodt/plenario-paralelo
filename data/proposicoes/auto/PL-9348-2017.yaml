@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-9348-2017
+titulo: 'PL 9348/2017: Obriga operadoras e redes sociais a enviar alerta imediato de desaparecimento de criança'
+ementa: Acrescenta dispositivo à Lei no 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente (ECA), para determinar ALERTA IMEDIATO em caso de desaparecimento de criança ou adolescente pelas empresas de telefonia e sites de redes sociais (Âmber Brasileiro).
+resumo: O projeto altera o ECA para obrigar empresas de telefonia e redes sociais a divulgar alerta imediato em caso de desaparecimento de criança ou adolescente, no modelo do Alerta Amber.
+argumentos_favor:
+- Defensores afirmam que as primeiras horas são decisivas para encontrar uma criança desaparecida.
+- Apoiadores argumentam que a estrutura de telefonia e redes sociais alcança muitas pessoas rapidamente e de graça para o Estado.
+argumentos_contra:
+- Críticos alertam que alertas em excesso fazem a população ignorá-los.
+- Opositores argumentam que a obrigação gera custo para as empresas e precisa de critérios para evitar falsos alertas.
+posicao:
+  seguranca: -0.1
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 9348/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166236
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1632777
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2386d86db9fce389c9f346fd0c68c07b5dea4c5bcaf0d982552cfb44647f6b83
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o acordo de livre comércio entre o Mercosul e a EFTA",
+  "resumo": "O projeto aprova o acordo de livre comércio entre o Mercosul e os países da Associação Europeia de Livre Comércio (Suíça, Noruega, Islândia e Liechtenstein), assinado em 2025. O acordo reduz tarifas e cria regras de comércio entre os blocos.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo abre mercados de alta renda para produtos brasileiros, especialmente do agronegócio.",
+    "Apoiadores argumentam que a redução de tarifas barateia máquinas e insumos e aumenta a competitividade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a abertura expõe a indústria nacional à concorrência de produtos europeus.",
+    "Opositores argumentam que regras de propriedade intelectual e compras públicas reduzem a margem de política industrial."
+  ],
+  "posicao": {
+    "economica": 0.4,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.7,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

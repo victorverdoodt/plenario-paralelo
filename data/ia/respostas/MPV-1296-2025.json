@@ -1,0 +1,38 @@
+{
+  "titulo": "Cria programa para revisar benefícios e reduzir filas no INSS e na perícia médica federal",
+  "resumo": "A medida institui o Programa de Gerenciamento de Benefícios no INSS e no Departamento de Perícia Médica Federal. O programa organiza a análise de pedidos represados e a reavaliação e revisão de benefícios previdenciários e assistenciais.",
+  "argumentos_favor": [
+    "Defensores afirmam que o programa reduz o tempo de espera de quem aguarda análise de benefício ou perícia.",
+    "Apoiadores argumentam que revisar benefícios concedidos com irregularidade protege as contas da Previdência para quem tem direito."
+  ],
+  "argumentos_contra": [
+    "Críticos temem que metas de revisão levem ao corte de benefícios de pessoas que ainda precisam deles.",
+    "Opositores afirmam que pagar por produtividade em análises e perícias pode priorizar volume em detrimento da qualidade das decisões."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.3
+  },
+  "efeitos": [
+    {
+      "indicador": "servicos_publicos",
+      "tipo": "absoluto",
+      "valor": 0.2,
+      "defasagem_dias": 90,
+      "duracao_dias": 730,
+      "persistente": false
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

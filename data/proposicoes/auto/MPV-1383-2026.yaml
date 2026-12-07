@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1383-2026
+titulo: 'MPV 1383/2026: Abre crédito extraordinário de R$ 360 milhões para resposta a desastres climáticos'
+ementa: Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica.
+resumo: A medida abre crédito extraordinário de R$ 360 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos vão para entes federados em situação de emergência ou calamidade pública causada por desastres e eventos climáticos.
+argumentos_favor:
+- Defensores afirmam que a ajuda rápida a cidades atingidas por desastres salva vidas e acelera a reconstrução.
+- Apoiadores argumentam que eventos climáticos extremos são imprevisíveis e justificam gasto fora do orçamento.
+argumentos_contra:
+- Críticos apontam que créditos extraordinários ficam fora da meta fiscal.
+- Opositores argumentam que a prevenção de desastres deveria estar prevista no orçamento regular.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1383/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643429
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171692
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e1b2e3a5e5d6c5cfdb506bd7527de6c11621388d4b359e989c3597948c723bca
+  gerado_em: 2026-12-07T22:21:07Z
+  confianca: alta
+  ajustes: []

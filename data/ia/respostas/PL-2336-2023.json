@@ -1,0 +1,29 @@
+{
+  "titulo": "Regulamenta a atividade de condutor de ambulância",
+  "resumo": "O projeto regulamenta a profissão de condutor de ambulância no setor público e privado, com requisitos de formação e atribuições.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regulamentação melhora a segurança no transporte de pacientes.",
+    "Apoiadores argumentam que a categoria precisa de reconhecimento e qualificação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a regulamentação cria barreiras de entrada na profissão.",
+    "Opositores argumentam que exigências novas pesam sobre municípios pequenos."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

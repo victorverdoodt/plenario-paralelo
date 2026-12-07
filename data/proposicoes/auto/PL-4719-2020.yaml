@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4719-2020
+titulo: 'PL 4719/2020: Isenta de tributos federais a doação de medicamentos ao poder público e a entidades beneficentes'
+ementa: >-
+  Dispõe sobre isenção de tributos federais, nos termos do Código Tributário Nacional, para a doação de medicamentos para entidades reconhecidas como de utilidade pública.
+
+
+  NOVA EMENTA: Estabelece a isenção de tributos federais para a doação de medicamentos à União, aos Estados, ao Distrito Federal e aos Municípios, às santas casas de misericórdia, à Cruz Vermelha Brasileira e a entidades beneficentes certificadas na forma da Lei Complementar nº 187, de 16 de dezembro de 2021.
+resumo: O projeto estabelece isenção de tributos federais para a doação de medicamentos à União, estados, municípios, santas casas, Cruz Vermelha e entidades beneficentes certificadas.
+argumentos_favor:
+- Defensores afirmam que hoje é mais barato descartar remédios perto do vencimento do que doá-los, por causa dos tributos.
+- Apoiadores argumentam que a medida amplia o acesso a medicamentos para quem precisa.
+argumentos_contra:
+- Críticos afirmam que a isenção pode ser usada para descarregar estoques de pouco uso com benefício fiscal.
+- Opositores argumentam que a medida reduz a arrecadação.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4719/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263390
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1932403
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 04eca31c280016fac2f0b7afa9b58f1851d436a543805535918d3ae36c22eade
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-480-2023
+titulo: 'PDL 480/2023: Aprova o texto consolidado da convenção de facilitação do tráfego marítimo'
+ementa: Aprova o texto consolidado da Convenção sobre Facilitação do Tráfego Marítimo Internacional (FAL 65), adotada na Organização Marítima Internacional (IMO), conforme emendada pela Resolução FAL.10 (35).
+resumo: O projeto aprova o texto consolidado da Convenção sobre Facilitação do Tráfego Marítimo Internacional (FAL 65), da Organização Marítima Internacional, que padroniza documentos e procedimentos de chegada e saída de navios.
+argumentos_favor:
+- Defensores afirmam que a padronização reduz o tempo de navios nos portos.
+- Apoiadores argumentam que facilita o comércio exterior.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  economica: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 480/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2410603
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2371588
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 65e6e4cea822ff3e61c31ba3ac599e7e8a067faa1333ae52945758e7da4953f3
+  gerado_em: 2026-12-07T22:40:41Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,38 @@
+{
+  "titulo": "Cria a Política Nacional de Indução à Docência na Educação Básica",
+  "resumo": "O projeto institui uma política de acompanhamento e formação de professores iniciantes da educação básica, com mentoria e apoio no começo da carreira.",
+  "argumentos_favor": [
+    "Defensores afirmam que o início da carreira concentra a evasão de professores.",
+    "Apoiadores argumentam que a mentoria melhora a qualidade das aulas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação para estados e municípios não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de princípios e diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [
+    {
+      "indicador": "educacao",
+      "tipo": "absoluto",
+      "valor": 0.03,
+      "defasagem_dias": 365,
+      "duracao_dias": 1095,
+      "persistente": true
+    }
+  ],
+  "locais": [],
+  "confianca": "baixa"
+}

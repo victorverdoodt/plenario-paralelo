@@ -1,0 +1,29 @@
+{
+  "titulo": "Exige ação rescisória para desfazer coisa julgada tributária",
+  "resumo": "O projeto determina que a coisa julgada favorável ao contribuinte só possa ser desfeita por ação rescisória quando o STF decidir em sentido contrário em controle concentrado ou repercussão geral, e não automaticamente.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida protege a segurança jurídica de quem venceu na Justiça.",
+    "Apoiadores argumentam que a perda automática de decisões definitivas surpreende empresas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medida mantém por anos vantagens tributárias que o STF considerou indevidas.",
+    "Opositores argumentam que a regra cria desigualdade entre concorrentes."
+  ],
+  "posicao": {
+    "economica": 0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

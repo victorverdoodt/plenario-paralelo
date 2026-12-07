@@ -1,0 +1,29 @@
+{
+  "titulo": "Endurece o combate ao crime organizado e protege agentes públicos",
+  "resumo": "O projeto altera o crime de associação criminosa, amplia a proteção pessoal de agentes públicos envolvidos no combate ao crime organizado e cria os crimes de obstrução e conspiração para obstrução de ações contra o crime organizado.",
+  "argumentos_favor": [
+    "Defensores afirmam que juízes, promotores e policiais são ameaçados por facções.",
+    "Apoiadores argumentam que a obstrução de investigações precisa de punição específica."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de crimes novos caso a caso fragmenta a legislação penal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0.5,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4333-2025
+titulo: 'PL 4333/2025: Torna mais rápidos os processos de presos em flagrante e amplia a prisão cautelar em crimes violentos'
+ementa: Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal para dar mais celeridade e eficiência aos processos penais decorrentes de prisão em flagrante, e dá outras providências.
+resumo: O projeto altera o Código de Processo Penal para dar mais celeridade aos processos que começam com prisão em flagrante. Também muda os critérios da prisão cautelar nos crimes cometidos com violência ou grave ameaça.
+argumentos_favor:
+- Defensores afirmam que processos mais rápidos reduzem a impunidade e a sensação de insegurança.
+- Apoiadores argumentam que autores de crimes violentos não devem responder em liberdade.
+argumentos_contra:
+- Críticos afirmam que ampliar a prisão cautelar aumenta o número de presos sem condenação.
+- Opositores argumentam que a pressa no processo pode prejudicar o direito de defesa.
+posicao:
+  liberdades: 0.3
+  seguranca: 0.5
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4333/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555110
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2989339
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3452a363b6bdcba86c17a11df19d9335caa2a8c406d0edd0280fbdf7a0881f00
+  gerado_em: 2026-12-07T22:19:07Z
+  confianca: media
+  ajustes: []

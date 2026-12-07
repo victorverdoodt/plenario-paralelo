@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3472-2023
+titulo: 'PL 3472/2023: Torna o laudo de diabetes tipo 1 válido por prazo indeterminado'
+ementa: Dispõe sobre o prazo de validade do Laudo Médico Pericial que atesta o diabetes mellitus tipo 1 (DM1) em âmbito nacional.
+resumo: O projeto define a validade do laudo médico pericial que atesta diabetes mellitus tipo 1, para fins de benefícios e direitos, por ser doença crônica sem cura.
+argumentos_favor:
+- Defensores afirmam que exigir laudos repetidos para uma doença incurável é burocracia inútil.
+- Apoiadores argumentam que a medida poupa tempo de pacientes e do sistema de saúde.
+argumentos_contra:
+- Críticos afirmam que a validade indefinida dificulta revisar a situação de quem recebe benefícios.
+- Opositores argumentam que o tema deveria ser tratado em norma do INSS.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Previdência e Assistência Social
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3472/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373173
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2298359
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5a7456d948921204d60a4542acf8474bd01a38f4d3e501f045ce2a905ada61d8
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

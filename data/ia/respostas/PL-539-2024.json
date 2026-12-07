@@ -1,0 +1,39 @@
+{
+  "titulo": "Permite que empresas aéreas sul-americanas operem voos domésticos na Amazônia Legal",
+  "resumo": "O projeto altera o Código Brasileiro de Aeronáutica para autorizar, em certas hipóteses, que empresas aéreas de países sul-americanos façam voos domésticos dentro da Amazônia Legal.",
+  "argumentos_favor": [
+    "Defensores afirmam que muitas cidades da Amazônia têm poucos voos e preços altíssimos, e a concorrência pode ajudar.",
+    "Apoiadores argumentam que a medida melhora a ligação de comunidades isoladas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que abrir o mercado doméstico a estrangeiras prejudica as empresas e os empregos nacionais.",
+    "Opositores alertam para riscos à soberania e à segurança em uma região sensível."
+  ],
+  "posicao": {
+    "economica": 0.4,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.5,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "AM",
+    "PA",
+    "AC",
+    "RO",
+    "RR",
+    "AP",
+    "MT",
+    "TO",
+    "MA"
+  ],
+  "confianca": "media"
+}

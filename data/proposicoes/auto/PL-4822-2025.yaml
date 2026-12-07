@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4822-2025
+titulo: 'PL 4822/2025: Limita a cobrança de multas de partidos ao órgão partidário que cometeu a infração'
+ementa: Altera a Lei nº 9.096, de 19 de setembro de 1995, para dispor sobre a responsabilidade individualizada de cada órgão dos partidos políticos pela execução de sanções pecuniárias e vedar descontos de cotas do Fundo Partidário de órgãos distintos, regulamentando a forma de cumprimento, parcelamento e fiscalização dessas obrigações, aplicadas aos órgãos nacionais, órgãos estaduais, distrital e municipais das agremiações, de acordo com o artigo 15-A e § 3º do artigo 28 da Lei n.º 9.096, de 19 de setembro de 1995, bem como a decisão do Supremo Tribunal Federal na Ação Direta de Constitucionalidade 31.
+resumo: O projeto altera a Lei dos Partidos Políticos para estabelecer que cada órgão partidário, nacional, estadual ou municipal, responde só pelas próprias sanções financeiras. Proíbe descontar do Fundo Partidário de um órgão as multas de outro e regulamenta parcelamento e fiscalização.
+argumentos_favor:
+- Defensores afirmam que é injusto o diretório nacional pagar por irregularidades de um diretório municipal.
+- Apoiadores argumentam que a regra segue decisão do Supremo sobre responsabilidade individual dos órgãos.
+argumentos_contra:
+- Críticos afirmam que a medida facilita que partidos deixem de pagar multas, concentrando-as em órgãos sem recursos.
+- Opositores argumentam que os partidos legislam em benefício próprio ao aliviar suas punições.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Política, Partidos e Eleições
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4822/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565441
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3009561
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c40327cbe56f03f4b506aa2b5ad8743f630a0cae6e4eea0fd8afd07430c2efad
+  gerado_em: 2026-12-07T22:26:54Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Dá ao Ministério da Agricultura manifestação prévia vinculante sobre normas que afetem espécies de interesse produtivo",
+  "resumo": "O projeto altera a lei de organização dos ministérios para dar ao órgão federal de agricultura competência privativa para análise econômica e manifestação prévia vinculante sobre normas que impactem espécies vegetais e animais de interesse produtivo, inclusive em licenciamento ambiental e biossegurança.",
+  "argumentos_favor": [
+    "Defensores afirmam que normas ambientais têm sido editadas sem considerar o impacto econômico sobre a produção.",
+    "Apoiadores argumentam que a análise prévia dá segurança jurídica ao agronegócio."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que dar poder de veto ao Ministério da Agricultura submete a proteção ambiental e a biossegurança a interesses econômicos.",
+    "Opositores argumentam que a mudança esvazia as competências técnicas de órgãos ambientais e sanitários."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.6,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

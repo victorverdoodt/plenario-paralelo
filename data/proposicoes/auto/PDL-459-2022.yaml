@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-459-2022
+titulo: 'PDL 459/2022: Aprova acordo de cooperação técnica com Fiji'
+ementa: Aprova o texto do Acordo de Cooperação Técnica entre o Governo da República Federativa do Brasil e o Governo da República de Fiji, assinado em Brasília, em 1º de novembro de 2013.
+resumo: O projeto aprova acordo de cooperação técnica entre Brasil e Fiji.
+argumentos_favor:
+- Defensores afirmam que a cooperação amplia a presença do Brasil no Pacífico.
+- Apoiadores argumentam que o país pode compartilhar experiência em agricultura e saúde.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  mundo: -0.2
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 459/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2343478
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2225172
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2df3c2373663d9e7484d28e8f5e48235eb72906fa962d4163bd302a6d3310b65
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

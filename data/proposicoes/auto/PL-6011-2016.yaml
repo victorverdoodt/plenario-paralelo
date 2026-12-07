@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6011-2016
+titulo: 'PL 6011/2016: Cria a Semana Nacional de Atenção à Saúde do Homem'
+ementa: Institui a Semana nacional de atenção à saúde do homem.
+resumo: O projeto institui a Semana Nacional de Atenção à Saúde do Homem, em novembro, com ações de prevenção e promoção da saúde.
+argumentos_favor:
+- Defensores afirmam que homens procuram pouco os serviços de saúde e morrem mais cedo de doenças evitáveis.
+- Apoiadores argumentam que a semana concentra campanhas de prevenção.
+argumentos_contra:
+- Críticos afirmam que a criação de datas, títulos e semanas comemorativas tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6011/2016 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2094946
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1485227
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f3f3a5ae04a0eadf767863d682ad0051189efa6c506d7443b94eea75716580c3
+  gerado_em: 2026-12-07T22:30:46Z
+  confianca: alta
+  ajustes: []

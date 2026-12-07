@@ -1,0 +1,41 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-395-2024
+titulo: 'PDL 395/2024: Aprova o acordo de comércio eletrônico do Mercosul'
+ementa: Aprova o texto do Acordo sobre Comércio Eletrônico do MERCOSUL, firmado em Montevidéu, em 29 de abril de 2021.
+resumo: O projeto aprova o Acordo sobre Comércio Eletrônico do Mercosul, que harmoniza regras sobre contratos e assinaturas eletrônicos, proteção do consumidor online e fluxo de dados entre os países do bloco.
+argumentos_favor:
+- Defensores afirmam que o acordo facilita vendas online entre os países do bloco.
+- Apoiadores argumentam que regras comuns dão segurança a consumidores e empresas.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  economica: 0.2
+  mundo: -0.4
+efeitos:
+- indicador: produtividade
+  tipo: relativo
+  valor: 0.001
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Indústria, Comércio e Serviços
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 395/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473055
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2828714
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6da0db8bb9e2506556cb02781c8e5f20cec1abce77d532e8ad141034be6c4d23
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: baixa
+  ajustes: []

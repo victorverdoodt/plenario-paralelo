@@ -1,0 +1,29 @@
+{
+  "titulo": "Abre crédito extraordinário de R$ 925 milhões para agricultura familiar e segurança alimentar após eventos climáticos",
+  "resumo": "A medida abre crédito extraordinário de cerca de R$ 925 milhões para os ministérios do Desenvolvimento Agrário e do Desenvolvimento Social. Os recursos financiam o fomento à agricultura familiar e ações de segurança alimentar em áreas afetadas por eventos climáticos.",
+  "argumentos_favor": [
+    "Defensores afirmam que agricultores familiares atingidos pelo clima precisam de apoio para voltar a produzir.",
+    "Apoiadores argumentam que garantir alimentos às famílias afetadas é uma emergência."
+  ],
+  "argumentos_contra": [
+    "Críticos apontam que créditos extraordinários ficam fora da meta fiscal e reduzem o controle do Congresso.",
+    "Opositores argumentam que parte das ações é recorrente e deveria estar no orçamento regular."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

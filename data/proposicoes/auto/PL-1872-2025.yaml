@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1872-2025
+titulo: 'PL 1872/2025: Cria fundo para o Ministério Público da União'
+ementa: Cria e estrutura o Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União e dá outras providências.
+resumo: O projeto cria e estrutura o Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União, com receitas próprias para financiar a instituição.
+argumentos_favor:
+- Defensores afirmam que o fundo dá ao órgão recursos estáveis para modernização.
+- Apoiadores argumentam que outros órgãos de Justiça já têm fundos semelhantes.
+argumentos_contra:
+- Críticos afirmam que fundos próprios fogem do controle do orçamento geral.
+- Opositores argumentam que a medida amplia privilégios de uma carreira já bem remunerada.
+posicao:
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direito e Justiça
+- Educação
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1872/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500330
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891843
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a08b9f9aa3801961637508a5b588b4d1890728dc6282a24142a44195b04a16fd
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: media
+  ajustes: []

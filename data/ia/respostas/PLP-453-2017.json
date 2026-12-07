@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite que o Exército execute obras de engenharia sem licitação em casos específicos",
+  "resumo": "O projeto altera a lei complementar das Forças Armadas para permitir que o Exército execute obras e serviços de engenharia sem licitação, em casos como obras públicas inacabadas, infraestrutura de transporte e energia.",
+  "argumentos_favor": [
+    "Defensores afirmam que o Exército tem capacidade técnica e pode concluir obras paradas há anos.",
+    "Apoiadores argumentam que a medida reduz custos e evita abandono de obras."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a dispensa de licitação reduz a concorrência e a transparência.",
+    "Opositores argumentam que o papel das Forças Armadas não é competir com empresas de engenharia."
+  ],
+  "posicao": {
+    "economica": -0.3,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0.1,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

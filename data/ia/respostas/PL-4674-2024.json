@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante exame de ultrassonografia morfológica para gestantes no SUS",
+  "resumo": "O projeto torna obrigatória a oferta do exame de ultrassonografia morfológica na rede pública de saúde, como parte do pré-natal, e prevê campanhas educativas. O objetivo é o diagnóstico precoce de má-formação fetal.",
+  "argumentos_favor": [
+    "Defensores afirmam que o exame permite planejar o parto e o tratamento de bebês com má-formação.",
+    "Apoiadores argumentam que o exame já é padrão na rede privada e deve chegar a todas as gestantes."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que muitos municípios não têm aparelhos nem especialistas para cumprir a obrigação.",
+    "Opositores argumentam que a lei cria despesa sem fonte de recursos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

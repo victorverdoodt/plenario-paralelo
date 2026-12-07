@@ -1,0 +1,31 @@
+{
+  "titulo": "Transforma cargos vagos no TRT da 2ª Região sem aumento de despesa",
+  "resumo": "O projeto transforma cargos vagos do quadro permanente do Tribunal Regional do Trabalho da 2ª Região, em São Paulo, sem aumento de despesas.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tribunal adapta sua estrutura às necessidades atuais.",
+    "Apoiadores argumentam que a mudança não aumenta o gasto."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a ampliação da estrutura do Judiciário aumenta o gasto com pessoal.",
+    "Opositores argumentam que o momento fiscal pede contenção de despesas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "SP"
+  ],
+  "confianca": "alta"
+}

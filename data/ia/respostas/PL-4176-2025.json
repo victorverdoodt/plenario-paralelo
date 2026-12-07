@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta as penas de homicídio e lesão corporal contra agentes do Estado",
+  "resumo": "O projeto altera o Código Penal e a Lei de Crimes Hediondos para aumentar as penas de homicídio e lesão corporal praticados contra agentes de segurança e outros agentes do Estado, ampliando as hipóteses de crime hediondo.",
+  "argumentos_favor": [
+    "Defensores afirmam que a proteção reforçada desestimula ataques a policiais e agentes públicos.",
+    "Apoiadores argumentam que quem ataca o agente do Estado ataca a própria autoridade da lei."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.5,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Susta a norma que permite importar amêndoas de cacau da Costa do Marfim",
+  "resumo": "O projeto susta a instrução normativa do Ministério da Agricultura que atualizou os requisitos fitossanitários para importar amêndoas de cacau fermentadas e secas da Costa do Marfim. Com isso, a importação do produto daquele país deixa de ser autorizada nas condições definidas pela norma.",
+  "argumentos_favor": [
+    "Defensores afirmam que a importação traz risco de entrada de pragas que podem atingir as lavouras de cacau brasileiras.",
+    "Apoiadores argumentam que a medida protege os produtores nacionais de cacau, concentrados na Bahia e no Pará."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a decisão sobre requisitos fitossanitários é técnica e cabe ao órgão especializado, não ao Congresso.",
+    "Opositores apontam que a restrição encarece a matéria-prima da indústria de chocolate e pode gerar disputas comerciais."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.6,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "BA",
+    "PA"
+  ],
+  "confianca": "media"
+}

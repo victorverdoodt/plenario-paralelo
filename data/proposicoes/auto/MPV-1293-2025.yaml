@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1293-2025
+titulo: 'MPV 1293/2025: Reajusta os soldos dos militares das Forças Armadas'
+ementa: Altera a Lei nº 13.954, de 16 de dezembro de 2019, para dispor sobre os soldos dos militares das Forças Armadas.
+resumo: A medida provisória altera a lei de reestruturação da carreira militar para reajustar os soldos dos militares das Forças Armadas.
+argumentos_favor:
+- Defensores afirmam que o reajuste repõe perdas com a inflação.
+- Apoiadores argumentam que a carreira militar tem restrições que justificam a remuneração.
+argumentos_contra:
+- Críticos afirmam que o reajuste pesa nas contas em momento de ajuste fiscal.
+- Opositores argumentam que militares tiveram tratamento mais favorável que outros servidores na reforma da previdência.
+posicao:
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1293/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490699
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2886081
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1edb40a89a4318ccf1d02c9b69f161da8c9c3568396f307c2f7e3c18e6d2b94e
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

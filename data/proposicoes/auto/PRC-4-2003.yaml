@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-4-2003
+titulo: 'PRC 4/2003: Cria o Grupo Parlamentar do Turismo'
+ementa: Cria o Grupo Parlamentar do Turismo.
+resumo: O projeto de resolução cria na Câmara dos Deputados o Grupo Parlamentar do Turismo, para acompanhar e debater políticas do setor.
+argumentos_favor:
+- Defensores afirmam que o grupo dá voz a um setor importante para emprego e renda.
+- Apoiadores argumentam que facilita a articulação de propostas para o turismo.
+argumentos_contra:
+- Críticos afirmam que grupos parlamentares têm pouco efeito prático.
+- Opositores argumentam que a multiplicação de grupos dispersa a atuação da Casa.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Turismo
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 4/2003 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=104402
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=113793
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c46c331d209f79c166680f6155eb63fa3ea416c9bc48e2786e022a741033cfa5
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de coprodução de cinema e audiovisual entre Brasil e França",
+  "resumo": "O projeto aprova o acordo de coprodução cinematográfica e audiovisual entre Brasil e França, de 2017. Obras coproduzidas passam a ser tratadas como nacionais nos dois países, com acesso aos respectivos incentivos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a coprodução amplia o financiamento e a distribuição de filmes brasileiros na Europa.",
+    "Apoiadores argumentam que o acordo fortalece o intercâmbio cultural."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que recursos de fomento nacional podem acabar financiando produções estrangeiras.",
+    "Opositores argumentam que o impacto prático é pequeno."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

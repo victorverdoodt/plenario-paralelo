@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3984-2025
+titulo: 'PL 3984/2025: Cria a Lei da Dignidade Sexual com penas maiores e medidas de prevenção da violência sexual'
+ementa: Institui a Lei da Dignidade Sexual; altera o Decreto-Lei nº 2.848/1940 (Código Penal), a Lei nº 7.210/1984 (Lei de Execução Penal), a Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente), a Lei nº 8.072/1990 (Lei dos Crimes Hediondos), a Lei nº 10.406/2002 (Código Civil), e dá outras providências.
+resumo: O projeto institui a Lei da Dignidade Sexual e altera o Código Penal, a Lei de Execução Penal, o ECA, a Lei dos Crimes Hediondos e o Código Civil. Endurece a responsabilização por crimes sexuais contra mulheres, crianças e adolescentes e cria ações educativas de prevenção.
+argumentos_favor:
+- Defensores afirmam que a lei reforça a proteção de mulheres, crianças e adolescentes contra a violência sexual.
+- Apoiadores argumentam que combinar punição mais dura com educação preventiva enfrenta o problema por dois lados.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem pouco efeito sobre crimes que raramente são denunciados.
+- Opositores argumentam que mudanças amplas em várias leis ao mesmo tempo podem criar contradições e insegurança jurídica.
+posicao:
+  social: 0.2
+  seguranca: 0.6
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Civil e Processual Civil
+- Direito Penal e Processual Penal
+- Direito e Justiça
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3984/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545048
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2973838
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8545e8f84f1bd50f36cf60a0d0152707828c3f554830e3cdba860e521fa9e765
+  gerado_em: 2026-12-07T21:44:46Z
+  confianca: media
+  ajustes: []

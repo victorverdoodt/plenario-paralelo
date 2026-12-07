@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-769-2024
+titulo: 'PL 769/2024: Cria funções comissionadas no Supremo Tribunal Federal'
+ementa: Dispõe sobre a criação de funções comissionadas no Quadro de Pessoal do Supremo Tribunal Federal.
+resumo: O projeto cria funções comissionadas no quadro de pessoal do Supremo Tribunal Federal.
+argumentos_favor:
+- Defensores afirmam que o tribunal precisa de estrutura para suas atribuições.
+- Apoiadores argumentam que funções comissionadas são preenchidas por servidores já concursados.
+argumentos_contra:
+- Críticos afirmam que a criação de funções comissionadas aumenta o gasto com pessoal.
+- Opositores argumentam que o momento fiscal pede contenção de despesas.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 769/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421211
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2395488
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5c272f0ad75ddf4a507df05037108af7185f9ff3f90c9b878aa18468321dc0bc
+  gerado_em: 2026-12-07T22:39:02Z
+  confianca: alta
+  ajustes: []

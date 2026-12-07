@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4689-2025
+titulo: 'PL 4689/2025: Dá a Jaguariúna (SP) o título de Capital Country do Brasil'
+ementa: Reconhece a cidade de Jaguariúna, localizada no Estado de São Paulo, como a “Capital Country do Brasil”.
+resumo: O projeto confere à cidade de Jaguariúna, em São Paulo, o título de Capital Country do Brasil. É um reconhecimento simbólico.
+argumentos_favor:
+- Defensores afirmam que a cidade é referência em eventos de rodeio e cultura country.
+- Apoiadores argumentam que o título estimula o turismo local.
+argumentos_contra:
+- Críticos afirmam que a criação de datas e títulos comemorativos tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais:
+- SP
+temas:
+- Arte, Cultura e Religião
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4689/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562764
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003921
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 526b78fbdcfdbb020716455edeaad69c79075a9c584608725aaae29cc3587e02
+  gerado_em: 2026-12-07T22:25:00Z
+  confianca: alta
+  ajustes: []

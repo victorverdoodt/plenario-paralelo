@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova a adesão do Brasil à convenção internacional sobre reciclagem segura de navios",
+  "resumo": "O projeto aprova o texto da Convenção Internacional de Hong Kong de 2009 para a reciclagem segura e ambientalmente adequada de navios, para adesão do Brasil. A convenção define regras para o desmonte de navios em fim de vida.",
+  "argumentos_favor": [
+    "Defensores afirmam que a convenção protege trabalhadores e o meio ambiente no desmonte de navios.",
+    "Apoiadores argumentam que a adesão pode atrair a atividade de reciclagem naval para estaleiros brasileiros que cumpram os padrões."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as exigências podem aumentar custos para armadores e estaleiros nacionais.",
+    "Opositores argumentam que a fiscalização das regras exigirá estrutura que o país ainda não tem."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.3,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}
