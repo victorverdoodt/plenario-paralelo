@@ -1,0 +1,29 @@
+{
+  "titulo": "Garante o piso do magistério a professores temporários",
+  "resumo": "O projeto altera a lei do piso salarial do magistério para assegurar o piso nacional também aos professores da educação básica contratados temporariamente.",
+  "argumentos_favor": [
+    "Defensores afirmam que temporários fazem o mesmo trabalho e recebem menos.",
+    "Apoiadores argumentam que a medida reduz o uso de contratos temporários para pagar menos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a medida pesa nas contas de estados e municípios.",
+    "Opositores argumentam que a União impõe gasto sem oferecer a fonte de recursos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.3
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

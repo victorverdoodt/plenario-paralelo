@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui gestão de riscos climáticos na política da agricultura familiar",
+  "resumo": "O projeto altera a lei da agricultura familiar e o Programa de Fomento às Atividades Produtivas Rurais para incluir o planejamento e a gestão de riscos de eventos climáticos extremos.",
+  "argumentos_favor": [
+    "Defensores afirmam que secas e enchentes atingem primeiro o pequeno produtor.",
+    "Apoiadores argumentam que o planejamento prévio reduz perdas e custos de socorro."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei de diretrizes muda pouco sem recursos.",
+    "Opositores argumentam que o tema já cabe nos programas existentes."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Regula influenciadores digitais e exige autorização judicial para crianças em conteúdo pago",
+  "resumo": "O projeto define a atividade de influência digital, exige autorização judicial para a participação remunerada de crianças em gravações audiovisuais e estabelece regras de publicidade, uso de imagem e obrigações para agentes e plataformas.",
+  "argumentos_favor": [
+    "Defensores afirmam que crianças vêm sendo exploradas comercialmente em redes sociais.",
+    "Apoiadores argumentam que o consumidor tem direito de saber quando um conteúdo é publicidade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a regulação cria burocracia para uma atividade nova e dinâmica.",
+    "Opositores argumentam que a exigência de autorização judicial sobrecarrega a Justiça e interfere na decisão das famílias."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": 0,
+    "social": 0.1,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

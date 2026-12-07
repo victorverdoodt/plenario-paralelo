@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-743-2023
+titulo: 'PL 743/2023: Permite o transporte escolar de alunos e professores'
+ementa: Altera os arts. 10 e 11 da Lei no 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional, para possibilitar o transporte escolar de alunos e professores.
+resumo: O projeto altera a LDB para permitir que o transporte escolar oferecido por estados e municípios leve também os professores.
+argumentos_favor:
+- Defensores afirmam que professores de escolas rurais enfrentam dificuldade de acesso.
+- Apoiadores argumentam que o veículo já faz o trajeto e a mudança custa pouco.
+argumentos_contra:
+- Críticos afirmam que o uso por adultos pode reduzir vagas para os alunos.
+- Opositores argumentam que a decisão deveria ser local, sem lei federal.
+posicao:
+  orcamento: 0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Educação
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 743/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349629
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2238475
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8c67db6632b5d2087c624972b879888133335689cda034eb51598f6df64ddec3
+  gerado_em: 2026-12-07T22:33:24Z
+  confianca: alta
+  ajustes: []

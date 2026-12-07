@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-625-2025
+titulo: 'PL 625/2025: Cria o Selo Compromisso com a Primeiríssima Infância'
+ementa: Institui o “Selo Compromisso com a Primeiríssima Infância”.
+resumo: O projeto institui um selo de reconhecimento para entidades e municípios que adotem boas práticas de cuidado com crianças na primeiríssima infância.
+argumentos_favor:
+- Defensores afirmam que o selo incentiva políticas para os primeiros anos de vida.
+- Apoiadores argumentam que o reconhecimento público estimula a adesão voluntária.
+argumentos_contra:
+- Críticos afirmam que selos honoríficos têm efeito prático pequeno.
+- Opositores argumentam que o Congresso deveria priorizar financiamento das políticas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Direitos Humanos e Minorias
+- Educação
+- Finanças Públicas e Orçamento
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 625/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485142
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2859465
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 41d3babeb548bbad94d54ea1b449b7812afd56a49b7de711426f8df39ce55bc4
+  gerado_em: 2026-12-07T22:33:24Z
+  confianca: alta
+  ajustes: []

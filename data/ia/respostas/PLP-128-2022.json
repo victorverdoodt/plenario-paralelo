@@ -1,0 +1,29 @@
+{
+  "titulo": "Reserva parte do Fundo Penitenciário para capacitação de policiais penais",
+  "resumo": "O projeto altera a lei do Fundo Penitenciário Nacional para fixar um percentual mínimo de aplicação na capacitação continuada dos servidores do sistema penitenciário e dos policiais penais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a formação dos agentes melhora a gestão dos presídios.",
+    "Apoiadores argumentam que a capacitação reduz violência e fugas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a vinculação engessa o uso do fundo.",
+    "Opositores argumentam que a prioridade deveria ser a abertura de vagas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.1,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-342-2024
+titulo: 'PDL 342/2024: Aprova acordo de proteção de informações sigilosas com a Itália'
+ementa: Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República Italiana sobre Proteção Mútua de Informações Classificadas, assinado em Brasília, em 4 de julho de 2023.
+resumo: O projeto aprova acordo entre Brasil e Itália sobre proteção mútua de informações classificadas.
+argumentos_favor:
+- Defensores afirmam que o acordo viabiliza projetos de defesa com a Itália.
+- Apoiadores argumentam que dá segurança à troca de informações sensíveis.
+argumentos_contra:
+- Críticos afirmam que acordos de sigilo reduzem a transparência sobre a cooperação militar e de inteligência.
+- Opositores argumentam que o controle do Congresso sobre o que é classificado como sigiloso é fraco.
+posicao:
+  mundo: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Ciência, Tecnologia e Inovação
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 342/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456108
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2471628
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f34a5da9d0838aab6a273a3fbe36b6b6eb831c9c42bbdfd96ddbce922f7920d6
+  gerado_em: 2026-12-07T22:33:24Z
+  confianca: alta
+  ajustes: []

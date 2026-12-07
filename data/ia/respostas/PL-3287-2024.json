@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria protocolo de proteção a crianças em casos de violência virtual",
+  "resumo": "O projeto institui um protocolo de atendimento e intervenção imediata para prevenir e proteger crianças e adolescentes quando houver suspeita de violência em ambientes virtuais.",
+  "argumentos_favor": [
+    "Defensores afirmam que aliciamento e abuso pela internet exigem resposta rápida e coordenada.",
+    "Apoiadores argumentam que um protocolo único orienta escolas, conselhos tutelares e polícia."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que protocolos definidos em lei engessam a atuação dos órgãos.",
+    "Opositores argumentam que faltam estrutura e pessoal para aplicá-lo."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

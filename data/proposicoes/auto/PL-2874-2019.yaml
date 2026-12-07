@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2874-2019
+titulo: 'PL 2874/2019: Cria a política nacional contra o desperdício de alimentos'
+ementa: Institui a Política Nacional de Combate à Perda e ao Desperdício de Alimentos (PNCPDA), cria o Selo Doador de Alimentos, altera a Lei nº 9.249, de 26 de dezembro de 1995, e revoga a Lei nº 14.016, de 23 de junho de 2020.
+resumo: O projeto institui a Política Nacional de Combate à Perda e ao Desperdício de Alimentos, cria o Selo Doador de Alimentos, amplia a dedução fiscal de doações de alimentos por empresas e revoga a lei emergencial de doações de 2020.
+argumentos_favor:
+- Defensores afirmam que o país desperdiça muita comida enquanto milhões passam fome.
+- Apoiadores argumentam que a segurança jurídica e o incentivo fiscal estimulam a doação.
+argumentos_contra:
+- Críticos apontam que a dedução fiscal reduz a arrecadação.
+- Opositores argumentam que a política depende de logística que o texto não financia.
+posicao:
+  distribuicao: -0.2
+  ambiente: 0.1
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+- Indústria, Comércio e Serviços
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2874/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465241
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2531966
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 199f8c8e3c34f07029e474fb4111ca1f0d3ba19acf37753758c2c5ea98d0ce9c
+  gerado_em: 2026-12-07T22:33:24Z
+  confianca: media
+  ajustes: []

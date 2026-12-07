@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a Política Nacional de Linguagem Simples na administração pública",
+  "resumo": "O projeto institui a Política Nacional de Linguagem Simples, que obriga órgãos e entidades da administração pública de todos os entes federativos a comunicar-se com o cidadão em linguagem clara e acessível.",
+  "argumentos_favor": [
+    "Defensores afirmam que textos claros facilitam o acesso a serviços e direitos.",
+    "Apoiadores argumentam que a linguagem simples reduz erros, recursos e atendimentos desnecessários."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a obrigação nacional interfere na organização de estados e municípios.",
+    "Opositores argumentam que a simplificação pode prejudicar a precisão de documentos técnicos e jurídicos."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0.2,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

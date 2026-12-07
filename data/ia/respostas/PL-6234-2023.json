@@ -1,0 +1,29 @@
+{
+  "titulo": "Prioriza a investigação de mortes violentas de crianças e adolescentes",
+  "resumo": "O projeto dá prioridade de tramitação a investigações e processos de mortes violentas intencionais, consumadas ou tentadas, de crianças e adolescentes, e cria um sistema unificado de monitoramento dessas mortes.",
+  "argumentos_favor": [
+    "Defensores afirmam que a demora na investigação gera impunidade.",
+    "Apoiadores argumentam que dados unificados orientam a prevenção."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que prioridades legais se multiplicam e perdem efeito.",
+    "Opositores argumentam que o problema é a falta de estrutura das polícias, não a ordem de tramitação."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

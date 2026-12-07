@@ -1,0 +1,31 @@
+{
+  "titulo": "Transfere a sede do governo federal para Belém durante a COP 30",
+  "resumo": "O projeto transfere temporariamente a sede do governo federal para Belém, no Pará, entre 11 e 21 de novembro de 2025, durante a Conferência do Clima da ONU.",
+  "argumentos_favor": [
+    "Defensores afirmam que a medida simboliza o compromisso do país com a Amazônia e a COP 30.",
+    "Apoiadores argumentam que facilita a presença das autoridades na conferência."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a transferência é simbólica e gera custos.",
+    "Opositores argumentam que a medida tem caráter de propaganda."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "PA"
+  ],
+  "confianca": "alta"
+}

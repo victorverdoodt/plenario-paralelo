@@ -1,0 +1,29 @@
+{
+  "titulo": "Torna crime o exercício ilegal da medicina veterinária",
+  "resumo": "O projeto inclui no Código Penal o exercício ilegal da profissão de médico veterinário entre os crimes de exercício ilegal de profissão da saúde.",
+  "argumentos_favor": [
+    "Defensores afirmam que falsos veterinários colocam em risco animais e a saúde pública.",
+    "Apoiadores argumentam que a profissão lida com doenças transmissíveis a humanos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criminalização é excessiva para o que poderia ser infração administrativa.",
+    "Opositores argumentam que pode atingir práticas tradicionais no meio rural."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

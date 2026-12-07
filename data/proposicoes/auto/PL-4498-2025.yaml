@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4498-2025
+titulo: 'PL 4498/2025: Cria cooperação entre órgãos de controle e de persecução penal'
+ementa: Estabelece mecanismos de atuação colaborativa entre os órgãos de fiscalização e controle e os órgãos de persecução penal.
+resumo: O projeto estabelece mecanismos de atuação conjunta e troca de informações entre órgãos de fiscalização e controle, como tribunais de contas e Receita, e órgãos de investigação e acusação penal.
+argumentos_favor:
+- Defensores afirmam que a troca de dados acelera o combate à corrupção e à lavagem de dinheiro.
+- Apoiadores argumentam que a falta de coordenação hoje deixa crimes sem investigação.
+argumentos_contra:
+- Críticos afirmam que o compartilhamento amplo de dados ameaça o sigilo fiscal e bancário.
+- Opositores argumentam que a medida precisa de controle judicial para evitar abusos.
+posicao:
+  liberdades: -0.1
+  seguranca: 0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4498/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2558704
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2995736
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 84128dd42e1993d4903c812e746477768597598bf68edfa0aac7de09b56e7877
+  gerado_em: 2026-12-07T22:33:24Z
+  confianca: media
+  ajustes: []

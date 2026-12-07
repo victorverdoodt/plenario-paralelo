@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2562-2025
+titulo: 'PL 2562/2025: Inclui o Dia Internacional das Meninas no calendário nacional'
+ementa: Institui a data 11 de outubro o Dia Internacional das Meninas no calendário nacional celebrado oficialmente pela Organização das Nações Unidas (ONU) desde 19 de dezembro de 2011, através da Resolução 66/170 da Assembleia Geral.
+resumo: O projeto inclui no calendário oficial o dia 11 de outubro como Dia Internacional das Meninas, data instituída pela ONU em 2011.
+argumentos_favor:
+- Defensores afirmam que a data chama atenção para a desigualdade enfrentada por meninas.
+- Apoiadores argumentam que a medida alinha o Brasil ao calendário da ONU.
+argumentos_contra:
+- Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2562/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2516804
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2918859
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: efc0e7585eccaeb76e9cdb502309c865f204f9f4a3ac31f2464bc0b7ded05b4d
+  gerado_em: 2026-12-07T22:33:24Z
+  confianca: alta
+  ajustes: []

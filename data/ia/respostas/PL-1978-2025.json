@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta a pena de maus-tratos contra pessoa com deficiência",
+  "resumo": "O projeto altera o Código Penal para aumentar a pena do crime de maus-tratos quando praticado contra pessoa com deficiência.",
+  "argumentos_favor": [
+    "Defensores afirmam que pessoas com deficiência são mais expostas a abusos de cuidadores.",
+    "Apoiadores argumentam que a lei deve dar proteção proporcional à vulnerabilidade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de agravantes caso a caso torna o sistema de penas desproporcional."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

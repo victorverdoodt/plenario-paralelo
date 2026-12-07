@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2694-2015
+titulo: 'PL 2694/2015: Permite terceirizar atividades nos presídios'
+ementa: Altera a Lei n° 7.210, de 11 de julho de 1984, para dispor sobre a execução indireta de atividades desenvolvidas nos estabelecimentos penais, e dá outras providências.
+resumo: O projeto altera a Lei de Execução Penal para permitir a execução indireta, por empresas contratadas, de atividades dos estabelecimentos penais, como serviços de apoio e assistência.
+argumentos_favor:
+- Defensores afirmam que a terceirização reduz custos e melhora a gestão dos presídios.
+- Apoiadores argumentam que libera os policiais penais para a segurança.
+argumentos_contra:
+- Críticos afirmam que a privatização da execução penal cria interesse econômico no encarceramento.
+- Opositores argumentam que atividades de custódia devem ficar com o Estado.
+posicao:
+  economica: 0.3
+  seguranca: 0.1
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2694/2015 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1672171
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1373889
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 34b01b57c75e4f6d608d332c65279876df7143c42f9284bd31bf06fd273ab0bf
+  gerado_em: 2026-12-07T22:33:24Z
+  confianca: media
+  ajustes: []

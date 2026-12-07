@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o acordo da ONU sobre biodiversidade marinha em alto-mar",
+  "resumo": "O projeto aprova o Acordo BBNJ, no marco da Convenção da ONU sobre o Direito do Mar, sobre conservação e uso sustentável da diversidade biológica marinha em áreas além da jurisdição nacional, que prevê áreas protegidas em alto-mar e repartição de benefícios de recursos genéticos.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo cria pela primeira vez proteção para o alto-mar.",
+    "Apoiadores argumentam que a repartição de benefícios favorece países em desenvolvimento."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as regras podem limitar a pesca e a pesquisa.",
+    "Opositores argumentam que a governança global reduz a autonomia dos países."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.4,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

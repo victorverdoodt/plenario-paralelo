@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3444-2023
+titulo: 'PL 3444/2023: Regula influenciadores digitais e exige autorização judicial para crianças em conteúdo pago'
+ementa: Define a atividade de influência em meio eletrônico, altera a Lei 8.069, de 13 de julho de 1990 para impor a necessidade de autorização judicial para participação de crianças em gravações audiovisuais a título oneroso, estabelece regras relativas a publicidade e uso de imagem e obrigações para agentes e provedores digitais.
+resumo: O projeto define a atividade de influência digital, exige autorização judicial para a participação remunerada de crianças em gravações audiovisuais e estabelece regras de publicidade, uso de imagem e obrigações para agentes e plataformas.
+argumentos_favor:
+- Defensores afirmam que crianças vêm sendo exploradas comercialmente em redes sociais.
+- Apoiadores argumentam que o consumidor tem direito de saber quando um conteúdo é publicidade.
+argumentos_contra:
+- Críticos afirmam que a regulação cria burocracia para uma atividade nova e dinâmica.
+- Opositores argumentam que a exigência de autorização judicial sobrecarrega a Justiça e interfere na decisão das famílias.
+posicao:
+  economica: -0.2
+  social: 0.1
+efeitos: []
+locais: []
+temas:
+- Comunicações
+- Direitos Humanos e Minorias
+- Indústria, Comércio e Serviços
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3444/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372913
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2297483
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6de8f7a15b400cda62450f904d15ea1a849af90ba2c6aaf935946d1ef3eccc32
+  gerado_em: 2026-12-07T22:33:24Z
+  confianca: media
+  ajustes: []

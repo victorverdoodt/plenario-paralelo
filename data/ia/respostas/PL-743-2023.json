@@ -1,0 +1,29 @@
+{
+  "titulo": "Permite o transporte escolar de alunos e professores",
+  "resumo": "O projeto altera a LDB para permitir que o transporte escolar oferecido por estados e municípios leve também os professores.",
+  "argumentos_favor": [
+    "Defensores afirmam que professores de escolas rurais enfrentam dificuldade de acesso.",
+    "Apoiadores argumentam que o veículo já faz o trajeto e a mudança custa pouco."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o uso por adultos pode reduzir vagas para os alunos.",
+    "Opositores argumentam que a decisão deveria ser local, sem lei federal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}
