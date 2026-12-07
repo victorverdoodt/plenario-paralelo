@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4911-2025
+titulo: 'PL 4911/2025: Muda a aferição da idade para candidatura e prevê panfletos em Braille'
+ementa: Altera a Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para disciplinar a aferição da idade de elegibilidade e para dispor sobre o uso de panfletos em sistema Braille nas campanhas eleitorais dos candidatos aos cargos majoritários.
+resumo: O projeto altera a Lei das Eleições para definir quando se afere a idade mínima de elegibilidade e para prever panfletos em Braille nas campanhas para cargos majoritários.
+argumentos_favor:
+- Defensores afirmam que a regra de idade evita dúvidas e disputas judiciais.
+- Apoiadores argumentam que panfletos em Braille incluem eleitores com deficiência visual.
+argumentos_contra:
+- Críticos afirmam que mudanças na lei eleitoral perto das eleições geram insegurança.
+- Opositores argumentam que a obrigação aumenta custos de campanha.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Política, Partidos e Eleições
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4911/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2566553
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3011251
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c401fcc672eafe999b3e70453153e2d8d796eaa31baa191e233fac88755587c3
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2000-2021
+titulo: 'PL 2000/2021: Reconhece o Cais do Valongo como patrimônio afro-brasileiro'
+ementa: Reconhece o sítio arqueológico Cais do Valongo, na região portuária do Município do Rio de Janeiro, como patrimônio histórico-cultural afro-brasileiro essencial a` formação da identidade nacional e estabelece diretrizes para a sua especial proteção em decorrência do título de Patrimônio Mundial da Humanidade pela Unesco.
+resumo: O projeto reconhece o sítio arqueológico Cais do Valongo, no Rio de Janeiro, maior porto de desembarque de africanos escravizados nas Américas, como patrimônio histórico-cultural afro-brasileiro e define diretrizes para sua proteção.
+argumentos_favor:
+- Defensores afirmam que o local é memória essencial da escravidão no Brasil.
+- Apoiadores argumentam que a proteção cumpre compromissos assumidos com a Unesco.
+argumentos_contra:
+- Críticos afirmam que o reconhecimento sem recursos muda pouco a conservação do sítio.
+- Opositores argumentam que o tema cabe ao Iphan e à prefeitura.
+posicao:
+  social: -0.2
+efeitos: []
+locais:
+- RJ
+temas:
+- Arte, Cultura e Religião
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2000/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2309050
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2112498
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7f927ffb44e67a307048eb470987fe49a0eb9a6b355a2a257c78756682facfc0
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

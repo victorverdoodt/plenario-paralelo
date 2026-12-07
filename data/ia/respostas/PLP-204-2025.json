@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria regras para projetos estratégicos de defesa nacional",
+  "resumo": "O projeto define o que são projetos estratégicos de defesa nacional e cria regras para dar previsibilidade ao seu financiamento ao longo dos anos, como os programas de submarinos, caças e blindados.",
+  "argumentos_favor": [
+    "Defensores afirmam que cortes anuais atrasam projetos de defesa e encarecem os contratos.",
+    "Apoiadores argumentam que a indústria de defesa gera tecnologia e empregos qualificados."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que blindar gastos de defesa reduz a flexibilidade do orçamento.",
+    "Opositores argumentam que a medida cria privilégio para um setor em meio a cortes sociais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}

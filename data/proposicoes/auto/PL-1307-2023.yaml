@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1307-2023
+titulo: 'PL 1307/2023: Endurece o combate ao crime organizado e protege agentes públicos'
+ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre o crime de associação criminosa, a Lei nº 12.694, de 24 de julho de 2012, para ampliar a proteção pessoal dos agentes públicos ou processuais envolvidos no combate ao crime organizado, e a Lei nº 12.850, de 2 de agosto de 2013, para tipificar as condutas de obstrução de ações contra o crime organizado e de conspiração para obstrução de ações contra o crime organizado.
+resumo: O projeto altera o crime de associação criminosa, amplia a proteção pessoal de agentes públicos envolvidos no combate ao crime organizado e cria os crimes de obstrução e conspiração para obstrução de ações contra o crime organizado.
+argumentos_favor:
+- Defensores afirmam que juízes, promotores e policiais são ameaçados por facções.
+- Apoiadores argumentam que a obstrução de investigações precisa de punição específica.
+argumentos_contra:
+- Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.
+- Opositores argumentam que a criação de crimes novos caso a caso fragmenta a legislação penal.
+posicao:
+  liberdades: 0.1
+  seguranca: 0.5
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1307/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2365184
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2278549
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e1e552d1aa36454345d52435c22815271b0334d90abac01a62f220ef9b8a2026
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Altera a lei do Sistema Único de Segurança Pública",
+  "resumo": "O projeto altera a lei do Sistema Único de Segurança Pública e da Política Nacional de Segurança Pública e Defesa Social, além de leis do Fundo Penitenciário e do Fundo Nacional de Segurança Pública, mudando regras de integração e financiamento das forças de segurança.",
+  "argumentos_favor": [
+    "Defensores afirmam que a integração entre as polícias melhora o combate ao crime.",
+    "Apoiadores argumentam que o financiamento previsível ajuda estados e municípios."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei concentra decisões na União.",
+    "Opositores argumentam que a integração depende de gestão, não de lei."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": -0.1,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Inclui escolas federais nos programas de transporte e alimentação escolar",
+  "resumo": "O projeto altera as leis do PNATE e do PNAE para incluir as escolas da Rede Federal de Educação Profissional e demais escolas federais nos programas de apoio ao transporte e alimentação escolar.",
+  "argumentos_favor": [
+    "Defensores afirmam que alunos de institutos federais ficam sem os benefícios dados a outras redes.",
+    "Apoiadores argumentam que a alimentação e o transporte reduzem a evasão."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a ampliação reduz recursos por aluno para as demais redes.",
+    "Opositores argumentam que as escolas federais já têm orçamento próprio."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

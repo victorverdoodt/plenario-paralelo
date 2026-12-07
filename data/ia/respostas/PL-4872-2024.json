@@ -1,0 +1,29 @@
+{
+  "titulo": "Aumenta as penas de furto e receptação de cabos de energia e telecomunicações",
+  "resumo": "O projeto altera o Código Penal para punir com mais rigor o furto, o roubo e a receptação de cabos de energia e de fibra óptica e a interrupção de serviços de telecomunicação.",
+  "argumentos_favor": [
+    "Defensores afirmam que o furto de cabos deixa bairros inteiros sem luz e internet.",
+    "Apoiadores argumentam que o crime causa prejuízos muito maiores que o valor do cobre."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que o aumento de penas tem efeito limitado sem fiscalização e investigação.",
+    "Opositores argumentam que a criação de crimes novos caso a caso fragmenta a legislação penal."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0.3,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

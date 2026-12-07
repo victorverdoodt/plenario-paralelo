@@ -1,0 +1,29 @@
+{
+  "titulo": "Autoriza a criação da Carteira Nacional de Docente",
+  "resumo": "O projeto autoriza a criação da Carteira Nacional de Docente, documento de identificação de professores com acesso a benefícios.",
+  "argumentos_favor": [
+    "Defensores afirmam que a carteira valoriza a profissão docente.",
+    "Apoiadores argumentam que facilita o acesso a descontos em eventos culturais."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que projetos autorizativos têm pouco efeito prático.",
+    "Opositores argumentam que a valorização do professor exige salário e condições de trabalho."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

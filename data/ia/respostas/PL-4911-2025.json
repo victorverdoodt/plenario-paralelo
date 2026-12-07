@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda a aferição da idade para candidatura e prevê panfletos em Braille",
+  "resumo": "O projeto altera a Lei das Eleições para definir quando se afere a idade mínima de elegibilidade e para prever panfletos em Braille nas campanhas para cargos majoritários.",
+  "argumentos_favor": [
+    "Defensores afirmam que a regra de idade evita dúvidas e disputas judiciais.",
+    "Apoiadores argumentam que panfletos em Braille incluem eleitores com deficiência visual."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que mudanças na lei eleitoral perto das eleições geram insegurança.",
+    "Opositores argumentam que a obrigação aumenta custos de campanha."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

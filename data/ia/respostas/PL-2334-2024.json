@@ -1,0 +1,32 @@
+{
+  "titulo": "Cria a Lei do Pantanal",
+  "resumo": "O projeto define regras de conservação, proteção, restauração e uso sustentável do bioma Pantanal, com limites ao desmatamento, controle de queimadas e incentivos à pecuária sustentável.",
+  "argumentos_favor": [
+    "Defensores afirmam que o Pantanal sofreu incêndios devastadores e precisa de lei própria.",
+    "Apoiadores argumentam que a lei concilia a pecuária tradicional e a preservação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que as restrições prejudicam produtores rurais da região.",
+    "Opositores argumentam que a lei é branda e não impede o desmatamento."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": -0.6,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [
+    "MT",
+    "MS"
+  ],
+  "confianca": "alta"
+}

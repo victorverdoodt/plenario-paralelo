@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3875-2024
+titulo: 'PL 3875/2024: Permite usar recursos públicos em drenagem urbana em emergências'
+ementa: Altera a Lei nº 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para prever a possibilidade de emprego de recursos públicos em serviços de drenagem e manejo de águas urbanas em condições emergenciais.
+resumo: O projeto altera a Lei do Saneamento Básico para permitir o uso de recursos públicos em serviços de drenagem e manejo de águas pluviais urbanas em situações emergenciais.
+argumentos_favor:
+- Defensores afirmam que enchentes exigem obras rápidas de drenagem.
+- Apoiadores argumentam que a lei atual dificulta o uso de recursos nessas situações.
+argumentos_contra:
+- Críticos afirmam que situações de emergência são usadas para fugir de controles.
+- Opositores argumentam que o investimento deveria ser planejado, não emergencial.
+posicao:
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3875/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467304
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2816798
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3304354cf617b3e6c82ac812a1bb214d676c5b529a846ee49202a1700c7dbb13
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Prioriza municípios em calamidade no Programa de Aquisição de Alimentos",
+  "resumo": "O projeto altera a lei do Programa de Aquisição de Alimentos para dar prioridade de compra e distribuição de alimentos a municípios em situação de emergência ou calamidade pública.",
+  "argumentos_favor": [
+    "Defensores afirmam que a população atingida por desastres precisa de alimento rápido.",
+    "Apoiadores argumentam que a compra local ajuda produtores atingidos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a prioridade pode tirar alimentos de outras regiões vulneráveis.",
+    "Opositores argumentam que o programa já pode atender emergências."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.1,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

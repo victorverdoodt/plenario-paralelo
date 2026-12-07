@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria indicadores para orientar o sistema de segurança alimentar",
+  "resumo": "O projeto altera a lei do Sistema Nacional de Segurança Alimentar e Nutricional para prever indicadores que orientem a priorização de suas ações.",
+  "argumentos_favor": [
+    "Defensores afirmam que indicadores permitem focar nas regiões com mais fome.",
+    "Apoiadores argumentam que a medida melhora a avaliação das políticas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2076-2022
+titulo: 'PL 2076/2022: Cria o Dia Nacional da Proteção de Dados'
+ementa: Institui o Dia Nacional da Proteção de Dados.
+resumo: O projeto institui o Dia Nacional da Proteção de Dados.
+argumentos_favor:
+- Defensores afirmam que a data estimula a conscientização sobre privacidade.
+- Apoiadores argumentam que a data se alinha ao calendário internacional.
+argumentos_contra:
+- Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2076/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344900
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2227376
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9aee8c5d6540d8c1ba8109aeaae32169867529807e52a3a0a686d15949d36190
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

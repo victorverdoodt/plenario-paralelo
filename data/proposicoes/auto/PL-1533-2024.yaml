@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1533-2024
+titulo: 'PL 1533/2024: Cria sistema de informação sobre a primeira infância'
+ementa: Altera a Lei nº 13.257, de 8 de março de 2016 (Marco Legal da Primeira Infância), para criar sistema nacional de informação sobre o desenvolvimento integral da primeira infância.
+resumo: O projeto altera o Marco Legal da Primeira Infância para criar um sistema nacional de informação sobre o desenvolvimento integral das crianças de até seis anos.
+argumentos_favor:
+- Defensores afirmam que dados integrados orientam políticas para a primeira infância.
+- Apoiadores argumentam que hoje as informações estão espalhadas em vários órgãos.
+argumentos_contra:
+- Críticos afirmam que a nova obrigação não vem acompanhada de recursos.
+- Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1533/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527764
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2940501
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8e82e4c26878df9fec5bc56bbc6905288c6c158e8a9721f29d5ef9f3eccd7e9f
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

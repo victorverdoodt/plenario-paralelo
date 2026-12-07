@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1532-2025
+titulo: 'PL 1532/2025: Amplia prazo para georreferenciar imóveis rurais na faixa de fronteira'
+ementa: Altera a Lei nº 13.178, de 22 de outubro de 2015, para ampliar o prazo para requerer a certificação de georreferenciamento e a atualização do Sistema Nacional de Cadastro Rural para fins de ratificação de registros de imóveis rurais na faixa de fronteira.
+resumo: O projeto amplia o prazo para requerer a certificação de georreferenciamento e atualizar o cadastro rural para ratificar registros de imóveis rurais na faixa de fronteira.
+argumentos_favor:
+- Defensores afirmam que muitos proprietários não conseguiram cumprir o prazo por custo e burocracia.
+- Apoiadores argumentam que a medida evita a perda de títulos de produtores.
+argumentos_contra:
+- Críticos afirmam que prorrogações sucessivas favorecem a regularização de terras griladas.
+- Opositores argumentam que a faixa de fronteira exige controle rigoroso.
+posicao:
+  ambiente: 0.1
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Direito Civil e Processual Civil
+- Estrutura Fundiária
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1532/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2534462
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2953473
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1b14552e88227d18e3ceef3b2b4193fae5aeefcc2a4054aca28e37a827a48282
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

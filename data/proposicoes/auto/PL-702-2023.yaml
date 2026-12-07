@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-702-2023
+titulo: 'PL 702/2023: Dá prioridade aos processos de trabalho escravo'
+ementa: Acrescenta o art. 394-B ao Decreto-Lei nº 3.689, de 3 de outubro de 1941 - Código de Processo Penal, para dar prioridade de tramitação nos crimes de redução a condição análoga à de escravo.
+resumo: O projeto acrescenta ao Código de Processo Penal a prioridade de tramitação para processos de crimes de redução a condição análoga à de escravo.
+argumentos_favor:
+- Defensores afirmam que a demora nos processos leva à prescrição e à impunidade.
+- Apoiadores argumentam que as vítimas estão entre as mais vulneráveis.
+argumentos_contra:
+- Críticos afirmam que prioridades legais se multiplicam e perdem efeito.
+- Opositores argumentam que o problema é a falta de estrutura da Justiça.
+posicao:
+  seguranca: 0.1
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 702/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349447
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2237941
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a8c8b4937213e1c22767c184c2f79c98d4f5f3783214dd0bd87483444c7fcffb
+  gerado_em: 2026-12-07T22:41:48Z
+  confianca: alta
+  ajustes: []

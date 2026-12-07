@@ -1,0 +1,29 @@
+{
+  "titulo": "Muda a destinação de recursos do FNDCT",
+  "resumo": "O projeto altera a lei do Fundo Nacional de Desenvolvimento Científico e Tecnológico para aprimorar a destinação de seus recursos entre ações de pesquisa e inovação.",
+  "argumentos_favor": [
+    "Defensores afirmam que a mudança melhora o uso dos recursos da ciência.",
+    "Apoiadores argumentam que a pesquisa precisa de financiamento estável."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que mudanças frequentes nas regras do fundo trazem insegurança.",
+    "Opositores argumentam que o fundo é usado para cobrir outras despesas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

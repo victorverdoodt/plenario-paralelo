@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Pronaf e o Plano Safra da agricultura familiar em lei",
+  "resumo": "O projeto institui em lei o Programa Nacional de Fortalecimento da Agricultura Familiar e o Plano Safra da agricultura familiar, com regras de crédito, juros e público beneficiário.",
+  "argumentos_favor": [
+    "Defensores afirmam que a lei dá estabilidade a programas que dependem de decisões anuais do governo.",
+    "Apoiadores argumentam que a agricultura familiar produz grande parte dos alimentos do país."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que fixar o programa em lei engessa o orçamento.",
+    "Opositores argumentam que o crédito subsidiado tem custo alto para o Tesouro."
+  ],
+  "posicao": {
+    "economica": -0.2,
+    "distribuicao": -0.3,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": -0.2
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "media"
+}
