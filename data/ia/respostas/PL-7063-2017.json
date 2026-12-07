@@ -1,0 +1,29 @@
+{
+  "titulo": "Reduz o valor mínimo de PPPs de estados e municípios",
+  "resumo": "O projeto altera a lei das parcerias público-privadas para reduzir o valor mínimo dos contratos de PPP celebrados por estados, Distrito Federal e municípios.",
+  "argumentos_favor": [
+    "Defensores afirmam que o valor mínimo atual impede municípios menores de usar PPPs.",
+    "Apoiadores argumentam que a medida atrai investimento privado para saneamento e iluminação."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que PPPs pequenas têm custo de estruturação e fiscalização desproporcional.",
+    "Opositores argumentam que municípios pequenos têm pouca capacidade de controlar contratos longos."
+  ],
+  "posicao": {
+    "economica": 0.4,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0.2,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

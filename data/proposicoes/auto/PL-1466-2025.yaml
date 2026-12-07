@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1466-2025
+titulo: 'PL 1466/2025: Reestrutura carreiras e reajusta salários do Executivo federal'
+ementa: Cria a Carreira de Desenvolvimento Socioeconômico, a Carreira de Desenvolvimento das Políticas de Justiça e Defesa e a Carreira de Fiscalização da Comissão de Valores Mobiliários, altera a remuneração de servidores e empregados públicos do Poder Executivo federal, altera a remuneração de cargos em comissão, de funções de confiança e de gratificações do Poder Executivo federal, reestrutura cargos efetivos, planos de cargos e carreiras, padroniza e unifica regras de incorporação de gratificações de desempenho, altera as regras do Sistema de Desenvolvimento na Carreira, transforma cargos efetivos vagos em outros cargos efetivos, em cargos em comissão e em funções de confiança, altera a regra de designação dos membros dos conselhos deliberativos e fiscais das entidades fechadas de previdência complementar e dá outras providências.
+resumo: O projeto cria novas carreiras no Executivo federal, reajusta a remuneração de servidores, cargos em comissão e funções de confiança, reestrutura planos de cargos, unifica regras de gratificações e transforma cargos vagos.
+argumentos_favor:
+- Defensores afirmam que o reajuste cumpre acordos com servidores e repõe perdas salariais.
+- Apoiadores argumentam que a reestruturação moderniza as carreiras e atrai profissionais.
+argumentos_contra:
+- Críticos afirmam que o aumento do gasto com pessoal pressiona as contas públicas.
+- Opositores argumentam que o projeto deveria vir acompanhado de reforma administrativa.
+posicao:
+  orcamento: 0.5
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1466/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494408
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2880102
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b567d6846ff143600854585c73025d1fca90f6b41a99269acdf6694fdf11abd3
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

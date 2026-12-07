@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova o acordo do Mercosul sobre localidades fronteiriças vinculadas",
+  "resumo": "O projeto aprova acordo do Mercosul que facilita a vida de moradores de cidades de fronteira, com documento de trânsito, acesso a trabalho, saúde e educação nos dois lados.",
+  "argumentos_favor": [
+    "Defensores afirmam que as cidades gêmeas formam uma única comunidade dividida pela fronteira.",
+    "Apoiadores argumentam que o acordo regulariza situações que já existem na prática."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.4,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

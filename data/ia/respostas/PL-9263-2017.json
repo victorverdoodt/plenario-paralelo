@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria a política nacional de juventude e sucessão rural",
+  "resumo": "O projeto institui a Política e o Plano Nacional de Juventude e Sucessão Rural, com ações de crédito, educação, terra e renda para manter jovens no campo e garantir a continuidade da agricultura familiar.",
+  "argumentos_favor": [
+    "Defensores afirmam que o envelhecimento do campo ameaça a produção de alimentos.",
+    "Apoiadores argumentam que jovens rurais precisam de oportunidades para ficar no campo."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a nova obrigação não vem acompanhada de recursos.",
+    "Opositores argumentam que leis de diretrizes mudam pouco a prática das políticas públicas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria novos órgãos parlamentares na Câmara",
+  "resumo": "O projeto de resolução altera o Regimento Interno e a estrutura administrativa da Câmara dos Deputados para criar novos órgãos parlamentares.",
+  "argumentos_favor": [
+    "Defensores afirmam que os órgãos dão representação a temas e grupos na Casa.",
+    "Apoiadores argumentam que a estrutura organiza o trabalho parlamentar."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que novos órgãos aumentam cargos e gastos da Câmara.",
+    "Opositores argumentam que a medida serve para distribuir espaços de poder."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "baixa"
+}

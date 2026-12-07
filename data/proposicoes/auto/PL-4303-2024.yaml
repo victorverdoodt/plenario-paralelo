@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4303-2024
+titulo: 'PL 4303/2024: Transforma cargos de técnico em analista no STJ'
+ementa: Transforma cargos vagos da carreira de Técnico Judiciário em novos cargos da carreira de Analista Judiciário no Quadro Permanente do Superior Tribunal de Justiça.
+resumo: O projeto transforma cargos vagos de técnico judiciário em cargos de analista judiciário no Superior Tribunal de Justiça.
+argumentos_favor:
+- Defensores afirmam que o tribunal precisa de servidores com qualificação maior.
+- Apoiadores argumentam que os cargos já estão vagos.
+argumentos_contra:
+- Críticos afirmam que a ampliação da estrutura do Judiciário aumenta o gasto com pessoal.
+- Opositores argumentam que o momento fiscal pede contenção de despesas.
+posicao:
+  orcamento: 0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4303/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467641
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2817795
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 272689f43ba0caeb75b169558fd202329bcd2ace3830ab3cfbf26653324d7a8e
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

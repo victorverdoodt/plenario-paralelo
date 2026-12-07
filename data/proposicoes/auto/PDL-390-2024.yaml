@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-390-2024
+titulo: 'PDL 390/2024: Aprova acordo de proteção de informações sigilosas com os Países Baixos'
+ementa: Aprova o texto do Acordo entre a República Federativa do Brasil e o Reino dos Países Baixos sobre Troca e Proteção Mútua de Informações Classificadas”, assinado em Brasília, em 9 de outubro de 2023.
+resumo: O projeto aprova acordo entre Brasil e Países Baixos sobre troca e proteção mútua de informações classificadas.
+argumentos_favor:
+- Defensores afirmam que o acordo viabiliza cooperação em defesa e tecnologia.
+- Apoiadores argumentam que dá segurança à troca de informações sensíveis.
+argumentos_contra:
+- Críticos afirmam que acordos de sigilo reduzem a transparência sobre a cooperação militar e de inteligência.
+- Opositores argumentam que o controle do Congresso sobre o que é classificado como sigiloso é fraco.
+posicao:
+  mundo: -0.2
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 390/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471139
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2825285
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 556224c9fc421b0d39be886567a19a80dd3f4cdf527dae837a8a88375e89ec46
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,29 @@
+{
+  "titulo": "Obriga celulares a ter botão de pânico",
+  "resumo": "O projeto altera a Lei Geral de Telecomunicações para obrigar que celulares homologados pela Anatel tenham tecnologia de localização em tempo real e um botão de pânico que acione autoridades e familiares em caso de ameaça de agressão.",
+  "argumentos_favor": [
+    "Defensores afirmam que o botão pode salvar mulheres em situação de violência.",
+    "Apoiadores argumentam que a tecnologia já existe e custa pouco."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a obrigação de localização em tempo real ameaça a privacidade.",
+    "Opositores argumentam que exigências técnicas nacionais encarecem os aparelhos."
+  ],
+  "posicao": {
+    "economica": -0.1,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": -0.1,
+    "seguranca": 0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

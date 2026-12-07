@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-262-2024
+titulo: 'PDL 262/2024: Aprova acordo de cooperação em indústria de defesa com a Turquia'
+ementa: Aprova o texto do Acordo sobre Cooperação em Indústria de Defesa entre o Governo da República Federativa do Brasil e o Governo da República da Turquia, assinado em Brasília e Ankara, em 25 de março de 2022.
+resumo: O projeto aprova acordo de cooperação em indústria de defesa entre Brasil e Turquia.
+argumentos_favor:
+- Defensores afirmam que o acordo abre mercado e parcerias para a indústria de defesa brasileira.
+- Apoiadores argumentam que facilita transferência de tecnologia.
+argumentos_contra:
+- Críticos afirmam que a cooperação militar com governos autoritários traz riscos à imagem do país.
+- Opositores argumentam que acordos de defesa têm efeito prático limitado.
+posicao:
+  mundo: -0.2
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 262/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433070
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2422494
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 94b95238d9d7bb601547cbeb20dd95b70c156d24799ace60961a4d6643728f1d
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

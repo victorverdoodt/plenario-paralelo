@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-308-2024
+titulo: 'PDL 308/2024: Aprova emendas à convenção internacional de segurança no mar'
+ementa: Aprova os textos das Resoluções MSC.239(83), MSC.240(83), MSC.256(84), MSC.257(84), MSC.258(84), 269(85), 282(86) e MSC.283(86), com as respectivas emendas, à Convenção Internacional para a Salvaguarda da Vida Humana no Mar (Convenção Internacional para a Salvaguarda da Vida Humana no Mar (International Convention for the Safety of Life at Sea – SOLAS), de 1974, adotadas pelo Comitê de Segurança Marítima (Maritime Safety Committee – MSC) da Organização Marítima Internacional (International Maritime Organization – IMO), entre 2007 e 2009.
+resumo: O projeto aprova resoluções adotadas entre 2007 e 2009 pela Organização Marítima Internacional que alteram a Convenção SOLAS, sobre a segurança da vida humana no mar.
+argumentos_favor:
+- Defensores afirmam que as emendas atualizam padrões de segurança de navios.
+- Apoiadores argumentam que a adesão é necessária para a navegação internacional.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  mundo: -0.2
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 308/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442331
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2440182
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9956d42ad53424ac701ca83b4d1cec7f06b52247ea590cf416f449ed3c759780
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

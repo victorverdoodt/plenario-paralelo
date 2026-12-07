@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6366-2019
+titulo: 'PL 6366/2019: Cria o Dia Nacional das Defensoras e Defensores de Direitos Humanos'
+ementa: Institui o Dia Nacional das Defensoras e Defensores de Direitos Humanos.
+resumo: O projeto institui o Dia Nacional das Defensoras e Defensores de Direitos Humanos.
+argumentos_favor:
+- Defensores afirmam que a data reconhece pessoas ameaçadas por defender direitos.
+- Apoiadores argumentam que o Brasil está entre os países onde mais se matam ativistas.
+argumentos_contra:
+- Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.
+- Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6366/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2233324
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1844466
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9a9cd723de41f5cd7f7a2e9e0c78af3b575e6b0fe8b08c70f70e253fcff72715
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

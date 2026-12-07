@@ -1,0 +1,29 @@
+{
+  "titulo": "Dá o nome de Miguel Arraes à sala do Colégio de Líderes",
+  "resumo": "O projeto de resolução muda o nome da Sala de Reuniões do Colégio de Líderes da Câmara para Sala Miguel Arraes.",
+  "argumentos_favor": [
+    "Defensores afirmam que a homenagem reconhece a trajetória política de Miguel Arraes.",
+    "Apoiadores argumentam que a medida preserva a memória da redemocratização."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que homenagens a políticos em espaços da Casa têm caráter partidário.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

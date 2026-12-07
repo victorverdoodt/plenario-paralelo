@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria em lei nacional os Centros Comunitários da Paz",
+  "resumo": "O projeto institui nacionalmente os Centros Comunitários da Paz (Compaz), equipamentos públicos em áreas vulneráveis que reúnem serviços de educação, esporte, cultura e assistência para prevenir a violência.",
+  "argumentos_favor": [
+    "Defensores afirmam que o modelo reduziu a violência em bairros onde foi implantado.",
+    "Apoiadores argumentam que a prevenção social é mais eficaz e barata que a repressão."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a lei federal não garante recursos para construir e manter os centros.",
+    "Opositores argumentam que o modelo deveria ser adotado por decisão local."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": -0.2,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": -0.2,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

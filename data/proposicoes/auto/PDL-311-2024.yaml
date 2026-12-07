@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-311-2024
+titulo: 'PDL 311/2024: Aprova acordo para evitar a dupla tributação com a Colômbia'
+ementa: Aprova os textos da Convenção entre a República Federativa do Brasil e a República da Colômbia para a Eliminação da Dupla Tributação em Relação aos Tributos sobre a Renda e a Prevenção da Evasão e da Elisão Fiscais e de seu Protocolo, assinados em Brasília, em 5 de agosto de 2022.
+resumo: O projeto aprova a convenção e seu protocolo entre Brasil e a Colômbia para evitar a dupla tributação da renda e prevenir a evasão fiscal.
+argumentos_favor:
+- Defensores afirmam que o acordo dá segurança a empresas que investem nos dois países.
+- Apoiadores argumentam que a troca de informações ajuda a combater a evasão fiscal.
+argumentos_contra:
+- Críticos afirmam que acordos tributários reduzem a arrecadação sobre rendimentos enviados ao exterior.
+- Opositores argumentam que os benefícios dependem da aplicação pelas administrações tributárias.
+posicao:
+  economica: 0.2
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 311/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442848
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2441691
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bb8fd521448d5729321e64377bcb08c818cece089360fbc63ba4d757c71965ab
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

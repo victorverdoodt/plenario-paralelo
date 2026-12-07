@@ -1,0 +1,29 @@
+{
+  "titulo": "Flexibiliza parcerias com ONGs em situações de calamidade",
+  "resumo": "O projeto cria medidas excepcionais para parcerias entre a administração pública e organizações da sociedade civil durante estado de calamidade pública, como prorrogação de prazos e ajustes de planos de trabalho.",
+  "argumentos_favor": [
+    "Defensores afirmam que as entidades precisam de flexibilidade para continuar atendendo em desastres.",
+    "Apoiadores argumentam que a experiência das enchentes no Rio Grande do Sul mostrou a necessidade."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a flexibilização reduz o controle sobre o uso de recursos públicos.",
+    "Opositores argumentam que regras excepcionais podem ser usadas fora de emergências reais."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": -0.1,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

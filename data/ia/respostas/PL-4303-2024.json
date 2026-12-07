@@ -1,0 +1,29 @@
+{
+  "titulo": "Transforma cargos de técnico em analista no STJ",
+  "resumo": "O projeto transforma cargos vagos de técnico judiciário em cargos de analista judiciário no Superior Tribunal de Justiça.",
+  "argumentos_favor": [
+    "Defensores afirmam que o tribunal precisa de servidores com qualificação maior.",
+    "Apoiadores argumentam que os cargos já estão vagos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a ampliação da estrutura do Judiciário aumenta o gasto com pessoal.",
+    "Opositores argumentam que o momento fiscal pede contenção de despesas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.1
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

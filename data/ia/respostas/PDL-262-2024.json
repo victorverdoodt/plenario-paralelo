@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova acordo de cooperação em indústria de defesa com a Turquia",
+  "resumo": "O projeto aprova acordo de cooperação em indústria de defesa entre Brasil e Turquia.",
+  "argumentos_favor": [
+    "Defensores afirmam que o acordo abre mercado e parcerias para a indústria de defesa brasileira.",
+    "Apoiadores argumentam que facilita transferência de tecnologia."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a cooperação militar com governos autoritários traz riscos à imagem do país.",
+    "Opositores argumentam que acordos de defesa têm efeito prático limitado."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.2,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

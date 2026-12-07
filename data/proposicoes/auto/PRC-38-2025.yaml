@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-38-2025
+titulo: 'PRC 38/2025: Cria a Medalha Prefeitos pela Alfabetização das Crianças'
+ementa: Institui a Medalha Prefeitos pela Alfabetização das Crianças.
+resumo: O projeto de resolução institui na Câmara a Medalha Prefeitos pela Alfabetização das Crianças, para reconhecer municípios com bons resultados na alfabetização.
+argumentos_favor:
+- Defensores afirmam que o reconhecimento estimula prefeitos a priorizar a alfabetização.
+- Apoiadores argumentam que divulga boas práticas.
+argumentos_contra:
+- Críticos afirmam que medalhas têm pouco efeito prático.
+- Opositores argumentam que a homenagem pode ser usada politicamente.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Educação
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 38/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497105
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2885343
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bbd145fe8b7ad0c233f723476eb7819f7c93887ba673b85b0c8b157787ea572a
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

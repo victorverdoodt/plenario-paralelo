@@ -1,0 +1,29 @@
+{
+  "titulo": "Aprova a adesão do Brasil ao Fundo Multilateral de Investimento III",
+  "resumo": "O projeto aprova a adesão do Brasil ao convênio do Fundo Multilateral de Investimento III (FUMIN III), do grupo BID, que apoia empreendedorismo e inovação na América Latina e Caribe.",
+  "argumentos_favor": [
+    "Defensores afirmam que o fundo apoia pequenos negócios na região.",
+    "Apoiadores argumentam que a participação amplia a presença do Brasil no BID."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que acordos desse tipo têm efeito prático limitado.",
+    "Opositores argumentam que o texto amplia compromissos internacionais sem debate público."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": -0.3,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

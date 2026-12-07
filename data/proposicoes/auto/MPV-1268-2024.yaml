@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1268-2024
+titulo: 'MPV 1268/2024: Abre crédito extraordinário de R$ 938 milhões para vários ministérios'
+ementa: Abre crédito extraordinário, em favor dos Ministérios da Justiça e Segurança Pública, da Saúde, do Meio Ambiente e Mudança do Clima, do Desenvolvimento Agrário e Agricultura Familiar, da Integração e do Desenvolvimento Regional, do Desenvolvimento e Assistência Social, Família e Combate à Fome, e da Pesca e Aquicultura, no valor de R$ 938.458.061,00, para os fins que especifica.
+resumo: A medida provisória abre crédito extraordinário de cerca de R$ 938 milhões para os ministérios da Justiça, Saúde, Meio Ambiente, Desenvolvimento Agrário, Integração Regional, Desenvolvimento Social e Pesca.
+argumentos_favor:
+- Defensores afirmam que o crédito atende a situações urgentes, como desastres e emergências.
+- Apoiadores argumentam que o valor é pequeno diante do orçamento federal.
+argumentos_contra:
+- Críticos afirmam que créditos extraordinários ficam fora das regras fiscais.
+- Opositores argumentam que o instrumento é usado para despesas previsíveis.
+posicao:
+  orcamento: 0.1
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Finanças Públicas e Orçamento
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1268/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463814
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2633874
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: fc3c4305d54d633e2807eaffc9c7fc6c9829fdf49013686aa16566b1a0898829
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

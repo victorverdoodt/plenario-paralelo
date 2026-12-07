@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-610-2021
+titulo: 'PDL 610/2021: Aprova acordo de facilitação de investimentos com a Guiana'
+ementa: Aprova o texto do Acordo de Cooperação e Facilitação de Investimentos entre a República Federativa do Brasil e a República Cooperativa da Guiana, assinado em Brasília, em 13 de dezembro de 2018.
+resumo: O projeto aprova acordo de cooperação e facilitação de investimentos entre Brasil e Guiana.
+argumentos_favor:
+- Defensores afirmam que o acordo dá segurança a empresas brasileiras na Guiana, cuja economia cresce com o petróleo.
+- Apoiadores argumentam que reforça a integração com um vizinho da Amazônia.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  economica: 0.2
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Economia
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 610/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2297515
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2068658
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 37d8dfeb2b4c3bbea0d42878ecf3a85537fbc9de45cbdda45aba9fb2b551392a
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

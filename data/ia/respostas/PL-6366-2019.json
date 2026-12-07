@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria o Dia Nacional das Defensoras e Defensores de Direitos Humanos",
+  "resumo": "O projeto institui o Dia Nacional das Defensoras e Defensores de Direitos Humanos.",
+  "argumentos_favor": [
+    "Defensores afirmam que a data reconhece pessoas ameaçadas por defender direitos.",
+    "Apoiadores argumentam que o Brasil está entre os países onde mais se matam ativistas."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a criação de datas comemorativas tem pouco efeito prático.",
+    "Opositores argumentam que o Congresso deveria priorizar temas de impacto concreto."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}

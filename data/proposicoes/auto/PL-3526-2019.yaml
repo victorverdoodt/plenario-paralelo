@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3526-2019
+titulo: 'PL 3526/2019: Obriga a cirurgia reparadora de fissura labiopalatina no SUS e planos'
+ementa: Dispõe sobre a obrigatoriedade da cirurgia reparadora de lábio leporino ou fenda palatina no Sistema Único de Saúde (SUS) e nos conveniados e dá outras providências.
+resumo: O projeto torna obrigatória a cirurgia reparadora de lábio leporino e fenda palatina no SUS e na rede conveniada, com tratamento completo.
+argumentos_favor:
+- Defensores afirmam que a cirurgia precoce evita problemas de fala, alimentação e discriminação.
+- Apoiadores argumentam que muitas famílias esperam anos pelo procedimento.
+argumentos_contra:
+- Críticos afirmam que o procedimento já é coberto e o problema é a fila.
+- Opositores argumentam que a obrigação sem recursos não muda a oferta.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3526/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1212501
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1321925
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 13c4bb54f20ab5f0262bd35a9c97c3eb0852bdf64a8b02f7e00e37ea49de3e75
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

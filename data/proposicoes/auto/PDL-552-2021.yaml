@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-552-2021
+titulo: 'PDL 552/2021: Aprova tratado de cooperação penal com os Emirados Árabes Unidos'
+ementa: Aprova o texto do Tratado sobre Assistência Jurídica Mútua em Matéria Penal entre a República Federativa do Brasil e os Emirados Árabes Unidos, celebrado em Brasília, em 15 de março de 2019.
+resumo: O projeto aprova o tratado de assistência jurídica mútua em matéria penal entre Brasil e Emirados Árabes Unidos.
+argumentos_favor:
+- Defensores afirmam que o tratado agiliza investigações de crimes transnacionais e lavagem de dinheiro.
+- Apoiadores argumentam que facilita a recuperação de recursos enviados ao exterior.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  seguranca: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 552/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2296558
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2065005
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2aaf508d884e1c3b86ef64328d3407770dee6cb4248888bc44c83bc43da15ee2
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

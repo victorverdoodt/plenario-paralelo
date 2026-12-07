@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-391-2024
+titulo: 'PDL 391/2024: Aprova acordo para evitar a dupla tributação com a Índia'
+ementa: Aprova o texto do Protocolo Alterando a Convenção entre o Governo da República Federativa do Brasil e o Governo da República da Índia Destinada a Evitar a Dupla Tributação e Prevenir a Evasão Fiscal em Matéria de Impostos sobre a Renda, assinado em Brasília, em 24 de agosto de 2022.
+resumo: O projeto aprova protocolo que altera a convenção entre Brasil e a Índia para evitar a dupla tributação da renda e prevenir a evasão fiscal.
+argumentos_favor:
+- Defensores afirmam que o acordo dá segurança a empresas que investem nos dois países.
+- Apoiadores argumentam que a troca de informações ajuda a combater a evasão fiscal.
+argumentos_contra:
+- Críticos afirmam que acordos tributários reduzem a arrecadação sobre rendimentos enviados ao exterior.
+- Opositores argumentam que os benefícios dependem da aplicação pelas administrações tributárias.
+posicao:
+  economica: 0.2
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Finanças Públicas e Orçamento
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 391/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471140
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2825286
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5b5a00e43712d22a0ea0e9f3183e01bc131a2539d60ccc977edcd119e091086e
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

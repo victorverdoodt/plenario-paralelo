@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-319-2024
+titulo: 'PDL 319/2024: Aprova acordo de transporte aéreo com El Salvador'
+ementa: Aprova o texto do Acordo sobre Transporte Aéreo entre o Governo da República Federativa do Brasil e o Governo da República de El Salvador, firmado em Nova York, em 21 de setembro de 2022.
+resumo: O projeto aprova acordo de transporte aéreo entre Brasil e El Salvador, que regula voos e direitos de tráfego entre os dois países.
+argumentos_favor:
+- Defensores afirmam que o acordo facilita a criação de rotas aéreas.
+- Apoiadores argumentam que estimula turismo e comércio.
+argumentos_contra:
+- Críticos afirmam que acordos desse tipo têm efeito prático limitado.
+- Opositores argumentam que o texto amplia compromissos internacionais sem debate público.
+posicao:
+  economica: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 319/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2446994
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2450028
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: 'claude-opus-5-5 (manual: Claude Code, mesmo prompt)'
+  prompt: prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1f294ca6bba68b6b3c85178d6ee0f59dc56efbe23ae69f5be7175b5127df79b2
+  gerado_em: 2026-12-07T22:36:28Z
+  confianca: alta
+  ajustes: []

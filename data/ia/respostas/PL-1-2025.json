@@ -1,0 +1,31 @@
+{
+  "titulo": "Cria varas federais em Santa Catarina e cargos de juiz",
+  "resumo": "O projeto cria oito varas federais em Santa Catarina, transforma cargos de juiz federal substituto na 4ª Região e cria cargos de juízes federais.",
+  "argumentos_favor": [
+    "Defensores afirmam que a Justiça Federal no estado está sobrecarregada.",
+    "Apoiadores argumentam que mais varas reduzem o tempo dos processos."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que a ampliação da estrutura do Judiciário aumenta o gasto com pessoal.",
+    "Opositores argumentam que o momento fiscal pede contenção de despesas."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0.1
+  },
+  "efeitos": [],
+  "locais": [
+    "SC"
+  ],
+  "confianca": "alta"
+}

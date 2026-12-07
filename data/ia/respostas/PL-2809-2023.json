@@ -1,0 +1,29 @@
+{
+  "titulo": "Cria certificação voluntária de lítio verde",
+  "resumo": "O projeto cria um selo voluntário de certificação para lítio produzido com padrões ambientais e sociais, chamado Lítio Verde.",
+  "argumentos_favor": [
+    "Defensores afirmam que o selo agrega valor ao lítio brasileiro no mercado internacional.",
+    "Apoiadores argumentam que incentiva a mineração com menor impacto."
+  ],
+  "argumentos_contra": [
+    "Críticos afirmam que certificações voluntárias podem servir de propaganda sem fiscalização real.",
+    "Opositores argumentam que a mineração de lítio no Vale do Jequitinhonha já causa danos que o selo não resolve."
+  ],
+  "posicao": {
+    "economica": 0,
+    "distribuicao": 0,
+    "social": 0,
+    "liberdades": 0,
+    "seguranca": 0,
+    "ambiente": 0.2,
+    "federacao": 0,
+    "mundo": 0,
+    "religiao": 0,
+    "mudanca": 0,
+    "decisao": 0,
+    "orcamento": 0
+  },
+  "efeitos": [],
+  "locais": [],
+  "confianca": "alta"
+}
