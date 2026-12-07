@@ -60,7 +60,9 @@ e quem deve decidir. O site também precisava de atalhos do tipo "e se quem pens
   desempata vizinhos (representativa e consenso, tecnocracia e epistocracia) e "Federação" puxa o federativo. As listas são
   equilibradas entre os dois lados da economia, e cada ideologia tem um pensador com 70% ou mais, com teto parecido à
   esquerda e à direita (testes em `ideologias.test.ts`). O topo do resultado é um card com a ideologia mais perto, o
-  método, o pensador mais parecido (com a ilustração, se houver) e o botão de compartilhar. Pensadores são
+  método, o pensador mais parecido (com a ilustração, se houver) e o botão de compartilhar. A tela "Meu perfil" repete o
+  pensador mais parecido e a ideologia mais perto: pelo resultado do teste no aparelho ou, sem ele, pelas faixas guardadas
+  no servidor (cada faixa vira −0,67, 0 ou 0,67), com aviso de que a conta é aproximada. A conta roda no navegador. Pensadores são
   só pessoas já falecidas, cada uma com a obra ou o ato público que embasa a posição; políticos vivos ou em atividade
   ficam de fora, por neutralidade. A conta roda no navegador e nada vai ao servidor.
 - **Ilustrações dos pensadores**: um pipe em `web/scripts/figuras/` e no workflow `figuras.yml`, que roda quando o

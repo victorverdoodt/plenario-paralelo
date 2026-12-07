@@ -7,7 +7,8 @@ import { VERSAO_CONHECIMENTO } from "../sim/conhecimento";
 import { AREAS } from "../sim/areas";
 import type { MeusDados, Participacao } from "./participacao";
 import { iconeEl } from "./icones";
-import { lerResultado, type Teste } from "./teste";
+import { lerResultado, retratoDe, type Teste } from "./teste";
+import { FIGURAS, IDEOLOGIAS, maisProximos } from "../sim/ideologias";
 import { lerFaixaRaciocinio, TesteMatrizes } from "./matrizes";
 import { lerFaixaConhecimento, TesteConhecimento } from "./conhecimento";
 
@@ -365,6 +366,9 @@ export class Perfil {
     }
     const res = lerResultado();
     const eixosLocais = res ? Object.fromEntries(EIXOS.map((x) => [x.id, faixa(res[x.id], x.faixas)])) : undefined;
+    // Pensador mais parecido: pelo resultado do teste neste aparelho ou, sem ele, pelas faixas guardadas no servidor.
+    const pensador = res ? blocoPensador(res, false) : null;
+    if (pensador) c.append(pensador);
     const resumo = fichaPerfil(this.dados, eixosLocais, lerFaixaRaciocinio(), lerFaixaConhecimento());
     c.append(resumo);
     // Com perfil enviado, a fonte é o servidor: vale em qualquer aparelho e mostra o que de fato está guardado.
@@ -380,7 +384,12 @@ export class Perfil {
           const v = md.perfil[k];
           if (!this.dados[k] && v) this.dados[k] = v;
         }
-        resumo.replaceWith(this.guardado(md));
+        const g = this.guardado(md);
+        resumo.replaceWith(g);
+        if (!pensador) {
+          const b = blocoPensador(numerosDasFaixas(md.perfil.eixos), true);
+          if (b) g.before(b);
+        }
         enviar.disabled = !OBRIGATORIOS.every((p) => this.feito(p));
       });
     }
@@ -478,6 +487,32 @@ function fichaPerfil(d: Record<string, string | undefined | null>, eixos?: Recor
   }
   f.append(testes);
   return f;
+}
+
+/** Faixa guardada (esquerda, centro, direita) como número no meio do terço: −0,67, 0 ou 0,67. */
+function numerosDasFaixas(eixos: Record<string, string>): Record<string, number> {
+  const r: Record<string, number> = {};
+  for (const x of EIXOS) {
+    const i = x.faixas.indexOf(eixos[x.id] ?? "");
+    if (i >= 0) r[x.id] = (i - 1) * (2 / 3);
+  }
+  return r;
+}
+
+/** Card com o pensador histórico mais parecido (com a ilustração, se houver) e a ideologia mais perto. */
+function blocoPensador(numeros: Record<string, number>, aproximado: boolean): HTMLElement | null {
+  const [fig] = maisProximos(numeros, FIGURAS, 1);
+  const [ideo] = maisProximos(numeros, IDEOLOGIAS, 1);
+  if (!fig) return null;
+  const b = el("div", "perfil-pensador");
+  const t = el("div", "perfil-pensador-texto");
+  t.append(el("small", "", "Suas respostas lembram as de"), el("b", "", `${fig.item.nome} (${fig.item.anos})`),
+    el("span", "", fig.item.descricao), el("small", "fonte", `Base: ${fig.item.fonte} · ${fig.afinidade}% de afinidade`));
+  if (ideo) t.append(el("span", "perfil-ideologia", `Ideologia mais perto: ${ideo.item.nome} (${ideo.afinidade}%)`));
+  if (aproximado) t.append(el("small", "fonte", "Calculado pelas faixas guardadas; refaça o teste neste aparelho para a conta exata."));
+  b.append(t);
+  retratoDe(fig.item).then((r) => { if (r) b.prepend(r.img); });
+  return b;
 }
 
 const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
