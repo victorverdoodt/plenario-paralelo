@@ -2,7 +2,7 @@
 // com `anos`), pega o retrato oficial (P18) no Wikimedia Commons e guarda URL, autor e licença. Só licença livre
 // (domínio público, CC0, CC BY, CC BY-SA) é aceita; o resto fica marcado e a figura segue sem imagem.
 // Roda no GitHub Actions (figuras.yml), porque precisa de internet. Saída: scripts/figuras/fontes.json.
-import { writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { FIGURAS } from "../../src/sim/ideologias.ts";
 
 const UA = { "User-Agent": "figuras-pipeline/1.0 (retratos com licença livre)" };
@@ -33,11 +33,20 @@ const limpa = (html?: string) => {
   return t.length % 2 === 0 && t.slice(0, meio) === t.slice(meio) ? t.slice(0, meio) : t;
 };
 
+const arquivoFontes = new URL("./fontes.json", import.meta.url);
+// O Wikidata muda (retrato trocado ou tirado, busca que deixa de achar). Se hoje não achar retrato e a rodada anterior
+// tinha um aceito, fica o anterior: é dele que a ilustração já feita saiu, e é ele que os créditos têm de citar.
+const anteriores: any[] = existsSync(arquivoFontes) ? JSON.parse(readFileSync(arquivoFontes, "utf8")) : [];
 const saida: object[] = [];
 for (const f of FIGURAS) {
-  try { saida.push(await buscar(f)); } catch (e) { saida.push({ id: f.id, aceita: false, motivo: String(e) }); console.log(`${f.id}: erro ${e}`); }
+  let r: any;
+  try { r = await buscar(f); } catch (e) { r = { id: f.id, aceita: false, motivo: String(e) }; console.log(`${f.id}: erro ${e}`); }
+  const antes = anteriores.find((a) => a.id === f.id);
+  if (!r.qid && antes?.aceita) { console.log(`${f.id}: ${r.motivo}; mantém o retrato anterior (${antes.licenca})`); r = antes; }
+  else if (!r.qid) console.log(`${f.id}: ${r.motivo}`);
+  saida.push(r);
 }
-writeFileSync(new URL("./fontes.json", import.meta.url), JSON.stringify(saida, null, 2) + "\n");
+writeFileSync(arquivoFontes, JSON.stringify(saida, null, 2) + "\n");
 
 async function buscar(f: (typeof FIGURAS)[number]) {
   const [nasc, morte] = f.anos.split("–").map(Number);
