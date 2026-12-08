@@ -1,0 +1,103 @@
+{
+  "cenario": "base",
+  "sociedade": "indireta",
+  "geradoEm": "2026-12-08T09:10:43Z",
+  "fotos": 1,
+  "safras": [
+    "2026-12-08"
+  ],
+  "indicadores": {
+    "burocracia": {
+      "serie": "tempo_abrir_empresa",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "carga_tributaria": {
+      "serie": "carga_tributaria",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "desemprego": {
+      "serie": "desocupacao",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "desigualdade": {
+      "serie": "gini_brasil",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "divida_publica": {
+      "serie": "divida_bruta",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "educacao": {
+      "serie": "ideb_anos_finais",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "idh": {
+      "serie": "idhm_brasil",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "inflacao": {
+      "serie": "ipca_12m",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "liberdades": {
+      "serie": "vdem_liberdades_civis",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "meio_ambiente": {
+      "serie": "focos_queimadas",
+      "comparacoes": [
+        {
+          "feitaEm": "2026-12-08",
+          "mes": "2026-12-31",
+          "horizonte": 0,
+          "projetado": 54.7139,
+          "real": 54.2483,
+          "erro": 0.4656,
+          "p10": 54.526,
+          "p90": 54.9018,
+          "dentro": false
+        }
+      ],
+      "resumo": [
+        {
+          "faixa": "até 2 meses",
+          "de": 0,
+          "ate": 2,
+          "n": 1,
+          "erroMedio": 0.4656,
+          "vies": 0.4656,
+          "cobertura": 0
+        }
+      ]
+    },
+    "mortalidade_infantil": {
+      "serie": "mortalidade_infantil",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "produtividade": {
+      "serie": "produtividade_hora",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "saneamento": {
+      "serie": "coleta_esgoto",
+      "comparacoes": [],
+      "resumo": []
+    },
+    "seguranca": {
+      "serie": "homicidios_sinesp",
+      "comparacoes": [],
+      "resumo": []
+    }
+  }
+}

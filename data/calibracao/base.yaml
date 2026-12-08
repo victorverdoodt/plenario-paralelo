@@ -2,7 +2,7 @@
 # tendencia: para onde o indicador anda sem empurrão (o que o modelo ainda não explica).
 # escala_exogenas: multiplica as elasticidades das exógenas desse indicador no cenário.
 # erro_*: raiz do erro quadrático médio, na unidade do indicador. erro_validacao: últimos meses, calibrando sem eles.
-gerado_em: 2026-12-07T15:09:01Z
+gerado_em: 2026-12-08T09:10:06Z
 motor: 0.1.0
 metodo: grade de escala (0 a 3) e reversão, tendência por mínimos quadrados; penalidade leve para escala 1 e tendência inicial
 inicio: 2025-02-01
@@ -24,41 +24,41 @@ indicadores:
     data_final: 2026-10-31
   divida_publica:
     serie: divida_bruta
-    tendencia: 74.658
+    tendencia: 74.6445
     reversao: 0.03
     escala_exogenas: 1.45
     pontos: 21
-    erro_antes: 0.9317
-    erro_depois: 0.4253
-    erro_validacao: 1.3139
+    erro_antes: 0.925
+    erro_depois: 0.4225
+    erro_validacao: 1.2988
     pontos_validacao: 6
-    final_simulado: 83.0702
+    final_simulado: 83.0883
     final_real: 83.7
     data_final: 2026-10-31
   inflacao:
     serie: ipca_12m
-    tendencia: 5.5351
+    tendencia: 5.5374
     reversao: 0.005
     escala_exogenas: 1.1
     pontos: 21
-    erro_antes: 0.904
-    erro_depois: 0.4395
-    erro_validacao: 0.603
+    erro_antes: 0.9053
+    erro_depois: 0.4384
+    erro_validacao: 0.5969
     pontos_validacao: 6
-    final_simulado: 4.9194
+    final_simulado: 4.9063
     final_real: 4.63
     data_final: 2026-10-31
   meio_ambiente:
     serie: focos_queimadas
-    tendencia: 50.7146
+    tendencia: 50.7047
     reversao: 0.01
     escala_exogenas: 0.7
     pontos: 23
-    erro_antes: 1.0437
-    erro_depois: 0.4989
-    erro_validacao: 0.3811
+    erro_antes: 1.0543
+    erro_depois: 0.503
+    erro_validacao: 0.4131
     pontos_validacao: 6
-    final_simulado: 54.6751
+    final_simulado: 54.7147
     final_real: 54.2483
     data_final: 2026-12-31
   seguranca:
