@@ -70,5 +70,21 @@
     "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
     "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
     "compartilhaIgual": false
+  },
+  "burke": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg",
+    "autor": "Joshua Reynolds",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  },
+  "rui": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Rui_Barbosa.jpg",
+    "autor": "F. Diaz",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
   }
 }
