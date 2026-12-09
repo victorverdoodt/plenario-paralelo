@@ -257,6 +257,45 @@ public class CatalogadorTests
     }
 
     [Fact]
+    public async Task PedidoDeChoquesFiltraFeedsAvisaOQueJaECobertoEDevolveAResposta()
+    {
+        const string resposta = """
+            {"choques":[],"descartadas":[{"noticia":"n1","motivo":"já coberto pela série do dólar"}]}
+            """;
+        var ia = new IaFalsa(resposta);
+        var cfg = new ConfigIa();
+        cfg.Noticias.FontesIgnoradas = new() { "folha-poder" };
+        var cat = new Catalogador(ia, cfg, Indicadores, () => Agora, new[] { "Dólar comercial (venda) → inflacao" });
+        var r = await cat.ChoquesDoDia(new DateOnly(2026, 12, 4),
+            new() { N("n1", "g1-economia", "imprensa"), N("p1", "folha-poder", "imprensa") }, Prompt, new HashSet<string>());
+
+        Assert.Empty(r.Aceitos);
+        Assert.False(r.ChamadaFalhou);
+        Assert.Equal(1, r.Enviadas);
+        Assert.Contains("descartadas", r.Resposta);
+        Assert.Contains("Dólar comercial (venda) → inflacao", ia.UltimaEntrada);
+        Assert.Contains("n1", ia.UltimaEntrada);
+        Assert.DoesNotContain("p1", ia.UltimaEntrada);
+        Assert.Equal(64, r.EntradaSha256!.Length);
+    }
+
+    private sealed class IaSemCota : IModeloIa
+    {
+        public string Nome => "ia-sem-cota";
+        public Task<IReadOnlyList<RespostaIa>> Gerar(IReadOnlyList<PedidoIa> pedidos, CancellationToken ct = default) =>
+            Task.FromResult<IReadOnlyList<RespostaIa>>(pedidos.Select(p => new RespostaIa(p.Id, null, "limite de 20 pedidos por dia", 0, 0)).ToList());
+    }
+
+    [Fact]
+    public async Task SemCotaODiaFicaPendente()
+    {
+        var cat = new Catalogador(new IaSemCota(), new ConfigIa(), Indicadores, () => Agora);
+        var r = await cat.ChoquesDoDia(new DateOnly(2026, 12, 4), new() { N("n1", "g1-economia", "imprensa") }, Prompt, new HashSet<string>());
+        Assert.True(r.ChamadaFalhou);
+        Assert.Null(r.Resposta);
+    }
+
+    [Fact]
     public async Task ProposicaoECatalogadaAsCegas()
     {
         const string resposta = """

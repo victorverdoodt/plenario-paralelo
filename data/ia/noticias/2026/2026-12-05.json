@@ -1,0 +1,9 @@
+{
+  "dia": "2026-12-05",
+  "lido_em": "2026-12-06T09:07:37Z",
+  "modelo": "gemini-4-hydrogen",
+  "modo": "direto",
+  "noticias_coletadas": 96,
+  "nota": "Lido pela rotina diária antes de a resposta da IA ser guardada: só se sabe que não gerou choque (ver data/ia/custos.csv e o log da rotina).",
+  "resposta": null
+}

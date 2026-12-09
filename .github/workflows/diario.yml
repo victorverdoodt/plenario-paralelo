@@ -80,8 +80,8 @@ jobs:
           GEMINI_USO: data/ia/uso-gemini.json
         run: |
           cli="dotnet run --project src/Plenario.Cli -c Release --no-build --"
-          ontem="$(TZ=America/Sao_Paulo date -d 'yesterday' +%F)"
-          $cli catalogar choques --dia "$ontem" | tee -a catalogacao.txt
+          # ontem e, com cota sobrando, um dia da última semana que a IA ainda não leu (sem registro em data/ia/noticias)
+          $cli catalogar choques --janela 7 --max-dias 2 | tee -a catalogacao.txt
           $cli catalogar proposicoes | tee -a catalogacao.txt
           # as já votadas no plenário, das mais votadas para as menos: é o que dá decisões ao passado da linha do tempo
           $cli catalogar proposicoes --decididas --max "${DECIDIDAS:-10}" | tee -a catalogacao.txt
