@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2611-2021
+titulo: 'PL 2611/2021: Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto'
+ementa: Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro.
+resumo: A proposta institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto no calendário oficial brasileiro. A data passa a ser celebrada anualmente no dia 8 de outubro. Por se tratar da criação de uma data comemorativa, o texto apresentado na ementa não prevê alterações diretas na legislação penal nem nas regras vigentes sobre serviços de saúde.
+argumentos_favor:
+- Promove a conscientização pública sobre a proteção à vida desde a concepção e o reconhecimento dos direitos do nascituro.
+- Incentiva a divulgação de informações sobre os riscos físicos e psicológicos associados ao aborto, contribuindo para a prevenção.
+- Valoriza a maternidade e estimula o debate social em torno de políticas de apoio e acolhimento à gestante e à família.
+argumentos_contra:
+- Pode reforçar estigmas contra mulheres que interrompem a gravidez, inclusive nas situações já autorizadas pela legislação brasileira.
+- Desvia a atenção de políticas públicas de saúde reprodutiva, educação sexual e planejamento familiar baseadas em evidências científicas.
+- Associa o calendário oficial do Estado a uma pauta moral específica, o que pode gerar tensão com a laicidade estatal e a pluralidade de visões.
+posicao:
+  social: 0.7
+  religiao: 0.3
+efeitos: []
+locais: []
+temas:
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2611/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2291805
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2048888
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 26160afda9dcfb0d3128e88afa5ca5c903886ef50df795b820378ab7e9c03141
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: alta
+  ajustes: []

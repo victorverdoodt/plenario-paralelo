@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-657-2025
+titulo: 'PL 657/2025: Dispensa diagnóstico clínico ou laudo médico para acesso à educação especial'
+ementa: Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.
+resumo: O projeto altera a Lei de Diretrizes e Bases da Educação Nacional (LDB) para dispensar a existência de diagnóstico clínico ou a apresentação de laudo médico como requisito para a educação especial. A medida abrange estudantes com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação. Dessa forma, o acesso ao atendimento educacional especializado passa a não depender de comprovação médica formal prévia.
+argumentos_favor:
+- Defensores da proposta apontam que a exigência de laudo médico cria uma barreira burocrática que atrasa ou impede o atendimento de estudantes, sobretudo os de baixa renda que enfrentam demora na rede pública de saúde.
+- Proponentes argumentam que a identificação das necessidades de aprendizagem deve ter foco pedagógico e contínuo, conduzida pela escola, sem condicionar o apoio educacional à conclusão de um diagnóstico clínico.
+- Apoiadores da medida destacam que o acesso imediato ao atendimento educacional especializado evita que o aluno fique desassistido durante longos processos de avaliação médica e fortalece a inclusão escolar.
+argumentos_contra:
+- Críticos da proposta argumentam que o diagnóstico clínico e o laudo médico oferecem parâmetros técnicos essenciais para que a escola planeje adaptações curriculares e intervenções adequadas a cada condição.
+- Opositores apontam o risco de sobrecarga nas redes de ensino e nos serviços de apoio especializados caso a demanda aumente sem critérios médicos objetivos para a elegibilidade ao atendimento.
+- Gestores contrários à mudança ressaltam que a ausência de comprovação clínica formal pode gerar insegurança administrativa e jurídica na alocação de profissionais de apoio e recursos específicos.
+posicao:
+  social: -0.3
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Educação
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 657/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485273
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2860488
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 438358c87374345175d34f0eb5e90cdd58e3cea8e0265328ddb312394f625a14
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: baixa
+  ajustes: []

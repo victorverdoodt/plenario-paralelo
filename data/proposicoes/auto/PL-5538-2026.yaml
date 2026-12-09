@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5538-2026
+titulo: 'PL 5538/2026: Altera a Lei nº 12.764 de 2012 para incluir ações de saúde mental, prevenção ao suicídio e inclusão no trabalho para adolescentes e adultos com transtorno do espectro autista'
+ementa: Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).
+resumo: O projeto altera a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista para contemplar de forma específica as fases da adolescência e da vida adulta. A proposta prevê diretrizes voltadas à atenção à saúde mental, à prevenção da depressão, da automutilação e do suicídio, além da realização de campanhas educativas e capacitação de profissionais. No âmbito laboral, busca fomentar a inserção profissional por meio de adaptações razoáveis, inclusão sensorial e apoio emocional e comunicacional.
+argumentos_favor:
+- Preenche uma lacuna nas políticas públicas ao direcionar o foco para adolescentes e adultos com autismo, fases da vida em que o acompanhamento estatal e os serviços de saúde mental costumam ser mais escassos.
+- Promove a efetiva inserção no mercado de trabalho ao prever adaptações sensoriais e comunicacionais razoáveis, favorecendo a autonomia econômica e a redução de barreiras sociais.
+- Estimula a capacitação profissional e campanhas educativas que auxiliam na identificação precoce de sofrimento psíquico, depressão e risco de suicídio nessa população.
+argumentos_contra:
+- O ordenamento jurídico brasileiro, por meio da Lei Brasileira de Inclusão e da própria Lei Berenice Piana, já assegura direitos à saúde e ao trabalho, tornando novas previsões normativas redundantes.
+- A exigência ou ampliação de adaptações razoáveis, suporte sensorial e apoio emocional no ambiente de trabalho pode elevar custos e gerar insegurança jurídica para empregadores.
+- A implementação de ações específicas de saúde mental, treinamentos e campanhas educativas exige ampliação de gastos e capacidade operacional do sistema público sem garantir a origem dos recursos.
+posicao:
+  economica: -0.15
+  distribuicao: -0.25
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5538/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647400
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183407
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 99ece956819a10b7c72c1ea9a5f8860f69cfdf9511e34859421d14d6cdc946a9
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: baixa
+  ajustes: []

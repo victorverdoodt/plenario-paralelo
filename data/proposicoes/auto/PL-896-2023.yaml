@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-896-2023
+titulo: 'PL 896/2023: Altera a Lei nº 7.716/1989 e o Código Penal para tipificar crimes praticados em razão de misoginia'
+ementa: Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia.
+resumo: O projeto de lei modifica a Lei nº 7.716 de 1989 (Lei Caó) e o Código Penal para incluir a misoginia entre as condutas tipificadas como crimes de discriminação, preconceito e injúria. Com a alteração, manifestações de ódio, ofensas e atos discriminatórios contra mulheres em razão do sexo ou gênero passam a receber enquadramento penal equivalente ao previsto para crimes de discriminação racial e religiosa. A proposta estabelece a tipificação específica dessas condutas na legislação penal federal.
+argumentos_favor:
+- Defensores da proposta afirmam que a tipificação específica preenche uma lacuna legal ao equiparar a misoginia a outros crimes de ódio, oferecendo maior proteção jurídica às mulheres contra discursos e atos discriminatórios.
+- Apoiadores destacam que a inclusão na Lei Caó permite a aplicação de penas mais severas e ritos processuais próprios para crimes de preconceito, contribuindo para coibir violências verbais e morais, inclusive no ambiente digital.
+- Para os autores favoráveis, o reconhecimento explícito da misoginia na legislação penal promove a igualdade de direitos e reforça institucionalmente o enfrentamento à discriminação baseada no gênero.
+argumentos_contra:
+- Críticos da medida argumentam que a tipificação ampla da misoginia pode gerar insegurança jurídica e restrições excessivas à liberdade de expressão, em razão da subjetividade na interpretação do que configura discurso de ódio.
+- Opositores apontam que o ordenamento jurídico brasileiro já dispõe de instrumentos para punir agressões, injúrias e violência contra a mulher, como a Lei Maria da Penha e dispositivos vigentes no Código Penal.
+- Especialistas contrários à alteração sustentam que a equiparação à Lei nº 7.716/1989 descaracteriza o foco original dessa norma e amplia o uso do direito penal punitivo em vez de priorizar políticas preventivas.
+posicao:
+  social: -0.4
+  liberdades: 0.2
+  seguranca: 0.3
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direito e Justiça
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 896/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107208
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 275fe3f9204b847889011dd4fb3235ada892bcee208df4eeb0abb8364ff2122f
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: media
+  ajustes: []

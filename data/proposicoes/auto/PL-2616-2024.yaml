@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2616-2024
+titulo: 'PL 2616/2024: Altera critérios para perda de dias remidos na Lei de Execução Penal'
+ementa: Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.
+resumo: A proposição altera o artigo 127 da Lei nº 7.210/1984 (Lei de Execução Penal), que trata da revogação dos dias de pena descontados por trabalho ou estudo em caso de falta grave. A mudança busca dispor sobre os critérios adotados pelo juiz ao decidir pela perda desses dias remidos. A ementa e as palavras-chave fornecidas não especificam o conteúdo exato dos novos critérios ou eventuais alterações nos limites atuais de revogação.
+argumentos_favor:
+- Defensores da atualização argumentam que revisar os critérios do artigo 127 traz maior clareza e uniformidade às decisões judiciais sobre a perda de dias remidos em todo o país.
+- Apoiadores destacam que parâmetros mais definidos para a atuação do juiz fortalecem a segurança jurídica e permitem melhor calibração entre a conduta disciplinar e seus efeitos na pena.
+- Argumenta-se que o aperfeiçoamento da regra legal contribui para atualizar a execução penal diante das demandas práticas do sistema prisional e do Judiciário.
+argumentos_contra:
+- Críticos sustentam que a alteração dos critérios legais pode reduzir a flexibilidade necessária para que o juiz avalie as particularidades de cada caso concreto na execução penal.
+- Opositores apontam que mudanças nas regras de remição podem gerar insegurança sobre a manutenção do estímulo ao trabalho e ao estudo no cárcere ou afetar a disciplina prisional, dependendo do alcance da norma.
+- Argumenta-se que a redação vigente do artigo 127 da Lei de Execução Penal já estabelece parâmetros consolidados e suficientes para o equilíbrio entre sanção disciplinar e ressocialização.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2616/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443767
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2443437
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6100e9900e55d6911d6982c7def276112dabb77878209bbe15aacf1cd1ecae40
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: baixa
+  ajustes: []

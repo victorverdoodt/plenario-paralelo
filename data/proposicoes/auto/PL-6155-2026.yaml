@@ -1,0 +1,54 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6155-2026
+titulo: 'PL 6155/2026: Institui a CIDE-Digital sobre empresas de grande porte da economia digital e altera regras tributárias sobre créditos inadimplidos'
+ementa: Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.
+resumo: O projeto cria a Contribuição de Intervenção no Domínio Econômico (CIDE-Digital), cobrada de empresas de grande porte que atuam na economia digital. A tributação incide sobre serviços de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos e exploração econômica de dados. A proposta também disciplina o tratamento de diferenças temporárias decorrentes de perdas com créditos inadimplidos previstas na Lei nº 14.467/2022 e altera a legislação tributária.
+argumentos_favor:
+- Promove maior equilíbrio tributário ao assegurar que grandes plataformas digitais contribuam proporcionalmente à receita gerada no mercado brasileiro, mesmo sem presença física expressiva.
+- Amplia a arrecadação federal sobre um setor de alta rentabilidade, fortalecendo as receitas públicas e reduzindo assimetrias competitivas em relação a empresas nacionais tradicionais.
+- Atualiza o sistema tributário para acompanhar a digitalização da economia e ajusta regras contábeis sobre perdas com inadimplência, trazendo maior clareza normativa.
+argumentos_contra:
+- Eleva a carga tributária sobre serviços digitais, com risco de repasse dos custos para consumidores finais, anunciantes e pequenas empresas que dependem das plataformas.
+- Pode gerar atritos comerciais com outros países, desestimular investimentos estrangeiros e reduzir o ritmo de inovação e expansão tecnológica no setor digital brasileiro.
+- Acrescenta mais um tributo específico ao sistema nacional, aumentando a complexidade fiscal e o risco de contencioso judicial sobre a incidência da contribuição.
+posicao:
+  economica: -0.5
+  mundo: 0.3
+  orcamento: 0.3
+efeitos:
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: 0.05
+  defasagem_dias: 180
+  duracao_dias: 365
+  persistente: true
+- indicador: divida_publica
+  tipo: absoluto
+  valor: -0.05
+  defasagem_dias: 365
+  duracao_dias: 730
+  persistente: true
+- indicador: inflacao
+  tipo: absoluto
+  valor: 0.03
+  defasagem_dias: 90
+  duracao_dias: 365
+  persistente: false
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6155/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662639
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bb77f88978df2941745ff4e023ee14f034fbea0f551cf0bf398cf4373ccfe375
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: baixa
+  ajustes: []

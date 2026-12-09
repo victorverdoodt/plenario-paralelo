@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3492-2019
+titulo: 'PL 3492/2019: Altera o Código Penal e a Lei dos Crimes Hediondos para qualificar crimes contra crianças, adolescentes e por imposição de ideologia de gênero e ampliar penas'
+ementa: Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos.
+resumo: O projeto modifica o Código Penal para incluir crimes praticados contra crianças e adolescentes, bem como condutas associadas pelo texto à imposição de ideologia de gênero, como circunstâncias qualificadoras ou de aumento de pena no homicídio e na lesão corporal. A proposta também altera o artigo 75 do Código Penal para ampliar o limite temporal de cumprimento da pena privativa de liberdade. Além disso, inclui o homicídio contra criança e adolescente e o homicídio para imposição de ideologia de gênero no rol dos crimes hediondos da Lei nº 8.072 de 1990.
+argumentos_favor:
+- A proteção integral de crianças e adolescentes exige respostas penais mais rigorosas contra homicídios e lesões corporais graves praticados contra vítimas vulneráveis.
+- O endurecimento das penas, a ampliação do limite de cumprimento e a inclusão nos crimes hediondos reforçam a dissuasão penal e reduzem a sensação de impunidade.
+- A tipificação específica busca resguardar o desenvolvimento de menores e a autoridade familiar diante de condutas consideradas graves pelo legislador.
+argumentos_contra:
+- O termo imposição de ideologia de gênero carece de definição jurídica precisa, o que pode gerar insegurança jurídica e interpretações arbitrárias na aplicação penal.
+- O aumento de penas e a expansão dos crimes hediondos tendem a sobrecarregar o sistema prisional sem evidências de que medidas punitivas isoladas reduzam a violência.
+- A legislação penal já prevê agravantes e proteções específicas para crimes contra menores de idade, tornando a criação de novas qualificadoras redundante.
+posicao:
+  social: 0.7
+  liberdades: 0.3
+  seguranca: 0.8
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3492/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2207768
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1763923
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b2aecceeacc02f8fb94da10ce0ceb03b0e250422182fc5617f855d26d91390fa
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: baixa
+  ajustes: []

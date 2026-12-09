@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5430-2025
+titulo: 'PL 5430/2025: Institui a campanha Setembro Dourado sobre o câncer infantojuvenil'
+ementa: Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil.
+resumo: O projeto de lei cria a campanha nacional Setembro Dourado, a ser realizada anualmente durante o mês de setembro. A proposta estabelece diretrizes para ações educativas e de conscientização da população a respeito do câncer infantojuvenil. O objetivo é difundir informações sobre a doença e estimular a atenção aos sinais precoces em crianças e adolescentes.
+argumentos_favor:
+- A criação de uma campanha nacional em setembro amplia a visibilidade sobre o câncer infantojuvenil e ajuda famílias e profissionais a identificarem sinais da doença mais cedo.
+- O reconhecimento precoce dos sintomas é fundamental para agilizar o encaminhamento médico e aumentar as chances de sucesso no tratamento de crianças e adolescentes.
+- O respaldo legal facilita a coordenação entre redes públicas de saúde, escolas e entidades da sociedade civil para promover ações educativas contínuas.
+argumentos_contra:
+- A instituição de campanhas comemorativas em lei não cria novos recursos orçamentários nem resolve gargalos de exames, vagas e tratamentos na rede de saúde.
+- O excesso de meses temáticos no calendário oficial pode dispersar a atenção da população e gerar burocracia sem garantia de resultados práticos mensuráveis.
+- A divulgação de informações preventivas sobre doenças já faz parte das atribuições regulares dos órgãos de saúde, dispensando a criação de legislação específica.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5430/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2577143
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3031186
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 5e9d2dcbced1e3c4f9908acff3023657f754dc65c14a2db1b7e893f2c6de513c
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2374-2023
+titulo: 'PL 2374/2023: Altera regras do PNAE e do PDDE para incluir escolas comunitárias no repasse direto'
+ementa: Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.
+resumo: A proposta altera a Lei da Alimentação Escolar e a lei do novo Fundeb para assegurar a inclusão de instituições de ensino comunitárias, confessionais e filantrópicas no recebimento direto de recursos federais. Com a mudança, essas entidades passam a receber diretamente verbas do Programa Nacional de Alimentação Escolar (PNAE) e do Programa Dinheiro Direto na Escola (PDDE). O objetivo do texto é estabelecer o acesso direto dessas escolas aos programas, sem depender exclusivamente da intermediação de estados e municípios.
+argumentos_favor:
+- Garante igualdade de condições no acesso à alimentação escolar e à manutenção básica para estudantes atendidos gratuitamente por escolas comunitárias, filantrópicas e confessionais.
+- Agiliza a chegada dos recursos financeiros diretamente às unidades de ensino, reduzindo entraves burocráticos e atrasos na intermediação feita por administrações locais.
+- Fortalece a oferta educacional em regiões onde a rede pública estatal tem capacidade limitada, especialmente na educação infantil e no atendimento especializado.
+argumentos_contra:
+- Direciona recursos públicos diretamente para instituições privadas e confessionais, o que pode reduzir a disponibilidade orçamentária voltada ao fortalecimento da rede pública estatal.
+- Dificulta a fiscalização integrada e o controle social sobre o uso das verbas públicas quando comparado à gestão centralizada pelas secretarias de educação.
+- Pode tensionar o princípio constitucional da laicidade do Estado ao ampliar o financiamento público direto destinado a instituições de ensino de caráter confessional.
+posicao:
+  economica: 0.2
+  religiao: 0.3
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Educação
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2374/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360367
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2268837
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 26b24fb4e5ef21b50c667b432e28df5c88e9b4683eea91ae4703d2f87e73c00c
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: baixa
+  ajustes: []

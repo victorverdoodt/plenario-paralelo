@@ -1,0 +1,43 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5478-2025
+titulo: 'PL 5478/2025: Institui a Política Nacional de Diagnóstico Laboratorial no Sistema Único de Saúde'
+ementa: Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS) e dá outras providências.
+resumo: O projeto cria a Política Nacional de Diagnóstico Laboratorial (PNDL) no âmbito do Sistema Único de Saúde (SUS). A proposta estabelece diretrizes para organizar, fortalecer e integrar os serviços de análises clínicas e os postos de coleta da rede pública de saúde. O texto busca estruturar e padronizar a oferta de exames laboratoriais para atendimento aos usuários do SUS.
+argumentos_favor:
+- A criação de uma política nacional específica padroniza e integra a rede de laboratórios públicos, reduzindo atrasos na entrega de exames e melhorando a precisão dos diagnósticos no SUS.
+- O fortalecimento dos postos de coleta e dos serviços de análises clínicas amplia o acesso da população a exames preventivos, possibilitando tratamentos mais precoces e econômicos.
+- A definição de diretrizes claras organiza o fluxo entre a atenção básica e os laboratórios de referência, otimizando recursos públicos e reduzindo desigualdades regionais no atendimento.
+argumentos_contra:
+- A instituição de uma nova política nacional sem indicação específica de fonte de custeio pode gerar despesas adicionais permanentes para a União, estados e municípios.
+- O estabelecimento de diretrizes centrais e exigências operacionais uniformes pode aumentar a burocracia na gestão local e dificultar a contratação de laboratórios privados complementares.
+- A criação de uma estrutura normativa dedicada pode sobrepor competências já existentes na organização do SUS, sem garantia de melhora efetiva se não houver ampliação prévia de infraestrutura.
+posicao:
+  economica: -0.3
+  federacao: -0.2
+  orcamento: -0.3
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.3
+  defasagem_dias: 180
+  duracao_dias: 365
+  persistente: true
+locais: []
+temas:
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5478/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578689
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3033767
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 08d455ba9970d5406b734470e1f303d55d4ca4a01fc82d63c6eb963548bd5178
+  gerado_em: 2026-12-09T09:15:34Z
+  confianca: baixa
+  ajustes: []
