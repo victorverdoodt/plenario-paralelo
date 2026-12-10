@@ -68,5 +68,15 @@
     "id": "hobbes",
     "url": "https://elevenlabsusercontent.com/database/workspace/998e99ffcbdb4c1f9d5a9ac603fefac7/content_generation/tV2gIwobhD4qTSeoQYP4/GiEPjNUCOaIckxexJ2VF/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-5-sunburst_Turn%20this%20portr_2026-12-09T14%3A45%3A09.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-5-sunburst_Turn%2520this%2520portr_2026-12-09T14%253A45%253A09.png&Expires=1796835600&KeyName=assets-cdn-key-1&Signature=axf7WpfMlsLevjc5AW7XMjBRjIQ=",
     "modelo": "gpt-image-2.5-sunburst"
+  },
+  {
+    "id": "kropotkin",
+    "url": "https://elevenlabsusercontent.com/database/workspace/998e99ffcbdb4c1f9d5a9ac603fefac7/content_generation/P3CNL0VcLMtYGVUVBVcY/P3CQUwGxlCMXlHISEZAl/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-5-sunburst_Turn%20this%20portr_2026-12-10T14%3A44%3A33.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-5-sunburst_Turn%2520this%2520portr_2026-12-10T14%253A44%253A33.png&Expires=1796922000&KeyName=assets-cdn-key-1&Signature=j2wAfblMwi6JPE1tO8eezAyVj9A=",
+    "modelo": "gpt-image-2.5-sunburst"
+  },
+  {
+    "id": "campos",
+    "url": "https://elevenlabsusercontent.com/database/workspace/998e99ffcbdb4c1f9d5a9ac603fefac7/content_generation/E2PiHjNW629ASSN5hmGR/I9xGWeBsbznDcqMtAiOm/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-5-sunburst_Turn%20this%20portr_2026-12-10T14%3A44%3A47.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-5-sunburst_Turn%2520this%2520portr_2026-12-10T14%253A44%253A47.png&Expires=1796922000&KeyName=assets-cdn-key-1&Signature=X3WzuLqnCkt3tx9eMAsPDDmJO1g=",
+    "modelo": "gpt-image-2.5-sunburst"
   }
 ]
