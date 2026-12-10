@@ -1050,7 +1050,7 @@
     "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
     "data": "2026-12-08",
     "evento": "camara:evento:85671",
-    "regime": "Ordinário (Art. 151, III, RICD)",
+    "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
     "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485273"
@@ -1124,7 +1124,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2331573"
   },
   {
@@ -1136,7 +1136,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285123"
   },
   {
@@ -1148,7 +1148,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360367"
   },
   {
@@ -1160,7 +1160,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625306"
   },
   {
@@ -1172,7 +1172,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626137"
   },
   {
@@ -1184,7 +1184,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515664"
   },
   {
@@ -1196,7 +1196,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2291805"
   },
   {
@@ -1208,7 +1208,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443767"
   },
   {
@@ -1220,20 +1220,8 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946429"
-  },
-  {
-    "proposicao": "PL-2979-2023",
-    "idCamara": "2368275",
-    "sigla": "PL 2979/2023",
-    "ementa": "Dispõe sobre a Campanha Nacional Pró Ensino de Educação Financeira nas escolas do ensino fundamental e do ensino médio, das redes públicas e privadas, estabelecidas no território nacional,  institui  o  Selo da “Escola Amiga da Educação Financeira”, e dá outras providências.",
-    "data": "2026-12-09",
-    "evento": "camara:evento:85690",
-    "regime": "Urgência (Art. 155, RICD)",
-    "motivo": "pauta",
-    "situacao": null,
-    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368275"
   },
   {
     "proposicao": "PL-3492-2019",
@@ -1244,7 +1232,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2207768"
   },
   {
@@ -1256,20 +1244,8 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639692"
-  },
-  {
-    "proposicao": "PL-4754-2024",
-    "idCamara": "2476909",
-    "sigla": "PL 4754/2024",
-    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
-    "data": "2026-12-09",
-    "evento": "camara:evento:85690",
-    "regime": "Urgência (Art. 155, RICD)",
-    "motivo": "pauta",
-    "situacao": null,
-    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476909"
   },
   {
     "proposicao": "PL-4794-2020",
@@ -1280,7 +1256,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646595"
   },
   {
@@ -1292,7 +1268,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570117"
   },
   {
@@ -1304,7 +1280,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573623"
   },
   {
@@ -1316,7 +1292,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646260"
   },
   {
@@ -1328,7 +1304,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2224115"
   },
   {
@@ -1340,20 +1316,8 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2577143"
-  },
-  {
-    "proposicao": "PL-5478-2025",
-    "idCamara": "2578689",
-    "sigla": "PL 5478/2025",
-    "ementa": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS) e dá outras providências.",
-    "data": "2026-12-09",
-    "evento": "camara:evento:85690",
-    "regime": "Urgência (Art. 155, RICD)",
-    "motivo": "pauta",
-    "situacao": null,
-    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578689"
   },
   {
     "proposicao": "PL-5538-2026",
@@ -1364,7 +1328,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647400"
   },
   {
@@ -1376,20 +1340,8 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419334"
-  },
-  {
-    "proposicao": "PL-5756-2026",
-    "idCamara": "2655695",
-    "sigla": "PL 5756/2026",
-    "ementa": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da\nrede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19.",
-    "data": "2026-12-09",
-    "evento": "camara:evento:85690",
-    "regime": "Urgência (Art. 155, RICD)",
-    "motivo": "pauta",
-    "situacao": null,
-    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655695"
   },
   {
     "proposicao": "PL-6059-2026",
@@ -1400,7 +1352,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661182"
   },
   {
@@ -1412,7 +1364,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661298"
   },
   {
@@ -1424,20 +1376,8 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662557"
-  },
-  {
-    "proposicao": "PL-6155-2026",
-    "idCamara": "2662639",
-    "sigla": "PL 6155/2026",
-    "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
-    "data": "2026-12-09",
-    "evento": "camara:evento:85690",
-    "regime": "Urgência (Art. 155, RICD)",
-    "motivo": "pauta",
-    "situacao": null,
-    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662639"
   },
   {
     "proposicao": "PL-6569-2025",
@@ -1448,7 +1388,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598581"
   },
   {
@@ -1460,7 +1400,7 @@
     "evento": "camara:evento:85690",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485273"
   },
   {
@@ -1470,9 +1410,9 @@
     "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
     "data": "2026-12-09",
     "evento": "camara:evento:85690",
-    "regime": "Ordinário (Art. 151, III, RICD)",
+    "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485273"
   },
   {
@@ -1484,7 +1424,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=796251"
   },
   {
@@ -1496,7 +1436,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930"
   },
   {
@@ -1508,7 +1448,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623565"
   },
   {
@@ -1520,7 +1460,7 @@
     "evento": "camara:evento:85690",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579088"
   },
   {
@@ -1530,6 +1470,318 @@
     "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências",
     "data": "2026-12-09",
     "evento": "camara:evento:85690",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561480"
+  },
+  {
+    "proposicao": "PEC-287-2016",
+    "idCamara": "2119881",
+    "sigla": "PEC 287/2016",
+    "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881"
+  },
+  {
+    "proposicao": "PL-1922-2022",
+    "idCamara": "2331573",
+    "sigla": "PL 1922/2022",
+    "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2331573"
+  },
+  {
+    "proposicao": "PL-2374-2023",
+    "idCamara": "2360367",
+    "sigla": "PL 2374/2023",
+    "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360367"
+  },
+  {
+    "proposicao": "PL-2427-2026",
+    "idCamara": "2625306",
+    "sigla": "PL 2427/2026",
+    "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625306"
+  },
+  {
+    "proposicao": "PL-2493-2026",
+    "idCamara": "2626137",
+    "sigla": "PL 2493/2026",
+    "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626137"
+  },
+  {
+    "proposicao": "PL-2500-2025",
+    "idCamara": "2515664",
+    "sigla": "PL 2500/2025",
+    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515664"
+  },
+  {
+    "proposicao": "PL-2611-2021",
+    "idCamara": "2291805",
+    "sigla": "PL 2611/2021",
+    "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2291805"
+  },
+  {
+    "proposicao": "PL-2616-2024",
+    "idCamara": "2443767",
+    "sigla": "PL 2616/2024",
+    "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443767"
+  },
+  {
+    "proposicao": "PL-294-2015",
+    "idCamara": "946429",
+    "sigla": "PL 294/2015",
+    "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946429"
+  },
+  {
+    "proposicao": "PL-3492-2019",
+    "idCamara": "2207768",
+    "sigla": "PL 3492/2019",
+    "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2207768"
+  },
+  {
+    "proposicao": "PL-3716-2026",
+    "idCamara": "2639692",
+    "sigla": "PL 3716/2026",
+    "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639692"
+  },
+  {
+    "proposicao": "PL-5294-2025",
+    "idCamara": "2573623",
+    "sigla": "PL 5294/2025",
+    "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Matéria Sobre a Mesa",
+    "motivo": "urgencia",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573623"
+  },
+  {
+    "proposicao": "PL-5389-2019",
+    "idCamara": "2224115",
+    "sigla": "PL 5389/2019",
+    "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2224115"
+  },
+  {
+    "proposicao": "PL-5430-2025",
+    "idCamara": "2577143",
+    "sigla": "PL 5430/2025",
+    "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2577143"
+  },
+  {
+    "proposicao": "PL-5538-2026",
+    "idCamara": "2647400",
+    "sigla": "PL 5538/2026",
+    "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647400"
+  },
+  {
+    "proposicao": "PL-573-2024",
+    "idCamara": "2419334",
+    "sigla": "PL 573/2024",
+    "ementa": "Autoriza a destinação de recursos oriundos de sites, redes sociais e plataformas digitais de entes públicos aos Fundos de Cultura.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419334"
+  },
+  {
+    "proposicao": "PL-6059-2026",
+    "idCamara": "2661182",
+    "sigla": "PL 6059/2026",
+    "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Matéria Sobre a Mesa",
+    "motivo": "urgencia",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661182"
+  },
+  {
+    "proposicao": "PL-6063-2026",
+    "idCamara": "2661298",
+    "sigla": "PL 6063/2026",
+    "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Matéria Sobre a Mesa",
+    "motivo": "urgencia",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661298"
+  },
+  {
+    "proposicao": "PL-6147-2026",
+    "idCamara": "2662557",
+    "sigla": "PL 6147/2026",
+    "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Matéria Sobre a Mesa",
+    "motivo": "urgencia",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662557"
+  },
+  {
+    "proposicao": "PL-6569-2025",
+    "idCamara": "2598581",
+    "sigla": "PL 6569/2025",
+    "ementa": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Matéria Sobre a Mesa",
+    "motivo": "urgencia",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598581"
+  },
+  {
+    "proposicao": "PL-657-2025",
+    "idCamara": "2485273",
+    "sigla": "PL 657/2025",
+    "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485273"
+  },
+  {
+    "proposicao": "PL-8132-2014",
+    "idCamara": "796251",
+    "sigla": "PL 8132/2014",
+    "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=796251"
+  },
+  {
+    "proposicao": "PL-896-2023",
+    "idCamara": "2612930",
+    "sigla": "PL 896/2023",
+    "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930"
+  },
+  {
+    "proposicao": "PLP-131-2026",
+    "idCamara": "2623565",
+    "sigla": "PLP 131/2026",
+    "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623565"
+  },
+  {
+    "proposicao": "PLP-226-2025",
+    "idCamara": "2579088",
+    "sigla": "PLP 226/2025",
+    "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
+    "regime": "Urgência (Art. 155, RICD)",
+    "motivo": "pauta",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579088"
+  },
+  {
+    "proposicao": "PRC-71-2025",
+    "idCamara": "2561480",
+    "sigla": "PRC 71/2025",
+    "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências",
+    "data": "2026-12-10",
+    "evento": "camara:evento:85715",
     "regime": "Urgência (Art. 155, RICD)",
     "motivo": "pauta",
     "situacao": null,
