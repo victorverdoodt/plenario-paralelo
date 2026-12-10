@@ -3110,5 +3110,21 @@
     "data": "2026-12-08",
     "ementa": "Altera o Decreto nº 11.716, de 26 de setembro de 2023, que institui o Observatório da Democracia da Advocacia-Geral da União.",
     "url": "https://legis.senado.leg.br/norma/44598411"
+  },
+  {
+    "id": "decreto:13200-2026",
+    "tipo": "decreto",
+    "numero": "13200",
+    "data": "2026-12-09",
+    "ementa": "Prorroga os prazos de redução das alíquotas da Contribuição para o Programa de Integração Social e para o Programa de Formação do Patrimônio do Servidor Público - PIS/Pasep, da Contribuição para o Financiamento da Seguridade Social - Cofins e da Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de gasolina e suas correntes - Cide-Combustíveis incidentes sobre a gasolina e as suas correntes, exceto a gasolina de aviação, e da Contribuição para o PIS/Pasep e da Cofins incidentes sobre o etanol hidratado combustível.",
+    "url": "https://legis.senado.leg.br/norma/44602572"
+  },
+  {
+    "id": "decreto:13201-2026",
+    "tipo": "decreto",
+    "numero": "13201",
+    "data": "2026-12-09",
+    "ementa": "Institui a Política de Governança de Dados do Poder Executivo Federal e dispõe sobre as diretrizes para a interoperabilidade e o compartilhamento de dados, sobre os registros de referência e sobre os dados em ambiente externo, no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional.",
+    "url": "https://legis.senado.leg.br/norma/44602609"
   }
 ]

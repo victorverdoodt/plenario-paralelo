@@ -1680,6 +1680,14 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662773"
   },
   {
+    "id": "MPV-1406-2026",
+    "idCamara": "2664149",
+    "sigla": "MPV 1406/2026",
+    "ementa": "Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 15.400.000.000,00, para o fim que especifica.",
+    "apresentada": "2026-12-09",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664149"
+  },
+  {
     "id": "PL-6202-2026",
     "idCamara": "2663381",
     "sigla": "PL 6202/2026",
@@ -1926,5 +1934,53 @@
     "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público.",
     "apresentada": "2026-12-09",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663719"
+  },
+  {
+    "id": "PDL-1358-2026",
+    "idCamara": "2664161",
+    "sigla": "PDL 1358/2026",
+    "ementa": "Susta a aplicação de dispositivo da Resolução Normativa nº 1.176, de 17 de novembro de 2026, da Agência Nacional de Energia Elétrica (ANEEL), na parte em que altera o critério legal de compensação de energia elétrica no Sistema de Compensação de Energia Elétrica (SCEE).",
+    "apresentada": "2026-12-10",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664161"
+  },
+  {
+    "id": "PL-6237-2026",
+    "idCamara": "2664167",
+    "sigla": "PL 6237/2026",
+    "ementa": "Estabelece normas gerais sobre o aviso prévio ao titular antes do encerramento de conta com saldo credor e sobre a devolução de ofício dos valores a devolver por instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+    "apresentada": "2026-12-10",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664167"
+  },
+  {
+    "id": "PL-6238-2026",
+    "idCamara": "2664205",
+    "sigla": "PL 6238/2026",
+    "ementa": "Dispõe sobre a verificação de anúncios patrocinados de serviços de órgãos públicos e sobre a remoção de páginas eletrônicas que imitem portais oficiais de pagamento de tributos e taxas, e altera o art. 171 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar a pena da fraude eletrônica cometida mediante imitação de portal oficial.",
+    "apresentada": "2026-12-10",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664205"
+  },
+  {
+    "id": "PL-6239-2026",
+    "idCamara": "2664209",
+    "sigla": "PL 6239/2026",
+    "ementa": "Conceitua misoginia como conduta concreta de violência e de discriminação contra a mulher; altera a Lei nº 10.446, de 8 de maio de 2002, a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 14.541, de 3 de abril de 2023, para dispor sobre a investigação e o atendimento das vítimas de atos de misoginia; assegura as liberdades de manifestação do pensamento, de consciência, de crença e de culto; fortalece a família como núcleo de prevenção à violência doméstica e familiar; e garante o funcionamento ininterrupto das Delegacias Especializadas de Atendimento à Mulher.",
+    "apresentada": "2026-12-10",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664209"
+  },
+  {
+    "id": "PL-6241-2026",
+    "idCamara": "2664251",
+    "sigla": "PL 6241/2026",
+    "ementa": "Institui o Dia Nacional da Mãe Atípica, a ser celebrado anualmente no dia 30 de novembro.",
+    "apresentada": "2026-12-10",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664251"
+  },
+  {
+    "id": "PLP-344-2026",
+    "idCamara": "2664212",
+    "sigla": "PLP 344/2026",
+    "ementa": "Altera a Lei Complementar nº 187, de 16 de dezembro de 2021, para considerar, para fins de certificação das entidades beneficentes de saúde, os serviços prestados ao Sistema Único de Saúde por meio de instrumento celebrado com a Agência Brasileira de Apoio à Gestão do SUS.",
+    "apresentada": "2026-12-10",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664212"
   }
 ]
