@@ -1812,6 +1812,18 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561480"
   },
   {
+    "proposicao": "PEC-26-2026",
+    "idCamara": "2664325",
+    "sigla": "PEC 26/2026",
+    "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoamento da gestão de benefícios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Governança Fiscal, mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública e a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
+    "data": "2026-12-11",
+    "evento": "camara:evento:85725",
+    "regime": "Matéria Sobre a Mesa",
+    "motivo": "urgencia",
+    "situacao": null,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325"
+  },
+  {
     "proposicao": "PEC-287-2016",
     "idCamara": "2119881",
     "sigla": "PEC 287/2016",
@@ -1820,7 +1832,7 @@
     "evento": "camara:evento:85725",
     "regime": "Especial (Art. 202 c/c 191, I, RICD)",
     "motivo": "pauta",
-    "situacao": null,
+    "situacao": "Continuação da votação em primeiro turno. Votação do Requerimento do Dep. Gilson Marques, que solicita a retirada de pauta desta Proposta de Emenda à Constituição. Encaminhou a Votação o Deputado Hildo Rocha (MDB/MA). Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392. Votação do DTQ 1 (Fdr PSOL-REDE): Destaque para Votação em Separado do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° (para rejeição) da PEC 26/2026. (161, I). Encaminhou a Votação o Deputado Glauber Braga (PSOL/RJ). Mantido o texto. Sim: 358; Não: 122; Total: 480. Votação do DTQ 14 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque para Votação em Separado da expressão \"observado, quanto às doações de pessoas jurídicas, o limite global correspondente a 30% (trinta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de Campanha, admitidas essas doações exclusivamente na hipótese de aplicação do disposto no § 21 do art. 166 desta Constituição\", constante do § 10 do Art. 17 da Constituição Federal, alterado pelo Art. 1º da PEC 26/2026. (161, I). Encaminharam a Votação: os Deputados Doutor Luizinho (PP/RJ) e Fernanda Melchionna (PSOL/RS). Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387. Votação do DTQ 5 (NOVO): Destaque para Votação em Separado do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da PEC nº 26/2026. (161, I). Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Fernanda Melchionna (PSOL/RS).",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881"
   },
   {
@@ -1940,7 +1952,7 @@
     "evento": "camara:evento:85725",
     "regime": "Matéria Sobre a Mesa",
     "motivo": "urgencia",
-    "situacao": null,
+    "situacao": "Matéria sobre a Mesa. Encaminhou a Votação a Deputada Jandira Feghali (PCdoB/RJ). Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573623"
   },
   {
