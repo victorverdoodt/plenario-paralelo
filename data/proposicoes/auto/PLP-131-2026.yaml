@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-131-2026
+titulo: 'PLP 131/2026: Altera a Lei Complementar nº 214 de 2025 para incluir parcelamentos do solo com contrato de parceria averbado no regime de transição do IBS e da CBS'
+ementa: Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.
+resumo: O projeto modifica a legislação que regulamenta o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS). A proposta permite que operações de venda de imóveis decorrentes de parcelamento do solo que possuam contrato de parceria averbado na matrícula do imóvel possam aderir ao regime de transição previsto na lei. A medida também envolve as regras de tributação aplicáveis a essas operações, incluindo a vedação ao aproveitamento de créditos tributários dentro desse regime.
+argumentos_favor:
+- Defensores da proposta sustentam que a medida garante isonomia tributária entre diferentes modelos jurídicos de loteamento, incluindo aqueles estruturados por contratos de parceria averbados.
+- Proponentes argumentam que o acesso ao regime de transição evita o aumento abrupto da carga tributária sobre empreendimentos já planejados antes da vigência plena da reforma.
+- Apoiadores apontam que a extensão da regra traz maior segurança jurídica para proprietários de terrenos e loteadoras que atuam em parceria, favorecendo a continuidade de investimentos no setor.
+argumentos_contra:
+- Críticos da medida argumentam que a ampliação de regimes de transição cria exceções que reduzem a uniformidade e a simplicidade buscadas pela reforma tributária.
+- Opositores apontam que permitir a adesão de mais operações a um regime diferenciado pode reduzir a arrecadação esperada de IBS e CBS, pressionando a alíquota padrão para compensação.
+- Especialistas contrários à mudança alertam que a proibição do aproveitamento de créditos tributários nesse regime pode gerar distorções e cumulatividade residual na cadeia imobiliária.
+posicao:
+  economica: 0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Direito Civil e Processual Civil
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 131/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623565
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3127088
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 632b1552dc044fae74cb86700c2332d25eff58a680de53281abe94ef016e51fb
+  gerado_em: 2026-12-11T09:38:24Z
+  confianca: media
+  ajustes: []

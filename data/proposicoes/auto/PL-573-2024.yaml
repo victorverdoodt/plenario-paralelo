@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-573-2024
+titulo: 'PL 573/2024: Autoriza a destinação de receitas de plataformas digitais públicas para fundos de cultura'
+ementa: Autoriza a destinação de recursos oriundos de sites, redes sociais e plataformas digitais de entes públicos aos Fundos de Cultura.
+resumo: A proposta autoriza que entes e órgãos públicos transfiram os recursos financeiros obtidos com a monetização de seus sites, redes sociais e plataformas digitais para fundos de cultura, como o Fundo Nacional da Cultura. A medida tem caráter autorizativo e busca permitir que eventuais receitas geradas por canais digitais institucionais sejam direcionadas ao financiamento de políticas culturais. A adesão não é obrigatória, cabendo a cada ente público decidir sobre a monetização e o repasse dos valores.
+argumentos_favor:
+- Cria uma fonte complementar de financiamento para o setor cultural sem exigir aumento de impostos ou criação de novos encargos para o contribuinte.
+- Aproveita receitas potenciais de canais digitais públicos com grande alcance, convertendo a audiência institucional em apoio direto a projetos culturais.
+- Confere autonomia aos entes federativos para fortalecerem seus fundos locais e o Fundo Nacional da Cultura com recursos gerados por suas próprias plataformas.
+argumentos_contra:
+- Pode estimular órgãos públicos a buscar engajamento e audiência comercial, desviando a comunicação estatal de sua finalidade estritamente informativa e institucional.
+- Direciona receitas para uma área específica e reduz a margem do orçamento livre para atender demandas urgentes em setores como saúde, segurança ou educação.
+- Os valores obtidos com monetização de perfis institucionais tendem a ser baixos e instáveis, podendo gerar custos administrativos e questionamentos sobre a exploração comercial de canais públicos.
+posicao:
+  economica: -0.1
+  federacao: 0.1
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Arte, Cultura e Religião
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 573/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419334
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2391589
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 25d05b368b9c3ce5ef3c73c738ab330f651d91399eb266537100cbca39cd817c
+  gerado_em: 2026-12-11T09:38:24Z
+  confianca: media
+  ajustes: []
