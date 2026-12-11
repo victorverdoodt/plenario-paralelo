@@ -126,5 +126,21 @@
     "licencaUrl": null,
     "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
     "compartilhaIgual": false
+  },
+  "locke": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:JohnLocke.png",
+    "autor": "Godfrey Kneller",
+    "licenca": "Public domain",
+    "licencaUrl": null,
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": false
+  },
+  "mises": {
+    "retrato": "https://commons.wikimedia.org/wiki/File:Ludwig_von_Mises.jpg",
+    "autor": "Ludwig von Mises Institute",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "ilustracao": "Ilustração gerada por IA (gpt-image-2.5-sunburst) a partir do retrato e vetorizada",
+    "compartilhaIgual": true
   }
 }
