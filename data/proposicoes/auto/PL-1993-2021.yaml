@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1993-2021
+titulo: 'PL 1993/2021: Altera a Lei nº 13.426, de 2017, para regulamentar o método CED na esterilização de cães e gatos de vida livre'
+ementa: Altera a Lei nº 13.426, de 30 de março de 2017, para dispor sobre método de esterilização de caninos e felinos domésticos de vida livre.
+resumo: A proposta altera a Lei nº 13.426, de 30 de março de 2017, que estabelece a política de controle de natalidade de cães e gatos. O projeto dispõe sobre a adoção do método de Captura, Esterilização e Devolução (CED) para animais domésticos de vida livre. Com a mudança, cães e gatos sem tutor definido capturados para castração podem ser devolvidos ao local de origem após o procedimento.
+argumentos_favor:
+- Defensores da proposta afirmam que o método CED permite estabilizar e reduzir gradualmente a população de cães e gatos nas ruas de forma ética e sem eutanásia.
+- Apoiadores apontam que devolver o animal esterilizado ao ambiente de origem evita a superlotação de abrigos públicos e reduz despesas contínuas com acolhimento.
+- Especialistas favoráveis à medida sustentam que animais castrados e vacinados mantêm o equilíbrio territorial nas comunidades, dificultando a ocupação por animais não esterilizados.
+argumentos_contra:
+- Críticos da proposta argumentam que a devolução de animais às vias públicas mantém riscos sanitários e de segurança, como a transmissão de zoonoses e ocorrências de mordeduras.
+- Opositores alertam que cães e gatos soltos em vida livre exercem pressão sobre a fauna silvestre nativa por meio da predação de aves e pequenos animais.
+- Setores contrários à medida defendem que animais devolvidos às ruas permanecem expostos a atropelamentos, doenças e maus-tratos, priorizando a guarda em abrigos e a adoção.
+posicao:
+  federacao: -0.1
+  mudanca: -0.1
+efeitos: []
+locais: []
+temas:
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1993/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285123
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2020262
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e25daaba14318dbaf4f24e59bd1c6763ad939efc56c640a951eb1385d992712b
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: media
+  ajustes: []

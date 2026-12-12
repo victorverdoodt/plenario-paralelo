@@ -1,0 +1,30 @@
+# Gerado automaticamente a partir de notícias. Para corrigir, edite ou apague este arquivo.
+id: noticia-2026-12-11-ipca-de-novembro-sobe-0-36-e-acumulado-em-12-meses
+data: 2026-12-11
+titulo: IPCA de novembro sobe 0,36% e acumulado em 12 meses chega a 4,82%
+descricao: O IBGE divulgou que o IPCA registrou variação de 0,36% em novembro, elevando a inflação acumulada em 12 meses para 4,82%. O resultado teve impacto do grupo Alimentação e bebidas, que avançou 1,70% no mês, com elevação nos preços de tomate, cebola e carnes.
+fontes:
+- titulo: Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu (g1-economia)
+  url: https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml
+- titulo: Inflação oficial fica em 0,36% em novembro, puxada por alimentos (agencia-brasil)
+  url: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos
+- titulo: Tomate dispara 43% em novembro e tem maior alta desde 2018; veja o que mais subiu ou baixou (folha-mercado)
+  url: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tomate-dispara-43-em-novembro-e-tem-maior-alta-desde-2018-veja-o-que-mais-subiu-ou-baixou.shtml
+locais: []
+efeitos:
+- indicador: inflacao
+  tipo: absoluto
+  valor: 0.228
+  defasagem_dias: 0
+  duracao_dias: 7
+  persistente: false
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/choques-noticias.md
+  prompt_sha256: 27644fc9abc3a031a1aa5f41e5190a3cca7a656402306a6a73dfd4308bae0cf3
+  entrada_sha256: 41c39ee2d0cd9935ed36dfb983de75b2f1f781362126e93a84657e2bfffcfb62
+  gerado_em: 2026-12-12T09:06:51Z
+  confianca: alta
+  ajustes:
+  - 'inflacao: 0.26 cortado para 0.228'

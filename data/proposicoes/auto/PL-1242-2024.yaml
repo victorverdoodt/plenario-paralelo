@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1242-2024
+titulo: 'PL 1242/2024: Cria aplicativo nacional acessível para denúncia de violência doméstica contra mulheres com deficiência'
+ementa: Dispõe sobre a criação de um aplicativo nacional para denúncia de violência doméstica contra mulheres com deficiência.
+resumo: A proposta determina a criação de um aplicativo de alcance nacional destinado ao recebimento de denúncias de violência doméstica contra mulheres com deficiência. O software deverá contar com recursos de acessibilidade que possibilitem o uso autônomo por pessoas com diferentes tipos de deficiência. A medida busca oferecer um canal digital específico integrado aos serviços de atendimento e proteção.
+argumentos_favor:
+- Defensores da medida afirmam que mulheres com deficiência enfrentam barreiras de comunicação e mobilidade que dificultam o acesso aos canais tradicionais de denúncia, como delegacias físicas ou atendimento por voz.
+- Apoiadores destacam que um aplicativo nacional acessível amplia a autonomia e a segurança das vítimas, permitindo solicitações silenciosas e adaptadas a deficiências auditivas, visuais e motoras.
+- Argumenta-se que uma plataforma nacional padroniza o atendimento especializado e facilita o encaminhamento rápido para a rede de proteção.
+argumentos_contra:
+- Críticos apontam que a criação de um novo aplicativo específico pode fragmentar os canais públicos já existentes, como o Ligue 180, gerando duplicidade de sistemas e custos extras de desenvolvimento e manutenção.
+- Opositores observam que o acesso desigual a smartphones e à internet entre mulheres de baixa renda ou em áreas rurais pode limitar o alcance efetivo da ferramenta.
+- Argumenta-se que seria mais eficiente aprimorar a acessibilidade das plataformas oficiais já consolidadas do que lançar uma ferramenta isolada que exige divulgação e treinamento próprios.
+posicao:
+  seguranca: -0.2
+  federacao: -0.15
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1242/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426719
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2406911
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: efa9d137e0f4b02fa4cbd6c1ba02dd71368f7f00544edeeda2635c75b3024a5c
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: media
+  ajustes: []

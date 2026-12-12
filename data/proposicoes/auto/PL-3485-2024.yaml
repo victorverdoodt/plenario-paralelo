@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3485-2024
+titulo: 'PL 3485/2024: Cria e regulamenta a profissão de brigadista florestal'
+ementa: Cria e regulamenta a profissão de Brigadista Florestal.
+resumo: Segundo a ementa apresentada, o projeto de lei propõe a criação oficial e a regulamentação da profissão de brigadista florestal em âmbito nacional. A iniciativa busca estabelecer um marco legal para a categoria que atua na prevenção e no combate a incêndios florestais, definindo parâmetros próprios para o exercício dessa atividade.
+argumentos_favor:
+- Defensores da proposta apontam que a regulamentação assegura reconhecimento formal, segurança jurídica e melhores condições de trabalho e proteção social a profissionais expostos a alto risco.
+- Argumenta-se que a definição de critérios legais de qualificação fortalece a capacidade técnica das equipes na prevenção e no combate a incêndios florestais.
+- Apoiadores destacam que a valorização da carreira ajuda a reduzir a rotatividade e aumenta a continuidade e a eficiência das ações de proteção ambiental.
+argumentos_contra:
+- Críticos da proposta avaliam que exigências legais e eventuais reservas de mercado podem elevar custos operacionais e dificultar contratações temporárias por órgãos públicos e proprietários rurais.
+- Argumenta-se que a burocratização do acesso à atividade pode excluir trabalhadores rurais e integrantes de comunidades locais que já combatem incêndios sem formação formal.
+- Opositores sustentam que requisitos de treinamento e atuação podem ser definidos por normas técnicas e editais específicos, sem a rigidez de uma lei regulamentadora.
+posicao:
+  economica: -0.3
+  ambiente: -0.4
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Meio Ambiente e Desenvolvimento Sustentável
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3485/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457270
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2474145
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bd6dbb5a1bf51d5928af01b4ff9d29dd8aeeb3c0086f00f9f6035f6111abdd4a
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: baixa
+  ajustes: []

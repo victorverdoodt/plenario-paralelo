@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-226-2025
+titulo: 'PLP 226/2025: Altera regras para proposição e execução de emendas parlamentares na Lei Orçamentária Anual'
+ementa: Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.
+resumo: O Projeto de Lei Complementar modifica a Lei Complementar nº 210, de 25 de novembro de 2024, que define normas sobre a apresentação e a execução de emendas parlamentares no orçamento federal. A partir da ementa e das palavras-chave, a proposta trata da programação financeira e da destinação de recursos na Lei Orçamentária Anual, abrangendo emendas de bancada estadual e repasses para fundos de saúde e de assistência social.
+argumentos_favor:
+- Defensores da proposta apontam que ajustes nas regras de execução orçamentária facilitam a destinação de emendas de bancada estadual para áreas essenciais, como os fundos de saúde e de assistência social.
+- Apoiadores argumentam que o aperfeiçoamento da Lei Complementar nº 210 de 2024 traz maior clareza procedimental e segurança jurídica para gestores públicos e parlamentares na programação financeira.
+- Proponentes sustentam que a atualização normativa ajuda a adequar o fluxo de repasses orçamentários às necessidades operacionais de estados e municípios.
+argumentos_contra:
+- Críticos avaliam que alterações nas regras de emendas parlamentares podem reduzir a previsibilidade e a capacidade de planejamento do Executivo na execução do orçamento público.
+- Opositores argumentam que mudanças frequentes na legislação sobre emendas de bancada podem gerar incerteza quanto aos critérios de transparência e rastreabilidade dos recursos destinados a fundos públicos.
+- Críticos alertam que o direcionamento específico de verbas por meio de emendas pode dificultar a gestão técnica e o controle fiscal na alocação de recursos para saúde e assistência social.
+posicao:
+  federacao: 0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Finanças Públicas e Orçamento
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 226/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579088
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3034664
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2dd9ad110d290d969f3f974872afb6fd669e9ab614e4d48b1f7007e1074961eb
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: baixa
+  ajustes: []

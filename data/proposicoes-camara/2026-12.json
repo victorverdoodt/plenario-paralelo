@@ -2104,11 +2104,91 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664212"
   },
   {
+    "id": "PDL-1367-2026",
+    "idCamara": "2664784",
+    "sigla": "PDL 1367/2026",
+    "ementa": "Aprova o texto do Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos, assinado em Genebra, em 24 de maio de 2024.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664784"
+  },
+  {
+    "id": "PDL-1368-2026",
+    "idCamara": "2664823",
+    "sigla": "PDL 1368/2026",
+    "ementa": "Aprova o texto do Acordo sobre Serviços Aéreos entre a República Federativa do Brasil e a República da Eslovênia, assinado em Brasília, no dia 4 de julho de 2024.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664823"
+  },
+  {
+    "id": "PDL-1369-2026",
+    "idCamara": "2664824",
+    "sigla": "PDL 1369/2026",
+    "ementa": "Aprova o texto do Acordo de Cooperação e Facilitação de Investimentos entre a República Federativa do Brasil e a República do Panamá, assinado na Cidade do Panamá, em 28 de janeiro de 2026.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664824"
+  },
+  {
     "id": "PL-6249-2026",
     "idCamara": "2664726",
     "sigla": "PL 6249/2026",
     "ementa": "Altera a Lei nº 7.410, de 27 de novembro de 1985, que dispõe sobre a Especialização de Engenheiros e Arquitetos em Engenharia de Segurança do Trabalho, a Profissão de Técnico de Segurança do Trabalho, e dá outras Providências",
     "apresentada": "2026-12-11",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664726"
+  },
+  {
+    "id": "PL-6250-2026",
+    "idCamara": "2664809",
+    "sigla": "PL 6250/2026",
+    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena no crime de apologia de crime ou criminoso praticado na internet, mediante contratação de anúncio ou impulsionamento.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664809"
+  },
+  {
+    "id": "PL-6251-2026",
+    "idCamara": "2664810",
+    "sigla": "PL 6251/2026",
+    "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a licença para acompanhamento e assistência de filho ou dependente em tratamento de saúde e assegurar a validade do atestado de acompanhamento para fins trabalhistas.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664810"
+  },
+  {
+    "id": "PL-6252-2026",
+    "idCamara": "2664812",
+    "sigla": "PL 6252/2026",
+    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664812"
+  },
+  {
+    "id": "PL-6253-2026",
+    "idCamara": "2664815",
+    "sigla": "PL 6253/2026",
+    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664815"
+  },
+  {
+    "id": "PL-6254-2026",
+    "idCamara": "2664816",
+    "sigla": "PL 6254/2026",
+    "ementa": "Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816"
+  },
+  {
+    "id": "PL-6255-2026",
+    "idCamara": "2664830",
+    "sigla": "PL 6255/2026",
+    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664830"
+  },
+  {
+    "id": "PLP-345-2026",
+    "idCamara": "2664813",
+    "sigla": "PLP 345/2026",
+    "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista.",
+    "apresentada": "2026-12-11",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664813"
   }
 ]

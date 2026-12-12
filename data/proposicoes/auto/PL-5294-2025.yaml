@@ -1,0 +1,52 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5294-2025
+titulo: 'PL 5294/2025: Institui a Política Nacional de Tecnologia e Inovação Social e cria comitê de avaliação'
+ementa: Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.
+resumo: O projeto institui a Política Nacional de Tecnologia e Inovação Social para orientar ações de pesquisa, desenvolvimento, inclusão digital e sustentabilidade social. A proposta estabelece atribuições para instituições de ciência e tecnologia e cria o Comitê Técnico de Avaliação de Conformidade. Além disso, disciplina mecanismos de compras públicas e regras de propriedade intelectual aplicáveis a essas tecnologias.
+argumentos_favor:
+- Defensores da proposta afirmam que a política organiza o fomento público a soluções voltadas a demandas sociais, ampliando a inclusão digital e o alcance de iniciativas sustentáveis.
+- Apoiadores destacam que regras específicas para compras públicas e propriedade intelectual trazem segurança jurídica e estimulam instituições de pesquisa a desenvolver tecnologias sociais aplicáveis.
+- Argumenta-se que o comitê técnico de avaliação de conformidade assegura padrões de qualidade e facilita a adoção dessas soluções em programas governamentais.
+argumentos_contra:
+- Críticos da proposta apontam que a criação de novas diretrizes e de um comitê de conformidade pode ampliar a burocracia e os custos administrativos sem garantia de resultados mensuráveis.
+- Opositores argumentam que regras diferenciadas em compras públicas e propriedade intelectual podem gerar distorções concorrenciais e reduzir a eficiência na alocação de recursos públicos.
+- Há também a avaliação de que os instrumentos já existentes de apoio à ciência e tecnologia poderiam contemplar iniciativas sociais sem a criação de um novo marco específico.
+posicao:
+  economica: -0.3
+  distribuicao: -0.2
+  decisao: 0.2
+  orcamento: -0.2
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 365
+  duracao_dias: 730
+  persistente: true
+- indicador: produtividade
+  tipo: relativo
+  valor: 0.001
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Ciência, Tecnologia e Inovação
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5294/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573623
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3025402
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 34ef52accf72beb6830fc9e4fe0dac452aa64d5fd46effce13a9e77a22f474bd
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: baixa
+  ajustes: []

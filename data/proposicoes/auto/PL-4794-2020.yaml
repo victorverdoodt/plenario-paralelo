@@ -1,0 +1,43 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4794-2020
+titulo: 'PL 4794/2020: Regulamenta a conversão de multas ambientais federais em serviços de preservação e recuperação'
+ementa: Dispõe, no âmbito federal, sobre a conversão de multa ambiental em serviços de preservação, de melhoria e de recuperação da qualidade do meio ambiente.
+resumo: O projeto estabelece regras no âmbito federal para converter multas aplicadas por infrações ambientais em prestação de serviços de preservação, melhoria e recuperação da qualidade do meio ambiente. A substituição da penalidade pecuniária ocorre por meio da assinatura de termo de compromisso entre o autuado e o órgão competente, no âmbito de um programa específico de conversão de multas. Dessa forma, os valores devidos em processos administrativos podem ser direcionados diretamente para ações e projetos de reparação ambiental.
+argumentos_favor:
+- Defensores da proposta afirmam que a conversão direciona recursos diretamente para projetos concretos de recuperação ambiental, evitando que os valores fiquem parados em longas disputas judiciais.
+- Argumenta-se que o mecanismo acelera o encerramento de processos administrativos sancionadores, aumentando a efetividade da reparação de danos e incentivando a regularização dos autuados.
+- Sustenta-se que os termos de compromisso permitem estruturar programas contínuos de restauração ecológica, com metas definidas e acompanhamento técnico pelos órgãos ambientais.
+argumentos_contra:
+- Críticos da proposta alertam que a substituição das multas pode enfraquecer o caráter punitivo e dissuasório das sanções ambientais ao oferecer condições mais brandas aos infratores.
+- Argumenta-se que o mecanismo reduz a arrecadação direta em dinheiro para fundos públicos ambientais e cria riscos operacionais caso falte capacidade de fiscalizar a execução dos serviços.
+- Opositores apontam que a medida pode estimular o descumprimento das normas ambientais se agentes econômicos enxergarem a conversão como uma alternativa vantajosa ao pagamento integral.
+posicao:
+  economica: 0.1
+  ambiente: -0.2
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: 0.3
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Administração Pública
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4794/2020 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646595
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180869
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a5785000739ab623d7b1ad4fd00e7f6defeb0dd1c57c98482db67f2d9d4ef9e3
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: baixa
+  ajustes: []

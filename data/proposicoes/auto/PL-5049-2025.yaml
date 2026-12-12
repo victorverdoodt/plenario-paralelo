@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5049-2025
+titulo: 'PL 5049/2025: Institui o Dia Nacional das Mulheres no Setor Marítimo'
+ementa: Institui o Dia Nacional das Mulheres no Setor Marítimo
+resumo: O projeto de lei institui o Dia Nacional das Mulheres no Setor Marítimo, a ser celebrado anualmente no mês de maio. A proposta cria uma data comemorativa oficial no calendário nacional para homenagear a atuação e a contribuição das mulheres nas atividades marítimas.
+argumentos_favor:
+- Defensores da criação de datas comemorativas temáticas apontam que o reconhecimento oficial dá visibilidade à participação das mulheres em um setor historicamente masculino.
+- Apoiadores da iniciativa destacam que a homenagem anual pode estimular debates, ações educativas e maior interesse feminino por carreiras na área marítima.
+- Argumenta-se que a medida valoriza as profissionais já atuantes no segmento e reforça a importância da igualdade de oportunidades no transporte e nas operações marítimas.
+argumentos_contra:
+- Críticos à criação de novas datas comemorativas afirmam que leis meramente simbólicas não trazem mudanças práticas nem resolvem demandas concretas das trabalhadoras do setor.
+- Opositores desse tipo de projeto sustentam que o Legislativo deveria priorizar propostas com impacto direto na economia, nos serviços públicos ou nas condições de trabalho.
+- Aponta-se que a inclusão contínua de datas no calendário oficial gera sobrecarga legislativa e dilui a relevância simbólica das celebrações já existentes.
+posicao:
+  social: -0.15
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5049/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570117
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3017982
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b4a921d73c755a5ada4e05a56db3ec3d14959c6b5fd26f13c4b2dc852d6a3b31
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-71-2025
+titulo: 'PRC 71/2025: Altera o Regimento Interno da Câmara dos Deputados para criar a Bancada Cristã'
+ementa: Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências
+resumo: O Projeto de Resolução altera o Regimento Interno da Câmara dos Deputados para instituir formalmente a Bancada Cristã no âmbito da Casa. A proposta também estabelece diretrizes gerais para a organização e a atuação desse agrupamento parlamentar.
+argumentos_favor:
+- Defensores da proposta afirmam que a formalização garante representatividade institucional a valores compartilhados por grande parcela da população brasileira.
+- Apoiadores argumentam que o reconhecimento regimental confere maior transparência, organização e legitimidade a uma atuação parlamentar que já ocorre de forma informal.
+- Para os proponentes, a definição de diretrizes próprias facilita a coordenação legislativa em pautas éticas, sociais e comunitárias ligadas à tradição cristã.
+argumentos_contra:
+- Críticos sustentam que a institucionalização de uma bancada religiosa no regimento interno contraria o princípio constitucional da laicidade do Estado.
+- Opositores apontam que a medida pode gerar tratamento desigual e conferir prerrogativas regimentais a uma religião específica em detrimento de outras crenças e de cidadãos não religiosos.
+- Para os contrários ao texto, os deputados já contam com liberdade de associação temática, não havendo necessidade de criar uma estrutura oficial vinculada a uma confissão religiosa.
+posicao:
+  religiao: 0.7
+efeitos: []
+locais: []
+temas:
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 71/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561480
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3001346
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b096bb1c1bbe2a20734fb26de60e02836023232c4bec5e8ec54026d3c220065b
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: media
+  ajustes: []

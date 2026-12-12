@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-8754-2017
+titulo: 'PL 8754/2017: Regulamenta o uso e a proteção dos emblemas da cruz vermelha, do crescente vermelho e do cristal vermelho'
+ementa: Dispõe sobre o uso e a proteção do emblema da cruz vermelha, do crescente vermelho e do cristal vermelho, em conformidade com o direito internacional humanitário.
+resumo: A proposta estabelece regras para a utilização e a proteção dos emblemas da cruz vermelha, do crescente vermelho e do cristal vermelho no território nacional, adequando a legislação brasileira ao direito internacional humanitário. O texto define os critérios e as autorizações para o emprego desses sinais por forças armadas, serviços de saúde, unidades médicas e pela Cruz Vermelha Brasileira, tanto em tempo de paz quanto em conflitos. Também prevê sanções e punições para o uso indevido ou não autorizado desses símbolos.
+argumentos_favor:
+- Adequa a legislação interna às Convenções de Genebra e aos tratados internacionais de direito humanitário assumidos pelo país, garantindo maior segurança jurídica.
+- Preserva a credibilidade e a função protetora de símbolos essenciais para a rápida identificação de equipes médicas, instalações sanitárias e veículos de socorro em emergências e conflitos.
+- Coíbe o aproveitamento comercial ou enganoso desses emblemas por terceiros sem vínculo humanitário, evitando confusão junto à população.
+argumentos_contra:
+- Impõe novas restrições e punições sobre símbolos tradicionalmente associados ao setor de saúde, podendo gerar custos de adaptação de marcas e fachadas para clínicas, farmácias e empresas.
+- Amplia a burocracia e a necessidade de autorização estatal para o uso de sinais visuais, demandando estrutura adicional de controle e fiscalização em tempos de paz.
+- Limita a liberdade de expressão comercial e o uso de identidades visuais preexistentes que empregam elementos gráficos semelhantes sem qualquer relação com conflitos armados.
+posicao:
+  liberdades: 0.2
+  seguranca: 0.1
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 8754/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2153731
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1604384
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6bd8b4546444d29a86cedb4ed71da0677c376942eca201a74402a5c8219e9be5
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: alta
+  ajustes: []

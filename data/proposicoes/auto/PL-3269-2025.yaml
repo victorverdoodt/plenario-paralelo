@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3269-2025
+titulo: 'PL 3269/2025: Altera o Código de Trânsito Brasileiro e a CLT sobre o descanso e a aferição da direção de motoristas profissionais'
+ementa: Altera a Lei nº 9.503, de 23 de setembro de 1997, Código de Trânsito Brasileiro, e o Decreto-Lei nº 5.452, de 1º de maio de 1943, Consolidação das Leis do Trabalho, para dispor sobre o tempo de descanso dos motoristas profissionais e para estabelecer novo meio de aferição dos tempos de direção.
+resumo: O projeto de lei modifica o Código de Trânsito Brasileiro e a Consolidação das Leis do Trabalho para tratar do tempo de descanso dos motoristas profissionais. A proposta dispõe sobre a obrigatoriedade e a quantidade de horas do repouso semanal. Também prevê novos meios de aferição, controle e fiscalização do tempo máximo de direção veicular conforme critérios do Conselho Nacional de Trânsito.
+argumentos_favor:
+- Defensores da proposta argumentam que atualizar os critérios de aferição e fiscalização do tempo de direção torna o controle mais preciso e reduz falhas no cumprimento da legislação.
+- Apoiadores destacam que ajustar as regras de repouso semanal na CLT e no Código de Trânsito busca harmonizar a proteção à saúde do motorista profissional com a dinâmica operacional do transporte.
+- Segundo os proponentes, atribuir ao Conselho Nacional de Trânsito a definição de novos meios técnicos de controle facilita a modernização da fiscalização nas rodovias e contribui para a segurança viária.
+argumentos_contra:
+- Críticos apontam que alterações nas regras de descanso previstas na CLT podem fragilizar garantias trabalhistas consolidadas e elevar o risco de fadiga entre os motoristas profissionais.
+- Opositores argumentam que novos meios de aferição e exigências de fiscalização definidos pelo Conselho Nacional de Trânsito podem gerar custos adicionais de adaptação para transportadores e autônomos.
+- Setores contrários alertam que mudanças nos critérios de controle do tempo máximo de direção podem gerar insegurança jurídica ou dificuldades práticas de cumprimento em rodovias sem infraestrutura adequada de parada.
+posicao:
+  mudanca: -0.1
+  decisao: 0.2
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Trabalho e Emprego
+- Viação, Transporte e Mobilidade
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3269/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532444
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949974
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e27dfa1811da6870c0a6e19390cc82311ee2c936cb4b9ad60d23e2682977163b
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: baixa
+  ajustes: []

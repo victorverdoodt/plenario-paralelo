@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5389-2019
+titulo: 'PL 5389/2019: Transfere atividades de metrologia e fiscalização do Inmetro para Estados e Distrito Federal'
+ementa: Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.
+resumo: O projeto altera a Lei nº 9.933 de 1999 e revoga dispositivo da Lei nº 5.966 de 1973 para modificar as competências do Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro). A proposta transfere para os Estados e o Distrito Federal a execução de atividades de poder de polícia, avaliação de produtos, insumos e serviços, além da fiscalização e supervisão metrológica. Com isso, o Inmetro deixa de atuar como órgão executor direto dessas atribuições no Sistema Nacional de Metrologia, Normalização e Qualidade Industrial (Sinmetro).
+argumentos_favor:
+- Defensores da medida argumentam que transferir a execução para os Estados e o Distrito Federal aproxima a fiscalização das realidades econômicas locais, tornando o controle de qualidade mais ágil.
+- Proponentes destacam que a descentralização fortalece o pacto federativo ao conferir autonomia direta aos entes subnacionais, reduzindo a dependência de convênios com o órgão federal.
+- Apoiadores avaliam que a retirada do papel executor do Inmetro evita sobreposição de competências e permite concentrar esforços federais na coordenação técnica e normativa nacional.
+argumentos_contra:
+- Críticos da proposta argumentam que a transferência pode gerar assimetrias na fiscalização entre diferentes Estados, prejudicando a padronização nacional de produtos, insumos e serviços.
+- Opositores alertam que nem todos os Estados e o Distrito Federal dispõem de estrutura técnica, laboratórios e orçamento suficientes para assumir o poder de polícia sem perda de eficiência.
+- Especialistas contrários à mudança apontam o risco de fragmentação do Sistema Nacional de Metrologia e de aumento de custos regulatórios para empresas que operam em múltiplas unidades federativas.
+posicao:
+  federacao: 0.8
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5389/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2224115
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1817521
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9ccbfd194a0699a0d26fd55f437961c62ff0a7de68c4127133285fb92e861a0a
+  gerado_em: 2026-12-12T09:18:38Z
+  confianca: baixa
+  ajustes: []
