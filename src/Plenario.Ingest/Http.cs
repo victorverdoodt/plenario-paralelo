@@ -74,8 +74,11 @@ public static class NormalizarVoto
             "abstenção" or "abstencao" or "abst." => "abstencao",
             "liberado" => "liberado",
             "obstrução" or "obstrucao" => "obstrucao",
-            "" => "ausente",
-            _ when t.StartsWith("art. 17") || t.StartsWith("artigo 17") => "presidente",
+            // Senado: "NCom" é não compareceu; licença (saúde, particular, gestante...), missão, representação e
+            // atividade parlamentar fora do plenário são ausências justificadas.
+            "" or "ncom" => "ausente",
+            "ap" or "ls" or "lp" or "lg" or "la" or "lap" or "las" or "lc" or "mis" or "rep" or "lsp" or "lpa" => "licenca",
+            _ when t.StartsWith("art. 17") || t.StartsWith("artigo 17") || t.StartsWith("presidente") => "presidente",
             _ => "outro",
         };
     }

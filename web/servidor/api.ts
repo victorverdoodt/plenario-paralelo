@@ -12,6 +12,7 @@ import { descartavel } from "./descartaveis.ts";
 import { VERSAO_MATRIZES } from "../src/sim/matrizes.ts";
 import { VERSAO_CONHECIMENTO } from "../src/sim/conhecimento.ts";
 import { AREAS } from "../src/sim/areas.ts";
+import { endpointValido, MAX_INSCRICOES, validarInscricao } from "./notificacoes.ts";
 
 export interface Stmt {
   bind(...valores: unknown[]): Stmt;
@@ -32,6 +33,8 @@ export interface Ambiente {
   EMAIL_API_TOKEN?: string;
   EMAIL_FROM?: string;
   CF_ACCOUNT_ID?: string;
+  /** Chave pública VAPID dos avisos de quem segue parlamentares (a privada fica só na rodada diária). */
+  VAPID_PUBLIC_KEY?: string;
   /** Caminho do abertas.json publicado com o site. */
   ABERTAS_URL?: string;
 }
@@ -78,6 +81,8 @@ const ROTAS: [string, string, (c: Contexto) => Response | Promise<Response>][] =
   ["POST", "/api/perfil", (c) => gravarPerfil(c.req, c.env, c.agora)],
   ["POST", "/api/apagar", (c) => apagar(c.req, c.env, c.agora)],
   ["GET", "/api/placar", (c) => placar(c.env)],
+  ["POST", "/api/notificacoes", (c) => inscreverPush(c.req, c.env, c.agora)],
+  ["POST", "/api/notificacoes/cancelar", (c) => cancelarPush(c.req, c.env)],
 ];
 
 export async function tratar(req: Request, env: Ambiente, rede: Rede = fetch, agora = new Date()): Promise<Response> {
@@ -106,6 +111,7 @@ function config(env: Ambiente) {
     email: Boolean(env.EMAIL_API_TOKEN && env.EMAIL_FROM && env.CF_ACCOUNT_ID && env.SEGREDO_HASH && env.TURNSTILE_SECRET),
     turnstile: env.TURNSTILE_SITE_KEY ?? null,
     minimoPlacar: MINIMO_PLACAR,
+    push: env.VAPID_PUBLIC_KEY || null,
   };
 }
 
@@ -416,6 +422,38 @@ async function placar(env: Ambiente) {
     return [r.proposicao, { ...base, pico: { ...pico, semPico: { ...sem, total: sem.sim + sem.nao + sem.abstencao } } }];
   }));
   return json({ minimo: MINIMO_PLACAR, participantes: pessoas?.n ?? 0, proposicoes }, 200, { "Cache-Control": "public, max-age=60" });
+}
+
+// ---------- avisos de quem segue parlamentares (web push) ----------
+
+/**
+ * Liga ou atualiza os avisos de um navegador: a inscrição do serviço de push e quem a pessoa segue. Sem conta e sem
+ * cookie: a inscrição não se liga a ninguém (ADR-4). Reenviar a mesma inscrição só troca a lista e os tipos.
+ */
+async function inscreverPush(req: Request, env: Ambiente, agora: Date) {
+  if (!env.VAPID_PUBLIC_KEY) throw new ErroHttp(503, "avisos ainda não configurados");
+  const i = validarInscricao(await lerJson(req));
+  if (typeof i === "string") throw new ErroHttp(400, i);
+  const existe = await env.DB.prepare("SELECT 1 AS x FROM inscricoes_push WHERE endpoint = ?").bind(i.endpoint).first();
+  if (!existe) {
+    const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM inscricoes_push").first<{ n: number }>();
+    if ((n?.n ?? 0) >= MAX_INSCRICOES) throw new ErroHttp(503, "limite de inscrições atingido; tente mais tarde");
+  }
+  const t = agora.toISOString();
+  await env.DB.prepare(
+    "INSERT INTO inscricoes_push (endpoint, p256dh, auth, seguindo, tipos, criado_em, atualizado_em) VALUES (?, ?, ?, ?, ?, ?, ?) " +
+    "ON CONFLICT(endpoint) DO UPDATE SET p256dh = excluded.p256dh, auth = excluded.auth, seguindo = excluded.seguindo, " +
+    "tipos = excluded.tipos, atualizado_em = excluded.atualizado_em")
+    .bind(i.endpoint, i.p256dh, i.auth, JSON.stringify(i.seguindo), JSON.stringify(i.tipos), t, t).run();
+  return json({ ok: true, seguindo: i.seguindo.length });
+}
+
+/** Desliga os avisos: apaga a inscrição e a lista de quem a pessoa segue. Quem tem o endpoint é o próprio navegador. */
+async function cancelarPush(req: Request, env: Ambiente) {
+  const { endpoint } = await lerJson<{ endpoint?: unknown }>(req);
+  if (!endpointValido(endpoint)) throw new ErroHttp(400, "inscrição de push inválida");
+  await env.DB.prepare("DELETE FROM inscricoes_push WHERE endpoint = ?").bind(endpoint).run();
+  return json({ ok: true });
 }
 
 // ---------- utilidades ----------

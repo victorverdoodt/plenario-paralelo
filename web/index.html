@@ -7,6 +7,8 @@
     <meta name="description" content="Simulação do Brasil sob democracia indireta, direta e direta ponderada, com dados públicos e auditáveis." />
     <meta name="theme-color" content="#1f3a5f" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/og.png" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Plenário Paralelo" />
     <meta property="og:description" content="O mesmo Brasil decidido de três jeitos: pelo Congresso, por voto direto e por voto ponderado. Dados públicos, conta aberta." />
@@ -32,6 +34,7 @@
       <nav id="acoes" aria-label="Menu">
         <button id="abrir-abertas" class="botao-gaveta">Em votação <b id="n-abertas">0</b></button>
         <button id="abrir-votos" class="botao-gaveta">Como votaram</button>
+        <button id="abrir-seguindo" class="botao-gaveta" title="Votos, ausências e gastos dos parlamentares que você segue">Seguindo <b id="n-seguindo" hidden>0</b></button>
         <button id="abrir-projecoes" class="botao-gaveta">Projeções</button>
         <button id="abrir-real" class="botao-gaveta">Brasil real</button>
         <button id="abrir-teste" class="botao-gaveta destaque">Participar</button>
@@ -86,6 +89,7 @@
         <nav>
           <button data-aba="abertas">Em votação</button>
           <button data-aba="votos">Como votaram</button>
+          <button data-aba="seguindo">Seguindo</button>
           <button data-aba="real">Brasil real</button>
         </nav>
         <button class="fechar" aria-label="Fechar">✕</button>

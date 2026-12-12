@@ -9,7 +9,11 @@ export interface Placar {
   pico?: { dia: string; votos: number; esperado: number; z: number; semPico: { sim: number; nao: number; abstencao: number; total: number } };
 }
 
-interface Config { google: boolean; email: boolean; turnstile: string | null; minimoPlacar: number }
+interface Config {
+  google: boolean; email: boolean; turnstile: string | null; minimoPlacar: number;
+  /** Chave pública VAPID das notificações push de quem segue parlamentares; null sem push configurado. */
+  push?: string | null;
+}
 
 declare global {
   interface Window {

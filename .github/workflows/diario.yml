@@ -60,6 +60,8 @@ jobs:
           coleta series series
           coleta pauta pauta
           coleta proposicoes proposicoes
+          # deputados e senadores em exercício e gastos da cota parlamentar (CEAP/CEAPS), para quem segue parlamentares
+          coleta parlamentares parlamentares --meses 2
           # população por município (Censo 2022 e estimativas anuais); só baixa de novo a cada 30 dias
           coleta municipios municipios
           inicio=$SECONDS
@@ -94,6 +96,7 @@ jobs:
         run: |
           dotnet run --project src/Plenario.Cli -c Release --no-build -- abertas --saida out/abertas.json
           dotnet run --project src/Plenario.Cli -c Release --no-build -- exportar-votacoes --saida out/votacoes
+          dotnet run --project src/Plenario.Cli -c Release --no-build -- exportar-parlamentares --saida out/parlamentares
           dotnet run --project src/Plenario.Cli -c Release --no-build -- exportar-series --saida out/series.json
           dotnet run --project src/Plenario.Cli -c Release --no-build -- candidatas | tee candidatas.txt
 
@@ -148,7 +151,7 @@ jobs:
         run: |
           git config user.name "plenario-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ibge data/votos-cidadaos data/calibracao data/projecoes data/auditoria data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto
+          git add data/ibge data/votos-cidadaos data/calibracao data/projecoes data/auditoria data/ia data/votacoes data/atos data/series data/noticias data/pauta data/proposicoes-camara data/choques/auto data/proposicoes/auto data/parlamentares data/gastos
           if ! git diff --cached --quiet; then
             { echo "dados: coleta diária até $(date -u +%F)"; echo; cat catalogacao.txt 2>/dev/null || true; echo; cat calibracao.txt 2>/dev/null || true; echo; cat auditoria.txt 2>/dev/null || true; } > msg.txt
             git commit -F msg.txt
@@ -205,6 +208,7 @@ jobs:
           PROJETO: ${{ vars.CF_PAGES_PROJECT || 'plenario-paralelo' }}
           DADOS_URL: ${{ vars.DADOS_URL }}
           TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
+          VAPID_PUBLIC_KEY: ${{ vars.VAPID_PUBLIC_KEY }}
         run: |
           if [ -z "$DADOS_URL" ]; then
             mkdir -p web/public/resultados
@@ -226,7 +230,26 @@ jobs:
           if [ -n "$TURNSTILE_SITE_KEY" ]; then
             sed -i "s/^TURNSTILE_SITE_KEY = .*/TURNSTILE_SITE_KEY = \"$TURNSTILE_SITE_KEY\"/" wrangler.toml
           fi
+          # Chave pública dos avisos de quem segue parlamentares (web push); vazia, o site esconde o botão.
+          if [ -n "$VAPID_PUBLIC_KEY" ]; then
+            sed -i "s/^VAPID_PUBLIC_KEY = .*/VAPID_PUBLIC_KEY = \"$VAPID_PUBLIC_KEY\"/" wrangler.toml
+          fi
           npx --yes wrangler@4 pages deploy dist --project-name "$PROJETO" --branch main
           # Confere o que ficou ligado em produção (só booleanos e a chave pública; nenhum segredo aparece aqui).
           sleep 20
           echo "API publicada: $(curl -s --max-time 20 "https://$PROJETO.pages.dev/api/config")"
+
+      # Avisos no aparelho de quem segue parlamentares: depois da publicação, para a novidade já estar no site quando o
+      # aviso chega. No máximo um por inscrição por dia. Só roda com as chaves VAPID; se falhar, o site segue igual.
+      - name: Manda os avisos de quem segue parlamentares
+        if: ${{ env.TEM_CF == 'true' && vars.VAPID_PUBLIC_KEY != '' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          VAPID_PUBLIC_KEY: ${{ vars.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_ASSUNTO: ${{ vars.VAPID_ASSUNTO }}
+        run: |
+          cd web
+          node --experimental-strip-types --no-warnings scripts/enviar-notificacoes.ts ../out/parlamentares \
+            || echo "::warning::não consegui mandar os avisos de quem segue parlamentares"

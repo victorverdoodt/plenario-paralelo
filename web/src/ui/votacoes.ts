@@ -1,6 +1,7 @@
 import { Participacao, type Voto } from "./participacao";
 import { avisoAmostra, LIMITE_BASE_PEQUENA } from "../sim/amostra";
 import { cardVoto, compartilhar } from "./compartilhar";
+import { Seguindo } from "./seguindo";
 
 // Gaveta com o que está em votação (prazo igual ao da Câmara) e com o voto de cada parlamentar nas votações reais.
 
@@ -34,10 +35,11 @@ const GRUPO: Record<string, string> = {
   meio_ambiente: "Meio ambiente", servicos: "Serviços públicos", instituicoes: "Instituições", infraestrutura: "Infraestrutura",
 };
 
-type Nominal = [nome: string, partido: string, uf: string, voto: string];
+/** O id (quinto item) entrou depois: arquivos antigos não têm, e aí não dá para seguir dali. */
+type Nominal = [nome: string, partido: string, uf: string, voto: string, id?: string];
 
 const VOTO: Record<string, string> = {
-  sim: "Sim", nao: "Não", abstencao: "Abstenção", obstrucao: "Obstrução", ausente: "Ausente", presidente: "Presidente", outro: "Outro",
+  sim: "Sim", nao: "Não", abstencao: "Abstenção", obstrucao: "Obstrução", ausente: "Ausente", licenca: "Licença/missão", presidente: "Presidente", outro: "Outro",
 };
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, texto?: string): HTMLElementTagNameMap[K] {
@@ -54,7 +56,7 @@ function link(f: Fonte): HTMLElement {
   return a;
 }
 
-type Aba = "abertas" | "votos" | "real";
+type Aba = "abertas" | "votos" | "real" | "seguindo";
 
 const pct = (n: number, t: number) => `${Math.round((100 * n) / Math.max(1, t))}%`;
 
@@ -71,8 +73,10 @@ export class Gaveta {
   private iniciais: Record<string, { nome: string; inicial: number }> = {};
 
   readonly participacao = new Participacao();
+  readonly seguindo: Seguindo;
 
   constructor(private base: string) {
+    this.seguindo = new Seguindo(base);
     this.raiz.querySelector(".fechar")!.addEventListener("click", () => this.fechar());
     this.raiz.querySelectorAll<HTMLButtonElement>("[data-aba]").forEach((b) =>
       b.addEventListener("click", () => this.abrir(b.dataset.aba as Aba)));
@@ -86,6 +90,7 @@ export class Gaveta {
     ]);
     this.abertas = a; this.indice = i; this.series = s;
     this.participacao.iniciar(() => { if (this.aba === "abertas" && this.raiz.classList.contains("aberta")) this.desenharAbertas(true); });
+    void this.participacao.pronto.then(() => { this.seguindo.chavePush = this.participacao.config?.push ?? null; });
     return this.abertas.filter((x) => x.estado === "aberta").length;
   }
 
@@ -114,6 +119,7 @@ export class Gaveta {
     this.raiz.querySelectorAll<HTMLButtonElement>("[data-aba]").forEach((b) => b.classList.toggle("ativa", b.dataset.aba === aba));
     if (aba === "abertas") this.desenharAbertas();
     else if (aba === "real") this.desenharReal();
+    else if (aba === "seguindo") void this.seguindo.desenhar(this.corpo);
     else this.desenharBusca(busca);
   }
 
@@ -406,7 +412,7 @@ export class Gaveta {
     soNominais.append(caixa, document.createTextNode(" Só votações com o voto de cada parlamentar"));
     caixa.onchange = () => { this.soNominais = caixa.checked; void atualizar(); };
     this.corpo.append(el("p", "explica",
-      "Votos nominais publicados pela Câmara e pelo Senado. Busque um parlamentar para ver como ele votou em tudo, ou abra uma votação."), campo, soNominais, resultado);
+      "Votos nominais publicados pela Câmara e pelo Senado. Busque um parlamentar para ver como ele votou em tudo, ou abra uma votação. Toque em “☆ Seguir” para acompanhar os votos, as ausências e os gastos dele em “Seguindo”."), campo, soNominais, resultado);
     let seq = 0;
     const atualizar = async () => {
       const meu = ++seq;
@@ -443,7 +449,9 @@ export class Gaveta {
         saida.push(el("h3", "subtitulo", `Parlamentares (${pessoas.length})`));
         for (const p of pessoas.slice(0, 30)) {
           const d = el("details", "pessoa");
-          d.append(el("summary", "", `${p.info[0]} · ${p.info[1]}-${p.info[2]} · ${p.votos.length} votações`));
+          const sum = el("summary", "", `${p.info[0]} · ${p.info[1]}-${p.info[2]} · ${p.votos.length} votações `);
+          if (p.info[4]) sum.append(this.seguindo.botao(p.info[4], p.info[0]));
+          d.append(sum);
           const ul = el("ul", "votos-pessoa");
           for (const [v, voto] of p.votos.sort((a, b) => b[0].data.localeCompare(a[0].data))) {
             const li = el("li");
@@ -501,12 +509,14 @@ export class Gaveta {
       const tbody = el("tbody");
       for (const n of linhas) {
         const tr = el("tr");
-        tr.append(el("td", "", n[0]), el("td", "", n[1]), el("td", "", n[2]), el("td", "voto v-" + n[3], VOTO[n[3]] ?? n[3]));
+        const seguir = el("td", "col-seguir");
+        if (n[4]) seguir.append(this.seguindo.botao(n[4], n[0]));
+        tr.append(el("td", "", n[0]), el("td", "", n[1]), el("td", "", n[2]), el("td", "voto v-" + n[3], VOTO[n[3]] ?? n[3]), seguir);
         tbody.append(tr);
       }
       const thead = el("thead");
       const h = el("tr");
-      ["Parlamentar", "Partido", "UF", "Voto"].forEach((t) => h.append(el("th", "", t)));
+      ["Parlamentar", "Partido", "UF", "Voto", ""].forEach((t) => h.append(el("th", "", t)));
       thead.append(h);
       tabela.replaceChildren(thead, tbody);
     };

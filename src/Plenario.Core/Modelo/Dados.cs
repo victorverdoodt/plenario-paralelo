@@ -108,7 +108,7 @@ public sealed class VotoParlamentar
     public string Nome { get; set; } = "";
     public string? Partido { get; set; }
     public string? Uf { get; set; }
-    /// <summary>sim, nao, abstencao, obstrucao, ausente, outro.</summary>
+    /// <summary>sim, nao, abstencao, obstrucao, ausente, licenca (ausência justificada no Senado), presidente, outro.</summary>
     public string Voto { get; set; } = "";
 }
 
