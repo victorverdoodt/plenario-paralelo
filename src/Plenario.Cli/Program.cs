@@ -88,8 +88,8 @@ static class Comandos
                       Pauta do Plenário da Câmara (padrão: 7 dias atrás até 14 dias à frente).
             ingerir   proposicoes [--de] [--ate] [--tipos PL,PLP,PEC,MPV,PDL]
                       Proposições apresentadas no período.
-            catalogar choques [--dia AAAA-MM-DD] [--seco]
-                      IA transforma as notícias do dia em choques (precisa de ANTHROPIC_API_KEY).
+            catalogar choques [--dia AAAA-MM-DD | --janela 7 --max-dias 2] [--seco]
+                      IA transforma as notícias de ontem, e dos dias ainda não lidos, em choques.
             catalogar proposicoes [--max 15] [--seco]
                       IA cataloga às cegas as proposições em pauta que ainda não têm modelo.
             ingerir   temas
