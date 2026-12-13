@@ -1,0 +1,43 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PEC-287-2016
+titulo: 'PEC 287/2016: Altera as regras constitucionais da seguridade social, aposentadorias, pensões e benefícios assistenciais'
+ementa: Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências
+resumo: A proposta modifica a Constituição Federal para alterar as regras de aposentadoria nos regimes geral e próprio dos servidores públicos, elevando a idade mínima e o tempo de contribuição e igualando critérios entre homens e mulheres. O texto também revê o cálculo das pensões por morte, extingue regras diferenciadas para professores e atividades insalubres, modifica exigências de contribuição para trabalhadores rurais e altera critérios do Benefício de Prestação Continuada (BPC). Além disso, estabelece regras de transição, preserva direitos adquiridos e transfere à Justiça Federal a competência para julgar ações previdenciárias relativas a acidentes de trabalho.
+argumentos_favor:
+- A reforma é necessária para conter o crescimento das despesas previdenciárias diante do envelhecimento da população, garantindo a sustentabilidade financeira da seguridade social e o equilíbrio das contas públicas.
+- A aproximação entre as regras dos servidores públicos e dos trabalhadores da iniciativa privada, assim como a equiparação entre homens e mulheres, reduz privilégios e torna o sistema mais isonômico.
+- A preservação do direito adquirido e a criação de regras de transição protegem quem já está próximo de se aposentar, permitindo uma adaptação gradual às novas exigências.
+argumentos_contra:
+- A elevação da idade mínima e do tempo de contribuição dificulta o acesso à aposentadoria, penalizando sobretudo trabalhadores de baixa renda, mulheres com dupla jornada e pessoas com inserção precária no mercado de trabalho.
+- As mudanças nas pensões por morte, na aposentadoria rural e no Benefício de Prestação Continuada (BPC) reduzem a proteção social de famílias vulneráveis e podem aumentar a pobreza entre idosos e pessoas com deficiência.
+- O fim das regras especiais para professores e atividades insalubres ignora o desgaste específico dessas funções, e a transferência de processos acidentários tende a dificultar o acesso dos segurados à Justiça Federal.
+posicao:
+  economica: 0.3
+  distribuicao: 0.3
+  orcamento: 0.8
+efeitos:
+- indicador: divida_publica
+  tipo: absoluto
+  valor: -4.5
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Previdência e Assistência Social
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PEC 287/2016 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1514975
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 8196ba8aa80f7e6d26ed9cbcc0467c5923b2e4acd94a94fea84100aceb3798e7
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: media
+  ajustes: []

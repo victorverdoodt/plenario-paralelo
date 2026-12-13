@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDC-51-2011
+titulo: 'PDC 51/2011: Aprova acordo de cooperação em ciência e tecnologia espacial entre Brasil e Venezuela'
+ementa: Aprova o texto do Acordo-Quadro de Cooperação em Ciência e Tecnologia Espacial entre o Governo da República Federativa do Brasil e o Governo da República Bolivariana da Venezuela, assinado em Caracas, em  27 de junho de 2008.
+resumo: De acordo com a ementa apresentada, o projeto de decreto legislativo aprova o texto do Acordo-Quadro de Cooperação em Ciência e Tecnologia Espacial firmado entre os governos do Brasil e da Venezuela em Caracas, em 2008. A apreciação pelo Congresso Nacional cumpre o rito constitucional necessário para a incorporação de tratados internacionais ao ordenamento jurídico brasileiro. O instrumento estabelece diretrizes gerais para um eventual intercâmbio científico e técnico na área espacial entre as duas nações.
+argumentos_favor:
+- Segundo defensores da integração regional, a cooperação espacial fortalece o intercâmbio científico e tecnológico na América do Sul, permitindo o compartilhamento de conhecimentos e infraestrutura.
+- Apoiadores da iniciativa destacam que parcerias bilaterais no setor espacial podem ampliar a capacidade de monitoramento ambiental, meteorológico e de comunicações de interesse mútuo.
+- Para os favoráveis à ratificação, a aprovação legislativa conclui o trâmite diplomático e confere segurança jurídica para que instituições de pesquisa dos dois países desenvolvam projetos conjuntos.
+argumentos_contra:
+- Críticos da proposta questionam o retorno prático do acordo, apontando que as assimetrias tecnológicas e econômicas entre os dois países podem limitar os benefícios obtidos pelo Brasil.
+- Opositores ao texto argumentam que parcerias em áreas sensíveis, como tecnologia espacial, envolvem riscos relacionados à transferência de conhecimento estratégico sem garantias claras de reciprocidade.
+- Para setores contrários à ratificação, a instabilidade política e institucional do parceiro gera incertezas quanto à transparência, à governança e à efetiva execução de projetos futuros.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Ciência, Tecnologia e Inovação
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDC 51/2011 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=498255
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=859111
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 487452101db143bca077ac45930287a83ba6cf3b2bf6d7a0c2d81206accde8ae
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6147-2026
+titulo: 'PL 6147/2026: Altera o Código Penal para aumentar a pena de roubo cometido com uso de capacete que dificulte a identificação'
+ementa: Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.
+resumo: O projeto de lei modifica o Código Penal brasileiro para incluir uma nova causa de aumento de pena no crime de roubo. A mudança se aplica quando o autor utiliza capacete de motociclista ou acessório semelhante que oculte o rosto e dificulte sua identificação. Com a medida, a punição aplicada ao delito passa a ser maior nessas circunstâncias específicas.
+argumentos_favor:
+- Defensores da medida afirmam que o uso de capacetes para ocultar o rosto dificulta a identificação por câmeras de segurança e testemunhas, o que favorece a impunidade e exige resposta penal mais severa.
+- Apoiadores destacam que assaltos praticados com motocicletas são recorrentes nos centros urbanos, justificando uma causa específica de aumento de pena para desestimular essa prática.
+- Proponentes sustentam que a previsão expressa no Código Penal traz maior segurança jurídica para que magistrados apliquem penas proporcionais à dificuldade imposta à investigação.
+argumentos_contra:
+- Críticos da proposta argumentam que o Código Penal já permite ao juiz considerar as circunstâncias do crime na fixação da pena, tornando a nova causa de aumento desnecessária.
+- Opositores apontam que o aumento pontual de penas tem impacto limitado na redução da criminalidade, sendo mais eficaz investir em policiamento preventivo e inteligência policial.
+- Juristas contrários alertam para o risco de insegurança na aplicação da regra, pois o uso do capacete é obrigatório por lei para motociclistas e nem sempre indica intenção de ocultação.
+posicao:
+  seguranca: 0.6
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6147/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662557
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211125
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c54e0804e702c177e7a2a352908b7f7fc1b23c9c4233d7481c2ccbf4b7691acf
+  gerado_em: 2026-12-13T09:08:00Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6569-2025
+titulo: 'PL 6569/2025: Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância'
+ementa: Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”
+resumo: O projeto de lei cria o Programa Nacional de Incentivo à Leitura na Primeira Infância, denominado Ler desde o Berço. A iniciativa estabelece uma ação governamental voltada a estimular o hábito da leitura nos primeiros anos de vida. Segundo a ementa e as palavras-chave, a proposta busca apoiar o desenvolvimento integral e infantil por meio do incentivo à leitura.
+argumentos_favor:
+- Defensores da proposta apontam que o estímulo precoce à leitura favorece o desenvolvimento cognitivo, linguístico e socioemocional durante a primeira infância.
+- Apoiadores argumentam que uma diretriz nacional ajuda a ampliar o acesso a livros para famílias em situação de vulnerabilidade, reduzindo desigualdades educacionais iniciais.
+- Destaca-se que o programa pode integrar ações de saúde, assistência social e educação infantil, fortalecendo o vínculo familiar em torno da aprendizagem.
+argumentos_contra:
+- Críticos observam que a instituição de um novo programa governamental pode gerar despesas administrativas e operacionais sem previsão clara de recursos no orçamento.
+- Opositores argumentam que iniciativas de fomento à leitura já existem em políticas educacionais e culturais vigentes, o que tornaria a criação de uma nova estrutura redundante.
+- Aponta-se que a definição de um programa federal pode reduzir a flexibilidade de estados e municípios para adaptar ações de incentivo à leitura às realidades locais.
+posicao:
+  distribuicao: -0.2
+  federacao: -0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Educação
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6569/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598581
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3070725
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 75a6f8e128d4717d8b8eed25171e069514a8366ebee28338e0f9c66eee558216
+  gerado_em: 2026-12-13T09:08:00Z
+  confianca: baixa
+  ajustes: []

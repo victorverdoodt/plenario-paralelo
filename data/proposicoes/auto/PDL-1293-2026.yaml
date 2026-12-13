@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-1293-2026
+titulo: 'PDL 1293/2026: Susta portaria do Ibama sobre classificação, criação e comercialização de animais silvestres e domésticos'
+ementa: Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.
+resumo: O Projeto de Decreto Legislativo susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, editada pelo Ibama. A norma administrativa trata da relação de espécies classificadas como animais domésticos ou silvestres para fins de criação e comercialização. Caso a proposta seja aprovada, a portaria perde seus efeitos jurídicos em todo o país.
+argumentos_favor:
+- Defensores da sustação argumentam que a portaria do Ibama extrapolou os limites do poder regulamentar ao alterar regras sobre a classificação, criação e comercialização de animais sem previsão legal específica.
+- Apoiadores da proposta sustentam que a manutenção da norma administrativa gera insegurança jurídica para criadores, comerciantes e proprietários de animais abrangidos pela relação.
+- Para os favoráveis ao PDL, definições com impacto sobre a atividade econômica e o direito de criação devem passar pelo debate legislativo no Congresso Nacional, e não por ato unilateral de órgão ambiental.
+argumentos_contra:
+- Opositores à proposta afirmam que o Ibama exerceu regularmente sua competência técnica e legal ao atualizar os critérios de classificação entre fauna silvestre e animais domésticos.
+- Críticos do PDL alertam que a sustação da portaria pode comprometer a proteção da fauna silvestre e enfraquecer o controle ambiental sobre a criação e o comércio de espécies.
+- Para os defensores da norma do Ibama, a gestão de listas técnicas de fauna exige respaldo científico e agilidade regulatória, sendo inadequada sua anulação por decreto legislativo.
+posicao:
+  economica: 0.2
+  ambiente: 0.2
+efeitos: []
+locais: []
+temas:
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 1293/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660963
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207957
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 05afa274aaa3368005a07f627cb0e0cd62ace87f2b8c6e5829ae42f9792a4301
+  gerado_em: 2026-12-13T09:08:00Z
+  confianca: media
+  ajustes: []

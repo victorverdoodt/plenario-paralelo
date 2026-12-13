@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDC-863-2017
+titulo: 'PDC 863/2017: Aprova a Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos'
+ementa: Aprova o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, concluída no âmbito da Organização dos Estados Americanos (OEA), celebrada em Washington, em 15 de junho de 2015.
+resumo: A proposta aprova o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, celebrada em 2015 no âmbito da Organização dos Estados Americanos (OEA). Com a aprovação legislativa, o tratado pode ser ratificado pelo Brasil, incorporando compromissos internacionais voltados à garantia da dignidade, da autonomia e da não discriminação das pessoas idosas. O texto também estabelece diretrizes para políticas de saúde, assistência social e prevenção à violência, sujeitando o país aos mecanismos interamericanos de acompanhamento.
+argumentos_favor:
+- Defensores da aprovação destacam que o tratado reforça a proteção jurídica da população idosa contra discriminação, negligência e violência diante do rápido envelhecimento demográfico.
+- Proponentes apontam que a convenção incentiva o aperfeiçoamento de políticas públicas de saúde, acessibilidade e cuidados de longa duração, complementando o Estatuto da Pessoa Idosa.
+- Apoiadores afirmam que a ratificação consolida a participação do Brasil no sistema interamericano de direitos humanos e facilita a cooperação técnica com outros países da região.
+argumentos_contra:
+- Críticos da proposta argumentam que a adesão submete normas e decisões internas à fiscalização de organismos internacionais, reduzindo a autonomia legislativa e a soberania nacional.
+- Opositores alertam que o tratado cria obrigações amplas de assistência e cuidados sem fonte de custeio definida, podendo elevar gastos públicos e gerar judicialização contra estados e municípios.
+- Contrários sustentam que a legislação brasileira já protege suficientemente a pessoa idosa e que novos conceitos trazidos pelo texto internacional podem gerar sobreposição normativa e insegurança jurídica.
+posicao:
+  liberdades: -0.2
+  mundo: -0.5
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDC 863/2017 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2164910
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1629742
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: bd76a7cf6b29c6357280be8062df4513e6755b2bc82d12e31ca803c77393f922
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: media
+  ajustes: []

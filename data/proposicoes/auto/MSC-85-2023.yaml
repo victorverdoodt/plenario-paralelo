@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MSC-85-2023
+titulo: 'MSC 85/2023: Submete ao Congresso a Convenção nº 156 da OIT sobre trabalhadores com responsabilidades familiares'
+ementa: 'Convenção nº 156, de 1981, da Organização Internacional do Trabalho - OIT, sobre Igualdade de Oportunidades e de Tratamento para os Trabalhadores Homens e Mulheres: Trabalhadores com Responsabilidades Familiares, assinada em Genebra, em 23 de junho de 1981, durante a 67ª sessão da Conferência Internacional do Trabalho.'
+resumo: A mensagem encaminha ao Congresso Nacional, para apreciação, o texto da Convenção nº 156 da Organização Internacional do Trabalho (OIT), assinada em 1981. O tratado estabelece que os países signatários devem incluir entre os objetivos de sua política nacional a igualdade de oportunidades e de tratamento para homens e mulheres com responsabilidades familiares. A norma prevê a adoção de medidas para evitar a discriminação no emprego e facilitar a conciliação entre a atividade profissional e os encargos familiares, conforme as condições de cada país.
+argumentos_favor:
+- Defensores da ratificação afirmam que a convenção fortalece a igualdade de oportunidades no mercado de trabalho ao buscar impedir que responsabilidades familiares resultem em discriminação para homens e mulheres.
+- Apoiadores destacam que a adesão ao tratado alinha o Brasil às diretrizes internacionais da OIT e estimula políticas públicas de apoio ao cuidado, como serviços comunitários e de atenção à infância.
+- Organizações ligadas aos direitos trabalhistas argumentam que a norma incentiva condições mais estáveis de emprego e amplia a participação econômica de pessoas que cuidam de dependentes.
+argumentos_contra:
+- Críticos da proposta sustentam que a incorporação do tratado ao ordenamento jurídico pode gerar insegurança normativa e ampliar exigências regulatórias sobre empregadores.
+- Opositores alertam que a ampliação de garantias e serviços de apoio associados à convenção pode elevar custos trabalhistas para o setor produtivo e pressionar o orçamento público.
+- Setores contrários argumentam que a legislação brasileira já prevê mecanismos de proteção à família e ao trabalho, tornando dispensável a vinculação formal a compromissos externos.
+posicao:
+  economica: -0.3
+  social: -0.3
+  mundo: -0.5
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MSC 85/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351176
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2242550
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b8ebef4248e6b59215ed6de123c4e9a2c909ef07e2a1190585daa0f1a5b20b1d
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: media
+  ajustes: []

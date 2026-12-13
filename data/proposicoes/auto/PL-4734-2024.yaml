@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4734-2024
+titulo: 'PL 4734/2024: Altera o Código de Defesa do Consumidor para dispor sobre o cancelamento imediato em contratos de adesão com renovação automática'
+ementa: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.
+resumo: A proposta altera a Lei nº 8.078, de 1990 (Código de Defesa do Consumidor), para incluir regras sobre a opção de cancelamento imediato em contratos de adesão com renovação automática. O texto trata especificamente do encerramento desses vínculos e das cobranças automáticas associadas à renovação contratual.
+argumentos_favor:
+- Defensores da proposta apontam que a medida protege o consumidor contra cobranças automáticas indesejadas e reduz a burocracia frequentemente imposta para encerrar serviços contratados.
+- Argumenta-se que a obrigação de oferecer cancelamento imediato corrige a assimetria de informação nos contratos de adesão, garantindo que o cliente possa exercer sua escolha com agilidade.
+- Para apoiadores, a regra estimula a concorrência e a melhoria dos serviços, pois as empresas passam a depender da satisfação contínua do cliente, e não da dificuldade de cancelamento.
+argumentos_contra:
+- Críticos da proposta avaliam que a exigência pode elevar custos operacionais e de adaptação tecnológica para os fornecedores, o que tende a ser repassado aos preços cobrados dos consumidores.
+- Sustenta-se que o cancelamento imediato sem aviso prévio ou prazo de processamento dificulta a previsibilidade de receitas e o planejamento financeiro, sobretudo para pequenos negócios.
+- Para opositores, a rigidez nas regras de renovação automática pode desestimular a oferta de assinaturas com descontos ou condições promocionais baseadas na continuidade do vínculo.
+posicao:
+  economica: -0.35
+efeitos: []
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4734/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476625
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2835637
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 9d0f96a7f57017bc060cb2c4ef550b4bf73b6bfc4cad3022fd0de5cc34cd0176
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MSC-86-2023
+titulo: 'MSC 86/2023: Submete ao Congresso a Convenção nº 190 da OIT sobre violência e assédio no trabalho'
+ementa: Convenção nº 190 da Organização Internacional do Trabalho (OIT) sobre a Eliminação da Violência e do Assédio no Mundo do Trabalho, assinada em Genebra, em 21 de junho de 2019, durante a 108ª Conferência Internacional do Trabalho.
+resumo: A proposta encaminha para análise do Congresso Nacional o texto da Convenção nº 190 da Organização Internacional do Trabalho, assinada em 2019. O tratado estabelece diretrizes para prevenir e combater a violência e o assédio no mundo do trabalho, abrangendo relações formais, informais, estágios e processos seletivos. Caso seja aprovado e ratificado, o compromisso internacional passa a orientar políticas públicas, obrigações de empregadores e mecanismos de fiscalização e reparação no país.
+argumentos_favor:
+- Alinha a legislação trabalhista brasileira aos padrões internacionais da OIT, fortalecendo a proteção jurídica contra assédio moral, sexual e violência no trabalho.
+- Amplia a cobertura de proteção para categorias frequentemente vulneráveis, como trabalhadores informais, terceirizados, estagiários e pessoas em busca de emprego.
+- Estimula ambientes laborais mais seguros e saudáveis, o que pode reduzir o absenteísmo, a rotatividade de funcionários e os custos com afastamentos por saúde.
+argumentos_contra:
+- Impõe novas obrigações regulatórias e custos de conformidade às empresas, especialmente para micro e pequenos negócios que já enfrentam elevada burocracia trabalhista.
+- Utiliza definições amplas sobre violência e assédio no mundo do trabalho, o que pode gerar insegurança jurídica e aumento no volume de ações na Justiça do Trabalho.
+- Aborda temas já contemplados pela legislação brasileira vigente, como a CLT e normas recentes de prevenção ao assédio, tornando a ratificação redundante ou restritiva à autonomia normativa interna.
+posicao:
+  economica: -0.3
+  social: -0.4
+  mundo: -0.6
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MSC 86/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351227
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2242857
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 2c44e19357fdf4ad04a0dc6151260cd03355ce02b2f135e6f824fe2936417fe2
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: media
+  ajustes: []
