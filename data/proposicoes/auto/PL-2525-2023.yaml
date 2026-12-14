@@ -1,0 +1,64 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2525-2023
+titulo: 'PL 2525/2023: Institui a Política de Convivência com a Seca Nordestina'
+ementa: Institui a Política de Convivência com a Seca Nordestina.
+resumo: A proposta cria a Política de Convivência com a Seca Nordestina para promover o desenvolvimento sustentável e a segurança hídrica e alimentar no semiárido. O texto prevê monitoramento hidrometeorológico, zoneamento ecológico-econômico e planos de contingência para períodos de estiagem. Também institui programas voltados à oferta de água às famílias, ao financiamento de energia solar fotovoltaica e à conservação e recuperação da Caatinga.
+argumentos_favor:
+- Defensores apontam que uma política estruturada substitui ações emergenciais pontuais por planejamento de longo prazo, fortalecendo a segurança hídrica e alimentar da população do semiárido.
+- Apoiadores destacam que o financiamento de energia solar e o manejo sustentável da Caatinga geram renda local, reduzem a degradação ambiental e aproveitam o potencial energético regional.
+- Segundo os favoráveis ao projeto, o monitoramento hidrometeorológico e o Zoneamento Ecológico-Econômico permitem antecipar crises climáticas e mitigar perdas sociais e econômicas causadas pela seca.
+argumentos_contra:
+- Críticos argumentam que a criação de múltiplos programas e instrumentos de planejamento pode gerar novos custos fiscais e burocracia sem garantia efetiva de recursos no orçamento público.
+- Opositores apontam que já existem políticas, fundos e órgãos federais e estaduais voltados ao semiárido, havendo risco de sobreposição de competências e ineficiência administrativa.
+- Segundo avaliadores contrários, a imposição de zoneamentos e novas regras de conservação da Caatinga pode criar entraves e restrições ao uso produtivo da terra por agricultores locais.
+posicao:
+  economica: -0.3
+  ambiente: -0.6
+  orcamento: -0.4
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: 0.3
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: 0.2
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.05
+  defasagem_dias: 180
+  duracao_dias: 1095
+  persistente: false
+locais:
+- AL
+- BA
+- CE
+- MA
+- PB
+- PE
+- PI
+- RN
+- SE
+temas:
+- Meio Ambiente e Desenvolvimento Sustentável
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2525/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361928
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2271571
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a47d478a3c67f152357c599338173e3ed9a970887e2e9cf1f112fef75ab3802f
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: baixa
+  ajustes: []

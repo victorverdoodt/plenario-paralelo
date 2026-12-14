@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6059-2026
+titulo: 'PL 6059/2026: Estabelece regras de prevenção e segurança para academias e centros de treinamento físico'
+ementa: Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.
+resumo: A proposta dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares. Entre os mecanismos previstos estão a exigência de atestado médico ou questionário de aptidão física, além de regras para atuação em emergências médicas. O objetivo do texto é padronizar procedimentos voltados à integridade física dos frequentadores nesses locais.
+argumentos_favor:
+- Especialistas e defensores da medida apontam que a triagem prévia por atestado ou questionário reduz o risco de complicações cardiovasculares e lesões graves durante os exercícios.
+- A exigência de protocolos de emergência médica aumenta a segurança dos praticantes ao preparar os estabelecimentos para respostas rápidas em situações críticas.
+- A padronização nacional das normas de prevenção oferece maior previsibilidade operacional e segurança jurídica para profissionais de educação física, alunos e empresários.
+argumentos_contra:
+- Críticos e representantes do setor argumentam que a obrigatoriedade de atestados eleva os custos para os alunos e cria barreiras burocráticas que podem desestimular a prática de exercícios.
+- A exigência periódica de laudos médicos tende a sobrecarregar consultas de rotina nos sistemas de saúde público e privado com demandas muitas vezes evitáveis.
+- Novas obrigações operacionais e de equipamentos podem inviabilizar financeiramente pequenas academias de bairro, reduzindo a concorrência e os empregos no setor.
+posicao:
+  economica: -0.3
+  liberdades: 0.1
+efeitos: []
+locais: []
+temas:
+- Esporte e Lazer
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6059/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661182
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208346
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3c704d2fd991eb523d38397c5285f4ca4c4c068c8df7629064fcf8b99c9c9ee2
+  gerado_em: 2026-12-13T09:08:00Z
+  confianca: media
+  ajustes: []

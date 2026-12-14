@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5325-2026
+titulo: 'PL 5325/2026: Altera o Código Penal para criminalizar o aliciamento de pessoa para combate em conflito armado'
+ementa: Altera o art. 149-A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tornar crime o aliciamento ou recrutamento de pessoa com a finalidade de combate em conflito armado.
+resumo: A proposta modifica o artigo 149-A do Código Penal, que tipifica o crime de tráfico de pessoas. O texto passa a incluir o aliciamento ou o recrutamento de pessoa com a finalidade de atuar em combate em conflito armado entre as condutas puníveis por lei. Com a alteração, essa prática é enquadrada como crime contra a liberdade individual no âmbito da legislação penal brasileira.
+argumentos_favor:
+- Defensores da proposta afirmam que a medida protege cidadãos em situação de vulnerabilidade contra redes criminosas que cooptam combatentes por meio de fraude, ameaça ou abuso.
+- Argumenta-se que a alteração preenche uma lacuna no Código Penal, permitindo punir de forma específica quem recruta pessoas no Brasil para atuar em conflitos armados.
+- Apoiadores destacam que a tipificação alinha a legislação nacional a compromissos internacionais de combate ao tráfico de pessoas e à exploração em guerras.
+argumentos_contra:
+- Críticos apontam que a mudança pode gerar insegurança jurídica ao não distinguir claramente situações de coação da escolha voluntária de adultos que decidem atuar em forças estrangeiras.
+- Sustenta-se que o Código Penal já possui tipos penais contra constrangimento ilegal, fraude e tráfico de pessoas, tornando redundante a ampliação do artigo 149-A.
+- Opositores avaliam que a norma terá baixa efetividade prática, pois o recrutamento e os conflitos armados ocorrem frequentemente fora do alcance direto da jurisdição brasileira.
+posicao:
+  liberdades: 0.1
+  seguranca: 0.4
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Direito Penal e Processual Penal
+- Direitos Humanos e Minorias
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5325/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646260
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179262
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ca388239c2bee39bcaae999d9b929c5ea05bad151283130bf83c47e2666ebce4
+  gerado_em: 2026-12-13T09:08:00Z
+  confianca: media
+  ajustes: []

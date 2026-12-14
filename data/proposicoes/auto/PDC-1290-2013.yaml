@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDC-1290-2013
+titulo: 'PDC 1290/2013: Aprova o Protocolo de Montevidéu sobre Compromisso com a Democracia no MERCOSUL (Ushuaia II)'
+ementa: Aprova o texto do Protocolo de Montevidéu sobre Compromisso com a Democracia no MERCOSUL (Ushuaia II), assinado em 19 de dezembro de 2011.
+resumo: O projeto aprova o texto do Protocolo de Montevidéu sobre Compromisso com a Democracia no MERCOSUL, conhecido como Ushuaia II, assinado em 2011. O acordo estabelece procedimentos de consulta e medidas diplomáticas ou econômicas aplicáveis aos países-membros e associados em casos de ruptura ou ameaça à ordem democrática. Entre as medidas previstas estão a suspensão da participação nos órgãos do bloco, o fechamento de fronteiras e a restrição de fluxos comerciais e financeiros. A aprovação pelo Congresso Nacional é etapa necessária para a ratificação e vigência do tratado no ordenamento jurídico brasileiro.
+argumentos_favor:
+- Defensores apontam que a aprovação fortalece a estabilidade institucional na América do Sul ao criar mecanismos claros de dissuasão contra rupturas democráticas nos países do bloco.
+- Apoiadores destacam que o protocolo amplia a capacidade de resposta coordenada do MERCOSUL diante de crises políticas graves, protegendo a ordem constitucional na região.
+- Argumenta-se que a adesão alinha o Brasil aos compromissos internacionais de defesa da democracia e confere maior previsibilidade política e jurídica às relações regionais.
+argumentos_contra:
+- Críticos afirmam que os critérios para definir uma ameaça à ordem democrática são amplos e subjetivos, podendo gerar interpretações políticas parciais contra governos eleitos.
+- Opositores alertam que as sanções previstas, como fechamento de fronteiras e suspensão do comércio, podem agravar crises econômicas e prejudicar diretamente a população civil do país sancionado.
+- Argumenta-se que o tratado amplia a ingerência supranacional sobre assuntos internos dos Estados, o que pode gerar tensões diplomáticas e limitar a soberania nacional.
+posicao:
+  mundo: -0.6
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDC 1290/2013 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=592921
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1139182
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: e6cc7a9afbadd89bb627fa06d42e8598c196751495fc2a8503b8dcde2f841185
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: media
+  ajustes: []

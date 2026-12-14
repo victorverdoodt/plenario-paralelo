@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MSC-513-2026
+titulo: 'MSC 513/2026: Ratifica o Tratado da OMPI sobre Recursos Genéticos e Conhecimentos Tradicionais'
+ementa: Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024
+resumo: A proposta submete à aprovação do Congresso Nacional o tratado internacional assinado em Genebra em 2024 no âmbito da Organização Mundial da Propriedade Intelectual. O acordo estabelece que pedidos de patente baseados em recursos genéticos ou conhecimentos tradicionais associados devem divulgar o país de origem ou a comunidade indígena ou local fornecedora. Também prevê a criação de sistemas de informação sobre esses recursos e regras de conformidade caso a exigência não seja cumprida.
+argumentos_favor:
+- Defensores da ratificação afirmam que a exigência de divulgação combate a biopirataria e protege a biodiversidade nacional e os saberes de povos indígenas e comunidades locais.
+- Apoiadores destacam que a harmonização das regras em nível internacional traz maior segurança jurídica para pesquisadores, empresas e detentores de recursos genéticos.
+- Segmentos favoráveis apontam que a transparência na origem dos recursos facilita a repartição justa de benefícios econômicos gerados por novas patentes.
+argumentos_contra:
+- Críticos argumentam que a nova exigência cria custos administrativos e burocracia adicional para o registro de patentes, podendo desestimular a pesquisa e a inovação biotecnológica.
+- Opositores ressaltam que a obrigatoriedade de rastrear a origem de recursos e conhecimentos tradicionais gera insegurança jurídica caso a fonte exata seja desconhecida ou difícil de comprovar.
+- Setores contrários avaliam que o tratado pode ampliar disputas judiciais sobre patentes e reduzir a competitividade de indústrias dependentes de insumos biológicos.
+posicao:
+  economica: -0.2
+  ambiente: -0.3
+  mundo: -0.5
+efeitos: []
+locais: []
+temas:
+- Indústria, Comércio e Serviços
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MSC 513/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631193
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144211
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6756435bf9eca9e6603f4eb30865b5935ea9bba6f5f11d3a867e90df1d6f4fee
+  gerado_em: 2026-12-13T09:11:07Z
+  confianca: media
+  ajustes: []
