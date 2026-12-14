@@ -24,9 +24,21 @@ public sealed class ClienteHttp
             if (_pausa > TimeSpan.Zero) await Task.Delay(_pausa, ct);
             using var req = new HttpRequestMessage(HttpMethod.Get, url);
             req.Headers.Add("Accept", "application/json");
-            using var resp = await _http.SendAsync(req, ct);
-            if (resp.IsSuccessStatusCode)
-                return await JsonDocument.ParseAsync(await resp.Content.ReadAsStreamAsync(ct), cancellationToken: ct);
+            HttpResponseMessage resp;
+            try
+            {
+                resp = await _http.SendAsync(req, ct);
+                if (resp.IsSuccessStatusCode)
+                    using (resp) return await JsonDocument.ParseAsync(await resp.Content.ReadAsStreamAsync(ct), cancellationToken: ct);
+            }
+            catch (TaskCanceledException ex) when (!ct.IsCancellationRequested)
+            {
+                // Estouro do tempo limite (a API lenta, não um cancelamento nosso): tenta de novo uma vez e, se insistir,
+                // vira HttpRequestException, que cada coleta já trata como falha da fonte sem derrubar o processo.
+                if (tentativa >= 2) throw new HttpRequestException($"GET {url} falhou: sem resposta em {_http.Timeout.TotalSeconds:0} s", ex);
+                continue;
+            }
+            using var _ = resp;
             bool excesso = resp.StatusCode == HttpStatusCode.TooManyRequests;
             bool temporario = excesso || resp.StatusCode >= HttpStatusCode.InternalServerError;
             // "Pedidos demais" (429) é a API pedindo calma: espera mais e tenta mais vezes, respeitando o Retry-After.
