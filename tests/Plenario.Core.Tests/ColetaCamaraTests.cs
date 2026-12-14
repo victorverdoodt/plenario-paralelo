@@ -51,4 +51,26 @@ public class ColetaCamaraTests
         Assert.Equal(new[] { "1-2", "1-3", "1-4" }, r.Select(v => v.Id.Split(':').Last()).ToArray());
         Assert.True(api.Pico > 1, $"esperava pedidos simultâneos, pico foi {api.Pico}");
     }
+
+    sealed class ApiLenta : HttpMessageHandler
+    {
+        public int Pedidos;
+        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage req, CancellationToken ct)
+        {
+            Interlocked.Increment(ref Pedidos);
+            await Task.Delay(TimeSpan.FromSeconds(5), ct);
+            return new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("{}") };
+        }
+    }
+
+    [Fact]
+    public async Task Api_que_nao_responde_vira_falha_da_fonte_depois_de_uma_nova_tentativa()
+    {
+        // tempo esgotado não pode derrubar o processo (TaskCanceledException): vira HttpRequestException, que as coletas tratam
+        var api = new ApiLenta();
+        var http = new ClienteHttp(new HttpClient(api) { Timeout = TimeSpan.FromMilliseconds(100) }, TimeSpan.Zero);
+        var ex = await Assert.ThrowsAsync<HttpRequestException>(() => http.GetJson("https://exemplo.test/x"));
+        Assert.Contains("sem resposta", ex.Message);
+        Assert.Equal(2, api.Pedidos);
+    }
 }
