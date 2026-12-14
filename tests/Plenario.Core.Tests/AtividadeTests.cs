@@ -139,4 +139,19 @@ public class AtividadeTests
         var g = Assert.Single(IngestorParlamentares.ResumirSenado(ceaps.RootElement, new[] { s }, new[] { new DateOnly(2026, 12, 1) }));
         Assert.Equal((1334.56m, 2, "2026-12"), (g.Total, g.Documentos, g.Mes));
     }
+
+    [Fact]
+    public void Camara_valor_liquido_com_sinal_trocado_nao_vira_devolucao()
+    {
+        decimal V(string json) { using var d = JsonDocument.Parse(json); return IngestorParlamentares.ValorCamara(d.RootElement); }
+        // como veio na rodada de 2026-12-14: nota de combustível com o líquido negativo
+        Assert.Equal(200m, V("""{ "valorDocumento": 200, "valorLiquido": -200, "valorGlosa": 0 }"""));
+        Assert.Equal(180m, V("""{ "valorDocumento": 200, "valorLiquido": -180, "valorGlosa": 20 }"""));
+        Assert.Equal(90.5m, V("""{ "valorDocumento": 100, "valorLiquido": 90.5, "valorGlosa": 9.5 }"""));
+        // compensação de bilhete: o documento é negativo e o desconto vale
+        Assert.Equal(-500m, V("""{ "valorDocumento": -500, "valorLiquido": -500, "tipoDespesa": "PASSAGEM AÉREA - SIGEPA" }"""));
+        // fora de passagem, negativo com o documento também negativo é o mesmo sinal trocado
+        Assert.Equal(5000m, V("""{ "valorDocumento": -5000, "valorLiquido": -5000, "tipoDespesa": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR." }"""));
+        Assert.Equal(70m, V("""{ "valorDocumento": 80, "valorGlosa": 10 }"""));
+    }
 }
