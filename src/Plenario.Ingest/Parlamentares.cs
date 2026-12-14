@@ -124,10 +124,26 @@ public sealed class IngestorParlamentares
         Data = Dia(e.Str("dataDocumento")),
         Tipo = Limpar(e.Str("tipoDespesa")) ?? "Outros",
         Fornecedor = Limpar(e.Str("nomeFornecedor")),
-        // valor líquido: o que a Câmara de fato reembolsou (documento menos glosa)
-        Valor = Dec(e, "valorLiquido") ?? Dec(e, "valorDocumento") ?? 0,
+        Valor = ValorCamara(e),
         Url = string.IsNullOrWhiteSpace(e.Str("urlDocumento")) ? null : e.Str("urlDocumento"),
     };
+
+    /// <summary>
+    /// O que a Câmara reembolsou: o valor líquido (documento menos glosa). A API já devolveu o líquido com o sinal
+    /// trocado em documentos comuns (nota de R$ 200 com valorLiquido -200), o que somava gasto como se fosse
+    /// devolução; nesse caso vale documento menos glosa. Negativo de verdade só quando o próprio documento é negativo
+    /// (compensação de bilhete aéreo): fora de passagem aérea, um valor negativo é tomado pelo módulo.
+    /// </summary>
+    public static decimal ValorCamara(JsonElement e)
+    {
+        var doc = Dec(e, "valorDocumento");
+        var liq = Dec(e, "valorLiquido");
+        var glosa = Dec(e, "valorGlosa") ?? 0;
+        if (liq is null) return (doc ?? 0) - glosa;
+        if (liq < 0 && doc > 0) return Math.Max(0, doc.Value - Math.Abs(glosa));
+        var passagem = (e.Str("tipoDespesa") ?? "").Contains("PASSAGE", StringComparison.OrdinalIgnoreCase);
+        return liq < 0 && !passagem ? Math.Abs(liq.Value) : liq.Value;
+    }
 
     /// <summary>Gastos da CEAPS de todos os senadores no ano (um arquivo por ano), filtrados pelos meses pedidos.</summary>
     public async Task<List<GastoMensal>> GastosSenado(IReadOnlyList<Parlamentar> senadores, IReadOnlyList<DateOnly> meses, CancellationToken ct = default)
@@ -184,7 +200,7 @@ public sealed class IngestorParlamentares
             Total = lista.Sum(d => d.Valor), Documentos = lista.Count,
             PorTipo = lista.GroupBy(d => d.Tipo).OrderByDescending(g => g.Sum(d => d.Valor)).ThenBy(g => g.Key, StringComparer.Ordinal)
                 .ToDictionary(g => g.Key, g => g.Sum(d => d.Valor)),
-            Maiores = lista.OrderByDescending(d => d.Valor).ThenBy(d => d.Data).ThenBy(d => d.Fornecedor, StringComparer.Ordinal).Take(MaioresPorMes).ToList(),
+            Maiores = lista.Where(d => d.Valor > 0).OrderByDescending(d => d.Valor).ThenBy(d => d.Data).ThenBy(d => d.Fornecedor, StringComparer.Ordinal).Take(MaioresPorMes).ToList(),
             Ultima = lista.Max(d => d.Data),
         };
     }
