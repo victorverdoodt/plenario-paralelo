@@ -7,6 +7,9 @@ compatibility_date = "2026-11-01"
 
 [vars]
 TURNSTILE_SITE_KEY = "0x4AAAAAAGgSwATPjQqQ0P3e"
+# Chave pública VAPID dos avisos de quem segue parlamentares (a privada é o segredo VAPID_PRIVATE_KEY do GitHub).
+# Vazia, os avisos no aparelho ficam desligados; a central de novidades no site funciona igual.
+VAPID_PUBLIC_KEY = ""
 
 [[d1_databases]]
 binding = "DB"

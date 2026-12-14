@@ -17,7 +17,7 @@ const PERFIL = {
 
 function banco(): Banco {
   const db = new DatabaseSync(":memory:");
-  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql", "0005_area.sql", "0006_contas_por_ip.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
+  for (const m of ["0001_inicial.sql", "0002_perfis.sql", "0003_raciocinio.sql", "0004_conhecimento.sql", "0005_area.sql", "0006_contas_por_ip.sql", "0007_notificacoes.sql"]) db.exec(readFileSync(new URL("../migrations/" + m, import.meta.url), "utf8"));
   return {
     prepare(sql: string): Stmt {
       let args: unknown[] = [];
@@ -164,7 +164,7 @@ test("a divisão do placar só aparece com 10 votos ou mais", async () => {
 
 test("sem segredos configurados, o login avisa e o config mostra o que está ligado", async () => {
   const env: Ambiente = { DB: banco() };
-  assert.deepEqual(await (await tratar(get("/api/config"), env, rede)).json(), { google: false, email: false, turnstile: null, minimoPlacar: 10 });
+  assert.deepEqual(await (await tratar(get("/api/config"), env, rede)).json(), { google: false, email: false, turnstile: null, minimoPlacar: 10, push: null });
   assert.equal((await tratar(get("/api/entrar/google"), env, rede)).status, 503);
 });
 
@@ -245,4 +245,79 @@ test("limite de contas novas por IP em 24 horas, sem guardar o IP", async () => 
   assert.equal(await criar("p0@b.com", "203.0.113.7"), "/?entrou=1"); // quem já tem conta entra sempre
   const { results } = await env.DB.prepare("SELECT ip_hash FROM contas_por_ip").all<{ ip_hash: string }>();
   assert.ok(results.every((r) => !r.ip_hash.includes("203.0.113")));
+});
+
+test("avisos de quem segue parlamentares: inscrição sem conta, atualização, cancelamento e validação", async () => {
+  const env = { ...ambiente(), VAPID_PUBLIC_KEY: "BPub" };
+  const cfg = await (await tratar(get("/api/config"), env, rede)).json();
+  assert.equal(cfg.push, "BPub");
+  const inscricao = { endpoint: "https://fcm.googleapis.com/fcm/send/abc", keys: { p256dh: "BKey_-1", auth: "aut0" } };
+  const ok = await tratar(post("/api/notificacoes", { inscricao, seguindo: ["camara:204554", "senado:5672", "camara:204554"], tipos: ["voto", "gasto"] }), env, rede);
+  assert.equal(ok.status, 200);
+  assert.equal((await ok.json()).seguindo, 2);
+  // a mesma inscrição de novo só troca a lista e os tipos
+  await tratar(post("/api/notificacoes", { inscricao, seguindo: ["senado:5672"], tipos: ["ausencia"] }), env, rede);
+  const linhas = await env.DB.prepare("SELECT seguindo, tipos, enviados FROM inscricoes_push").all<{ seguindo: string; tipos: string; enviados: string }>();
+  assert.equal(linhas.results.length, 1);
+  assert.deepEqual(JSON.parse(linhas.results[0].seguindo), ["senado:5672"]);
+  assert.deepEqual(JSON.parse(linhas.results[0].tipos), ["ausencia"]);
+  assert.equal(linhas.results[0].enviados, "{}");
+
+  // só serviços de push conhecidos (o envio diário faz POST em cada endpoint) e ids de parlamentar válidos
+  for (const corpo of [
+    { inscricao: { ...inscricao, endpoint: "https://exemplo.com/push" }, seguindo: [], tipos: [] },
+    { inscricao: { ...inscricao, endpoint: "http://fcm.googleapis.com/x" }, seguindo: [], tipos: [] },
+    { inscricao, seguindo: ["camara:1; DROP"], tipos: [] },
+    { inscricao, seguindo: [], tipos: ["email"] },
+    { inscricao: { ...inscricao, keys: { p256dh: "<x>", auth: "a" } }, seguindo: [], tipos: [] },
+  ]) assert.equal((await tratar(post("/api/notificacoes", corpo), env, rede)).status, 400, JSON.stringify(corpo));
+  // POST de outro site é recusado, como as outras rotas
+  const fora = new Request(ORIGEM + "/api/notificacoes", { method: "POST", body: "{}", headers: { "Content-Type": "application/json", Origin: "https://mal.example" } });
+  assert.equal((await tratar(fora, env, rede)).status, 403);
+
+  assert.equal((await tratar(post("/api/notificacoes/cancelar", { endpoint: inscricao.endpoint }), env, rede)).status, 200);
+  assert.equal((await env.DB.prepare("SELECT COUNT(*) AS n FROM inscricoes_push").first<{ n: number }>())!.n, 0);
+
+  // sem a chave VAPID no servidor, os avisos ficam desligados
+  const sem = ambiente();
+  assert.equal((await (await tratar(get("/api/config"), sem, rede)).json()).push, null);
+  assert.equal((await tratar(post("/api/notificacoes", { inscricao, seguindo: [], tipos: [] }), sem, rede)).status, 503);
+});
+
+test("quem a pessoa segue fica na conta, vale nos avisos de todos os aparelhos e some com a conta", async () => {
+  const env = { ...ambiente(), VAPID_PUBLIC_KEY: "BPub" };
+  assert.equal((await tratar(get("/api/seguindo"), env, rede)).status, 401);
+  const ir = await tratar(get("/api/entrar/google"), env, rede);
+  const estado = new URL(ir.headers.get("Location")!).searchParams.get("state")!;
+  const c = sessao(await tratar(get(`/api/entrar/google/volta?state=${estado}&code=abc`, `__Host-oauth=${estado}`), env, rede));
+
+  // conta nova: lista vazia, todos os tipos
+  assert.deepEqual(await (await tratar(get("/api/seguindo", c), env, rede)).json(),
+    { seguindo: [], tipos: ["voto", "ausencia", "gasto"], vistos: {}, atualizadoEm: null });
+  const prefs = { seguindo: ["camara:204554", "senado:5672"], tipos: ["voto", "gasto"], vistos: { "voto:camara:2-1@camara:204554": "", "gasto:2026-12@senado:5672": "10.00" } };
+  assert.equal((await tratar(post("/api/seguindo", prefs, c), env, rede)).status, 200);
+  const lido = await (await tratar(get("/api/seguindo", c), env, rede)).json();
+  assert.deepEqual([lido.seguindo, lido.tipos, lido.vistos], [prefs.seguindo, prefs.tipos, prefs.vistos]);
+  for (const ruim of [{ ...prefs, seguindo: ["x:1"] }, { ...prefs, tipos: ["email"] }, { ...prefs, vistos: { "<script>": "" } }, { ...prefs, vistos: [] }])
+    assert.equal((await tratar(post("/api/seguindo", ruim, c), env, rede)).status, 400, JSON.stringify(ruim));
+  assert.equal((await tratar(post("/api/seguindo", prefs), env, rede)).status, 401);
+
+  // avisos ligados com login apontam para a conta
+  const inscricao = { endpoint: "https://fcm.googleapis.com/fcm/send/conta", keys: { p256dh: "BKey", auth: "aut0" } };
+  const r = await (await tratar(post("/api/notificacoes", { inscricao, seguindo: prefs.seguindo, tipos: prefs.tipos }, c), env, rede)).json();
+  assert.equal(r.conta, true);
+  // o envio diário usa a lista da conta (a mesma consulta do scripts/enviar-notificacoes.ts)
+  await tratar(post("/api/seguindo", { ...prefs, seguindo: ["camara:1"] }, c), env, rede);
+  const envio = await env.DB.prepare("SELECT COALESCE(s.seguindo, i.seguindo) AS seguindo FROM inscricoes_push i LEFT JOIN seguindo_conta s ON s.usuario_id = i.usuario_id")
+    .first<{ seguindo: string }>();
+  assert.deepEqual(JSON.parse(envio!.seguindo), ["camara:1"]);
+
+  const md = await (await tratar(get("/api/meus-dados", c), env, rede)).json();
+  assert.deepEqual(md.seguindo.parlamentares, ["camara:1"]);
+  assert.equal(md.seguindo.aparelhosComAvisos, 1);
+
+  // apagar a conta leva a lista e os avisos dela
+  assert.equal((await tratar(post("/api/apagar", { conta: true }, c), env, rede)).status, 200);
+  for (const t of ["seguindo_conta", "inscricoes_push", "usuarios"])
+    assert.equal((await env.DB.prepare(`SELECT COUNT(*) AS n FROM ${t}`).first<{ n: number }>())!.n, 0, t);
 });

@@ -79,6 +79,19 @@ async function iniciar() {
   $("#votar-topo").onclick = () => gaveta.abrir("abertas");
   $("#abrir-votos").onclick = () => gaveta.abrir("votos");
   $("#abrir-real").onclick = () => gaveta.abrir("real");
+  // Parlamentares seguidos: o contador do topo mostra as novidades desde a última visita à central.
+  $("#abrir-seguindo").onclick = () => gaveta.abrir("seguindo");
+  gaveta.seguindo.aoMudar = () => {
+    const n = gaveta.seguindo.novidades(), b = $("#n-seguindo");
+    b.textContent = n > 99 ? "99+" : String(n);
+    b.hidden = n === 0;
+  };
+  void gaveta.seguindo.iniciar();
+  // Clique numa notificação push (ou link direto): abre a central de quem a pessoa segue.
+  if (new URLSearchParams(location.search).has("seguindo")) {
+    history.replaceState(null, "", location.pathname);
+    gaveta.abrir("seguindo");
+  }
   // Menu do celular: as ações do topo viram uma lista que abre e fecha.
   const topo = $("#topo");
   const medirTopo = () => document.documentElement.style.setProperty("--fim-topo", `${Math.round(topo.getBoundingClientRect().bottom)}px`);

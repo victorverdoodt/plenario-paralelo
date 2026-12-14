@@ -34,6 +34,7 @@ refazer a conta.
 | **Ver o Brasil de cada sociedade.** Um mapa 3D em hexágonos com relevo, florestas, rios, cidades e prédios reais reage aos indicadores da sociedade escolhida. A linha do tempo mostra cada lei, decreto, notícia e dado oficial, com a fonte, e segue depois de hoje como projeção. | ![Mapa colorido pelo desmatamento](docs/img/desmatamento.jpg) |
 | **Votar no que está na pauta.** "Em votação" lista as proposições na pauta do Plenário da Câmara, com um resumo neutro e argumentos a favor e contra do mesmo tamanho. O voto abre quando a proposição entra na pauta e fecha no dia em que os deputados votam. | ![Proposições em votação com argumentos a favor e contra](docs/img/em-votacao.jpg) |
 | **Ver como votaram.** "Como votaram" traz as votações do Plenário da Câmara e do Senado e o voto de cada parlamentar, com busca por nome, partido ou UF. | ![Voto de cada parlamentar numa votação nominal](docs/img/votos-parlamentares.jpg) |
+| **Seguir deputados e senadores.** Toque em "☆ Seguir" em "Como votaram" ou busque em "Seguindo". Com login, a lista fica na conta e vale em qualquer aparelho. A central mostra cada voto nominal de mérito, os dias em que o parlamentar faltou às votações do Plenário (com a ausência justificada do Senado à parte) e os gastos da cota parlamentar do mês, com o link oficial. O botão "Seguindo" no topo conta as novidades desde a última visita, e dá para receber um aviso por dia no celular ou no computador. | |
 | **Montar a sua sociedade.** Escolha quem decide (região, renda, idade, escolaridade, área, posição nos 12 eixos) e como os votos contam. Há atalhos prontos: tecnocracia, epistocracia, consenso de 2/3, federativo, só jovens, só os mais pobres e outros. O navegador refaz todas as votações e mostra o Brasil que sairia dali. | ![Monte a sua sociedade](docs/img/monte-a-sua.jpg) |
 | **Comparar projeções.** Até hoje o caminho é simulado com os dados reais; depois, cada sociedade segue com as leis que aprovou. A faixa em volta da curva é o erro do modelo medido em meses que ele não viu. | ![Projeções por indicador](docs/img/projecoes.jpg) |
 | **Conferir o Brasil real.** Selic, dólar, Ibovespa, commodities, desemprego, homicídios e outras séries oficiais, atualizadas todo dia, com o link da fonte. | ![Séries oficiais do Brasil real](docs/img/brasil-real.jpg) |
@@ -175,6 +176,7 @@ quando ele sai (`data/auditoria/`).
 | Dado | Fonte |
 | --- | --- |
 | Votações, pauta, proposições e votos nominais | [Câmara dos Deputados, Dados Abertos](https://dadosabertos.camara.leg.br) e [Senado Federal, Dados Abertos](https://www12.senado.leg.br/dados-abertos) |
+| Deputados e senadores em exercício, cota parlamentar (CEAP e CEAPS) | [Câmara, Dados Abertos](https://dadosabertos.camara.leg.br) (`/deputados`, `/deputados/{id}/despesas`) e [Senado, Dados Abertos](https://www12.senado.leg.br/dados-abertos) (`/senador/lista/atual` e a API administrativa `despesas_ceaps`) |
 | Decretos e medidas provisórias | [Senado Federal, base de legislação](https://legis.senado.leg.br/dadosabertos) |
 | População por UF e município, desocupação, produção industrial, safra | [IBGE, SIDRA](https://sidra.ibge.gov.br) (Censo 2022, tabela 4709; estimativas, tabela 6579) |
 | Selic, câmbio, IPCA, dívida, IBC-Br, crédito, IC-Br | [Banco Central, SGS](https://dadosabertos.bcb.gov.br/dataset/29265-sgs) |
@@ -250,6 +252,12 @@ Opinião política é dado pessoal sensível (LGPD, art. 5º, II, e art. 11). Po
   `POST /api/apagar` apaga o perfil e os votos, ou a conta inteira.
 - **Nada de dado individual no repositório.** Código, pesos, efeitos e votações do Congresso são públicos; e-mails,
   ids, respostas e votos individuais nunca.
+- **Quem você segue fica na conta.** Com login, a lista de deputados e senadores seguidos, os filtros e o que já foi
+  lido ficam na tabela `seguindo_conta`, ligados só ao id aleatório da conta, para valer em qualquer aparelho. Eles
+  aparecem em Meu perfil e no download dos dados, e somem ao apagar a conta. Sem login, a lista fica só no navegador
+  e sobe para a conta no primeiro login. Os avisos no aparelho (web push) são por aparelho: com login, a inscrição
+  aponta para a conta e segue a lista dela. O aviso por e-mail ficou de fora de propósito, porque o servidor não
+  guarda e-mail.
 
 ## Rodar localmente
 

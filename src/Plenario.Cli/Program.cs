@@ -20,6 +20,7 @@ try
         "ingerir" when opcoes.Sub == "pauta" => await ComandosDiarios.Pauta(opcoes),
         "ingerir" when opcoes.Sub == "proposicoes" => await ComandosDiarios.Proposicoes(opcoes),
         "ingerir" when opcoes.Sub == "temas" => await ComandosDiarios.Temas(opcoes),
+        "ingerir" when opcoes.Sub == "parlamentares" => await ComandosDiarios.Parlamentares(opcoes),
         "ingerir" => await Comandos.Ingerir(opcoes),
         "catalogar" when opcoes.Sub == "choques" => await ComandosDiarios.CatalogarChoques(opcoes),
         "catalogar" when opcoes.Sub == "proposicoes" => await ComandosDiarios.CatalogarProposicoes(opcoes),
@@ -28,6 +29,7 @@ try
         "fotografar" => ComandosDiarios.Fotografar(opcoes),
         "auditar" => ComandosDiarios.Auditar(opcoes),
         "exportar-votacoes" => ComandosDiarios.ExportarVotacoes(opcoes),
+        "exportar-parlamentares" => ComandosDiarios.ExportarParlamentares(opcoes),
         "candidatas" => Comandos.Candidatas(opcoes),
         "alinhamento" => Comandos.Alinhamento(opcoes),
         _ => Comandos.Ajuda(),
@@ -98,6 +100,10 @@ static class Comandos
                       O que o cidadão pode votar agora: em pauta e ainda não votado na Câmara.
             exportar-votacoes [--saida out/votacoes] [--cenario <arquivo>]
                       Índice das votações e o voto de cada parlamentar, um arquivo por mês, para o site.
+            ingerir   parlamentares [--meses 2] [--sem-gastos] [--saida data/parlamentares] [--gastos data/gastos]
+                      Deputados e senadores em exercício e os gastos da cota parlamentar (CEAP/CEAPS) dos últimos meses.
+            exportar-parlamentares [--saida out/parlamentares] [--dias 90] [--hoje AAAA-MM-DD]
+                      Atividade de cada parlamentar (votos, ausências, gastos) para quem segue e para as notificações.
             fotografar [--resultado out/base.json] [--saida data/projecoes]
                       Guarda a projeção do resultado (fim de cada mês, por sociedade) em <saida>/<cenario>/<hoje>.json.
             auditar   [--cenario cenarios/base.yaml] [--fotos data/projecoes] [--saida data/auditoria] [--sociedade indireta]

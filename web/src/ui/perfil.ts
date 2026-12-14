@@ -317,7 +317,7 @@ export class Perfil {
     if (p) meta.append(`Consentimento em ${data(p.consentimento_em)} · atualizado em ${data(p.atualizado_em)}`);
     if (md.conta.criadoEm) meta.append(`${p ? " · " : ""}conta desde ${data(md.conta.criadoEm)}, entrando por ${md.conta.metodo === "google" ? "Google" : "e-mail"}`);
     caixa.append(meta);
-    caixa.append(el("p", "explica", "Seu e-mail não fica guardado: a conta é um código aleatório. Só estas faixas e seus votos."));
+    caixa.append(el("p", "explica", "Seu e-mail não fica guardado: a conta é um código aleatório. Só estas faixas, seus votos e quem você segue."));
 
     caixa.append(el("h4", "", md.votos.length ? `Seus votos (${md.votos.length})` : "Você ainda não votou"));
     if (md.votos.length) {
@@ -329,6 +329,13 @@ export class Perfil {
         ul.append(li);
       }
       caixa.append(ul);
+    }
+    const seg = md.seguindo?.parlamentares ?? [];
+    caixa.append(el("h4", "", seg.length ? `Quem você segue (${seg.length})` : "Você não segue nenhum parlamentar"));
+    if (seg.length) {
+      caixa.append(el("p", "explica", seg.map((id) => this.p.nomeParlamentar(id) ?? id).join(", ")
+        + (md.seguindo?.aparelhosComAvisos ? `. Avisos ligados em ${md.seguindo.aparelhosComAvisos} ${md.seguindo.aparelhosComAvisos === 1 ? "aparelho" : "aparelhos"}.` : ".")
+        + " Dá para deixar de seguir em “Seguindo”; apagar a conta apaga a lista."));
     }
     const baixar = el("button", "link", "Baixar meus dados (JSON)");
     baixar.onclick = () => {

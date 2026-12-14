@@ -1,0 +1,14 @@
+{
+  "name": "Plenário Paralelo",
+  "short_name": "Plenário",
+  "description": "O mesmo Brasil decidido pelo Congresso, por voto direto e por voto ponderado. Siga deputados e senadores.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf6e3",
+  "theme_color": "#1f3a5f",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/og.png", "sizes": "1200x630", "type": "image/png" }
+  ]
+}

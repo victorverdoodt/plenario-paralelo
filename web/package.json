@@ -9,8 +9,8 @@
     "preview": "vite preview",
     "mapa": "node scripts/gerar-mapa.mjs",
     "exemplo": "node scripts/copiar-exemplo.mjs",
-    "test:api": "node --experimental-strip-types --no-warnings --test servidor/api.test.ts servidor/agregar.test.ts servidor/pico.test.ts servidor/compartilhado.test.ts",
-    "test:sim": "node --experimental-strip-types --no-warnings --test src/sim/sociedade.test.ts src/sim/impacto.test.ts src/sim/amostra.test.ts src/sim/matrizes.test.ts src/sim/conhecimento.test.ts src/sim/areas.test.ts src/sim/eixos.test.ts src/sim/ideologias.test.ts src/sim/crescimento.test.ts",
+    "test:api": "node --experimental-strip-types --no-warnings --test servidor/api.test.ts servidor/agregar.test.ts servidor/pico.test.ts servidor/compartilhado.test.ts servidor/enviar.test.ts",
+    "test:sim": "node --experimental-strip-types --no-warnings --test src/sim/sociedade.test.ts src/sim/impacto.test.ts src/sim/amostra.test.ts src/sim/matrizes.test.ts src/sim/conhecimento.test.ts src/sim/areas.test.ts src/sim/eixos.test.ts src/sim/ideologias.test.ts src/sim/crescimento.test.ts src/seguir.test.ts",
     "crescimento": "node --experimental-strip-types --no-warnings scripts/gerar-crescimento.ts"
   },
   "dependencies": {
@@ -20,10 +20,12 @@
   "devDependencies": {
     "@neplex/vectorizer": "^0.1.0",
     "@types/three": "^0.187.0",
+    "@types/web-push": "^3.6.4",
     "sharp": "^0.35.6",
     "topojson-client": "^3.1.0",
     "typescript": "^5.6.0",
     "vite": "^8.0.0",
+    "web-push": "^3.6.7",
     "world-atlas": "^2.0.2"
   },
   "engines": {

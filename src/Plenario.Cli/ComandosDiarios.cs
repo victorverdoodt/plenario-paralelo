@@ -321,16 +321,7 @@ static class ComandosDiarios
         var dados = RepositorioDados.Carregar(CenarioDados(a, raiz), raiz);
         var saida = a.Get("saida", "out/votacoes");
         Directory.CreateDirectory(saida);
-        // título legível: o do modelo, se houver; senão sigla + ementa vindas da pauta ou do catálogo de proposições
-        var titulos = new Dictionary<string, string>();
-        foreach (var i in LerPauta(raiz, CenarioDados(a, raiz)).Where(i => i.Ementa != null))
-            titulos[i.Proposicao] = $"{i.Sigla}: {i.Ementa}";
-        var dirCat = Path.Combine(raiz, "data/proposicoes-camara");
-        if (Directory.Exists(dirCat))
-            foreach (var f in Directory.EnumerateFiles(dirCat, "*.json").OrderBy(x => x, StringComparer.Ordinal))
-                foreach (var p in JsonSerializer.Deserialize<List<ProposicaoCamara>>(File.ReadAllText(f), RepositorioDados.Json) ?? new())
-                    if (p.Ementa != null) titulos.TryAdd(p.Id, $"{p.Sigla}: {p.Ementa}");
-        foreach (var p in dados.Proposicoes.Values) titulos[p.Id] = p.Titulo;
+        var titulos = Titulos(a, raiz, dados);
         var ordenadas = dados.Votacoes.Values.OrderByDescending(v => v.Data).ThenBy(v => v.Id, StringComparer.Ordinal).ToList();
         var indice = ordenadas.Select(v => new
         {
@@ -341,15 +332,123 @@ static class ComandosDiarios
         File.WriteAllText(Path.Combine(saida, "indice.json"), JsonSerializer.Serialize(indice, RepositorioDados.Json));
         foreach (var mes in ordenadas.Where(v => v.Nominais.Count > 0).GroupBy(v => v.Data.ToString("yyyy-MM")))
         {
-            // formato compacto: [nome, partido, uf, voto] por parlamentar
+            // formato compacto: [nome, partido, uf, voto, id] por parlamentar (o id é o de seguir o parlamentar no site)
             var conteudo = mes.ToDictionary(v => v.Id, v => v.Nominais
                 .OrderBy(n => n.Nome, StringComparer.Ordinal)
-                .Select(n => new[] { n.Nome, n.Partido ?? "", n.Uf ?? "", n.Voto }).ToList());
+                .Select(n => new[] { n.Nome, n.Partido ?? "", n.Uf ?? "", n.Voto, n.Parlamentar }).ToList());
             File.WriteAllText(Path.Combine(saida, $"{mes.Key}.json"), JsonSerializer.Serialize(conteudo, RepositorioDados.Json));
         }
         Console.WriteLine($"{indice.Count} votações, {ordenadas.Count(v => v.Nominais.Count > 0)} com voto nominal → {saida}");
         return 0;
     }
+
+    /// <summary>Título legível de cada proposição: o do modelo, se houver; senão sigla + ementa da pauta ou do catálogo.</summary>
+    private static Dictionary<string, string> Titulos(Argumentos a, string raiz, RepositorioDados dados)
+    {
+        var titulos = new Dictionary<string, string>();
+        foreach (var i in LerPauta(raiz, CenarioDados(a, raiz)).Where(i => i.Ementa != null))
+            titulos[i.Proposicao] = $"{i.Sigla}: {i.Ementa}";
+        var dirCat = Path.Combine(raiz, "data/proposicoes-camara");
+        if (Directory.Exists(dirCat))
+            foreach (var f in Directory.EnumerateFiles(dirCat, "*.json").OrderBy(x => x, StringComparer.Ordinal))
+                foreach (var p in JsonSerializer.Deserialize<List<ProposicaoCamara>>(File.ReadAllText(f), RepositorioDados.Json) ?? new())
+                    if (p.Ementa != null) titulos.TryAdd(p.Id, $"{p.Sigla}: {p.Ementa}");
+        foreach (var p in dados.Proposicoes.Values) titulos[p.Id] = p.Titulo;
+        return titulos;
+    }
+
+    /// <summary>
+    /// Quem está em exercício na Câmara e no Senado (data/parlamentares/) e os gastos da cota parlamentar dos últimos
+    /// meses (data/gastos/), para quem segue um parlamentar no site. Cada Casa é independente: se uma falhar, a outra segue.
+    /// </summary>
+    public static async Task<int> Parlamentares(Argumentos a)
+    {
+        var http = new ClienteHttp();
+        var ing = new IngestorParlamentares(http);
+        var dirLista = a.Get("saida", "data/parlamentares");
+        var dirGastos = a.Get("gastos", "data/gastos");
+        Directory.CreateDirectory(dirLista);
+        // as Casas publicam a despesa com atraso (até 90 dias): refaz o mês atual e os anteriores
+        int nMeses = int.Parse(a.Get("meses", "2"));
+        var hoje = Hoje();
+        var meses = Enumerable.Range(0, nMeses).Select(i => new DateOnly(hoje.Year, hoje.Month, 1).AddMonths(-i)).ToList();
+        int falhas = 0;
+        foreach (var casa in new[] { "camara", "senado" })
+        {
+            List<Parlamentar> lista;
+            var arq = Path.Combine(dirLista, $"{casa}.json");
+            try
+            {
+                lista = casa == "camara" ? await ing.Deputados() : await ing.Senadores();
+                if (lista.Count == 0) throw new HttpRequestException("lista vazia");
+                File.WriteAllText(arq, JsonSerializer.Serialize(lista.OrderBy(p => p.Nome, StringComparer.Ordinal).ThenBy(p => p.Id, StringComparer.Ordinal), RepositorioDados.Json));
+                Console.WriteLine($"{lista.Count,5} em exercício → {arq}");
+            }
+            catch (HttpRequestException ex)
+            {
+                falhas++;
+                Console.Error.WriteLine($"aviso: lista de {casa} não baixou ({ex.Message}); usando a gravada");
+                if (!File.Exists(arq)) continue;
+                lista = JsonSerializer.Deserialize<List<Parlamentar>>(File.ReadAllText(arq), RepositorioDados.Json) ?? new();
+            }
+            if (a.Valores.ContainsKey("sem-gastos")) continue;
+            try
+            {
+                var gastos = casa == "camara" ? await ing.GastosCamara(lista, meses) : await ing.GastosSenado(lista, meses);
+                foreach (var m in meses)
+                {
+                    var doMes = gastos.Where(g => g.Mes == m.ToString("yyyy-MM")).ToList();
+                    // só grava mês com algum gasto: um mês que a Casa ainda não publicou não apaga o gravado
+                    if (doMes.Count == 0) continue;
+                    Comandos.Gravar(Path.Combine(dirGastos, $"{casa}-{m:yyyy-MM}.json"), doMes, g => g.Parlamentar, g => (m, g.Parlamentar));
+                }
+            }
+            catch (HttpRequestException ex)
+            {
+                falhas++;
+                Console.Error.WriteLine($"aviso: gastos de {casa} não baixaram ({ex.Message}); ficam para a próxima rodada");
+            }
+        }
+        return falhas >= 4 ? 1 : 0;
+    }
+
+    /// <summary>
+    /// Atividade de cada parlamentar nos últimos dias (votos nominais, ausências, gastos da cota), um arquivo por
+    /// parlamentar e um índice leve, para o site mostrar a quem segue e para o envio das notificações.
+    /// </summary>
+    public static int ExportarParlamentares(Argumentos a)
+    {
+        var raiz = Path.GetFullPath(a.Get("raiz", "."));
+        var dados = RepositorioDados.Carregar(CenarioDados(a, raiz), raiz);
+        var saida = a.Get("saida", "out/parlamentares");
+        var hoje = a.Valores.TryGetValue("hoje", out var h) ? DateOnly.Parse(h) : Hoje();
+        int dias = int.Parse(a.Get("dias", "90"));
+        List<T> Ler<T>(string dir, string padrao) => Directory.Exists(Path.Combine(raiz, dir))
+            ? Directory.EnumerateFiles(Path.Combine(raiz, dir), padrao).OrderBy(x => x, StringComparer.Ordinal)
+                .SelectMany(f => JsonSerializer.Deserialize<List<T>>(File.ReadAllText(f), RepositorioDados.Json) ?? new()).ToList()
+            : new();
+        var lista = Ler<Parlamentar>(a.Get("parlamentares", "data/parlamentares"), "*.json");
+        var gastos = Ler<GastoMensal>(a.Get("gastos", "data/gastos"), "*.json");
+        var atividade = Atividade.Gerar(dados.Votacoes.Values, lista, gastos, Titulos(a, raiz, dados), hoje, dias);
+
+        // refeito do zero: quem saiu do mandato some do site no dia seguinte
+        if (Directory.Exists(saida)) Directory.Delete(saida, true);
+        Directory.CreateDirectory(saida);
+        var compacto = new JsonSerializerOptions(RepositorioDados.Json) { WriteIndented = false, DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull };
+        var indice = atividade.Select(p => new
+        {
+            p.Id, p.Casa, p.Nome, p.Partido, p.Uf, p.Foto, p.Url, p.Resumo,
+            Ultimo = p.Eventos.Count > 0 ? p.Eventos[0].Data.ToString("yyyy-MM-dd") : null,
+        });
+        File.WriteAllText(Path.Combine(saida, "indice.json"), JsonSerializer.Serialize(new { Atualizado = hoje, Dias = dias, Parlamentares = indice }, compacto));
+        foreach (var p in atividade)
+            File.WriteAllText(Path.Combine(saida, Arquivo(p.Id)), JsonSerializer.Serialize(p, compacto));
+        Console.WriteLine($"{atividade.Count} parlamentares, {atividade.Sum(p => p.Eventos.Count)} eventos em {dias} dias → {saida}");
+        return 0;
+    }
+
+    /// <summary>"camara:204554" → "camara-204554.json" (o mesmo nome que o site e o envio das notificações usam).</summary>
+    public static string Arquivo(string id) => id.Replace(':', '-') + ".json";
 
     public static async Task<int> Series(Argumentos a)
     {
