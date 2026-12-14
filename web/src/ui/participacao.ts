@@ -28,6 +28,8 @@ export interface MeusDados {
     raciocinio: string | null; conhecimento: string | null; consentimento_em: string; atualizado_em: string;
   } | null;
   votos: { proposicao: string; voto: Voto; atualizadoEm: string }[];
+  /** Deputados e senadores que a conta segue (some ao apagar a conta). */
+  seguindo?: { parlamentares: string[]; tipos: string[]; aparelhosComAvisos: number; atualizadoEm: string | null };
 }
 
 export class Participacao {
@@ -37,6 +39,8 @@ export class Participacao {
   placar: Record<string, Placar> = {};
   /** Situação do perfil para votar (dados + teste, com consentimento). */
   perfil: { completo: boolean; falta: string[]; extras?: string[]; versaoTeste: number; versaoMatrizes?: number; versaoConhecimento?: number } | null = null;
+  /** Nome de um parlamentar seguido, para "Meu perfil" (definido pela gaveta). */
+  nomeParlamentar: (id: string) => string | undefined = () => undefined;
   /** Abre o passo a passo do perfil (definido em main.ts). */
   pedirPerfil: () => void = () => {};
   /** Pessoas que já votaram em alguma proposição. */

@@ -283,3 +283,41 @@ test("avisos de quem segue parlamentares: inscrição sem conta, atualização, 
   assert.equal((await (await tratar(get("/api/config"), sem, rede)).json()).push, null);
   assert.equal((await tratar(post("/api/notificacoes", { inscricao, seguindo: [], tipos: [] }), sem, rede)).status, 503);
 });
+
+test("quem a pessoa segue fica na conta, vale nos avisos de todos os aparelhos e some com a conta", async () => {
+  const env = { ...ambiente(), VAPID_PUBLIC_KEY: "BPub" };
+  assert.equal((await tratar(get("/api/seguindo"), env, rede)).status, 401);
+  const ir = await tratar(get("/api/entrar/google"), env, rede);
+  const estado = new URL(ir.headers.get("Location")!).searchParams.get("state")!;
+  const c = sessao(await tratar(get(`/api/entrar/google/volta?state=${estado}&code=abc`, `__Host-oauth=${estado}`), env, rede));
+
+  // conta nova: lista vazia, todos os tipos
+  assert.deepEqual(await (await tratar(get("/api/seguindo", c), env, rede)).json(),
+    { seguindo: [], tipos: ["voto", "ausencia", "gasto"], vistos: {}, atualizadoEm: null });
+  const prefs = { seguindo: ["camara:204554", "senado:5672"], tipos: ["voto", "gasto"], vistos: { "voto:camara:2-1@camara:204554": "", "gasto:2026-12@senado:5672": "10.00" } };
+  assert.equal((await tratar(post("/api/seguindo", prefs, c), env, rede)).status, 200);
+  const lido = await (await tratar(get("/api/seguindo", c), env, rede)).json();
+  assert.deepEqual([lido.seguindo, lido.tipos, lido.vistos], [prefs.seguindo, prefs.tipos, prefs.vistos]);
+  for (const ruim of [{ ...prefs, seguindo: ["x:1"] }, { ...prefs, tipos: ["email"] }, { ...prefs, vistos: { "<script>": "" } }, { ...prefs, vistos: [] }])
+    assert.equal((await tratar(post("/api/seguindo", ruim, c), env, rede)).status, 400, JSON.stringify(ruim));
+  assert.equal((await tratar(post("/api/seguindo", prefs), env, rede)).status, 401);
+
+  // avisos ligados com login apontam para a conta
+  const inscricao = { endpoint: "https://fcm.googleapis.com/fcm/send/conta", keys: { p256dh: "BKey", auth: "aut0" } };
+  const r = await (await tratar(post("/api/notificacoes", { inscricao, seguindo: prefs.seguindo, tipos: prefs.tipos }, c), env, rede)).json();
+  assert.equal(r.conta, true);
+  // o envio diário usa a lista da conta (a mesma consulta do scripts/enviar-notificacoes.ts)
+  await tratar(post("/api/seguindo", { ...prefs, seguindo: ["camara:1"] }, c), env, rede);
+  const envio = await env.DB.prepare("SELECT COALESCE(s.seguindo, i.seguindo) AS seguindo FROM inscricoes_push i LEFT JOIN seguindo_conta s ON s.usuario_id = i.usuario_id")
+    .first<{ seguindo: string }>();
+  assert.deepEqual(JSON.parse(envio!.seguindo), ["camara:1"]);
+
+  const md = await (await tratar(get("/api/meus-dados", c), env, rede)).json();
+  assert.deepEqual(md.seguindo.parlamentares, ["camara:1"]);
+  assert.equal(md.seguindo.aparelhosComAvisos, 1);
+
+  // apagar a conta leva a lista e os avisos dela
+  assert.equal((await tratar(post("/api/apagar", { conta: true }, c), env, rede)).status, 200);
+  for (const t of ["seguindo_conta", "inscricoes_push", "usuarios"])
+    assert.equal((await env.DB.prepare(`SELECT COUNT(*) AS n FROM ${t}`).first<{ n: number }>())!.n, 0, t);
+});

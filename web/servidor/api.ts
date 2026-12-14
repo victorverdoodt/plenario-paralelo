@@ -12,7 +12,7 @@ import { descartavel } from "./descartaveis.ts";
 import { VERSAO_MATRIZES } from "../src/sim/matrizes.ts";
 import { VERSAO_CONHECIMENTO } from "../src/sim/conhecimento.ts";
 import { AREAS } from "../src/sim/areas.ts";
-import { endpointValido, MAX_INSCRICOES, validarInscricao } from "./notificacoes.ts";
+import { endpointValido, MAX_INSCRICOES, validarInscricao, validarPreferencias } from "./notificacoes.ts";
 
 export interface Stmt {
   bind(...valores: unknown[]): Stmt;
@@ -81,6 +81,8 @@ const ROTAS: [string, string, (c: Contexto) => Response | Promise<Response>][] =
   ["POST", "/api/perfil", (c) => gravarPerfil(c.req, c.env, c.agora)],
   ["POST", "/api/apagar", (c) => apagar(c.req, c.env, c.agora)],
   ["GET", "/api/placar", (c) => placar(c.env)],
+  ["GET", "/api/seguindo", (c) => lerSeguindo(c.req, c.env, c.agora)],
+  ["POST", "/api/seguindo", (c) => gravarSeguindo(c.req, c.env, c.agora)],
   ["POST", "/api/notificacoes", (c) => inscreverPush(c.req, c.env, c.agora)],
   ["POST", "/api/notificacoes/cancelar", (c) => cancelarPush(c.req, c.env)],
 ];
@@ -320,10 +322,13 @@ async function meusDados(req: Request, env: Ambiente, agora: Date) {
     "conhecimento, versao_conhecimento, consentimento_em, atualizado_em FROM perfis WHERE usuario_id = ?").bind(id).first<Record<string, unknown>>();
   const { results } = await env.DB.prepare("SELECT proposicao, voto, atualizado_em FROM votos WHERE usuario_id = ? ORDER BY atualizado_em DESC")
     .bind(id).all<{ proposicao: string; voto: string; atualizado_em: string }>();
+  const seg = await preferencias(env, id);
+  const avisos = await env.DB.prepare("SELECT COUNT(*) AS n FROM inscricoes_push WHERE usuario_id = ?").bind(id).first<{ n: number }>();
   return json({
     conta: { metodo: conta?.metodo ?? null, criadoEm: conta?.criado_em ?? null },
     perfil: p ? { ...p, eixos: JSON.parse(String(p.eixos)) } : null,
     votos: results.map((v) => ({ proposicao: v.proposicao, voto: v.voto, atualizadoEm: v.atualizado_em })),
+    seguindo: { parlamentares: seg.seguindo, tipos: seg.tipos, aparelhosComAvisos: avisos?.n ?? 0, atualizadoEm: seg.atualizadoEm },
   });
 }
 
@@ -389,6 +394,9 @@ async function apagar(req: Request, env: Ambiente, agora: Date) {
   await env.DB.prepare("DELETE FROM perfis WHERE usuario_id = ?").bind(id).run();
   await env.DB.prepare("DELETE FROM votos WHERE usuario_id = ?").bind(id).run();
   if (conta) {
+    // quem a pessoa segue e os avisos ligados à conta vão junto com ela
+    await env.DB.prepare("DELETE FROM seguindo_conta WHERE usuario_id = ?").bind(id).run();
+    await env.DB.prepare("DELETE FROM inscricoes_push WHERE usuario_id = ?").bind(id).run();
     await env.DB.prepare("DELETE FROM sessoes WHERE usuario_id = ?").bind(id).run();
     await env.DB.prepare("DELETE FROM usuarios WHERE id = ?").bind(id).run();
     return json({ ok: true, conta: true }, 200, { "Set-Cookie": cookie(COOKIE, "", 0) });
@@ -424,11 +432,48 @@ async function placar(env: Ambiente) {
   return json({ minimo: MINIMO_PLACAR, participantes: pessoas?.n ?? 0, proposicoes }, 200, { "Cache-Control": "public, max-age=60" });
 }
 
+// ---------- quem a pessoa segue (deputados e senadores) ----------
+
+async function preferencias(env: Ambiente, id: string) {
+  const r = await env.DB.prepare("SELECT seguindo, tipos, vistos, atualizado_em FROM seguindo_conta WHERE usuario_id = ?").bind(id)
+    .first<{ seguindo: string; tipos: string; vistos: string; atualizado_em: string }>();
+  return {
+    seguindo: r ? (JSON.parse(r.seguindo) as string[]) : [],
+    tipos: r ? (JSON.parse(r.tipos) as string[]) : ["voto", "ausencia", "gasto"],
+    vistos: r ? (JSON.parse(r.vistos) as Record<string, string>) : {},
+    atualizadoEm: r?.atualizado_em ?? null,
+  };
+}
+
+/** Quem a conta segue, os filtros e o que já foi lido: o mesmo em qualquer aparelho em que a pessoa entrar. */
+async function lerSeguindo(req: Request, env: Ambiente, agora: Date) {
+  const id = await usuarioDaSessao(req, env, agora);
+  if (!id) throw new ErroHttp(401, "entre para seguir parlamentares em qualquer aparelho");
+  return json(await preferencias(env, id));
+}
+
+/**
+ * Grava a lista inteira (o site manda o estado, não a diferença). Os avisos no aparelho ligados à conta passam a usar
+ * esta lista na próxima rodada, em todos os aparelhos.
+ */
+async function gravarSeguindo(req: Request, env: Ambiente, agora: Date) {
+  const id = await usuarioDaSessao(req, env, agora);
+  if (!id) throw new ErroHttp(401, "entre para seguir parlamentares em qualquer aparelho");
+  const p = validarPreferencias(await lerJson(req));
+  if (typeof p === "string") throw new ErroHttp(400, p);
+  await env.DB.prepare(
+    "INSERT INTO seguindo_conta (usuario_id, seguindo, tipos, vistos, atualizado_em) VALUES (?, ?, ?, ?, ?) " +
+    "ON CONFLICT(usuario_id) DO UPDATE SET seguindo = excluded.seguindo, tipos = excluded.tipos, vistos = excluded.vistos, atualizado_em = excluded.atualizado_em")
+    .bind(id, JSON.stringify(p.seguindo), JSON.stringify(p.tipos), JSON.stringify(p.vistos), agora.toISOString()).run();
+  return json({ ok: true, seguindo: p.seguindo.length });
+}
+
 // ---------- avisos de quem segue parlamentares (web push) ----------
 
 /**
- * Liga ou atualiza os avisos de um navegador: a inscrição do serviço de push e quem a pessoa segue. Sem conta e sem
- * cookie: a inscrição não se liga a ninguém (ADR-4). Reenviar a mesma inscrição só troca a lista e os tipos.
+ * Liga ou atualiza os avisos de um navegador: a inscrição do serviço de push e quem a pessoa segue. Com login, a
+ * inscrição aponta para a conta e o envio usa a lista dela; sem login, guarda a lista que veio. Reenviar a mesma
+ * inscrição só troca a lista, os tipos e o dono.
  */
 async function inscreverPush(req: Request, env: Ambiente, agora: Date) {
   if (!env.VAPID_PUBLIC_KEY) throw new ErroHttp(503, "avisos ainda não configurados");
@@ -440,12 +485,13 @@ async function inscreverPush(req: Request, env: Ambiente, agora: Date) {
     if ((n?.n ?? 0) >= MAX_INSCRICOES) throw new ErroHttp(503, "limite de inscrições atingido; tente mais tarde");
   }
   const t = agora.toISOString();
+  const usuario = await usuarioDaSessao(req, env, agora);
   await env.DB.prepare(
-    "INSERT INTO inscricoes_push (endpoint, p256dh, auth, seguindo, tipos, criado_em, atualizado_em) VALUES (?, ?, ?, ?, ?, ?, ?) " +
-    "ON CONFLICT(endpoint) DO UPDATE SET p256dh = excluded.p256dh, auth = excluded.auth, seguindo = excluded.seguindo, " +
-    "tipos = excluded.tipos, atualizado_em = excluded.atualizado_em")
-    .bind(i.endpoint, i.p256dh, i.auth, JSON.stringify(i.seguindo), JSON.stringify(i.tipos), t, t).run();
-  return json({ ok: true, seguindo: i.seguindo.length });
+    "INSERT INTO inscricoes_push (endpoint, p256dh, auth, usuario_id, seguindo, tipos, criado_em, atualizado_em) VALUES (?, ?, ?, ?, ?, ?, ?, ?) " +
+    "ON CONFLICT(endpoint) DO UPDATE SET p256dh = excluded.p256dh, auth = excluded.auth, usuario_id = excluded.usuario_id, " +
+    "seguindo = excluded.seguindo, tipos = excluded.tipos, atualizado_em = excluded.atualizado_em")
+    .bind(i.endpoint, i.p256dh, i.auth, usuario, JSON.stringify(i.seguindo), JSON.stringify(i.tipos), t, t).run();
+  return json({ ok: true, seguindo: i.seguindo.length, conta: Boolean(usuario) });
 }
 
 /** Desliga os avisos: apaga a inscrição e a lista de quem a pessoa segue. Quem tem o endpoint é o próprio navegador. */

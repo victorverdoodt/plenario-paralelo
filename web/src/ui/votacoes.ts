@@ -89,8 +89,19 @@ export class Gaveta {
       fetch(this.base + "series.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
     ]);
     this.abertas = a; this.indice = i; this.series = s;
-    this.participacao.iniciar(() => { if (this.aba === "abertas" && this.raiz.classList.contains("aberta")) this.desenharAbertas(true); });
-    void this.participacao.pronto.then(() => { this.seguindo.chavePush = this.participacao.config?.push ?? null; });
+    this.participacao.iniciar(() => {
+      if (this.aba === "abertas" && this.raiz.classList.contains("aberta")) this.desenharAbertas(true);
+      // entrou ou saiu: quem a pessoa segue passa a vir da conta (ou volta a ser só deste navegador)
+      void this.seguindo.conta(this.participacao.logado).then(() => {
+        if (this.aba === "seguindo" && this.raiz.classList.contains("aberta")) void this.seguindo.desenhar(this.corpo);
+      });
+    });
+    void this.participacao.pronto.then(() => {
+      this.seguindo.chavePush = this.participacao.config?.push ?? null;
+      this.seguindo.loginDisponivel = this.participacao.disponivel;
+    });
+    this.seguindo.pedirLogin = () => this.participacao.entrar();
+    this.participacao.nomeParlamentar = (id) => this.seguindo.nomeDe(id);
     return this.abertas.filter((x) => x.estado === "aberta").length;
   }
 

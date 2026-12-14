@@ -30,6 +30,25 @@ export function endpointValido(e: unknown): e is string {
   } catch { return false; }
 }
 
+const CHAVE_VISTO = /^[a-z]+:[A-Za-z0-9:._-]{1,60}@(camara|senado):\d{1,9}$/;
+/** Marcas de lido guardadas por conta (o suficiente para 60 parlamentares em 90 dias). */
+export const MAX_VISTOS = 20_000;
+
+export interface Preferencias { seguindo: string[]; tipos: TipoEvento[]; vistos: Record<string, string> }
+
+/** Confere o corpo de POST /api/seguindo (o que a conta segue, os filtros e o que já foi lido). */
+export function validarPreferencias(corpo: unknown): Preferencias | string {
+  const c = (corpo ?? {}) as { seguindo?: unknown; tipos?: unknown; vistos?: unknown };
+  if (!Array.isArray(c.seguindo) || c.seguindo.length > MAX_SEGUINDO || !c.seguindo.every(idValido)) return "lista de parlamentares inválida";
+  if (!Array.isArray(c.tipos) || !c.tipos.every((t) => TIPOS.includes(t as TipoEvento))) return "tipo de aviso inválido";
+  const vistos = c.vistos ?? {};
+  if (typeof vistos !== "object" || Array.isArray(vistos)) return "marcas de lido inválidas";
+  const pares = Object.entries(vistos as Record<string, unknown>);
+  if (pares.length > MAX_VISTOS || !pares.every(([k, v]) => CHAVE_VISTO.test(k) && typeof v === "string" && v.length <= 24))
+    return "marcas de lido inválidas";
+  return { seguindo: [...new Set(c.seguindo as string[])], tipos: [...new Set(c.tipos as TipoEvento[])], vistos: vistos as Record<string, string> };
+}
+
 /** Confere o corpo de POST /api/notificacoes. Devolve a inscrição limpa ou a mensagem de erro. */
 export function validarInscricao(corpo: unknown): Inscricao | string {
   const c = (corpo ?? {}) as { inscricao?: { endpoint?: unknown; keys?: { p256dh?: unknown; auth?: unknown } }; seguindo?: unknown; tipos?: unknown };

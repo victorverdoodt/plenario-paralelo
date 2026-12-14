@@ -20,7 +20,10 @@ webpush.setVapidDetails(process.env.VAPID_ASSUNTO || "https://plenario-paralelo.
 const wrangler = (...args: string[]) => execFileSync("npx", ["--yes", "wrangler@4", "d1", "execute", banco, "--remote", ...args],
   { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], maxBuffer: 64 * 1024 * 1024 });
 
-const bruto = wrangler("--json", "--command", "SELECT endpoint, p256dh, auth, seguindo, tipos, enviados, criado_em FROM inscricoes_push");
+// Inscrição ligada a uma conta usa a lista da conta (a mesma em todos os aparelhos); sem conta, a dela.
+const bruto = wrangler("--json", "--command",
+  "SELECT i.endpoint, i.p256dh, i.auth, COALESCE(s.seguindo, i.seguindo) AS seguindo, COALESCE(s.tipos, i.tipos) AS tipos, " +
+  "i.enviados, i.criado_em FROM inscricoes_push i LEFT JOIN seguindo_conta s ON s.usuario_id = i.usuario_id");
 const resposta = JSON.parse(bruto) as { results: LinhaInscricao[]; success: boolean }[];
 if (!resposta[0]?.success) throw new Error("a consulta ao D1 falhou");
 

@@ -5,18 +5,23 @@ import {
 
 // Seguir deputados e senadores: votos nominais, ausências e gastos da cota parlamentar de quem a pessoa escolheu.
 //
-// Quem a pessoa segue fica só neste navegador (localStorage), sem conta e sem nada no servidor: seguir um parlamentar
-// diz muito sobre a opinião política de alguém (LGPD, art. 5º, II), e a conta guarda o mínimo (ADR-4). A central de
-// notificações compara a atividade publicada todo dia (parlamentares/<id>.json) com o que já foi visto aqui.
+// Com login, quem a pessoa segue, os filtros e o que ela já leu ficam na conta (GET/POST /api/seguindo): seguir no
+// celular já aparece no computador. Sem login, ficam só neste navegador (localStorage); ao entrar, o que foi seguido
+// aqui sobe para a conta. O navegador guarda uma cópia da conta para abrir rápido, e ela some ao sair.
+// A central compara a atividade publicada todo dia (parlamentares/<id>.json) com o que já foi lido.
 //
-// Notificação no aparelho (web push) é opcional: ao ligar, o navegador cria uma inscrição anônima do serviço de push
-// dele, e o servidor guarda essa inscrição com a lista de quem é seguido, sem ligar a conta nem e-mail. A rodada
-// diária manda no máximo um aviso por dia. Desligar apaga a inscrição.
+// Notificação no aparelho (web push) é opcional e por aparelho: o navegador cria uma inscrição no serviço de push dele.
+// Com login, a inscrição aponta para a conta e os avisos seguem a lista da conta. A rodada diária manda no máximo um
+// aviso por dia. Desligar apaga a inscrição.
 
 const CHAVE_SEGUINDO = "pp.seguindo";
 const CHAVE_VISTOS = "pp.vistos";
 const CHAVE_TIPOS = "pp.tipos";
 const CHAVE_PUSH = "pp.push";
+/** "conta" quando o que está no localStorage é a cópia da conta (e não uma lista feita sem login). */
+const CHAVE_ORIGEM = "pp.seguindo.origem";
+
+interface Preferencias { seguindo: string[]; tipos: TipoEvento[]; vistos: Record<string, string> }
 
 const fmtData = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", timeZone: "UTC" });
 const dt = (s: string) => fmtData.format(new Date(s + "T00:00:00Z"));
@@ -47,6 +52,13 @@ export class Seguindo {
   chavePush: string | null = null;
   /** Avisa o topo (contador) e a gaveta (redesenho) quando algo muda. */
   aoMudar: () => void = () => {};
+  /** Logado: a conta é a fonte; o localStorage é só cópia. */
+  private naConta = false;
+  /** Há login disponível no site (para oferecer "entrar para seguir em qualquer aparelho"). */
+  loginDisponivel = false;
+  /** Abre o login (definido pela gaveta). */
+  pedirLogin: () => void = () => {};
+  private gravando: ReturnType<typeof setTimeout> | null = null;
 
   constructor(private base: string) {}
 
@@ -55,6 +67,82 @@ export class Seguindo {
     await Promise.all(this.ids.map((id) => this.atividade(id)));
     this.aoMudar();
   }
+
+  /**
+   * Liga ou desliga a conta. Ao entrar: o que a conta já tem vale; o que foi seguido sem login neste navegador
+   * entra junto (só na primeira vez, para quem deixou de seguir em outro aparelho não voltar). Ao sair: a cópia da
+   * conta sai deste navegador, que pode ser de outra pessoa.
+   */
+  private trocando: Promise<void> | null = null;
+  private semApi = false;
+
+  conta(logado: boolean): Promise<void> {
+    // chamada a cada mudança da participação: só age quando o login muda, uma troca por vez
+    if (this.trocando) return this.trocando.then(() => this.conta(logado));
+    if (logado === this.naConta || (logado && this.semApi)) return Promise.resolve();
+    this.trocando = this.trocarConta(logado).finally(() => { this.trocando = null; });
+    return this.trocando;
+  }
+
+  private async trocarConta(logado: boolean) {
+    if (!logado) {
+      this.naConta = false;
+      if (ler<string | null>(CHAVE_ORIGEM, null) === "conta") {
+        this.ids = []; this.vistos = {}; this.tipos = [...TIPOS];
+        for (const k of [CHAVE_SEGUINDO, CHAVE_VISTOS, CHAVE_TIPOS, CHAVE_ORIGEM]) try { localStorage.removeItem(k); } catch { /* */ }
+      }
+      this.aoMudar();
+      return;
+    }
+    const r = await fetch("/api/seguindo", { credentials: "same-origin" }).catch(() => null);
+    if (!r?.ok) { this.semApi = true; return; } // sem a API: segue com o que está no navegador
+    const remoto = (await r.json()) as Preferencias & { atualizadoEm: string | null };
+    const local = ler<string | null>(CHAVE_ORIGEM, null) === "conta" ? null : { seguindo: this.ids, tipos: this.tipos, vistos: this.vistos };
+    this.naConta = true;
+    this.ids = remoto.seguindo.filter(idValido);
+    this.tipos = remoto.atualizadoEm ? remoto.tipos.filter((t) => TIPOS.includes(t)) : this.tipos;
+    this.vistos = { ...remoto.vistos };
+    let subir = !remoto.atualizadoEm;
+    if (local) {
+      for (const id of local.seguindo) if (!this.ids.includes(id) && this.ids.length < MAX_SEGUINDO) { this.ids.push(id); subir = true; }
+      for (const [k, v] of Object.entries(local.vistos)) if (!(k in this.vistos)) { this.vistos[k] = v; subir = true; }
+    }
+    this.guardarLocal();
+    await Promise.all(this.ids.map((id) => this.atividade(id)));
+    if (subir) await this.gravarConta();
+    void this.sincronizarPush();
+    this.aoMudar();
+  }
+
+  /** Cópia local (e, com login, a marca de que ela é da conta). */
+  private guardarLocal() {
+    gravar(CHAVE_SEGUINDO, this.ids);
+    gravar(CHAVE_VISTOS, this.vistos);
+    gravar(CHAVE_TIPOS, this.tipos);
+    if (this.naConta) gravar(CHAVE_ORIGEM, "conta");
+  }
+
+  private async gravarConta(): Promise<string | null> {
+    if (!this.naConta) return null;
+    if (this.gravando) { clearTimeout(this.gravando); this.gravando = null; }
+    const r = await fetch("/api/seguindo", {
+      method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ seguindo: this.ids, tipos: this.tipos, vistos: this.vistos }),
+    }).catch(() => null);
+    if (r?.status === 401) { this.naConta = false; return "Sua sessão expirou: entre de novo para salvar na conta."; }
+    if (!r?.ok) return "Não deu para salvar na conta agora; ficou neste navegador.";
+    return null;
+  }
+
+  /** Marcar como lido acontece muito: junta as gravações na conta. */
+  private gravarContaDepois() {
+    if (!this.naConta) return;
+    if (this.gravando) clearTimeout(this.gravando);
+    this.gravando = setTimeout(() => { this.gravando = null; void this.gravarConta(); }, 1500);
+  }
+
+  /** Nome de um parlamentar já carregado (para "Meu perfil"). */
+  nomeDe(id: string): string | undefined { return this.atividades.get(id)?.nome; }
 
   segue(id: string) { return this.ids.includes(id); }
 
@@ -75,12 +163,12 @@ export class Seguindo {
       const a = await this.atividade(id);
       if (a) { for (const e of a.eventos) this.vistos[e.id] = marca(e); }
     }
-    gravar(CHAVE_SEGUINDO, this.ids);
     this.limparVistos();
-    gravar(CHAVE_VISTOS, this.vistos);
+    this.guardarLocal();
+    const erro = await this.gravarConta();
     void this.sincronizarPush();
     this.aoMudar();
-    return null;
+    return erro;
   }
 
   /** Botão "Seguir" para pôr ao lado de um parlamentar em qualquer lista do site. */
@@ -135,6 +223,7 @@ export class Seguindo {
   marcarTudoLido() {
     for (const id of this.ids) for (const e of this.atividades.get(id)?.eventos ?? []) this.vistos[e.id] = marca(e);
     gravar(CHAVE_VISTOS, this.vistos);
+    this.gravarContaDepois();
     this.aoMudar();
   }
 
@@ -143,7 +232,15 @@ export class Seguindo {
   async desenhar(corpo: HTMLElement) {
     corpo.replaceChildren(el("p", "explica",
       "Siga deputados e senadores e veja aqui cada voto nominal no Plenário, os dias em que faltaram às votações e os gastos " +
-      "da cota parlamentar, com o link oficial. Quem você segue fica só neste navegador."));
+      "da cota parlamentar, com o link oficial." + (this.naConta ? " Quem você segue fica na sua conta e aparece em qualquer aparelho em que você entrar." : "")));
+    if (!this.naConta && this.loginDisponivel) {
+      const aviso = el("div", "conta");
+      aviso.append(el("span", "", "Sem entrar, quem você segue fica só neste navegador."));
+      const entrar = el("button", "entrar", "Entrar para seguir em qualquer aparelho");
+      entrar.onclick = () => this.pedirLogin();
+      aviso.append(entrar);
+      corpo.append(aviso);
+    }
     const [indice] = await Promise.all([this.carregarIndice(), ...this.ids.map((id) => this.atividade(id))]);
     corpo.append(this.campoBusca(indice, corpo));
     corpo.append(this.filtros(corpo));
@@ -210,6 +307,7 @@ export class Seguindo {
       c.onchange = () => {
         this.tipos = c.checked ? [...this.tipos, t] : this.tipos.filter((x) => x !== t);
         gravar(CHAVE_TIPOS, this.tipos);
+        void this.gravarConta();
         void this.sincronizarPush();
         this.aoMudar();
         void this.desenhar(corpo);
@@ -278,8 +376,9 @@ export class Seguindo {
       pintar();
     };
     caixa.append(b, el("p", "nota-push",
-      "No máximo um aviso por dia, depois da coleta da manhã. O servidor guarda só a inscrição anônima do navegador e quem você segue, " +
-      "sem conta nem e-mail. No iPhone, funciona com o site adicionado à Tela de Início."), msg);
+      "No máximo um aviso por dia, depois da coleta da manhã. Vale para este aparelho: ligue em cada um em que quiser receber. " +
+      (this.naConta ? "Os avisos seguem a lista da sua conta. " : "Sem login, o servidor guarda só a inscrição do navegador e quem você segue, sem e-mail. ") +
+      "No iPhone, funciona com o site adicionado à Tela de Início."), msg);
     return caixa;
   }
 
