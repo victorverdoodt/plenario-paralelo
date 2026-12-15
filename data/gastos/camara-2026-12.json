@@ -203,11 +203,21 @@
     "parlamentar": "camara:123086",
     "nome": "Átila Lira",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 8899.36,
+    "documentos": 1,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 8899.36
+    },
+    "maiores": [
+      {
+        "data": "2026-12-13",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO HOMERO CASTELO BRANCO LTDA",
+        "valor": 8899.36,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193087"
+      }
+    ],
+    "ultima": "2026-12-13"
   },
   {
     "parlamentar": "camara:123756",
@@ -267,10 +277,10 @@
     "parlamentar": "camara:133810",
     "nome": "Marcelo Moraes",
     "mes": "2026-12",
-    "total": 1363.63,
-    "documentos": 5,
+    "total": 2019.74,
+    "documentos": 8,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 1363.63
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 2019.74
     },
     "maiores": [
       {
@@ -281,6 +291,13 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191261"
       },
       {
+        "data": "2026-12-11",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "COML BUFFON COMB E TRANSP LTDA - POSTO 08",
+        "valor": 309.83,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193035"
+      },
+      {
         "data": "2026-12-01",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
         "fornecedor": "VAGNER F. DOS SANTOS EIRELI",
@@ -288,28 +305,21 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8186824"
       },
       {
+        "data": "2026-12-10",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "COM DE COMB BELLE VILLE LTDA EPP",
+        "valor": 288.05,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193022"
+      },
+      {
         "data": "2026-12-08",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
         "fornecedor": "ABAST DE COMB T W LTDA",
         "valor": 282.94,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191255"
-      },
-      {
-        "data": "2026-12-02",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "SIM REDE - ELDORADO AV DAS INDUST",
-        "valor": 256.33,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187495"
-      },
-      {
-        "data": "2026-12-06",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "COM DE COMB BELLE VILLE LTDA EPP",
-        "valor": 210.95,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190162"
       }
     ],
-    "ultima": "2026-12-08"
+    "ultima": "2026-12-11"
   },
   {
     "parlamentar": "camara:136811",
@@ -395,12 +405,20 @@
     "parlamentar": "camara:141398",
     "nome": "Carlos Zarattini",
     "mes": "2026-12",
-    "total": 1637.94,
-    "documentos": 2,
+    "total": 11587.94,
+    "documentos": 3,
     "porTipo": {
+      "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 9950.0,
       "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 1637.94
     },
     "maiores": [
+      {
+        "data": "2026-12-02",
+        "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+        "fornecedor": "PANTANAL-VEICULOS LTDA",
+        "valor": 9950.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1963/2026/8187997.pdf"
+      },
       {
         "data": "2026-12-01",
         "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
@@ -416,7 +434,7 @@
         "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1963/2026/8188067.pdf"
       }
     ],
-    "ultima": "2026-12-01"
+    "ultima": "2026-12-02"
   },
   {
     "parlamentar": "camara:141408",
@@ -902,10 +920,10 @@
     "parlamentar": "camara:143084",
     "nome": "Tiago Dimas",
     "mes": "2026-12",
-    "total": 2285.92,
-    "documentos": 8,
+    "total": 2585.92,
+    "documentos": 9,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 2285.92
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 2585.92
     },
     "maiores": [
       {
@@ -937,14 +955,14 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188081"
       },
       {
-        "data": "2026-12-04",
+        "data": "2026-12-11",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "POSTO DE COMBUSTIVEIS 214 SUL LTDA",
-        "valor": 227.22,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191689"
+        "fornecedor": "PETROSHOP COMERCIO DE COMBUSTIVEIS LTDA",
+        "valor": 300.0,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192782"
       }
     ],
-    "ultima": "2026-12-09"
+    "ultima": "2026-12-11"
   },
   {
     "parlamentar": "camara:143632",
@@ -1045,11 +1063,11 @@
     "parlamentar": "camara:157130",
     "nome": "Túlio Gadêlha",
     "mes": "2026-12",
-    "total": 3604.67,
-    "documentos": 5,
+    "total": 3704.67,
+    "documentos": 6,
     "porTipo": {
       "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 2475.0,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 1129.67
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1229.67
     },
     "maiores": [
       {
@@ -1088,18 +1106,26 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191670"
       }
     ],
-    "ultima": "2026-12-09"
+    "ultima": "2026-12-11"
   },
   {
     "parlamentar": "camara:160161",
     "nome": "Marcelo Queiroz",
     "mes": "2026-12",
-    "total": 703.2,
-    "documentos": 3,
+    "total": 13403.2,
+    "documentos": 4,
     "porTipo": {
+      "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 12700.0,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 703.2
     },
     "maiores": [
+      {
+        "data": "2026-12-02",
+        "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+        "fornecedor": "NOVACAR LOCADORA DE VEICULOS LTDA",
+        "valor": 12700.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3698/2026/8188669.pdf"
+      },
       {
         "data": "2026-12-07",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -1443,11 +1469,35 @@
     "parlamentar": "camara:160561",
     "nome": "Missionário José Olimpio",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 711.68,
+    "documentos": 3,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 711.68
+    },
+    "maiores": [
+      {
+        "data": "2026-12-03",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO PUMA LTDA",
+        "valor": 270.17,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2388/2026/8190816.pdf"
+      },
+      {
+        "data": "2026-12-01",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO CLASSE A DE ITU LTDA.",
+        "valor": 249.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2388/2026/8190803.pdf"
+      },
+      {
+        "data": "2026-12-02",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO CEIBA SPECIOSA LTDA",
+        "valor": 192.51,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2388/2026/8190725.pdf"
+      }
+    ],
+    "ultima": "2026-12-03"
   },
   {
     "parlamentar": "camara:160569",
@@ -1542,12 +1592,20 @@
     "parlamentar": "camara:160592",
     "nome": "Zeca Dirceu",
     "mes": "2026-12",
-    "total": 133.54,
-    "documentos": 1,
+    "total": 1091.54,
+    "documentos": 2,
     "porTipo": {
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 958.0,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 133.54
     },
     "maiores": [
+      {
+        "data": "2026-11-15",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
+        "valor": 958.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2238/2026/8187105.pdf"
+      },
       {
         "data": "2026-12-02",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -1678,10 +1736,10 @@
     "parlamentar": "camara:160610",
     "nome": "Valmir Assunção",
     "mes": "2026-12",
-    "total": 2047.6,
-    "documentos": 3,
+    "total": 2927.6,
+    "documentos": 4,
     "porTipo": {
-      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 2047.6
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 2927.6
     },
     "maiores": [
       {
@@ -1690,6 +1748,13 @@
         "fornecedor": "EDVALDO FRANCISCO DE OLIVEIRA 49191160120.",
         "valor": 1268.0,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188735"
+      },
+      {
+        "data": "2026-12-03",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "AMORETTO CAFES EXPRESSO LTDA",
+        "valor": 880.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2265/2026/8188756.pdf"
       },
       {
         "data": "2026-12-02",
@@ -1706,7 +1771,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188727"
       }
     ],
-    "ultima": "2026-12-02"
+    "ultima": "2026-12-03"
   },
   {
     "parlamentar": "camara:160621",
@@ -1836,11 +1901,21 @@
     "parlamentar": "camara:160665",
     "nome": "Augusto Coutinho",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 244.56,
+    "documentos": 1,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 244.56
+    },
+    "maiores": [
+      {
+        "data": "2026-12-08",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "031 - 302 NORTE - CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
+        "valor": 244.56,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191038"
+      }
+    ],
+    "ultima": "2026-12-08"
   },
   {
     "parlamentar": "camara:160666",
@@ -2246,12 +2321,19 @@
     "parlamentar": "camara:178835",
     "nome": "Afonso Motta",
     "mes": "2026-12",
-    "total": 563.14,
-    "documentos": 2,
+    "total": 1218.66,
+    "documentos": 4,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 563.14
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1218.66
     },
     "maiores": [
+      {
+        "data": "2026-12-12",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "ABAST DE COMB BELA VISTA LTDA",
+        "valor": 425.52,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192935"
+      },
       {
         "data": "2026-12-02",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -2265,18 +2347,25 @@
         "fornecedor": "COML DE COMB AEROPORTO LTDA",
         "valor": 280.26,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191893"
+      },
+      {
+        "data": "2026-12-02",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "REDE AVANT COMERCIO DE COMBUSTIVEIS LTDA",
+        "valor": 230.0,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192931"
       }
     ],
-    "ultima": "2026-12-10"
+    "ultima": "2026-12-12"
   },
   {
     "parlamentar": "camara:178843",
     "nome": "Marx Beltrão",
     "mes": "2026-12",
-    "total": 503.25,
-    "documentos": 1,
+    "total": 994.27,
+    "documentos": 2,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 503.25
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 994.27
     },
     "maiores": [
       {
@@ -2285,9 +2374,16 @@
         "fornecedor": "CDG COMBUSTIVEIS LTDA",
         "valor": 503.25,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189638"
+      },
+      {
+        "data": "2026-12-11",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "CDG COMBUSTIVEIS LTDA",
+        "valor": 491.02,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192665"
       }
     ],
-    "ultima": "2026-12-01"
+    "ultima": "2026-12-11"
   },
   {
     "parlamentar": "camara:178854",
@@ -2435,10 +2531,10 @@
     "parlamentar": "camara:178876",
     "nome": "Célio Silveira",
     "mes": "2026-12",
-    "total": 835.68,
-    "documentos": 3,
+    "total": 1033.84,
+    "documentos": 4,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 835.68
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1033.84
     },
     "maiores": [
       {
@@ -2447,6 +2543,13 @@
         "fornecedor": "AUTO POSTO LUZIANIA LTDA ME",
         "valor": 500.61,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188371"
+      },
+      {
+        "data": "2026-12-11",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO DE COMBUSTIVEIS 309 SUL LTDA",
+        "valor": 198.16,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192728"
       },
       {
         "data": "2026-12-09",
@@ -2463,7 +2566,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188766"
       }
     ],
-    "ultima": "2026-12-09"
+    "ultima": "2026-12-11"
   },
   {
     "parlamentar": "camara:178881",
@@ -2587,11 +2690,21 @@
     "parlamentar": "camara:178908",
     "nome": "Delegado Éder Mauro",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 123730.0,
+    "documentos": 1,
+    "porTipo": {
+      "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 123730.0
+    },
+    "maiores": [
+      {
+        "data": "2026-12-07",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "DIRETO DO PODER LTDA",
+        "valor": 123730.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2972/2026/8190314.pdf"
+      }
+    ],
+    "ultima": "2026-12-07"
   },
   {
     "parlamentar": "camara:178910",
@@ -2904,10 +3017,10 @@
     "parlamentar": "camara:178962",
     "nome": "Carlos Gomes",
     "mes": "2026-12",
-    "total": 879.99,
-    "documentos": 8,
+    "total": 1129.99,
+    "documentos": 10,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 731.45,
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 981.45,
       "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR": 148.54
     },
     "maiores": [
@@ -2926,28 +3039,28 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190200"
       },
       {
+        "data": "2026-12-10",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "BRASAL COMBUSTIVEIS LTDA",
+        "valor": 150.0,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192688"
+      },
+      {
+        "data": "2026-12-09",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO CINCO ESTRELAS LTDA",
+        "valor": 100.0,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192691"
+      },
+      {
         "data": "2026-12-02",
         "tipo": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
         "fornecedor": "SERVICO NACIONAL DE APREND. COMERCIAL",
         "valor": 99.92,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188701"
-      },
-      {
-        "data": "2026-12-03",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "POSTO DE COMBUSTIVEIS CONNECTA CEILANDIA SUL LTDA",
-        "valor": 97.67,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189109"
-      },
-      {
-        "data": "2026-12-03",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "POSTO DE COMBUSTIVEIS CONNECTA CEILANDIA SUL LTDA",
-        "valor": 80.0,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189112"
       }
     ],
-    "ultima": "2026-12-08"
+    "ultima": "2026-12-10"
   },
   {
     "parlamentar": "camara:178963",
@@ -3071,13 +3184,27 @@
     "parlamentar": "camara:178986",
     "nome": "Nilto Tatto",
     "mes": "2026-12",
-    "total": 653.32,
-    "documentos": 9,
+    "total": 1239.95,
+    "documentos": 11,
     "porTipo": {
-      "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO": 442.83,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 210.49
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 797.12,
+      "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO": 442.83
     },
     "maiores": [
+      {
+        "data": "2026-12-03",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO BRH LTDA",
+        "valor": 350.02,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3072/2026/8189319.pdf"
+      },
+      {
+        "data": "2026-12-04",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "CENTRO AUTOMOTIVO CHACARA FLORA LTDA",
+        "valor": 236.61,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3072/2026/8189320.pdf"
+      },
       {
         "data": "2026-12-06",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -3098,20 +3225,6 @@
         "fornecedor": "UBER DO BRASIL TECNOLOGIA LTDA.",
         "valor": 82.98,
         "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3072/2026/8187240.pdf"
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
-        "fornecedor": "UBER DO BRASIL TECNOLOGIA LTDA.",
-        "valor": 57.98,
-        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3072/2026/8187239.pdf"
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
-        "fornecedor": "UBER DO BRASIL TECNOLOGIA LTDA.",
-        "valor": 56.99,
-        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3072/2026/8187236.pdf"
       }
     ],
     "ultima": "2026-12-06"
@@ -3160,11 +3273,12 @@
     "parlamentar": "camara:178992",
     "nome": "Vitor Lippi",
     "mes": "2026-12",
-    "total": 500.0,
-    "documentos": 2,
+    "total": 760.11,
+    "documentos": 5,
     "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 390.11,
       "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 280.0,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 220.0
+      "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO": 90.0
     },
     "maiores": [
       {
@@ -3180,9 +3294,30 @@
         "fornecedor": "AUTO POSTO LS COMERCIO DERIVADOS DE PETROLEO LTDA",
         "valor": 220.0,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191001"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "G & G AUTO POSTO LTDA",
+        "valor": 170.11,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2954/2026/8192968.pdf"
+      },
+      {
+        "data": "2026-12-08",
+        "tipo": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
+        "fornecedor": "ASSOCIACAO NACIONAL DE TAXISTAS INFORMATIZADOS ANTAXI",
+        "valor": 55.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2954/2026/8192944.pdf"
+      },
+      {
+        "data": "2026-12-09",
+        "tipo": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
+        "fornecedor": "ASSOCIACAO NACIONAL DE TAXISTAS INFORMATIZADOS ANTAXI",
+        "valor": 35.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2954/2026/8192947.pdf"
       }
     ],
-    "ultima": "2026-12-08"
+    "ultima": "2026-12-09"
   },
   {
     "parlamentar": "camara:178993",
@@ -3335,49 +3470,11 @@
     "parlamentar": "camara:191923",
     "nome": "Flávio Nogueira",
     "mes": "2026-12",
-    "total": 1459.69,
-    "documentos": 5,
-    "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 1459.69
-    },
-    "maiores": [
-      {
-        "data": "2026-12-04",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "POSTO DEZ 3 LTDA",
-        "valor": 550.0,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191134"
-      },
-      {
-        "data": "2026-12-04",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "PETROLEO COMBUSTIVEL III LTDA",
-        "valor": 359.69,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191130"
-      },
-      {
-        "data": "2026-12-07",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "CACIQUE PETROLEO LTDA",
-        "valor": 300.0,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191136"
-      },
-      {
-        "data": "2026-12-03",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "PRIMUS COMBUSTIVEIS LTDA",
-        "valor": 150.0,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191122"
-      },
-      {
-        "data": "2026-12-03",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "J. A. SILVA MERCADINHO",
-        "valor": 100.0,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191127"
-      }
-    ],
-    "ultima": "2026-12-07"
+    "total": 0,
+    "documentos": 0,
+    "porTipo": {},
+    "maiores": [],
+    "ultima": null
   },
   {
     "parlamentar": "camara:198197",
@@ -3838,11 +3935,21 @@
     "parlamentar": "camara:204369",
     "nome": "Caroline de Toni",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 294.45,
+    "documentos": 1,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 294.45
+    },
+    "maiores": [
+      {
+        "data": "2026-12-05",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "ABASTECEDORA AE",
+        "valor": 294.45,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193122"
+      }
+    ],
+    "ultima": "2026-12-05"
   },
   {
     "parlamentar": "camara:204372",
@@ -4007,10 +4114,10 @@
     "parlamentar": "camara:204388",
     "nome": "Bibo Nunes",
     "mes": "2026-12",
-    "total": 593.52,
-    "documentos": 3,
+    "total": 872.12,
+    "documentos": 4,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 529.72,
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 808.32,
       "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 63.80
     },
     "maiores": [
@@ -4020,6 +4127,13 @@
         "fornecedor": "COML BUFFON COMB E TRANSP LTDA - POSTO 41",
         "valor": 303.68,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8186614"
+      },
+      {
+        "data": "2026-12-05",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "NASCER COMERCIO DE COMBUSTIVEIS LTDA",
+        "valor": 278.6,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193234"
       },
       {
         "data": "2026-12-04",
@@ -4072,11 +4186,11 @@
     "parlamentar": "camara:204394",
     "nome": "Gervásio Maia",
     "mes": "2026-12",
-    "total": 9416.64,
-    "documentos": 6,
+    "total": 9776.84,
+    "documentos": 7,
     "porTipo": {
       "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 7400.0,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 2016.64
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 2376.84
     },
     "maiores": [
       {
@@ -4115,7 +4229,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187824"
       }
     ],
-    "ultima": "2026-12-07"
+    "ultima": "2026-12-13"
   },
   {
     "parlamentar": "camara:204395",
@@ -4728,11 +4842,21 @@
     "parlamentar": "camara:204450",
     "nome": "Doutor Luizinho",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 1212.0,
+    "documentos": 1,
+    "porTipo": {
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 1212.0
+    },
+    "maiores": [
+      {
+        "data": "2026-12-08",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "WMS COMERCIO DE ARTIGOS DE PAPELARIA LTDA",
+        "valor": 1212.0,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191513"
+      }
+    ],
+    "ultima": "2026-12-08"
   },
   {
     "parlamentar": "camara:204453",
@@ -5011,11 +5135,49 @@
     "parlamentar": "camara:204473",
     "nome": "General Girão",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 12500.0,
+    "documentos": 5,
+    "porTipo": {
+      "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 12500.0
+    },
+    "maiores": [
+      {
+        "data": "2026-11-30",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "33.273.257 ISMAEL SOUSA DA SILVA",
+        "valor": 3000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3327/2026/8186172.pdf"
+      },
+      {
+        "data": "2026-12-01",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "L E M EMPREENDIMENTOS LTDA",
+        "valor": 3000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3327/2026/8186923.pdf"
+      },
+      {
+        "data": "2026-12-01",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "PERSONA MARKETING E COMUNICACAO LTDA",
+        "valor": 3000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3327/2026/8186822.pdf"
+      },
+      {
+        "data": "2026-12-01",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "ATUALIZE ENTRETENIMENTOS LTDA",
+        "valor": 2000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3327/2026/8186819.pdf"
+      },
+      {
+        "data": "2026-11-30",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "FRANCICLEIDE ARAUJO DA SILVA 02311043404",
+        "valor": 1500.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3327/2026/8186825.pdf"
+      }
+    ],
+    "ultima": "2026-12-01"
   },
   {
     "parlamentar": "camara:204474",
@@ -5286,11 +5448,21 @@
     "parlamentar": "camara:204497",
     "nome": "Júnior Ferrari",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 450.0,
+    "documentos": 1,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 450.0
+    },
+    "maiores": [
+      {
+        "data": "2026-12-04",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO PINHEIRO LTDA",
+        "valor": 450.0,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192705"
+      }
+    ],
+    "ultima": "2026-12-04"
   },
   {
     "parlamentar": "camara:204498",
@@ -5418,13 +5590,21 @@
     "parlamentar": "camara:204511",
     "nome": "David Soares",
     "mes": "2026-12",
-    "total": 497.79,
-    "documentos": 5,
+    "total": 10997.79,
+    "documentos": 6,
     "porTipo": {
+      "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 10500.0,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 280.33,
       "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR": 217.46
     },
     "maiores": [
+      {
+        "data": "2026-12-02",
+        "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+        "fornecedor": "AA ASSESSORIA E LOCACAO LTDA",
+        "valor": 10500.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3227/2026/8187756.pdf"
+      },
       {
         "data": "2026-12-08",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -5452,13 +5632,6 @@
         "fornecedor": "ALMERIA RESTAURANTE E GASTRONOMIA LTDA",
         "valor": 77.97,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187194"
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
-        "fornecedor": "ALIMENTACAO CONSCIENTE LTDA",
-        "valor": 51.49,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187209"
       }
     ],
     "ultima": "2026-12-08"
@@ -5467,11 +5640,21 @@
     "parlamentar": "camara:204512",
     "nome": "Delegado Marcelo Freitas",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 170.0,
+    "documentos": 1,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 170.0
+    },
+    "maiores": [
+      {
+        "data": "2026-12-01",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO ALJIG LTDA",
+        "valor": 170.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3289/2026/8187273.pdf"
+      }
+    ],
+    "ultima": "2026-12-01"
   },
   {
     "parlamentar": "camara:204515",
@@ -5707,12 +5890,19 @@
     "parlamentar": "camara:204540",
     "nome": "Maria Rosas",
     "mes": "2026-12",
-    "total": 144.75,
-    "documentos": 1,
+    "total": 339.25,
+    "documentos": 2,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 144.75
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 339.25
     },
     "maiores": [
+      {
+        "data": "2026-12-08",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO 302 SUL LTDA",
+        "valor": 194.5,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192857"
+      },
       {
         "data": "2026-12-07",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -5721,7 +5911,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190013"
       }
     ],
-    "ultima": "2026-12-07"
+    "ultima": "2026-12-08"
   },
   {
     "parlamentar": "camara:204541",
@@ -5938,10 +6128,11 @@
     "parlamentar": "camara:204567",
     "nome": "Raimundo Costa",
     "mes": "2026-12",
-    "total": 1120.18,
-    "documentos": 4,
+    "total": 1338.12,
+    "documentos": 6,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 1120.18
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1120.18,
+      "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR": 217.94
     },
     "maiores": [
       {
@@ -5966,6 +6157,13 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8186926"
       },
       {
+        "data": "2026-12-08",
+        "tipo": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
+        "fornecedor": "RESTAURANTE MARINATA",
+        "valor": 132.5,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192155"
+      },
+      {
         "data": "2026-12-03",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
         "fornecedor": "AUTO POSTO CINCO ESTRELAS LTDA",
@@ -5973,7 +6171,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188817"
       }
     ],
-    "ultima": "2026-12-06"
+    "ultima": "2026-12-08"
   },
   {
     "parlamentar": "camara:204570",
@@ -6366,11 +6564,21 @@
     "parlamentar": "camara:220529",
     "nome": "Gilson Daniel",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 2650.0,
+    "documentos": 1,
+    "porTipo": {
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 2650.0
+    },
+    "maiores": [
+      {
+        "data": "2026-11-30",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "Emmanuel Roberto Vieira de Moraes",
+        "valor": 2650.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3616/2026/8186556.pdf"
+      }
+    ],
+    "ultima": "2026-11-30"
   },
   {
     "parlamentar": "camara:220530",
@@ -6708,10 +6916,10 @@
     "parlamentar": "camara:220547",
     "nome": "Marcos Pollon",
     "mes": "2026-12",
-    "total": 2168.19,
-    "documentos": 5,
+    "total": 2801.27,
+    "documentos": 7,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 2168.19
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 2801.27
     },
     "maiores": [
       {
@@ -6743,14 +6951,14 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190021"
       },
       {
-        "data": "2026-12-03",
+        "data": "2026-12-10",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "POSTO LOCATELLI MAE E FILHA LTDA",
-        "valor": 150.0,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188783"
+        "fornecedor": "AUTO POSTO 5 RODA II",
+        "valor": 318.04,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192708"
       }
     ],
-    "ultima": "2026-12-09"
+    "ultima": "2026-12-10"
   },
   {
     "parlamentar": "camara:220548",
@@ -6845,11 +7053,11 @@
     "parlamentar": "camara:220550",
     "nome": "Mauricio Marcon",
     "mes": "2026-12",
-    "total": 10174.01,
-    "documentos": 5,
+    "total": 10693.84,
+    "documentos": 7,
     "porTipo": {
       "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9000.0,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 1174.01
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1693.84
     },
     "maiores": [
       {
@@ -6881,25 +7089,33 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191264"
       },
       {
-        "data": "2026-12-07",
+        "data": "2026-12-12",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "AUTO POSTO L C LTDA",
-        "valor": 257.86,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190371"
+        "fornecedor": "POSTO REDE SALVARO 37 LTDA",
+        "valor": 271.24,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193059"
       }
     ],
-    "ultima": "2026-12-09"
+    "ultima": "2026-12-12"
   },
   {
     "parlamentar": "camara:220551",
     "nome": "Franciane Bayer",
     "mes": "2026-12",
-    "total": 1005.48,
-    "documentos": 4,
+    "total": 6766.54,
+    "documentos": 5,
     "porTipo": {
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 5761.06,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 1005.48
     },
     "maiores": [
+      {
+        "data": "2026-12-01",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "FERNANDO DA SILVA CALVETE",
+        "valor": 5761.06,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3514/2026/8186347.pdf"
+      },
       {
         "data": "2026-12-04",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -7032,10 +7248,10 @@
     "parlamentar": "camara:220554",
     "nome": "Alexandre Lindenmeyer",
     "mes": "2026-12",
-    "total": 1884.15,
-    "documentos": 7,
+    "total": 2169.71,
+    "documentos": 8,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 1884.15
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 2169.71
     },
     "maiores": [
       {
@@ -7060,21 +7276,21 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189492"
       },
       {
+        "data": "2026-12-10",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "TRADICAO COMERCIO DE COMBUSTIVEIS LTDA",
+        "valor": 285.56,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192689"
+      },
+      {
         "data": "2026-12-03",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
         "fornecedor": "COML BUFFON COMB E TRANSP LTDA - POSTO 29",
         "valor": 282.13,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188680"
-      },
-      {
-        "data": "2026-12-06",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "MARE COMBUSTIVEIS E INCORPORAÇOES LTDA",
-        "valor": 269.06,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189497"
       }
     ],
-    "ultima": "2026-12-06"
+    "ultima": "2026-12-10"
   },
   {
     "parlamentar": "camara:220555",
@@ -7169,13 +7385,21 @@
     "parlamentar": "camara:220558",
     "nome": "Zé Trovão",
     "mes": "2026-12",
-    "total": 1701.81,
-    "documentos": 3,
+    "total": 5701.81,
+    "documentos": 4,
     "porTipo": {
+      "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 4000.0,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 921.81,
       "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 780.0
     },
     "maiores": [
+      {
+        "data": "2026-12-02",
+        "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+        "fornecedor": "NOVACAR LOCADORA DE VEICULOS LTDA",
+        "valor": 4000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3565/2026/8188257.pdf"
+      },
       {
         "data": "2026-12-02",
         "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
@@ -7282,12 +7506,20 @@
     "parlamentar": "camara:220563",
     "nome": "Icaro de Valmir",
     "mes": "2026-12",
-    "total": 1623.36,
-    "documentos": 5,
+    "total": 2443.36,
+    "documentos": 6,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 1623.36
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1623.36,
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 820.0
     },
     "maiores": [
+      {
+        "data": "2026-12-03",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "AMORETTO CAFES EXPRESSO LTDA",
+        "valor": 820.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3617/2026/8188363.pdf"
+      },
       {
         "data": "2026-12-06",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -7315,13 +7547,6 @@
         "fornecedor": "AUTO POSTO ANDRADE LTDA - QNN 31",
         "valor": 238.87,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190243"
-      },
-      {
-        "data": "2026-12-07",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "AUTO POSTO CONCORDE LTDA",
-        "valor": 231.53,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190237"
       }
     ],
     "ultima": "2026-12-07"
@@ -7330,12 +7555,20 @@
     "parlamentar": "camara:220564",
     "nome": "Yandra Moura",
     "mes": "2026-12",
-    "total": 100.0,
-    "documentos": 1,
+    "total": 300.0,
+    "documentos": 2,
     "porTipo": {
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 200.0,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 100.0
     },
     "maiores": [
+      {
+        "data": "2026-12-03",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "AMORETTO CAFES EXPRESSO LTDA",
+        "valor": 200.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3623/2026/8188637.pdf"
+      },
       {
         "data": "2026-12-02",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -7344,7 +7577,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187516"
       }
     ],
-    "ultima": "2026-12-02"
+    "ultima": "2026-12-03"
   },
   {
     "parlamentar": "camara:220565",
@@ -7400,12 +7633,19 @@
     "parlamentar": "camara:220569",
     "nome": "Silvye Alves",
     "mes": "2026-12",
-    "total": 600.0,
-    "documentos": 3,
+    "total": 883.72,
+    "documentos": 4,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 600.0
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 883.72
     },
     "maiores": [
+      {
+        "data": "2026-12-11",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO MILLENIUM PIT STOP LTDA.",
+        "valor": 283.72,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192918"
+      },
       {
         "data": "2026-12-02",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -7428,7 +7668,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190606"
       }
     ],
-    "ultima": "2026-12-05"
+    "ultima": "2026-12-11"
   },
   {
     "parlamentar": "camara:220570",
@@ -8028,10 +8268,11 @@
     "parlamentar": "camara:220605",
     "nome": "Bandeira de Mello",
     "mes": "2026-12",
-    "total": 188.98,
-    "documentos": 1,
+    "total": 330.33,
+    "documentos": 3,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 188.98
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 188.98,
+      "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO": 141.35
     },
     "maiores": [
       {
@@ -8040,6 +8281,20 @@
         "fornecedor": "Posto de Combustiveis Garantia Ltda",
         "valor": 188.98,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191902"
+      },
+      {
+        "data": "2026-12-05",
+        "tipo": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
+        "fornecedor": "UBER DO BRASIL TECNOLOGIA LTDA.",
+        "valor": 89.4,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3656/2026/8189829.pdf"
+      },
+      {
+        "data": "2026-12-05",
+        "tipo": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
+        "fornecedor": "UBER DO BRASIL TECNOLOGIA LTDA.",
+        "valor": 51.95,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3656/2026/8189834.pdf"
       }
     ],
     "ultima": "2026-12-08"
@@ -8238,13 +8493,21 @@
     "parlamentar": "camara:220613",
     "nome": "Roberto Monteiro Pai",
     "mes": "2026-12",
-    "total": 1045.50,
-    "documentos": 5,
+    "total": 101045.50,
+    "documentos": 6,
     "porTipo": {
+      "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 100000.0,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 960.63,
       "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR": 84.87
     },
     "maiores": [
+      {
+        "data": "2026-12-10",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "SVS COMUNICACAO VISUAL LTDA",
+        "valor": 100000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3555/2026/8192350.pdf"
+      },
       {
         "data": "2026-12-10",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -8272,13 +8535,6 @@
         "fornecedor": "JPX COMBUSTIVEIS E CONVENIENCIAS - BARRA LTDA",
         "valor": 111.22,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8186368"
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
-        "fornecedor": "PARADA COSTA VERDE RESTAURANTE E LANCHONETE LTDA",
-        "valor": 84.87,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187305"
       }
     ],
     "ultima": "2026-12-10"
@@ -8345,13 +8601,20 @@
     "parlamentar": "camara:220616",
     "nome": "Luciano Vieira",
     "mes": "2026-12",
-    "total": 30700.0,
-    "documentos": 6,
+    "total": 81200.0,
+    "documentos": 7,
     "porTipo": {
-      "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 29500.0,
+      "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 80000.0,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 1200.0
     },
     "maiores": [
+      {
+        "data": "2026-12-07",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "IMPRINT 2001 GRAFICA E EDITORA LTDA",
+        "valor": 50500.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3603/2026/8189870.pdf"
+      },
       {
         "data": "2026-12-07",
         "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
@@ -8379,13 +8642,6 @@
         "fornecedor": "POSTO DE COMBUSTIVEIS SAO RAFAEL LTDA",
         "valor": 200.0,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190871"
-      },
-      {
-        "data": "2026-12-08",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "AUTO SHOPPING DERIVADOS DE PETROLEO LTDA",
-        "valor": 200.0,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190879"
       }
     ],
     "ultima": "2026-12-09"
@@ -8414,11 +8670,28 @@
     "parlamentar": "camara:220618",
     "nome": "Sargento Portugal",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 365.18,
+    "documentos": 2,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 365.18
+    },
+    "maiores": [
+      {
+        "data": "2026-12-12",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO DE ABASTECIMENTO ANIL LTDA",
+        "valor": 230.1,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193236"
+      },
+      {
+        "data": "2026-12-10",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "DRA4 DERIVADOS DE PETROLEO LTDA",
+        "valor": 135.08,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193244"
+      }
+    ],
+    "ultima": "2026-12-12"
   },
   {
     "parlamentar": "camara:220620",
@@ -8444,11 +8717,21 @@
     "parlamentar": "camara:220622",
     "nome": "Nely Aquino",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 249.18,
+    "documentos": 1,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 249.18
+    },
+    "maiores": [
+      {
+        "data": "2026-12-08",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "069 - PENISULA - CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
+        "valor": 249.18,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191790"
+      }
+    ],
+    "ultima": "2026-12-08"
   },
   {
     "parlamentar": "camara:220623",
@@ -8509,10 +8792,10 @@
     "parlamentar": "camara:220626",
     "nome": "Rafael Simoes",
     "mes": "2026-12",
-    "total": 166.6,
-    "documentos": 1,
+    "total": 486.42,
+    "documentos": 3,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 166.6
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 486.42
     },
     "maiores": [
       {
@@ -8521,18 +8804,32 @@
         "fornecedor": "AUTO POSTO AEROPORTO LTDA",
         "valor": 166.6,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189310"
+      },
+      {
+        "data": "2026-12-09",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "076 - MELHOR 10 - CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
+        "valor": 163.82,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192850"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO AEROPORTO LTDA",
+        "valor": 156.0,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192849"
       }
     ],
-    "ultima": "2026-12-01"
+    "ultima": "2026-12-09"
   },
   {
     "parlamentar": "camara:220628",
     "nome": "Mauricio do Vôlei",
     "mes": "2026-12",
-    "total": 4243.01,
-    "documentos": 17,
+    "total": 4573.34,
+    "documentos": 18,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 4243.01
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 4573.34
     },
     "maiores": [
       {
@@ -8541,6 +8838,13 @@
         "fornecedor": "JFR COMBUSTIVEIS LTDA",
         "valor": 361.45,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187276"
+      },
+      {
+        "data": "2026-12-10",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "JFR COMBUSTIVEIS LTDA",
+        "valor": 330.33,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192752"
       },
       {
         "data": "2026-12-08",
@@ -8562,16 +8866,9 @@
         "fornecedor": "AUTO POSTO CINCO ESTRELAS LTDA",
         "valor": 266.94,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191124"
-      },
-      {
-        "data": "2026-12-09",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "AUTO POSTO CINCO ESTRELAS LTDA",
-        "valor": 259.75,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191033"
       }
     ],
-    "ultima": "2026-12-09"
+    "ultima": "2026-12-10"
   },
   {
     "parlamentar": "camara:220629",
@@ -8597,11 +8894,11 @@
     "parlamentar": "camara:220631",
     "nome": "Samuel Viana",
     "mes": "2026-12",
-    "total": 796.0,
-    "documentos": 3,
+    "total": 1470.73,
+    "documentos": 5,
     "porTipo": {
-      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 619.0,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 177.0
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 851.73,
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 619.0
     },
     "maiores": [
       {
@@ -8610,6 +8907,20 @@
         "fornecedor": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
         "valor": 619.0,
         "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3622/2026/8187735.pdf"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO 3M LTDA",
+        "valor": 483.57,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3622/2026/8189468.pdf"
+      },
+      {
+        "data": "2026-12-09",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "MM COMERCIAL DE COMBUSTIVEIS LTDA",
+        "valor": 191.16,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192247"
       },
       {
         "data": "2026-12-01",
@@ -8626,7 +8937,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189436"
       }
     ],
-    "ultima": "2026-12-04"
+    "ultima": "2026-12-09"
   },
   {
     "parlamentar": "camara:220632",
@@ -8757,12 +9068,20 @@
     "parlamentar": "camara:220642",
     "nome": "Delegado Bruno Lima",
     "mes": "2026-12",
-    "total": 479.76,
-    "documentos": 1,
+    "total": 8479.76,
+    "documentos": 2,
     "porTipo": {
+      "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 8000.0,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 479.76
     },
     "maiores": [
+      {
+        "data": "2026-12-03",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "valor": 8000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3661/2026/8188882.pdf"
+      },
       {
         "data": "2026-12-10",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -8902,12 +9221,12 @@
     "parlamentar": "camara:220648",
     "nome": "Marangoni",
     "mes": "2026-12",
-    "total": 9462.11,
-    "documentos": 9,
+    "total": 12150.17,
+    "documentos": 10,
     "porTipo": {
       "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 4900.0,
-      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 3593.63,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 968.48
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 3656.54,
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 3593.63
     },
     "maiores": [
       {
@@ -8925,6 +9244,13 @@
         "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3593/2026/8188878.pdf"
       },
       {
+        "data": "2026-12-01",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO DON PEPE LTDA",
+        "valor": 2688.06,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3593/2026/8186504.pdf"
+      },
+      {
         "data": "2026-12-02",
         "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
         "fornecedor": "AMORETTO CAFES EXPRESSO LTDA",
@@ -8937,13 +9263,6 @@
         "fornecedor": "083 - MELHOR 04 - CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
         "valor": 223.98,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192022"
-      },
-      {
-        "data": "2026-12-07",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "071 - LAGO NORTE - CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
-        "valor": 215.35,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191959"
       }
     ],
     "ultima": "2026-12-09"
@@ -8999,51 +9318,11 @@
     "parlamentar": "camara:220652",
     "nome": "Delegado Palumbo",
     "mes": "2026-12",
-    "total": 635.97,
-    "documentos": 7,
-    "porTipo": {
-      "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR": 227.98,
-      "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO": 207.99,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 200.0
-    },
-    "maiores": [
-      {
-        "data": "2026-12-03",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "AUTO POSTO FLOR DO EGITO LTDA",
-        "valor": 200.0,
-        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3597/2026/8188804.pdf"
-      },
-      {
-        "data": "2026-12-02",
-        "tipo": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
-        "fornecedor": "SERVICO NACIONAL DE APREND. COMERCIAL",
-        "valor": 105.18,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187574"
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
-        "fornecedor": "ASSOCIACAO DOS TAXISTAS DO DISTRITO FEDERAL",
-        "valor": 80.0,
-        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3597/2026/8187561.pdf"
-      },
-      {
-        "data": "2026-12-03",
-        "tipo": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
-        "fornecedor": "CPQ Brasil S A",
-        "valor": 68.0,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188813"
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
-        "fornecedor": "ASSOCIACAO DOS TAXISTAS DO DISTRITO FEDERAL",
-        "valor": 67.99,
-        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3597/2026/8187584.pdf"
-      }
-    ],
-    "ultima": "2026-12-03"
+    "total": 0,
+    "documentos": 0,
+    "porTipo": {},
+    "maiores": [],
+    "ultima": null
   },
   {
     "parlamentar": "camara:220653",
@@ -9222,11 +9501,21 @@
     "parlamentar": "camara:220662",
     "nome": "Lucas Ramos",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 2232.18,
+    "documentos": 1,
+    "porTipo": {
+      "PASSAGEM AÉREA - MISSÃO OFICIAL": 2232.18
+    },
+    "maiores": [
+      {
+        "data": "2026-12-14",
+        "tipo": "PASSAGEM AÉREA - MISSÃO OFICIAL",
+        "fornecedor": null,
+        "valor": 2232.18,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-14"
   },
   {
     "parlamentar": "camara:220663",
@@ -9357,10 +9646,10 @@
     "parlamentar": "camara:220668",
     "nome": "Maria Arraes",
     "mes": "2026-12",
-    "total": 3119.64,
-    "documentos": 11,
+    "total": 3948.66,
+    "documentos": 14,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 3119.64
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 3948.66
     },
     "maiores": [
       {
@@ -9378,6 +9667,13 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8187981"
       },
       {
+        "data": "2026-12-11",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "C C DE VASCONCELOS LTDA",
+        "valor": 486.14,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192797"
+      },
+      {
         "data": "2026-12-06",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
         "fornecedor": "PETROCAL PETROLEO CAVALCANTI LTDA",
@@ -9390,16 +9686,9 @@
         "fornecedor": "PETROCAL PETROLEO CAVALCANTI LTDA",
         "valor": 363.67,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190140"
-      },
-      {
-        "data": "2026-12-04",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "PETROCAL PETROLEO CAVALCANTI LTDA",
-        "valor": 274.11,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190133"
       }
     ],
-    "ultima": "2026-12-11"
+    "ultima": "2026-12-13"
   },
   {
     "parlamentar": "camara:220669",
@@ -9615,11 +9904,12 @@
     "parlamentar": "camara:220683",
     "nome": "Beto Richa",
     "mes": "2026-12",
-    "total": 5578.49,
-    "documentos": 11,
+    "total": 6197.49,
+    "documentos": 12,
     "porTipo": {
       "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.": 3001.80,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 2156.99,
+      "TELEFONIA": 619.0,
       "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 419.7
     },
     "maiores": [
@@ -9638,6 +9928,13 @@
         "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3694/2026/8186959.pdf"
       },
       {
+        "data": "2026-11-28",
+        "tipo": "TELEFONIA",
+        "fornecedor": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
+        "valor": 619.0,
+        "url": null
+      },
+      {
         "data": "2026-12-01",
         "tipo": "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.",
         "fornecedor": "HOTEL VIALE CATARATAS LTDA",
@@ -9650,13 +9947,6 @@
         "fornecedor": "REDE VPR DE COMBUSTIVEIS E SERVICOS LTDA FILIAL",
         "valor": 430.76,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191075"
-      },
-      {
-        "data": "2026-12-10",
-        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-        "fornecedor": "EMYSOUTO PAPELARIA INFORMATICA E LIMPEZA LTDA",
-        "valor": 419.7,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192298"
       }
     ],
     "ultima": "2026-12-10"
@@ -10007,11 +10297,11 @@
     "parlamentar": "camara:220698",
     "nome": "Beto Preto",
     "mes": "2026-12",
-    "total": 2985.73,
-    "documentos": 10,
+    "total": 3202.98,
+    "documentos": 15,
     "porTipo": {
       "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.": 2369.02,
-      "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO": 252.0,
+      "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO": 469.25,
       "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR": 200.05,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 164.66
     },
@@ -10385,11 +10675,21 @@
     "parlamentar": "camara:221329",
     "nome": "Ricardo Abrão",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 525.0,
+    "documentos": 1,
+    "porTipo": {
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 525.0
+    },
+    "maiores": [
+      {
+        "data": "2026-12-01",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "AMORETTO CAFES EXPRESSO LTDA",
+        "valor": 525.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3714/2026/8188227.pdf"
+      }
+    ],
+    "ultima": "2026-12-01"
   },
   {
     "parlamentar": "camara:221338",
@@ -10510,13 +10810,29 @@
     "parlamentar": "camara:226075",
     "nome": "Priscila Costa",
     "mes": "2026-12",
-    "total": 1058.83,
-    "documentos": 3,
+    "total": 15525.52,
+    "documentos": 10,
     "porTipo": {
-      "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.": 534.55,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 524.28
+      "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 7000.0,
+      "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 6000.0,
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1990.97,
+      "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.": 534.55
     },
     "maiores": [
+      {
+        "data": "2026-12-07",
+        "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+        "fornecedor": "WAR LOCACOES LTDA",
+        "valor": 7000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3742/2026/8191795.pdf"
+      },
+      {
+        "data": "2026-12-10",
+        "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+        "fornecedor": "J C M IMOVEIS LTDA",
+        "valor": 6000.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3742/2026/8191842.pdf"
+      },
       {
         "data": "2026-12-01",
         "tipo": "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.",
@@ -10525,21 +10841,21 @@
         "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3742/2026/8186692.pdf"
       },
       {
+        "data": "2026-12-01",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "JANGADA COMERCIO DE COMBUSTIVEIS LTDA",
+        "valor": 492.37,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3742/2026/8187369.pdf"
+      },
+      {
         "data": "2026-12-02",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
         "fornecedor": "JANGADA COMERCIO DE COMBUSTIVEIS LTDA",
         "valor": 371.08,
         "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3742/2026/8188933.pdf"
-      },
-      {
-        "data": "2026-12-09",
-        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
-        "fornecedor": "AUTO POSTO EPTG COMERCIAL DE COMBUSTIVEIS LTDA",
-        "valor": 153.2,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8191181"
       }
     ],
-    "ultima": "2026-12-09"
+    "ultima": "2026-12-10"
   },
   {
     "parlamentar": "camara:226837",
@@ -11332,11 +11648,28 @@
     "parlamentar": "camara:74160",
     "nome": "Patrus Ananias",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 550.0,
+    "documentos": 2,
+    "porTipo": {
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 550.0
+    },
+    "maiores": [
+      {
+        "data": "2026-12-02",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO PETRAMAR LTDA",
+        "valor": 300.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1638/2026/8189667.pdf"
+      },
+      {
+        "data": "2026-12-03",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO PETRAMAR LTDA",
+        "valor": 250.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1638/2026/8189669.pdf"
+      }
+    ],
+    "ultima": "2026-12-03"
   },
   {
     "parlamentar": "camara:74161",
@@ -11735,14 +12068,22 @@
     "parlamentar": "camara:74581",
     "nome": "Gilmar Machado",
     "mes": "2026-12",
-    "total": 500.23,
-    "documentos": 5,
+    "total": 50651.11,
+    "documentos": 6,
     "porTipo": {
+      "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 50150.88,
       "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 234.7,
       "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR": 182.26,
       "COMBUSTÍVEIS E LUBRIFICANTES.": 83.27
     },
     "maiores": [
+      {
+        "data": "2026-12-04",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "CONNECT PRESS ASSESSORIA LTDA",
+        "valor": 50150.88,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1352/2026/8189177.pdf"
+      },
       {
         "data": "2026-12-08",
         "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
@@ -11770,13 +12111,6 @@
         "fornecedor": "RGI BAR E RESTAURANTE LTDA",
         "valor": 61.0,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188204"
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
-        "fornecedor": "RGI BAR E RESTAURANTE LTDA",
-        "valor": 60.26,
-        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8188200"
       }
     ],
     "ultima": "2026-12-08"
@@ -11835,10 +12169,10 @@
     "parlamentar": "camara:74848",
     "nome": "Jandira Feghali",
     "mes": "2026-12",
-    "total": 767.24,
-    "documentos": 3,
+    "total": 1252.29,
+    "documentos": 5,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 767.24
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1252.29
     },
     "maiores": [
       {
@@ -11856,6 +12190,20 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190875"
       },
       {
+        "data": "2026-12-14",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "POSTO DE GASOLINA DOM PEDRO II LTDA",
+        "valor": 250.0,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192926"
+      },
+      {
+        "data": "2026-12-11",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "AUTO POSTO CINCO ESTRELAS LTDA",
+        "valor": 235.05,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8192766"
+      },
+      {
         "data": "2026-12-08",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
         "fornecedor": "AUTO POSTO CINCO ESTRELAS LTDA",
@@ -11863,7 +12211,7 @@
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190874"
       }
     ],
-    "ultima": "2026-12-08"
+    "ultima": "2026-12-14"
   },
   {
     "parlamentar": "camara:74856",
@@ -12038,12 +12386,19 @@
     "parlamentar": "camara:92102",
     "nome": "Leur Lomanto Júnior",
     "mes": "2026-12",
-    "total": 809.43,
-    "documentos": 3,
+    "total": 3893.57,
+    "documentos": 4,
     "porTipo": {
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 809.43
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 3893.57
     },
     "maiores": [
+      {
+        "data": "2026-12-01",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "MACTRA COMERCIO DE COMBUSTIVEIS E LUBRIFICANTES LTDA",
+        "valor": 3084.14,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8193078"
+      },
       {
         "data": "2026-12-07",
         "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -12109,11 +12464,21 @@
     "parlamentar": "camara:98057",
     "nome": "Lafayette de Andrada",
     "mes": "2026-12",
-    "total": 0,
-    "documentos": 0,
-    "porTipo": {},
-    "maiores": [],
-    "ultima": null
+    "total": 114500.0,
+    "documentos": 1,
+    "porTipo": {
+      "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 114500.0
+    },
+    "maiores": [
+      {
+        "data": "2026-12-04",
+        "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "fornecedor": "TOP GRAFICA E EDITORA LTDA",
+        "valor": 114500.0,
+        "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3420/2026/8189820.pdf"
+      }
+    ],
+    "ultima": "2026-12-04"
   },
   {
     "parlamentar": "camara:98148",

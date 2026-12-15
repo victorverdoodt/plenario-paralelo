@@ -2192,6 +2192,62 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664813"
   },
   {
+    "id": "PL-1062-2022",
+    "idCamara": "2665153",
+    "sigla": "PL 1062/2022",
+    "ementa": "Altera a Lei nº 14.914, de 3 de julho de 2024, para incentivar a manutenção e o fortalecimento de creches e pré-escolas no âmbito do Programa de Permanência Parental na Educação (Propepe).",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665153"
+  },
+  {
+    "id": "PL-2083-2026",
+    "idCamara": "2665102",
+    "sigla": "PL 2083/2026",
+    "ementa": "Institui o Agosto Violeta, o Dia Nacional das Pessoas com Altas Habilidades ou Superdotação e a Semana Nacional de Conscientização sobre Altas Habilidades ou Superdotação.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665102"
+  },
+  {
+    "id": "PL-2288-2026",
+    "idCamara": "2665144",
+    "sigla": "PL 2288/2026",
+    "ementa": "Inscreve o nome de Herbert José de Souza, o Betinho, no Livro dos Heróis e Heroínas da Pátria.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665144"
+  },
+  {
+    "id": "PL-238-2026",
+    "idCamara": "2665152",
+    "sigla": "PL 238/2026",
+    "ementa": "Altera a Lei nº 9.431, de 6 de janeiro de 1997, que “dispõe sobre a obrigatoriedade da manutenção de programa de controle de infecções hospitalares pelos hospitais do País”, para tornar obrigatória a manutenção de programa de prevenção de erros de medicação nesses estabelecimentos.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665152"
+  },
+  {
+    "id": "PL-2899-2026",
+    "idCamara": "2665140",
+    "sigla": "PL 2899/2026",
+    "ementa": "Declara o Município de Condado, no Estado de Pernambuco, como Capital Nacional do Folguedo Cavalo-Marinho.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665140"
+  },
+  {
+    "id": "PL-3284-2026",
+    "idCamara": "2665101",
+    "sigla": "PL 3284/2026",
+    "ementa": "Reconhece o Capital Moto Week como Evento de Relevante Interesse Turístico Nacional e o inclui no Calendário Turístico Oficial do Brasil.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665101"
+  },
+  {
+    "id": "PL-3762-2026",
+    "idCamara": "2665133",
+    "sigla": "PL 3762/2026",
+    "ementa": "Institui a Política Nacional Escola das Adolescências para apoiar e promover o desenvolvimento integral dos estudantes e trajetórias escolares bem-sucedidas nos anos finais do ensino fundamental da educação básica.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665133"
+  },
+  {
     "id": "PL-6257-2026",
     "idCamara": "2664851",
     "sigla": "PL 6257/2026",
@@ -2232,11 +2288,107 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664912"
   },
   {
+    "id": "PL-6262-2026",
+    "idCamara": "2664961",
+    "sigla": "PL 6262/2026",
+    "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para autorizar a destinação de recursos do Fundo Nacional de Segurança Pública (FNSP) ao custeio de assistência à saúde e planos de saúde dos profissionais de segurança pública.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664961"
+  },
+  {
+    "id": "PL-6264-2026",
+    "idCamara": "2664981",
+    "sigla": "PL 6264/2026",
+    "ementa": "Dispõe sobre a obrigatoriedade da realização de exames psiquiátricos e psicológicos para ingresso nos órgãos de segurança pública e de avaliações periódicas durante o exercício das atividades de segurança pública, com vistas à promoção, à preservação e ao acompanhamento da saúde mental dos profissionais e à segurança da sociedade.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664981"
+  },
+  {
+    "id": "PL-6265-2026",
+    "idCamara": "2664982",
+    "sigla": "PL 6265/2026",
+    "ementa": "Altera a Lei nº 12.830, de 20 de junho de 2013, para disciplinar o afastamento e a substituição de delegados de polícia e de outros policiais em inquérito policial em curso.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664982"
+  },
+  {
+    "id": "PL-6266-2026",
+    "idCamara": "2665046",
+    "sigla": "PL 6266/2026",
+    "ementa": "Institui a Letra de Crédito para Seguro Rural (LCSR), estabelece normas para sua emissão, tributação e aplicação no financiamento de prêmios de seguro rural e de investimentos de prevenção, mitigação e adaptação a riscos climáticos, e altera as Leis nº 11.076, de 30 de dezembro de 2004, e nº 8.171, de 17 de janeiro de 1991.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665046"
+  },
+  {
+    "id": "PL-6267-2026",
+    "idCamara": "2665059",
+    "sigla": "PL 6267/2026",
+    "ementa": "Altera o Decreto nº 21.981, de 19 de outubro de 1932, para ampliar e conferir segurança jurídica à realização de leilões exclusivamente beneficentes, dispensando seus organizadores de matrícula, registro, credenciamento ou autorização prévia específica.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665059"
+  },
+  {
+    "id": "PL-6268-2026",
+    "idCamara": "2665065",
+    "sigla": "PL 6268/2026",
+    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, para disciplinar o voto uninominal no processo de escolha dos membros do Conselho Tutelar, a delimitação territorial do processo de escolha e a instalação dos órgãos em suas áreas de atuação.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665065"
+  },
+  {
+    "id": "PL-6269-2026",
+    "idCamara": "2665088",
+    "sigla": "PL 6269/2026",
+    "ementa": "Altera o Decreto-Lei nº 1.001, de 21 de outubro de 1969 (Código Penal Militar), para estabelecer limites à responsabilização penal decorrente da manifestação de pensamento e opinião dos militares e assegurar o exercício da liberdade de expressão, observados os princípios constitucionais da hierarquia e da disciplina militares.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665088"
+  },
+  {
+    "id": "PL-6270-2026",
+    "idCamara": "2665089",
+    "sigla": "PL 6270/2026",
+    "ementa": "Institui a Estratégia Nacional de Segurança Alimentar e Nutricional nas Cidades.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665089"
+  },
+  {
+    "id": "PL-6271-2026",
+    "idCamara": "2665154",
+    "sigla": "PL 6271/2026",
+    "ementa": "Altera as Leis nº 13.675, de 11 de junho de 2018, e nº 13.756, de 12 de dezembro de 2018, para assegurar assistência à saúde aos profissionais de segurança pública e a seus dependentes legais, mediante plano de saúde ou serviço próprio equivalente, com cofinanciamento da União.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665154"
+  },
+  {
+    "id": "PL-6272-2026",
+    "idCamara": "2665156",
+    "sigla": "PL 6272/2026",
+    "ementa": "Altera a Lei nº 6.496, de 7 de dezembro de 1977, e a Lei nº 5.194, de 24 de dezembro de 1966, para adequar a destinação da parcela da arrecadação da Anotação de Responsabilidade Técnica (ART) destinada à Mútua à condição associativa voluntária do profissional responsável e estabelecer regras de distribuição da receita correspondente.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665156"
+  },
+  {
+    "id": "PL-981-2022",
+    "idCamara": "2665148",
+    "sigla": "PL 981/2022",
+    "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para dispor sobre a acessibilidade em aplicações de internet.",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665148"
+  },
+  {
     "id": "PLP-347-2026",
     "idCamara": "2664852",
     "sigla": "PLP 347/2026",
     "ementa": "Altera a Lei Complementar nº 91, de 22 de dezembro de 1997, para estabelecer regra de transição escalonada nas reduções de coeficiente do Fundo de Participação dos Municípios das capitais estaduais e do Distrito Federal decorrentes de revisão periódica.",
     "apresentada": "2026-12-14",
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664852"
+  },
+  {
+    "id": "PLP-348-2026",
+    "idCamara": "2665209",
+    "sigla": "PLP 348/2026",
+    "ementa": "Altera o Anexo I da Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir a água mineral natural na Cesta Básica Nacional de Alimentos, reduzindo a zero as alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS).",
+    "apresentada": "2026-12-14",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665209"
   }
 ]

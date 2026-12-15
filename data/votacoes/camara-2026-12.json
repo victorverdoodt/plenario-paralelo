@@ -76815,5 +76815,225 @@
     "procedimental": true,
     "orientacoes": {},
     "nominais": []
+  },
+  {
+    "id": "camara:2153731-65",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PL-8754-2017"
+    ],
+    "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2238560-63",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PL-565-2020"
+    ],
+    "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2412504-80",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PL-5974-2023"
+    ],
+    "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2476576-50",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PL-4724-2024"
+    ],
+    "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2589379-27",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PDL-1029-2025"
+    ],
+    "descricao": "Aprovado o Projeto de Decreto Legislativo nº 1.029, de 2025.",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2589379-29",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PDL-1029-2025"
+    ],
+    "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2602370-58",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PL-464-2026"
+    ],
+    "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2612008-25",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PDL-157-2026"
+    ],
+    "descricao": "Aprovado o Projeto de Decreto Legislativo nº 157, de 2026.",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2612008-27",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PDL-157-2026"
+    ],
+    "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2615671-26",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PDL-244-2026"
+    ],
+    "descricao": "Aprovado o Projeto de Decreto Legislativo nº 244, de 2026.",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
+  },
+  {
+    "id": "camara:2615671-28",
+    "casa": "camara",
+    "data": "2026-12-14",
+    "url": "https://www.camara.leg.br/evento-legislativo/85735",
+    "proposicoes": [
+      "PDL-244-2026"
+    ],
+    "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+    "aprovada": true,
+    "placar": {
+      "sim": 0,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": 0
+    },
+    "procedimental": false,
+    "orientacoes": {},
+    "nominais": []
   }
 ]
