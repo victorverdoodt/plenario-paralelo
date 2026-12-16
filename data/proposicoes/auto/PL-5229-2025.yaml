@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5229-2025
+titulo: 'PL 5229/2025: Regulamenta a produção, rotulagem, publicidade e fiscalização de suplementos alimentares'
+ementa: Dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares e dá outras providências.
+resumo: O projeto estabelece regras específicas para a fabricação, regularização e comercialização de suplementos alimentares no país. A proposta define critérios para rotulagem, divulgação publicitária e recolhimento desses produtos, além de prever mecanismos de fiscalização. Segundo a ementa, a medida busca fixar diretrizes para o setor e parâmetros de proteção ao consumidor.
+argumentos_favor:
+- Defensores da proposta afirmam que uma lei específica aumenta a segurança sanitária e protege os consumidores contra produtos irregulares ou com informações enganosas.
+- Apoiadores apontam que padrões claros de rotulagem e publicidade garantem maior transparência sobre a composição dos suplementos, permitindo escolhas mais seguras e informadas.
+- Setores favoráveis destacam que a consolidação das normas de produção e comercialização oferece maior previsibilidade jurídica aos fabricantes e fortalece a concorrência leal.
+argumentos_contra:
+- Críticos da proposta avaliam que novas exigências legais de regularização e fiscalização podem elevar os custos operacionais, dificultando a atuação de pequenas empresas e encarecendo os produtos.
+- Opositores argumentam que o setor já é normatizado por resoluções técnicas de órgãos sanitários, de modo que uma lei rígida pode dificultar atualizações rápidas diante de avanços científicos.
+- Analistas contrários apontam que restrições adicionais à publicidade e comercialização podem reduzir a variedade de suplementos disponíveis e limitar o acesso dos consumidores.
+posicao:
+  economica: -0.3
+  liberdades: 0.2
+efeitos: []
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Indústria, Comércio e Serviços
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5229/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572690
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3023426
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 097ccabf5c58bfef59d2d8f232914ded448e5bb1b27902ce0be26f14e9aed939
+  gerado_em: 2026-12-16T09:44:49Z
+  confianca: media
+  ajustes: []

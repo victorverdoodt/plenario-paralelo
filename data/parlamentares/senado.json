@@ -261,6 +261,15 @@
     "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5894"
   },
   {
+    "id": "senado:5900",
+    "casa": "senado",
+    "nome": "Gil Paraibano",
+    "partido": "PP",
+    "uf": "PI",
+    "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5900.jpg",
+    "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5900"
+  },
+  {
     "id": "senado:6008",
     "casa": "senado",
     "nome": "Giordano",
