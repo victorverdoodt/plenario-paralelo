@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6275-2026
+titulo: 'PL 6275/2026: Reajusta remunerações da Defensoria Pública da União e cria cargos em comissão'
+ementa: Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União (PCCDPU) e dos cargos em comissão e das funções de confiança da Defensoria Pública da União, de que trata a Lei nº 14.377, de 22 de junho de 2022, e cria cargos em comissão no quadro permanente de pessoal da Defensoria Pública da União.
+resumo: O projeto altera a Lei nº 14.377 de 2022 para reajustar os valores de vencimentos, gratificações de desempenho, cargos em comissão e funções de confiança dos servidores da Defensoria Pública da União (DPU). Além da revisão remuneratória das carreiras existentes, a proposta cria novos cargos em comissão no quadro permanente de pessoal do órgão.
+argumentos_favor:
+- Defensores da medida afirmam que o reajuste recompõe perdas inflacionárias acumuladas e valoriza os servidores de apoio, ajudando a reter profissionais qualificados na instituição.
+- Apoiadores destacam que a criação de cargos em comissão fortalece a estrutura administrativa da DPU e amplia a capacidade de prestar assistência jurídica gratuita à população vulnerável.
+- Segundo esse ponto de vista, a atualização remuneratória corrige defasagens salariais da DPU em comparação com as carreiras de outros órgãos do sistema de Justiça federal.
+argumentos_contra:
+- Críticos da proposta argumentam que o aumento salarial e a criação de novos cargos elevam de forma permanente as despesas obrigatórias com pessoal no orçamento da União.
+- Opositores apontam que a ampliação de cargos em comissão de livre nomeação pode reduzir a eficiência do gasto público em um cenário de restrição fiscal.
+- Segundo essa visão, reajustes concedidos a categorias específicas do funcionalismo ampliam a diferença salarial entre o setor público e o mercado de trabalho privado.
+posicao:
+  economica: -0.2
+  orcamento: -0.4
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6275/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665227
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216143
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: da5a9e3a89f2f7525b2b2313a34a5d2f89a04efcd27b6bb02216669aa12fe194
+  gerado_em: 2026-12-17T09:52:53Z
+  confianca: media
+  ajustes: []

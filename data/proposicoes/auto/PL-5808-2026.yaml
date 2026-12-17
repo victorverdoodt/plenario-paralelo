@@ -1,0 +1,36 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5808-2026
+titulo: 'PL 5808/2026: Atualiza valores das funções comissionadas no plano de carreira do TCU'
+ementa: Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências.
+resumo: A proposta altera o Anexo III da Lei nº 10.356 de 2001, que trata do quadro de pessoal e do plano de carreira do Tribunal de Contas da União (TCU). O texto promove a atualização dos valores das funções comissionadas pagas aos servidores do órgão. Com a mudança, há aumento remuneratório nessas funções e impacto nas despesas orçamentárias do tribunal.
+argumentos_favor:
+- Defensores da proposta apontam que a atualização recompõe o poder de compra das funções comissionadas e evita a defasagem remuneratória.
+- Argumenta-se que remunerações competitivas auxiliam na retenção de quadros técnicos qualificados para a fiscalização das contas públicas.
+- Sustenta-se que o reajuste preserva o equilíbrio salarial interno e a atratividade da carreira de controle externo.
+argumentos_contra:
+- Críticos da proposta apontam que o reajuste eleva despesas obrigatórias de pessoal e amplia o impacto orçamentário em momento de restrição fiscal.
+- Argumenta-se que a carreira já conta com remunerações elevadas em comparação à média nacional, o que pode acentuar disparidades salariais.
+- Sustenta-se que a destinação de mais recursos para gratificações reduz a margem financeira disponível para investimentos e serviços públicos.
+posicao:
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5808/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652176
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192672
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 83ed2ef87c8d8c5206885fc245ed83662b32da46c9f8485933f4a10fbd982d8c
+  gerado_em: 2026-12-17T09:52:53Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-8085-2014
+titulo: 'PL 8085/2014: Torna obrigatória a prática de direção em vias públicas na formação de condutores'
+ementa: Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.
+resumo: A proposta altera o Código de Trânsito Brasileiro para exigir que o processo de formação de novos motoristas inclua aulas práticas de direção veicular em vias públicas. A definição da carga horária mínima dessa etapa caberá ao Conselho Nacional de Trânsito (Contran). Com a mudança, a exigência de treinamento em ambiente real de circulação passa a constar expressamente na lei federal.
+argumentos_favor:
+- Defensores da medida afirmam que dirigir em vias públicas expõe o aprendiz a situações reais de trânsito, como interação com pedestres, cruzamentos e outros veículos, proporcionando formação mais completa.
+- Argumenta-se que pistas fechadas e simuladores não reproduzem integralmente a imprevisibilidade do tráfego urbano e rodoviário, tornando a prática em ruas essencial para a segurança viária.
+- Apoiadores destacam que atribuir ao Contran a fixação da carga horária permite adaptar a exigência técnica às especificidades de cada categoria de habilitação.
+argumentos_contra:
+- Críticos apontam que a obrigatoriedade em lei pode engessar o modelo de ensino e manter ou elevar os custos para obtenção da habilitação, dificultando o acesso de pessoas de baixa renda.
+- Argumenta-se que a circulação obrigatória de aprendizes sem domínio prévio suficiente pode gerar riscos pontuais e contribuir para lentidão no trânsito em horários de pico.
+- Opositores defendem maior flexibilidade regulatória para que os centros de formação utilizem tecnologias como simuladores e áreas fechadas, reduzindo exigências burocráticas.
+posicao:
+  economica: -0.2
+  liberdades: 0.2
+  federacao: -0.2
+  decisao: 0.2
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 8085/2014 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=749470
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1285897
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 4039737fad6ea81a8324f0308cd18c0dabe7a542deee2ca9b358c43b3dd84309
+  gerado_em: 2026-12-17T09:52:53Z
+  confianca: media
+  ajustes: []

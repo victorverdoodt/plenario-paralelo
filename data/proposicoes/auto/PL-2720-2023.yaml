@@ -1,0 +1,42 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2720-2023
+titulo: 'PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente e investigados e altera regras para instituições financeiras'
+ementa: >-
+  Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta.
+
+
+
+  NOVA EMENTA: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para  prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.
+resumo: A proposta cria tipos penais para punir a discriminação contra pessoas expostas politicamente, bem como contra quem responde a investigações preliminares, inquéritos, procedimentos administrativos ou figure como réu em processos judiciais em curso. Além disso, altera a legislação do sistema financeiro nacional (Lei nº 13.506/2017) e dialoga com regras de proteção ao consumidor para definir procedimentos obrigatórios que bancos e instituições financeiras devem seguir ao recusar a abertura ou manutenção de contas ou a concessão de crédito.
+argumentos_favor:
+- Defensores da proposta afirmam que a medida resguarda o princípio constitucional da presunção de inocência, evitando que cidadãos apenas investigados ou processados sofram punições antecipadas por meio da exclusão do sistema financeiro.
+- Argumenta-se que a lei protege o acesso a serviços bancários essenciais para a vida civil e profissional, impedindo recusas arbitrárias ou baseadas exclusivamente na exposição política do cliente.
+- Aponta-se que o estabelecimento de procedimentos formais para negativa de contas ou crédito aumenta a transparência, a segurança jurídica e o direito de informação dos consumidores perante as instituições financeiras.
+argumentos_contra:
+- Críticos da proposta sustentam que a medida restringe a autonomia das instituições financeiras na análise de riscos e pode conflitar com regras nacionais e internacionais de prevenção à lavagem de dinheiro e à corrupção.
+- Argumenta-se que a criminalização e as exigências procedimentais elevam os custos de conformidade e o risco jurídico para bancos e funcionários, o que pode gerar insegurança regulatória e encarecer o crédito.
+- Aponta-se que a criação de proteção penal específica para pessoas expostas politicamente e investigados pode criar uma blindagem excessiva em favor de agentes públicos e dificultar mecanismos legítimos de controle financeiro.
+posicao:
+  economica: -0.4
+  seguranca: 0.2
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Direito e Defesa do Consumidor
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2720/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364109
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2276307
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 11d2490c77338fc9b4ea9095d9f605917554f56a375699419b3166f35fc5f41b
+  gerado_em: 2026-12-17T09:52:53Z
+  confianca: media
+  ajustes: []

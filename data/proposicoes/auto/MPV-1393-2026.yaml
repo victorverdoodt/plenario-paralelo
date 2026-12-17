@@ -1,0 +1,46 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MPV-1393-2026
+titulo: 'MPV 1393/2026: Institui o programa de renegociacao de dividas Desenrola Brasil 3.0, prorroga prazo do Desenrola Adimplentes e amplia multas na revenda de combustiveis'
+ementa: Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.
+resumo: A medida provisoria altera a legislacao do programa Desenrola Brasil para criar uma modalidade emergencial de renegociacao de dividas de pessoas fisicas inadimplentes, associada a medidas de credito responsavel. Tambem prorroga o prazo do programa voltado ao reequilibrio financeiro de tomadores de credito adimplentes, com participacao de bancos publicos como Banco do Brasil e Caixa Economica Federal. Alem disso, modifica dispositivos ligados a defesa do consumidor e eleva multas para condutas abusivas na revenda de combustiveis e biocombustiveis.
+argumentos_favor:
+- Defensores da proposta apontam que a renegociacao emergencial permite que consumidores endividados regularizem sua situacao cadastral e voltem a acessar credito e consumo.
+- Apoia-se tambem a inclusao de medidas para tomadores adimplentes e regras de credito responsavel, buscando equilibrar incentivos entre quem esta em dia e quem precisa de reestruturacao.
+- O aumento das multas contra praticas abusivas na revenda de combustiveis e visto como instrumento para coibir sobreprecos e proteger o orcamento das familias.
+argumentos_contra:
+- Criticos da medida argumentam que sucessivas rodadas de programas governamentais de renegociacao podem gerar risco moral e desestimular o pagamento pontual de dividas.
+- O uso de bancos publicos e eventuais garantias ou subsidios para equilibrar operacoes de credito podem pressionar as contas publicas e distorcer taxas de mercado.
+- O endurecimento de multas e a maior intervencao regulatoria sobre revendedores de combustiveis podem elevar riscos juridicos e custos operacionais no setor.
+posicao:
+  economica: -0.4
+  distribuicao: -0.2
+  orcamento: -0.2
+efeitos:
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.05
+  defasagem_dias: 60
+  duracao_dias: 365
+  persistente: false
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Direitos Humanos e Minorias
+- Economia
+- Finanças Públicas e Orçamento
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MPV 1393/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647154
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182103
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 34c1e6e0e22771610fa1d8be99f4f82829dd7234fbf674744800f7f25e21c2fe
+  gerado_em: 2026-12-17T09:52:53Z
+  confianca: baixa
+  ajustes: []

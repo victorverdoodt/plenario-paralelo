@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-1893-2026
+titulo: 'PL 1893/2026: Regulamenta a negociação coletiva e a representação sindical no setor público'
+ementa: Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.
+resumo: A proposta estabelece regras gerais para a negociação das relações de trabalho entre o poder público e os servidores ou empregados públicos na União, nos estados, no Distrito Federal e nos municípios. O texto também disciplina a representação sindical na administração direta, nas autarquias e nas fundações públicas. Além disso, altera a Lei nº 8.112 de 1990 para dispor sobre a garantia de livre associação sindical e a licença remunerada para o exercício de mandato sindical.
+argumentos_favor:
+- Institucionaliza canais permanentes de diálogo entre governos e trabalhadores, reduzindo conflitos trabalhistas e greves prolongadas nos serviços públicos.
+- Assegura maior segurança jurídica e proteção aos representantes dos servidores ao regulamentar o direito à livre associação e à licença remunerada para mandato sindical.
+- Alinha a legislação nacional a princípios de negociação coletiva no setor público aplicáveis a todos os entes federativos.
+argumentos_contra:
+- Pode ampliar pressões por reajustes salariais e benefícios nas negociações, aumentando a rigidez orçamentária e dificultando o controle fiscal.
+- A garantia de licença remunerada para dirigentes sindicais tende a gerar custos adicionais com pessoal e a reduzir o efetivo disponível para o atendimento à população.
+- A criação de regras nacionais uniformes pode restringir a autonomia de estados e municípios para gerir suas próprias relações de trabalho e orçamentos.
+posicao:
+  economica: -0.2
+  liberdades: -0.3
+  federacao: -0.2
+  orcamento: -0.2
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 1893/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617268
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115560
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f897dafe29ed0b4944be95e415c10caf486566de5c5dab3cbc7019742dbe8d68
+  gerado_em: 2026-12-17T09:52:53Z
+  confianca: baixa
+  ajustes: []
