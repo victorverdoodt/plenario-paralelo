@@ -37,7 +37,9 @@ public sealed class ConfigIa
     public sealed class LimitesNoticias
     {
         public int MaxChoquesPorDia { get; set; } = 5;
-        public int MaxNoticiasPorChamada { get; set; } = 150;
+        public int MaxNoticiasPorChamada { get; set; } = 400;
+        /// <summary>Feeds que não vão para a IA (ex.: política e agências do Congresso, que o prompt já manda ignorar).</summary>
+        public List<string> FontesIgnoradas { get; set; } = new();
         public double LimiteAbsolutoFracao { get; set; } = 0.05;
         public double LimiteRelativo { get; set; } = 0.05;
         public List<string> QualidadesSuficientes { get; set; } = new() { "agencia", "imprensa" };
@@ -91,6 +93,7 @@ public sealed class Catalogador
     private readonly ConfigIa _cfg;
     private readonly IReadOnlyList<IndicadorConfig> _indicadores;
     private readonly Func<DateTimeOffset> _agora;
+    private readonly IReadOnlyList<string> _jaCobertos;
 
     /// <summary>Tokens gastos desde que o catalogador foi criado, para o relatório de custo.</summary>
     public int Chamadas { get; private set; }
@@ -108,8 +111,12 @@ public sealed class Catalogador
         return r;
     }
 
-    public Catalogador(IModeloIa ia, ConfigIa cfg, IReadOnlyList<IndicadorConfig> indicadores, Func<DateTimeOffset>? agora = null)
+    /// <param name="jaCobertos">O que já entra na simulação por séries reais (exógenas), uma linha por ligação.
+    /// Vai no pedido de choques para a IA não contar o mesmo efeito duas vezes.</param>
+    public Catalogador(IModeloIa ia, ConfigIa cfg, IReadOnlyList<IndicadorConfig> indicadores, Func<DateTimeOffset>? agora = null,
+        IReadOnlyList<string>? jaCobertos = null)
     {
+        _jaCobertos = jaCobertos ?? Array.Empty<string>();
         _ia = ia;
         _cfg = cfg;
         _indicadores = indicadores;
@@ -118,13 +125,21 @@ public sealed class Catalogador
 
     // ---------- notícias → choques ----------
 
-    public sealed record ResultadoChoques(List<Choque> Aceitos, List<string> Recusados);
+    /// <param name="Resposta">O JSON que a IA devolveu, como veio (nulo se a chamada falhou).</param>
+    /// <param name="Enviadas">Quantas notícias foram para a IA, depois do filtro de feeds e do limite por chamada.</param>
+    /// <param name="EntradaSha256">Hash do texto enviado, o mesmo que vai na auditoria dos choques.</param>
+    public sealed record ResultadoChoques(List<Choque> Aceitos, List<string> Recusados,
+        string? Resposta = null, int Enviadas = 0, string? EntradaSha256 = null)
+    {
+        public bool ChamadaFalhou => Recusados.Any(x => x.StartsWith("chamada falhou", StringComparison.Ordinal));
+    }
 
     public async Task<ResultadoChoques> ChoquesDoDia(DateOnly dia, List<Noticia> noticias, PromptVersionado prompt,
         ISet<string> noticiasJaUsadas, CancellationToken ct = default)
     {
         var candidatas = noticias
             .Where(n => !noticiasJaUsadas.Contains(n.Id))
+            .Where(n => !_cfg.Noticias.FontesIgnoradas.Contains(n.Fonte))
             .OrderByDescending(n => n.Publicada).ThenBy(n => n.Id, StringComparer.Ordinal)
             .Take(_cfg.Noticias.MaxNoticiasPorChamada)
             .OrderBy(n => n.Id, StringComparer.Ordinal)
@@ -135,13 +150,20 @@ public sealed class Catalogador
         entrada.AppendLine($"Dia: {dia:yyyy-MM-dd}");
         entrada.AppendLine();
         entrada.AppendLine(DescreverIndicadores());
+        if (_jaCobertos.Count > 0)
+        {
+            entrada.AppendLine("Já entram na simulação por séries reais, todo mês (não crie choque para mudanças nelas nem para o efeito delas nesses indicadores):");
+            foreach (var x in _jaCobertos) entrada.AppendLine("- " + x);
+            entrada.AppendLine();
+        }
         entrada.AppendLine("Notícias (id | fonte | título | resumo):");
         foreach (var n in candidatas)
             entrada.AppendLine($"- {n.Id} | {n.Fonte} | {n.Titulo} | {n.Resumo}");
         var texto = entrada.ToString();
 
+        var sha = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(texto))).ToLowerInvariant();
         var resp = (await Gerar(new[] { new PedidoIa("noticias-" + dia.ToString("yyyy-MM-dd"), prompt.Texto, texto, EsquemaChoques()) }, ct))[0];
-        if (resp.Json is null) return new(new(), new() { "chamada falhou: " + resp.Erro });
+        if (resp.Json is null) return new(new(), new() { "chamada falhou: " + resp.Erro }, null, candidatas.Count, sha);
         using var doc = JsonDocument.Parse(resp.Json);
 
         var porId = candidatas.ToDictionary(n => n.Id);
@@ -178,7 +200,7 @@ public sealed class Catalogador
             aceitos.Add(choque);
             foreach (var n in citadas) noticiasJaUsadas.Add(n.Id);
         }
-        return new(aceitos, recusados);
+        return new(aceitos, recusados, resp.Json, candidatas.Count, sha);
     }
 
     // ---------- proposição → modelo de efeitos (às cegas) ----------
@@ -359,7 +381,7 @@ public sealed class Catalogador
     {
         ["type"] = J("object"),
         ["additionalProperties"] = J(false),
-        ["required"] = J(new[] { "choques" }),
+        ["required"] = J(new[] { "choques", "descartadas" }),
         ["properties"] = J(new
         {
             choques = new
@@ -378,6 +400,22 @@ public sealed class Catalogador
                         ["locais"] = new { type = "array", items = new { type = "string" } },
                         ["efeitos"] = new { type = "array", items = EsquemaEfeito() },
                         ["confianca"] = Confianca(),
+                    },
+                },
+            },
+            // Para auditar o dia: o que parecia relevante e não virou choque, e por quê. Não muda nada nos dados.
+            descartadas = new
+            {
+                type = "array",
+                items = new
+                {
+                    type = "object",
+                    additionalProperties = false,
+                    required = new[] { "noticia", "motivo" },
+                    properties = new Dictionary<string, object>
+                    {
+                        ["noticia"] = new { type = "string" },
+                        ["motivo"] = new { type = "string" },
                     },
                 },
             },

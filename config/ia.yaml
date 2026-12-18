@@ -30,7 +30,11 @@ cenario_referencia: cenarios/base.yaml   # indicadores e valores iniciais usados
 
 noticias:
   max_choques_por_dia: 5
-  max_noticias_por_chamada: 150
+  # Um dia comum tem 100 a 200 notícias e cabe numa chamada só (cerca de 20 mil tokens).
+  max_noticias_por_chamada: 400
+  # Feeds de política e das agências do Congresso não vão para a IA: votação, MP e decreto entram por outro caminho
+  # (regra 3 do prompt), e só ocupariam espaço. Decisão judicial com efeito imediato ainda chega pela imprensa econômica.
+  fontes_ignoradas: [g1-politica, folha-poder, agencia-camara, agencia-senado]
   # |valor| de um efeito absoluto <= fração x |valor inicial do indicador|
   limite_absoluto_fracao: 0.05
   limite_relativo: 0.05
