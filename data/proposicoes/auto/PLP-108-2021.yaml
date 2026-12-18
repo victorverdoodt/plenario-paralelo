@@ -1,0 +1,55 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PLP-108-2021
+titulo: 'PLP 108/2021: Amplia o limite de faturamento do MEI para R$ 130 mil e permite até dois empregados'
+ementa: Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir o enquadramento como Microempreendedor Individual (MEI) de pessoa com receita bruta anual igual ou inferior a                     R$ 130.000,00 (cento e trinta mil reais), bem como para permitir que o MEI contrate até 2 (dois) empregados
+resumo: A proposta altera a Lei Complementar nº 123 de 2006 para modificar as regras de enquadramento do Microempreendedor Individual (MEI). O texto eleva o teto de receita bruta anual permitido nessa categoria dos atuais R$ 81 mil para R$ 130 mil. Além disso, a medida autoriza que o MEI contrate até dois empregados, dobrando o limite vigente de um funcionário.
+argumentos_favor:
+- A elevação do teto para R$ 130 mil corrige a defasagem causada pela inflação acumulada nos últimos anos, evitando que pequenos negócios sejam desenquadrados apenas pelo reajuste de preços.
+- Permitir a contratação de até dois funcionários estimula a geração de empregos formais em empreendimentos que antes não conseguiam arcar com os custos de migração para microempresa.
+- O aumento do limite reduz a informalidade ao incentivar que trabalhadores autônomos e prestadores de serviços declarem integralmente sua receita dentro de um regime tributário simplificado.
+argumentos_contra:
+- A ampliação do teto reduz a arrecadação tributária e previdenciária, pois empreendimentos com faturamento maior passam a recolher valores fixos mensais inferiores aos dos regimes regulares.
+- O limite elevado pode estimular a substituição de contratos formais pela contratação de prestadores de serviços como MEI, precarizando vínculos trabalhistas e reduzindo direitos.
+- A mudança gera concorrência desigual com microempresas do Simples Nacional, que enfrentam carga tributária e obrigações acessórias mais pesadas em faixas próximas de faturamento.
+posicao:
+  economica: 0.35
+  orcamento: -0.3
+efeitos:
+- indicador: desemprego
+  tipo: absoluto
+  valor: -0.05
+  defasagem_dias: 90
+  duracao_dias: 365
+  persistente: true
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: -0.04
+  defasagem_dias: 90
+  duracao_dias: 365
+  persistente: true
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.04
+  defasagem_dias: 365
+  duracao_dias: 730
+  persistente: true
+locais: []
+temas:
+- Indústria, Comércio e Serviços
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PLP 108/2021 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2295251
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2060759
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7572810e77366fd85c9f663941928df386297025d21046759473237409d9fec8
+  gerado_em: 2026-12-18T09:37:59Z
+  confianca: media
+  ajustes: []

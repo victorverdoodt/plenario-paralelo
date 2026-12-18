@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4281-2023
+titulo: 'PL 4281/2023: Institui o Dia Nacional do Nascituro e a Semana de Defesa e Promoção da Vida'
+ementa: Institui o Dia Nacional do Nascituro, a ser comemorado, anualmente, em 8 de outubro, e a Semana de Defesa e Promoção da Vida, a ser comemorada na semana que o antecede.
+resumo: O projeto cria no calendário oficial brasileiro o Dia Nacional do Nascituro, a ser celebrado anualmente em 8 de outubro. Também institui a Semana de Defesa e Promoção da Vida nos dias que antecedem a data, prevendo a realização de atividades e campanhas educativas sobre o tema.
+argumentos_favor:
+- Defensores afirmam que a data oficializa a conscientização sobre a proteção da vida desde a concepção e o respeito aos direitos do nascituro.
+- Apoiadores destacam que a semana comemorativa incentiva campanhas educativas voltadas ao acolhimento de gestantes e à importância do acompanhamento pré-natal.
+- Proponentes argumentam que o reconhecimento simbólico no calendário nacional reforça a proteção à dignidade humana e estimula políticas de cuidado materno-infantil.
+argumentos_contra:
+- Críticos apontam que a medida pode pressionar o debate público em direção a restrições aos direitos reprodutivos e ao acesso ao aborto previsto em lei.
+- Opositores argumentam que a criação de datas comemorativas e campanhas temáticas mobiliza a estrutura pública sem resolver carências concretas do sistema de saúde.
+- Críticos sustentam que a legislação deve preservar a neutralidade laica sobre o início da vida, priorizando políticas baseadas em evidências de saúde pública e planejamento familiar.
+posicao:
+  social: 0.6
+  religiao: 0.3
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Homenagens e Datas Comemorativas
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4281/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2392991
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2339293
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 84d992fa6c95b73aa225157e9f57d66b1bf09a6d86de590e2b40c2205a035c2c
+  gerado_em: 2026-12-18T09:37:59Z
+  confianca: alta
+  ajustes: []

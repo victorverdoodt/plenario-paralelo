@@ -31,15 +31,23 @@
     "parlamentar": "senado:22",
     "nome": "Esperidião Amin",
     "mes": "2026-12",
-    "total": 11271.46,
-    "documentos": 13,
+    "total": 19177.03,
+    "documentos": 18,
     "porTipo": {
-      "Passagens aéreas, aquáticas e terrestres nacionais": 6836.18,
-      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 2086.72,
+      "Passagens aéreas, aquáticas e terrestres nacionais": 13728.63,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 2599.84,
       "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 1680.19,
-      "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 668.37
+      "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 668.37,
+      "Outros": 500
     },
     "maiores": [
+      {
+        "data": "2026-11-30",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "FIBRATUR TURISMO E VIAGENS LTDA",
+        "valor": 3523.29,
+        "url": null
+      },
       {
         "data": "2026-11-30",
         "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -55,28 +63,41 @@
         "url": null
       },
       {
+        "data": "2026-12-09",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "FIBRATUR TURISMO E VIAGENS LTDA",
+        "valor": 3369.16,
+        "url": null
+      },
+      {
         "data": "2026-12-08",
         "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
         "fornecedor": "INFOSHOP INFORMATICA LTDA",
         "valor": 1338,
         "url": null
-      },
+      }
+    ],
+    "ultima": "2026-12-10"
+  },
+  {
+    "parlamentar": "senado:285",
+    "nome": "Marcio Bittar",
+    "mes": "2026-12",
+    "total": 59950,
+    "documentos": 1,
+    "porTipo": {
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 59950
+    },
+    "maiores": [
       {
-        "data": "2026-12-05",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "MELIA BRASIL ADMINISTRACAO HOTELARIA E COMERCIAL LTDA",
-        "valor": 544.87,
-        "url": null
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.",
-        "fornecedor": "DIGITAL MÁQUINAS",
-        "valor": 386.37,
+        "data": "2026-12-10",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "MAPA SERVICOS DE PRODUCAO AUDIVISUAL LTDA",
+        "valor": 59950,
         "url": null
       }
     ],
-    "ultima": "2026-12-08"
+    "ultima": "2026-12-10"
   },
   {
     "parlamentar": "senado:345",
@@ -117,10 +138,12 @@
     "parlamentar": "senado:35",
     "nome": "Jader Barbalho",
     "mes": "2026-12",
-    "total": 13000,
-    "documentos": 1,
+    "total": 18740.23,
+    "documentos": 3,
     "porTipo": {
-      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 13000
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 13000,
+      "Passagens aéreas, aquáticas e terrestres nacionais": 4086.03,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 1654.2
     },
     "maiores": [
       {
@@ -129,9 +152,23 @@
         "fornecedor": "VICENTE LOPES CRISPINO",
         "valor": 13000,
         "url": null
+      },
+      {
+        "data": "2026-12-12",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "Tam Linhas Aéreas",
+        "valor": 4086.03,
+        "url": null
+      },
+      {
+        "data": "2026-12-13",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "VILA GALÉ BRASIL - ATIVIDADES HOTELEIRAS LTDA",
+        "valor": 1654.2,
+        "url": null
       }
     ],
-    "ultima": "2026-12-03"
+    "ultima": "2026-12-13"
   },
   {
     "parlamentar": "senado:3777",
@@ -152,6 +189,77 @@
       }
     ],
     "ultima": "2026-11-30"
+  },
+  {
+    "parlamentar": "senado:3806",
+    "nome": "Zequinha Marinho",
+    "mes": "2026-12",
+    "total": 38133.87,
+    "documentos": 11,
+    "porTipo": {
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 15550,
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 12120,
+      "Passagens aéreas, aquáticas e terrestres nacionais": 9984.84,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 479.03
+    },
+    "maiores": [
+      {
+        "data": "2026-12-02",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "EUGENIO CARLOS CALAZANS SOUZA",
+        "valor": 13550,
+        "url": null
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "DOMANI PARTICIPAÇÕES SA.",
+        "valor": 6800,
+        "url": null
+      },
+      {
+        "data": "2026-12-09",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "SERVI SAN LTDA.",
+        "valor": 5320,
+        "url": null
+      },
+      {
+        "data": "2026-12-03",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "Exceller Tour",
+        "valor": 3067.15,
+        "url": null
+      },
+      {
+        "data": "2026-12-04",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "Exceller Tour",
+        "valor": 2137.07,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-10"
+  },
+  {
+    "parlamentar": "senado:4531",
+    "nome": "Jayme Campos",
+    "mes": "2026-12",
+    "total": 2380,
+    "documentos": 1,
+    "porTipo": {
+      "Divulgação da atividade parlamentar": 2380
+    },
+    "maiores": [
+      {
+        "data": "2026-12-07",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "MT Notícias Comunicação LTDA",
+        "valor": 2380,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-07"
   },
   {
     "parlamentar": "senado:4639",
@@ -209,13 +317,47 @@
     "ultima": "2026-12-01"
   },
   {
+    "parlamentar": "senado:475",
+    "nome": "Confúcio Moura",
+    "mes": "2026-12",
+    "total": 13400,
+    "documentos": 3,
+    "porTipo": {
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 13400
+    },
+    "maiores": [
+      {
+        "data": "2026-12-07",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "DTIRIBA COMUNICAÇÃO LTDA",
+        "valor": 9000,
+        "url": null
+      },
+      {
+        "data": "2026-12-01",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "INSTITUTO BRASILEIRO DE ASSESSORIA INSTITUCIONAL - IBRASSI",
+        "valor": 2400,
+        "url": null
+      },
+      {
+        "data": "2026-12-03",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "INSTITUTO BRASILEIRO DE ASSESSORIA INSTITUCIONAL - IBRASSI",
+        "valor": 2000,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-07"
+  },
+  {
     "parlamentar": "senado:4811",
     "nome": "Laércio Oliveira",
     "mes": "2026-12",
-    "total": 4219.18,
-    "documentos": 3,
+    "total": 4401.95,
+    "documentos": 4,
     "porTipo": {
-      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 3219.18,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 3401.95,
       "Divulgação da atividade parlamentar": 1000
     },
     "maiores": [
@@ -239,9 +381,36 @@
         "fornecedor": "INGRID RIBEIRO CORREA",
         "valor": 1000,
         "url": null
+      },
+      {
+        "data": "2026-12-03",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "JT COMERCIO DE DERIVADOS DE PETROLEO LTDA (POSTO 210)",
+        "valor": 182.77,
+        "url": null
       }
     ],
-    "ultima": "2026-12-02"
+    "ultima": "2026-12-03"
+  },
+  {
+    "parlamentar": "senado:5257",
+    "nome": "Renzo Braz",
+    "mes": "2026-12",
+    "total": 1990.06,
+    "documentos": 1,
+    "porTipo": {
+      "Outros": 1990.06
+    },
+    "maiores": [
+      {
+        "data": "2026-12-06",
+        "tipo": "Outros",
+        "fornecedor": "MFL NEGÓCIOS IMOBILIÁRIOS - ME",
+        "valor": 1990.06,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-06"
   },
   {
     "parlamentar": "senado:5352",
@@ -267,10 +436,10 @@
     "parlamentar": "senado:5376",
     "nome": "Mara Gabrilli",
     "mes": "2026-12",
-    "total": 3819.74,
-    "documentos": 3,
+    "total": 5252.91,
+    "documentos": 4,
     "porTipo": {
-      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 2707.51,
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 4140.68,
       "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 1112.23
     },
     "maiores": [
@@ -279,6 +448,13 @@
         "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
         "fornecedor": "MARLENE FUREGATI IMÓVEIS LTDA",
         "valor": 1830.48,
+        "url": null
+      },
+      {
+        "data": "2026-12-02",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "CLEAN OFFICE LIMPEZA CORPORATIVA LTDA",
+        "valor": 1433.17,
         "url": null
       },
       {
@@ -296,7 +472,34 @@
         "url": null
       }
     ],
-    "ultima": "2026-12-01"
+    "ultima": "2026-12-02"
+  },
+  {
+    "parlamentar": "senado:5385",
+    "nome": "Irajá",
+    "mes": "2026-12",
+    "total": 1170.06,
+    "documentos": 2,
+    "porTipo": {
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 1170.06
+    },
+    "maiores": [
+      {
+        "data": "2026-12-07",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "E ROSSI LTDA",
+        "valor": 800,
+        "url": null
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "POSTO BOIADEIROS COM DERIVADOS PET TRANS LTDA",
+        "valor": 370.06,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-07"
   },
   {
     "parlamentar": "senado:5386",
@@ -330,10 +533,11 @@
     "parlamentar": "senado:5525",
     "nome": "Omar Aziz",
     "mes": "2026-12",
-    "total": 30000,
-    "documentos": 1,
+    "total": 35211.92,
+    "documentos": 3,
     "porTipo": {
-      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 30000
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 30000,
+      "Passagens aéreas, aquáticas e terrestres nacionais": 5211.92
     },
     "maiores": [
       {
@@ -342,9 +546,23 @@
         "fornecedor": "BLACKUP LTDA",
         "valor": 30000,
         "url": null
+      },
+      {
+        "data": "2026-12-04",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "LATAM",
+        "valor": 2646.07,
+        "url": null
+      },
+      {
+        "data": "2026-12-04",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "LATAM",
+        "valor": 2565.85,
+        "url": null
       }
     ],
-    "ultima": "2026-12-01"
+    "ultima": "2026-12-04"
   },
   {
     "parlamentar": "senado:5718",
@@ -397,36 +615,52 @@
     "parlamentar": "senado:5783",
     "nome": "Zenaide Maia",
     "mes": "2026-12",
-    "total": 4074.99,
-    "documentos": 3,
+    "total": 109074.99,
+    "documentos": 14,
     "porTipo": {
+      "Divulgação da atividade parlamentar": 103000,
       "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 3500,
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 2000,
       "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 574.99
     },
     "maiores": [
       {
-        "data": "2026-12-01",
-        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
-        "fornecedor": "João Mauricio de Sousa",
-        "valor": 3500,
+        "data": "2026-12-07",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "G7 CONSULTORIA E ASSESSORIA DE COMUNICAÇÃO Ltda",
+        "valor": 70000,
         "url": null
       },
       {
-        "data": "2026-12-01",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "Carau Combustiveis LTDA",
-        "valor": 390.09,
+        "data": "2026-12-07",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "Ayrton Jackson Freire Silva",
+        "valor": 6000,
         "url": null
       },
       {
-        "data": "2026-12-04",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "DOMINGOS COMERCIAL DE COMBUSTIVEIS PLANALTO",
-        "valor": 184.9,
+        "data": "2026-12-07",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "Ismael Medeiros Souza",
+        "valor": 6000,
+        "url": null
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "Ivan Vitor Dantas Pereira",
+        "valor": 6000,
+        "url": null
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "W S D PEREIRA COMUNICAÇÕES E REPRESENTAÇÕES",
+        "valor": 6000,
         "url": null
       }
     ],
-    "ultima": "2026-12-04"
+    "ultima": "2026-12-07"
   },
   {
     "parlamentar": "senado:581",
@@ -583,10 +817,11 @@
     "parlamentar": "senado:5988",
     "nome": "Soraya Thronicke",
     "mes": "2026-12",
-    "total": 6225.45,
-    "documentos": 2,
+    "total": 7159.95,
+    "documentos": 3,
     "porTipo": {
-      "Passagens aéreas, aquáticas e terrestres nacionais": 6225.45
+      "Passagens aéreas, aquáticas e terrestres nacionais": 6225.45,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 934.5
     },
     "maiores": [
       {
@@ -602,19 +837,47 @@
         "fornecedor": "LM Turismo Ltda",
         "valor": 2431.6,
         "url": null
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "ATLANTICA HOTELS INTERNATIONAL BRASIL LTDA",
+        "valor": 934.5,
+        "url": null
       }
     ],
-    "ultima": "2026-12-05"
+    "ultima": "2026-12-07"
+  },
+  {
+    "parlamentar": "senado:5990",
+    "nome": "Carlos Viana",
+    "mes": "2026-12",
+    "total": 40000,
+    "documentos": 1,
+    "porTipo": {
+      "Divulgação da atividade parlamentar": 40000
+    },
+    "maiores": [
+      {
+        "data": "2026-12-08",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "ASSOCIAÇÕA CULTURAL ALCOBACA",
+        "valor": 40000,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-08"
   },
   {
     "parlamentar": "senado:5998",
     "nome": "Daniella Ribeiro",
     "mes": "2026-12",
-    "total": 17133.87,
-    "documentos": 4,
+    "total": 48822.77,
+    "documentos": 23,
     "porTipo": {
-      "Passagens aéreas, aquáticas e terrestres nacionais": 7579.87,
-      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 6554,
+      "Passagens aéreas, aquáticas e terrestres nacionais": 20868.77,
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 15754,
+      "Divulgação da atividade parlamentar": 9200,
       "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 3000
     },
     "maiores": [
@@ -633,6 +896,13 @@
         "url": null
       },
       {
+        "data": "2026-12-09",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "LATAM",
+        "valor": 3127.88,
+        "url": null
+      },
+      {
         "data": "2026-12-01",
         "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
         "fornecedor": "Almeida Contabilidade e Escritório Virtual LTDA - ME / RESOLUTE Escritórios Virtuais",
@@ -640,14 +910,14 @@
         "url": null
       },
       {
-        "data": "2026-12-01",
-        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
-        "fornecedor": "LATAM",
-        "valor": 2971.74,
+        "data": "2026-12-03",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "Mais PB Portal de Notícias e Comunicação LTDA ME",
+        "valor": 3000,
         "url": null
       }
     ],
-    "ultima": "2026-12-01"
+    "ultima": "2026-12-09"
   },
   {
     "parlamentar": "senado:6008",
@@ -670,17 +940,58 @@
     "ultima": "2026-12-01"
   },
   {
+    "parlamentar": "senado:6009",
+    "nome": "Astronauta Marcos Pontes",
+    "mes": "2026-12",
+    "total": 5552.97,
+    "documentos": 2,
+    "porTipo": {
+      "Divulgação da atividade parlamentar": 5552.97
+    },
+    "maiores": [
+      {
+        "data": "2026-12-02",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "WBL GRAFICA E EDITORA",
+        "valor": 5443.98,
+        "url": null
+      },
+      {
+        "data": "2026-12-09",
+        "tipo": "Divulgação da atividade parlamentar",
+        "fornecedor": "WBL GRAFICA E EDITORA",
+        "valor": 108.99,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-09"
+  },
+  {
     "parlamentar": "senado:6010",
     "nome": "Ivete da Silveira",
     "mes": "2026-12",
-    "total": 1147.67,
-    "documentos": 5,
+    "total": 10638.17,
+    "documentos": 13,
     "porTipo": {
-      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 888.22,
-      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 250,
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 8095.12,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 2533.60,
       "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 9.45
     },
     "maiores": [
+      {
+        "data": "2026-12-15",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "JNCN ADMINISTRADORA DE BENS LTDA",
+        "valor": 7048,
+        "url": null
+      },
+      {
+        "data": "2026-10-16",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "QUALITY ALUGUEL DE VEÍCULOS S/A",
+        "valor": 1373.12,
+        "url": null
+      },
       {
         "data": "2026-12-05",
         "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
@@ -689,44 +1000,30 @@
         "url": null
       },
       {
+        "data": "2026-12-15",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "PREEITURA DE JOINVILLE - SC IPTU",
+        "valor": 370.19,
+        "url": null
+      },
+      {
         "data": "2026-12-02",
         "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
         "fornecedor": "H&L JARDINAGEM E PAISAGISMO LTDA",
         "valor": 250,
         "url": null
-      },
-      {
-        "data": "2026-12-08",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "Posto de Combustíveis 309 Sul LTDA",
-        "valor": 240.3,
-        "url": null
-      },
-      {
-        "data": "2026-12-03",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "BOUTIQUE DOS CONGELADOS",
-        "valor": 92.92,
-        "url": null
-      },
-      {
-        "data": "2026-11-09",
-        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-        "fornecedor": "LWSA S/A - KingHost",
-        "valor": 9.45,
-        "url": null
       }
     ],
-    "ultima": "2026-12-08"
+    "ultima": "2026-12-15"
   },
   {
     "parlamentar": "senado:6025",
     "nome": "Roberta Acioly",
     "mes": "2026-12",
-    "total": 9640.49,
-    "documentos": 3,
+    "total": 10259.49,
+    "documentos": 4,
     "porTipo": {
-      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 6500,
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 7119,
       "Passagens aéreas, aquáticas e terrestres nacionais": 3140.49
     },
     "maiores": [
@@ -750,9 +1047,16 @@
         "fornecedor": "GOL",
         "valor": 1570.24,
         "url": null
+      },
+      {
+        "data": "2026-12-09",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "Starlink Brazil Serviços de Internet Ltda.",
+        "valor": 619,
+        "url": null
       }
     ],
-    "ultima": "2026-12-01"
+    "ultima": "2026-12-09"
   },
   {
     "parlamentar": "senado:6295",
@@ -863,11 +1167,12 @@
     "parlamentar": "senado:6335",
     "nome": "Damares Alves",
     "mes": "2026-12",
-    "total": 13023.16,
-    "documentos": 4,
+    "total": 13500.04,
+    "documentos": 6,
     "porTipo": {
       "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 9863.26,
       "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 2745.6,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 476.88,
       "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 414.3
     },
     "maiores": [
@@ -898,18 +1203,26 @@
         "fornecedor": "SERGEN- SERVIÇOS GERAIS DE ENGENHARIA S/A",
         "valor": 414.3,
         "url": null
+      },
+      {
+        "data": "2026-12-03",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "DRA4 DERIVADOS DE PETROLEO LTDA",
+        "valor": 240.07,
+        "url": null
       }
     ],
-    "ultima": "2026-12-03"
+    "ultima": "2026-12-08"
   },
   {
     "parlamentar": "senado:6336",
     "nome": "Camilo Santana",
     "mes": "2026-12",
-    "total": 12095.81,
-    "documentos": 4,
+    "total": 20672.17,
+    "documentos": 9,
     "porTipo": {
-      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 12095.81
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 14191.62,
+      "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 6480.55
     },
     "maiores": [
       {
@@ -927,21 +1240,48 @@
         "url": null
       },
       {
-        "data": "2026-11-24",
-        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
-        "fornecedor": "Condomínio Metropolitan Empresarial",
-        "valor": 1051.42,
+        "data": "2026-12-10",
+        "tipo": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.",
+        "fornecedor": "LBM Planejar moveis para escritório LTDA",
+        "valor": 3044.55,
+        "url": null
+      },
+      {
+        "data": "2026-12-11",
+        "tipo": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.",
+        "fornecedor": "IP serviços e locações LTDA",
+        "valor": 3026,
         "url": null
       },
       {
         "data": "2026-11-24",
         "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
         "fornecedor": "Condomínio Metropolitan Empresarial",
-        "valor": 1044.39,
+        "valor": 1051.42,
         "url": null
       }
     ],
-    "ultima": "2026-12-01"
+    "ultima": "2026-12-12"
+  },
+  {
+    "parlamentar": "senado:6337",
+    "nome": "Cleitinho",
+    "mes": "2026-12",
+    "total": 3000,
+    "documentos": 1,
+    "porTipo": {
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 3000
+    },
+    "maiores": [
+      {
+        "data": "2026-12-10",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "Geraldo de Mendonça",
+        "valor": 3000,
+        "url": null
+      }
+    ],
+    "ultima": "2026-12-10"
   },
   {
     "parlamentar": "senado:6340",
@@ -997,12 +1337,43 @@
     "parlamentar": "senado:6341",
     "nome": "Hamilton Mourão",
     "mes": "2026-12",
-    "total": 2976.43,
-    "documentos": 1,
+    "total": 27319.01,
+    "documentos": 15,
     "porTipo": {
-      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 2976.43
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 12600,
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 6631.83,
+      "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 4435.92,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 3651.26
     },
     "maiores": [
+      {
+        "data": "2026-12-01",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "JFH MARKETING LTDA",
+        "valor": 6600,
+        "url": null
+      },
+      {
+        "data": "2026-12-02",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "ECBI BUSINESS INTELLIGENCE LTDA",
+        "valor": 4000,
+        "url": null
+      },
+      {
+        "data": "2026-12-08",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "NP IMOVEIS LTDA",
+        "valor": 3655.4,
+        "url": null
+      },
+      {
+        "data": "2026-12-04",
+        "tipo": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.",
+        "fornecedor": "OFFICE SOLUCOES",
+        "valor": 3455.4,
+        "url": null
+      },
       {
         "data": "2026-11-23",
         "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
@@ -1011,19 +1382,34 @@
         "url": null
       }
     ],
-    "ultima": "2026-11-23"
+    "ultima": "2026-12-11"
   },
   {
     "parlamentar": "senado:6342",
     "nome": "Jorge Seif",
     "mes": "2026-12",
-    "total": 5034.99,
-    "documentos": 11,
+    "total": 17428.65,
+    "documentos": 19,
     "porTipo": {
-      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 3834.99,
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 8233.33,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 7995.32,
       "Divulgação da atividade parlamentar": 1200
     },
     "maiores": [
+      {
+        "data": "2026-12-10",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "N N Y - Marketing Direto e Soluções Inteligentes Ltda",
+        "valor": 8233.33,
+        "url": null
+      },
+      {
+        "data": "2026-12-07",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "Botelho e Kronemberg Eventos Ltda",
+        "valor": 1850.38,
+        "url": null
+      },
       {
         "data": "2026-12-02",
         "tipo": "Divulgação da atividade parlamentar",
@@ -1032,44 +1418,31 @@
         "url": null
       },
       {
+        "data": "2026-12-08",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "Rede de Postos Apolo Ltda - Filial 06",
+        "valor": 559.54,
+        "url": null
+      },
+      {
         "data": "2026-12-01",
         "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
         "fornecedor": "Cotraoeste Logistica S.A",
         "valor": 508.51,
         "url": null
-      },
-      {
-        "data": "2026-12-03",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "Auto Posto Tio Zico 6 Ltda",
-        "valor": 508.11,
-        "url": null
-      },
-      {
-        "data": "2026-12-05",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "Cotraoeste Logistica S.A",
-        "valor": 480.03,
-        "url": null
-      },
-      {
-        "data": "2026-12-06",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "Mahle Campina Comercio de Combustíveis Ltda",
-        "valor": 472,
-        "url": null
       }
     ],
-    "ultima": "2026-12-08"
+    "ultima": "2026-12-13"
   },
   {
     "parlamentar": "senado:70",
     "nome": "Renan Calheiros",
     "mes": "2026-12",
-    "total": 30900,
-    "documentos": 1,
+    "total": 55900,
+    "documentos": 2,
     "porTipo": {
-      "Divulgação da atividade parlamentar": 30900
+      "Divulgação da atividade parlamentar": 30900,
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 25000
     },
     "maiores": [
       {
@@ -1078,20 +1451,29 @@
         "fornecedor": "FUGAZ FILMES PRODUCOES EM AUDIOVISUAL LTDA",
         "valor": 30900,
         "url": null
+      },
+      {
+        "data": "2026-12-10",
+        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+        "fornecedor": "ALBUQUERQUE E CARVALHO ADVOCACIA E CONSULTORIA",
+        "valor": 25000,
+        "url": null
       }
     ],
-    "ultima": "2026-12-09"
+    "ultima": "2026-12-10"
   },
   {
     "parlamentar": "senado:825",
     "nome": "Paulo Paim",
     "mes": "2026-12",
-    "total": 18607.25,
-    "documentos": 3,
+    "total": 32777.14,
+    "documentos": 13,
     "porTipo": {
       "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 14029,
-      "Passagens aéreas, aquáticas e terrestres nacionais": 2678.25,
-      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 1900
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 6600,
+      "Passagens aéreas, aquáticas e terrestres nacionais": 6443.80,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 3000,
+      "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 2704.34
     },
     "maiores": [
       {
@@ -1102,20 +1484,34 @@
         "url": null
       },
       {
+        "data": "2026-12-04",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "62.401.380 GABRIEL OLIVEIRA DA SILVA",
+        "valor": 4100,
+        "url": null
+      },
+      {
+        "data": "2026-12-08",
+        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+        "fornecedor": "Autolocadora Linck e Mello Ltda",
+        "valor": 3000,
+        "url": null
+      },
+      {
+        "data": "2026-12-04",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "LATAM",
+        "valor": 2950.59,
+        "url": null
+      },
+      {
         "data": "2026-11-30",
         "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
         "fornecedor": "GOL Linhas Aéreas SA",
         "valor": 2678.25,
         "url": null
-      },
-      {
-        "data": "2026-12-01",
-        "tipo": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-        "fornecedor": "Luiz Herberto Muller Consultoria",
-        "valor": 1900,
-        "url": null
       }
     ],
-    "ultima": "2026-12-02"
+    "ultima": "2026-12-08"
   }
 ]

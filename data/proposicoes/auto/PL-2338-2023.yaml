@@ -1,0 +1,52 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2338-2023
+titulo: 'PL 2338/2023: Institui marco legal para o desenvolvimento, o fomento e o uso da inteligência artificial'
+ementa: Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.
+resumo: A proposta estabelece diretrizes nacionais para o desenvolvimento, o incentivo e a utilização ética e responsável de sistemas de inteligência artificial, com previsão de direitos individuais, proteção ao trabalho, regras de autorregulação e penalidades aplicadas pelo Poder Público. Também altera a Política Nacional de Educação Digital para incluir o letramento algorítmico e crítico sobre inteligência artificial nas instituições de ensino. Além disso, modifica a legislação do Fundo Nacional de Desenvolvimento Científico e Tecnológico para direcionar recursos públicos a projetos e pesquisas na área.
+argumentos_favor:
+- Defensores afirmam que a criação de regras claras garante segurança jurídica e protege os cidadãos contra discriminação algorítmica, violações de direitos e impactos adversos sobre trabalhadores.
+- Apoiadores destacam que a integração do letramento algorítmico à educação digital e o fomento via fundo público fortalecem a pesquisa científica, a qualificação profissional e a capacidade tecnológica nacional.
+- Argumenta-se que a combinação entre autorregulação do setor e fiscalização estatal equilibra o estímulo à inovação econômica com a preservação de princípios éticos.
+argumentos_contra:
+- Críticos apontam que novas exigências regulatórias, deveres de conformidade e sanções administrativas podem aumentar custos operacionais, gerar burocracia e desestimular investimentos e startups.
+- Opositores alertam que o detalhamento normativo em uma tecnologia de rápida transformação pode engessar a inovação e colocar empresas brasileiras em desvantagem competitiva no mercado global.
+- Sustenta-se também que o direcionamento específico de verbas do fundo científico pode reduzir a flexibilidade orçamentária para financiar outras áreas prioritárias de pesquisa no país.
+posicao:
+  economica: -0.4
+  orcamento: -0.2
+efeitos:
+- indicador: produtividade
+  tipo: relativo
+  valor: 0.002
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+- indicador: educacao
+  tipo: absoluto
+  valor: 0.02
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+locais: []
+temas:
+- Ciência, Tecnologia e Inovação
+- Direitos Humanos e Minorias
+- Educação
+- Finanças Públicas e Orçamento
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2338/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868197
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c8727a721d88c89dfb2b25c7988af2fc366fc17f27021780872572c019bfd6cb
+  gerado_em: 2026-12-18T09:37:59Z
+  confianca: baixa
+  ajustes: []
