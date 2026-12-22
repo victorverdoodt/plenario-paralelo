@@ -1,0 +1,39 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-5086-2026
+titulo: 'PL 5086/2026: Regulamenta associações civis sem fins lucrativos com sistemas de assistência mútua'
+ementa: Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.
+resumo: O projeto estabelece um regime jurídico específico para associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social. A proposta exige vínculo associativo previsto em estatuto, como no caso de associações de classe profissional, além de custeio exclusivo por meio de contribuições dos próprios associados. Também determina que a oferta de assistência à saúde em caráter acessório a associados pessoa física e seus dependentes não descaracteriza a entidade nem a equipara a operadora de plano de saúde.
+argumentos_favor:
+- Garante segurança jurídica para que associações profissionais e entidades sem fins lucrativos ofereçam benefícios assistenciais e apoio à saúde sem serem enquadradas como planos de saúde comerciais.
+- Amplia o acesso de trabalhadores e seus dependentes a redes de proteção e assistência mútua com custos potencialmente menores, baseadas na solidariedade entre pares.
+- Preserva a autonomia organizacional e a liberdade associativa de entidades civis financiadas exclusivamente pelas contribuições de seus próprios membros.
+argumentos_contra:
+- Pode permitir a prestação de serviços de assistência à saúde à margem das regras de solvência, fiscalização e cobertura mínima exigidas pela Agência Nacional de Saúde Suplementar.
+- Expõe os associados e dependentes ao risco de insuficiência financeira ou interrupção dos benefícios assistenciais caso faltem reservas técnicas e controle atuarial rigoroso.
+- Cria assimetria regulatória em relação às operadoras de planos de saúde e seguradoras tradicionais, que precisam cumprir exigências legais e financeiras mais rígidas.
+posicao:
+  economica: 0.3
+  liberdades: -0.2
+efeitos: []
+locais: []
+temas:
+- Direito Civil e Processual Civil
+- Previdência e Assistência Social
+- Saúde
+- Trabalho e Emprego
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 5086/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643842
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172575
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f5d1de1668787c6b115b09f79aa60a960666663ad3acba05c4260925fb90e837
+  gerado_em: 2026-12-22T09:13:48Z
+  confianca: media
+  ajustes: []

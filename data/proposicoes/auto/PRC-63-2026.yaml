@@ -1,0 +1,32 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PRC-63-2026
+titulo: 'PRC 63/2026: Altera o Regimento Interno da Câmara sobre redação final e redação do vencido'
+ementa: Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições.
+resumo: De acordo com a ementa e as palavras-chave apresentadas, o projeto altera o Regimento Interno da Câmara dos Deputados para dispor sobre a elaboração e a apreciação da redação final e da redação do vencido das proposições. A redação final e a redação do vencido representam a consolidação técnica do texto aprovado antes do encaminhamento à etapa seguinte do processo legislativo. A matéria trata de procedimentos e competências envolvendo a Comissão de Constituição e Justiça e de Cidadania, comissões especiais, a Mesa Diretora, a apreciação conclusiva e o Plenário.
+argumentos_favor:
+- Defensores de ajustes no rito de redação final apontam que regras mais definidas evitam atrasos e gargalos na conclusão da tramitação de propostas já aprovadas.
+- Apoiadores de revisões regimentais argumentam que delimitar com precisão as competências de comissões, Mesa Diretora e Plenário traz maior clareza e segurança jurídica ao texto consolidado.
+argumentos_contra:
+- Críticos de alterações nesse procedimento alertam que mudanças no rito de redação final podem reduzir o espaço de revisão técnica e jurídica pelas comissões competentes.
+- Opositores a modificações regimentais desse tipo argumentam que redistribuir competências entre órgãos da Câmara pode concentrar decisões ou gerar controvérsias sobre o alcance de ajustes textuais.
+posicao: {}
+efeitos: []
+locais: []
+temas:
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PRC 63/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667396
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219354
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: c0e9b8e3e014102eff0e718c7ee4135d9a27058da762af3d25ec492c5d1fb577
+  gerado_em: 2026-12-22T09:13:48Z
+  confianca: media
+  ajustes: []

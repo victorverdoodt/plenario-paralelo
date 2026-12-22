@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-244-2026
+titulo: 'PDL 244/2026: Aprova acordo entre Brasil e Mauritânia sobre proteção de informações classificadas'
+ementa: Aprova o texto do Acordo entre a República Federativa do Brasil e a República Islâmica da Mauritânia sobre Troca e Proteção Mútua de Informações Classificadas, assinado no Rio de Janeiro, em 1º de abril de 2025.
+resumo: A proposição aprova o texto do acordo bilateral firmado entre o Brasil e a Mauritânia em abril de 2025 para regular a troca e a proteção mútua de informações classificadas. O tratado estabelece tabelas de equivalência entre os graus de sigilo dos dois países e determina que os dados compartilhados recebam o mesmo nível de proteção aplicado às informações nacionais equivalentes. O texto também define procedimentos de segurança para transmissão, acesso restrito a pessoas autorizadas e notificação em caso de violação de sigilo.
+argumentos_favor:
+- Defensores da aprovação destacam que o tratado cria a segurança jurídica necessária para viabilizar cooperações nas áreas de defesa, inteligência e tecnologia entre os dois países.
+- Argumenta-se que a definição formal de equivalência de sigilo protege dados estratégicos brasileiros compartilhados no exterior sob regras claras de reciprocidade.
+- Aponta-se que acordos desse modelo seguem padrões diplomáticos internacionais consolidados e podem abrir oportunidades para parcerias industriais no setor de defesa.
+argumentos_contra:
+- Críticos desse tipo de acordo apontam que a ampliação de regimes de sigilo bilateral pode reduzir a transparência pública e dificultar o controle social sobre ações governamentais.
+- Argumenta-se que o compartilhamento de informações sensíveis envolve riscos de segurança institucional e exige custos administrativos para fiscalização e cumprimento dos protocolos.
+- Ressalta-se que cláusulas rígidas de confidencialidade podem limitar o acesso do Poder Legislativo e da sociedade civil a informações sobre negociações estratégicas.
+posicao:
+  liberdades: 0.1
+  seguranca: 0.1
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 244/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615671
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112576
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: b230f119e43a5363979de8f6cabe8f89f9c9a1d589f9225eec194d882b95eb70
+  gerado_em: 2026-12-22T09:13:48Z
+  confianca: alta
+  ajustes: []

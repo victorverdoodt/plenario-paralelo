@@ -1,0 +1,41 @@
+# Gerado automaticamente a partir de notícias. Para corrigir, edite ou apague este arquivo.
+id: noticia-2026-12-21-stf-homologa-adiamento-do-inicio-da-reforma-tribut
+data: 2026-12-21
+titulo: STF homologa adiamento do início da reforma tributária para março de 2027
+descricao: Decisão do ministro Dias Toffoli homologou acordo entre o governo federal e entes subnacionais para adiar de 1º de janeiro para 1º de março de 2027 o início da cobrança de CBS, IBS e Imposto Seletivo. Embora pedido de destaque tenha levado o caso ao plenário físico, a decisão segue em vigor e tem impacto fiscal estimado em até R$ 11,3 bilhões nos dois meses de adiamento.
+fontes:
+- titulo: 'Reforma tributária: adiamento pode ter impacto de até R$11,3 bilhões, diz o governo (g1-economia)'
+  url: https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml
+- titulo: Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF (g1-economia)
+  url: https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml
+- titulo: Toffoli dá aval a adiamento da reforma tributária e pede confirmação do plenário do STF (folha-mercado)
+  url: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/toffoli-da-aval-a-adiamento-da-reforma-tributaria-e-pede-confirmacao-do-plenario-do-stf.shtml
+- titulo: Dino pede destaque, e STF levará reforma tributária ao plenário físico (agencia-brasil)
+  url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico
+- titulo: Dino leva julgamento sobre reforma tributária ao plenário físico; adiamento de Toffoli para março de 2027 segue valendo (g1-economia)
+  url: https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml
+- titulo: Dino leva ao plenário físico do STF ação sobre reforma tributária, mas adiamento para março segue valendo (folha-mercado)
+  url: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml
+locais: []
+efeitos:
+- indicador: carga_tributaria
+  tipo: absoluto
+  valor: -0.08
+  defasagem_dias: 11
+  duracao_dias: 59
+  persistente: false
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.08
+  defasagem_dias: 11
+  duracao_dias: 59
+  persistente: false
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/choques-noticias.md
+  prompt_sha256: 27644fc9abc3a031a1aa5f41e5190a3cca7a656402306a6a73dfd4308bae0cf3
+  entrada_sha256: 05d99479d0e3438a8be84077479aed0d8a5281c55730327897ba2dffd32c854e
+  gerado_em: 2026-12-22T09:05:33Z
+  confianca: baixa
+  ajustes: []

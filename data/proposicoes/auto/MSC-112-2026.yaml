@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MSC-112-2026
+titulo: 'MSC 112/2026: Aprova acordo internacional sobre a 15ª Conferência das Partes da Convenção sobre Espécies Migratórias'
+ementa: Acordo sobre a 15ª Reunião da Conferência das Partes da Convenção sobre a Conservação das Espécies Migratórias de Animais Silvestres, assinado em Nairóbi, Quênia, em 21 de dezembro de 2025
+resumo: Submete à apreciação legislativa o acordo referente à 15ª Reunião da Conferência das Partes da Convenção sobre a Conservação das Espécies Migratórias de Animais Silvestres, assinado em Nairóbi em dezembro de 2025. O instrumento trata dos termos diplomáticos e operacionais relacionados à realização e à participação nesse encontro internacional dedicado à cooperação para a proteção da fauna migratória.
+argumentos_favor:
+- Fortalece a cooperação internacional e o compromisso do país com a conservação da biodiversidade e das espécies migratórias.
+- Amplia a inserção diplomática em fóruns ambientais multilaterais, favorecendo parcerias técnicas, científicas e institucionais.
+- Estabelece segurança jurídica e regras claras para a organização e o funcionamento das atividades vinculadas à conferência.
+argumentos_contra:
+- Gera custos operacionais, logísticos e orçamentários ao poder público com a preparação e a participação em eventos internacionais.
+- Pode criar obrigações administrativas ou compromissos diplomáticos que reduzem a margem de discricionariedade na gestão interna.
+- Direciona esforços institucionais e financeiros para agendas multilaterais em vez de priorizar demandas domésticas imediatas.
+posicao:
+  ambiente: -0.4
+  mundo: -0.5
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Meio Ambiente e Desenvolvimento Sustentável
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MSC 112/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603342
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3084780
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 7038523ab1d60949c8f9c46171a974f9a6600ab582562ade9abee76d71edf2c1
+  gerado_em: 2026-12-22T09:13:48Z
+  confianca: media
+  ajustes: []

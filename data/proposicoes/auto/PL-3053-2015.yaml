@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-3053-2015
+titulo: 'PL 3053/2015: Inclui ressarcimento ao SUS na multa reparatória de crimes de trânsito'
+ementa: Altera a Lei nº 9.503, de 23 de setembro de 1997, que "institui o Código de Trânsito Brasileiro", para incluir na multa reparatória às vítimas de crimes de trânsito parcela indenizatória às despesas realizadas pelo Sistema Único de Saúde - SUS.
+resumo: O projeto de lei altera o Código de Trânsito Brasileiro para ampliar a composição da multa reparatória aplicada aos condenados por crimes de trânsito. Além da indenização destinada às vítimas ou a seus dependentes, a penalidade passa a incluir parcela voltada a ressarcir as despesas do Sistema Único de Saúde (SUS) com o atendimento aos feridos. A proposta busca transferir parte dos custos hospitalares e de tratamento gerados por esses delitos para o autor da infração penal.
+argumentos_favor:
+- Defensores da proposta afirmam que o ressarcimento alivia o orçamento do SUS ao recuperar recursos públicos gastos no tratamento de vítimas de crimes de trânsito.
+- Apoiadores destacam que a medida amplia a responsabilização financeira do condenado pelos danos causados à coletividade e reforça o caráter dissuasório da pena.
+- Argumenta-se que a saúde pública não deve arcar sozinha com os custos elevados de internações, cirurgias e reabilitação decorrentes de delitos no trânsito.
+argumentos_contra:
+- Críticos apontam que a reserva de parcela para o Estado pode reduzir o valor efetivamente recebido pela vítima quando o condenado possui patrimônio limitado.
+- Opositores argumentam que o SUS já é custeado por tributos pagos por toda a sociedade, o que tornaria a cobrança uma sobreposição entre responsabilidade penal e financiamento público.
+- Especialistas alertam que a necessidade de calcular e comprovar despesas hospitalares específicas pode tornar os processos criminais mais lentos e complexos.
+posicao:
+  seguranca: 0.35
+  orcamento: 0.25
+efeitos: []
+locais: []
+temas:
+- Cidades e Desenvolvimento Urbano
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 3053/2015 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1734911
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1389015
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 714498ca655954bc0676eaa36d0b2e694ce99494b0f034c7ebfd7b80c19e6c60
+  gerado_em: 2026-12-22T09:06:03Z
+  confianca: media
+  ajustes: []

@@ -1,0 +1,43 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-805-2024
+titulo: 'PL 805/2024: Altera o Código de Defesa do Consumidor para coibir a obsolescência programada e regulamentar o direito ao reparo'
+ementa: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo
+resumo: O projeto altera a Lei nº 8.078 de 1990, o Código de Defesa do Consumidor, para incluir regras voltadas a coibir a obsolescência programada e disciplinar o direito ao reparo. A proposta enquadra a redução artificial da vida útil de produtos como prática abusiva nas relações de consumo. Além disso, trata das garantias dos produtos e das condições necessárias para possibilitar o conserto de bens pelos consumidores.
+argumentos_favor:
+- Protege os consumidores contra a substituição precoce de bens duráveis, reduzindo gastos domésticos com a compra frequente de novos aparelhos e produtos.
+- Contribui para a redução do descarte de resíduos sólidos e eletrônicos no meio ambiente ao incentivar o conserto e o prolongamento da vida útil dos itens.
+- Amplia a concorrência no setor de assistência técnica ao favorecer que oficinas independentes e consumidores tenham melhores condições para realizar reparos.
+argumentos_contra:
+- Pode elevar os custos de produção, estoque de peças e conformidade regulatória para os fabricantes, com potencial repasse aos preços finais pagos pelos consumidores.
+- A exigência de disponibilização de informações técnicas e facilitação de reparos por terceiros pode gerar riscos à propriedade intelectual, à segurança e à integridade dos aparelhos.
+- Regras mais rígidas sobre durabilidade e manutenção de componentes podem reduzir a flexibilidade da indústria e desestimular o ritmo de inovação tecnológica no mercado.
+posicao:
+  economica: -0.4
+  ambiente: -0.4
+efeitos:
+- indicador: meio_ambiente
+  tipo: absoluto
+  valor: 0.1
+  defasagem_dias: 365
+  duracao_dias: 730
+  persistente: true
+locais: []
+temas:
+- Direito e Defesa do Consumidor
+- Indústria, Comércio e Serviços
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 805/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655687
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199589
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 40f58d8b8b8e2fce8e96602b676a301e4584d22b29f552e2016917aec6a60915
+  gerado_em: 2026-12-22T09:13:48Z
+  confianca: baixa
+  ajustes: []

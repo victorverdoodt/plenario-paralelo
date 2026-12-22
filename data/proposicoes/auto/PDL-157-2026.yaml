@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-157-2026
+titulo: 'PDL 157/2026: Aprova acordo entre Brasil e Finlândia sobre troca e proteção de informações classificadas'
+ementa: Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República da Finlândia sobre Troca e Proteção Mútua de Informações Classificadas, assinado em Brasília, em 24 de julho de 2024, e sua Emenda por Troca de Notas, realizada entre novembro de 2024 e abril de 2025.
+resumo: A proposta aprova o acordo bilateral firmado entre o Brasil e a Finlândia em julho de 2024, bem como sua emenda negociada entre novembro de 2024 e abril de 2025. O texto estabelece normas e níveis equivalentes de sigilo para o compartilhamento e a guarda de informações classificadas entre os dois países. Na prática, o tratado cria um marco jurídico para que órgãos governamentais e entidades autorizadas troquem dados sensíveis com proteção mútua.
+argumentos_favor:
+- Facilita a cooperação bilateral em áreas estratégicas como defesa, segurança cibernética e projetos tecnológicos ao estabelecer regras claras de sigilo.
+- Garante segurança jurídica e padrões equivalentes de proteção para informações sensíveis brasileiras compartilhadas com autoridades e empresas finlandesas.
+- Alinha o Brasil a práticas internacionais consolidadas de intercâmbio de inteligência e viabiliza parcerias industriais de maior valor tecnológico.
+argumentos_contra:
+- Pode ampliar o alcance do sigilo sobre documentos e contratos governamentais, dificultando a fiscalização parlamentar e a transparência pública.
+- Gera custos operacionais e exige adaptações administrativas de órgãos públicos para cumprir protocolos específicos de segurança acordados externamente.
+- Submete parte da gestão de informações estratégicas nacionais a compromissos diplomáticos que podem restringir o acesso público previsto na legislação interna.
+posicao:
+  liberdades: 0.1
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 157/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612008
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3104914
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: fb279bf2abc81a3547e9bd8abc895c7177611ae1b2fc0d34f3f65d03a187aced
+  gerado_em: 2026-12-22T09:13:48Z
+  confianca: alta
+  ajustes: []

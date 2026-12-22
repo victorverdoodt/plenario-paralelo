@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDL-1029-2025
+titulo: 'PDL 1029/2025: Aprova acordo entre Brasil e França sobre troca de informações classificadas'
+ementa: Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e o Governo da República Francesa, assinado em Brasília, em 28 de março de 2024.
+resumo: O projeto aprova o texto do acordo bilateral entre o Brasil e a França voltado à proteção e ao intercâmbio de informações classificadas e protegidas, assinado em março de 2024. A medida estabelece regras e procedimentos mútuos para resguardar a confidencialidade de dados compartilhados entre os dois governos. Com a aprovação legislativa, o tratado fica apto para ratificação e incorporação ao ordenamento jurídico brasileiro.
+argumentos_favor:
+- Defensores da proposta apontam que o acordo cria um marco jurídico claro e recíproco para proteger dados sensíveis compartilhados em projetos estratégicos.
+- Argumenta-se que a padronização de protocolos de sigilo facilita a cooperação bilateral com a França e reduz riscos de vazamento de informações de Estado.
+- Aponta-se também que o tratado fortalece a confiança institucional entre os dois países, viabilizando parcerias técnicas e científicas que exigem confidencialidade.
+argumentos_contra:
+- Críticos da proposta observam que a ampliação de acordos de sigilo pode reduzir a transparência pública e dificultar o controle social sobre atos governamentais.
+- Argumenta-se que compromissos internacionais de confidencialidade podem impor restrições rígidas à divulgação de dados, gerando atritos com normas internas de acesso à informação.
+- Aponta-se também que o compartilhamento de dados sensíveis com outro Estado envolve riscos operacionais e dependência de protocolos definidos fora do âmbito exclusivamente nacional.
+posicao:
+  liberdades: 0.2
+  mundo: -0.4
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Defesa e Segurança
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDL 1029/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589379
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3054706
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 1c1c246a190b58ff1d36cae6453d823e7327cae712118866a8b4cff8ee683310
+  gerado_em: 2026-12-22T09:13:48Z
+  confianca: alta
+  ajustes: []

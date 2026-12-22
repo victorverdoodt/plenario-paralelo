@@ -108,6 +108,15 @@
     "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5973"
   },
   {
+    "id": "senado:739",
+    "casa": "senado",
+    "nome": "Ciro Nogueira",
+    "partido": "PP",
+    "uf": "PI",
+    "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg",
+    "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/739"
+  },
+  {
     "id": "senado:6337",
     "casa": "senado",
     "nome": "Cleitinho",
@@ -259,15 +268,6 @@
     "uf": "RJ",
     "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg",
     "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5894"
-  },
-  {
-    "id": "senado:5900",
-    "casa": "senado",
-    "nome": "Gil Paraibano",
-    "partido": "PP",
-    "uf": "PI",
-    "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5900.jpg",
-    "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5900"
   },
   {
     "id": "senado:6008",
