@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: REC-7-2024
+titulo: 'REC 7/2024: Submete ao Plenário a apreciação do PL 10.273/2018 sobre a Taxa de Controle e Fiscalização Ambiental'
+ementa: Recurso contra a tramitação conclusiva do Projeto de Lei nº 10.273/2018, que altera a Lei nº 6.938, de 31 de agosto de 1981, que "Dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, e dá outras providências", para adequar a incidência da Taxa de Controle e Fiscalização Ambiental - TCFA.
+resumo: Conforme a ementa apresentada, a proposição é um recurso contra a tramitação conclusiva do Projeto de Lei nº 10.273/2018 nas comissões temáticas. Se aprovado, o recurso impede que o projeto avance diretamente sem passar pela votação de todos os deputados no Plenário. O projeto em questão altera a Lei nº 6.938/1981, da Política Nacional do Meio Ambiente, para adequar a incidência da Taxa de Controle e Fiscalização Ambiental (TCFA). Por se tratar de medida regimental sobre o rito de votação, a aprovação do recurso não modifica diretamente as regras tributárias ou ambientais vigentes.
+argumentos_favor:
+- Alterações na incidência da Taxa de Controle e Fiscalização Ambiental impactam a arrecadação pública e setores econômicos em todo o país, justificando o debate amplo com todos os parlamentares no Plenário.
+- A tramitação conclusiva concentra a decisão em um número restrito de integrantes das comissões, enquanto a deliberação em Plenário assegura maior representatividade democrática e visibilidade ao processo.
+- Levar o texto ao Plenário abre oportunidade para discutir emendas e aperfeiçoamentos caso existam divergências técnicas ou jurídicas não superadas na etapa das comissões.
+argumentos_contra:
+- O projeto já recebeu análise técnica e política aprofundada nas comissões temáticas competentes, formadas por parlamentares dedicados aos temas envolvidos.
+- O envio da matéria ao Plenário tende a prolongar sua tramitação diante da pauta extensa da Casa, atrasando a definição sobre a adequação da taxa prevista no projeto.
+- A apreciação conclusiva nas comissões é um mecanismo regimental criado para garantir eficiência e celeridade ao processo legislativo sem sobrecarregar a pauta do Plenário.
+posicao: {}
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: REC 7/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428615
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2411549
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 939277bfc21653b9db40880a9b11ad69535e81c0b135115c8ab8df4c86424a2b
+  gerado_em: 2026-12-23T09:20:19Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,34 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PDC-64-2015
+titulo: 'PDC 64/2015: Aprova o Estatuto atualizado do Comitê Internacional de Medicina Militar'
+ementa: Aprova o texto do Estatuto do Comitê Internacional de Medicina Militar (CIMM), atualizado em 5 de outubro de 2009.
+resumo: A proposta aprova o texto revisado em 2009 do Estatuto do Comitê Internacional de Medicina Militar (CIMM). O CIMM é uma organização intergovernamental voltada à cooperação técnica e científica entre os serviços de saúde das forças armadas dos países-membros. A aprovação legislativa é o procedimento constitucional necessário para que o Brasil incorpore internamente a atualização do acordo internacional.
+argumentos_favor:
+- Defensores argumentam que a ratificação do estatuto atualizado facilita o intercâmbio científico, o treinamento médico e a cooperação em missões humanitárias e de paz.
+- Apoiadores destacam que manter a adesão às normas revisadas garante a continuidade da participação plena do Brasil nas decisões e atividades técnicas do organismo internacional.
+argumentos_contra:
+- Críticos apontam que a manutenção de vínculos com organismos internacionais pode gerar custos financeiros e administrativos adicionais que deveriam priorizar demandas internas de saúde.
+- Opositores ponderam que a incorporação de estatutos internacionais exige atenção quanto a obrigações institucionais futuras e à preservação da autonomia operacional nacional.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Relações Internacionais e Comércio Exterior
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PDC 64/2015 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1230281
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1330832
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6e4a5feabca206de8230cb08dbdb94b9b592b8131073e1dd46898cb5e9f35947
+  gerado_em: 2026-12-23T09:20:19Z
+  confianca: alta
+  ajustes: []

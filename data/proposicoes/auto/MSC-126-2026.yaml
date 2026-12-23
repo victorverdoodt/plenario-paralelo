@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MSC-126-2026
+titulo: 'MSC 126/2026: Submete ao Congresso emendas ao Acordo da Organização Internacional do Açúcar'
+ementa: Submete à consideração do Congresso Nacional as emendas ao texto do Acordo constitutivo da Organização Internacional do Açúcar (OIAçúcar), particularmente sobre os Artigos 1º, 23, 25, 32, 33 e 34, aprovadas na 59ª Sessão do Conselho Internacional do Açúcar, em Londres, em 26 de novembro de 2021.
+resumo: A mensagem encaminha ao Congresso Nacional, para análise e eventual ratificação, as emendas ao texto do Acordo Internacional do Açúcar aprovadas em 2021 na 59ª Sessão do Conselho Internacional do Açúcar, em Londres. As modificações abrangem os artigos 1º, 23, 25, 32, 33 e 34 do acordo constitutivo da Organização Internacional do Açúcar (OIAçúcar). A deliberação legislativa é necessária para que o Brasil incorpore formalmente as atualizações normativas e administrativas do organismo internacional.
+argumentos_favor:
+- Defensores apontam que a ratificação das emendas mantém o Brasil alinhado às normas internacionais do setor açucareiro, preservando a influência do país como grande produtor e exportador mundial.
+- Apoiadores destacam que a participação ativa em organismos multilaterais fortalece a cooperação técnica, a transparência de dados de mercado e o diálogo comercial entre países produtores e consumidores.
+- Argumenta-se que aprovar as atualizações evita a defasagem institucional do país e assegura a continuidade plena dos direitos de voto e representação brasileira na OIAçúcar.
+argumentos_contra:
+- Críticos questionam se revisões nas regras administrativas e nos critérios de contribuição podem aumentar os custos financeiros assumidos pelo Brasil para manter sua participação no organismo.
+- Opositores avaliam que novos compromissos em fóruns multilaterais podem restringir a flexibilidade regulatória e comercial do país na condução de políticas próprias para o setor.
+- Argumenta-se que a manutenção de estruturas diplomáticas em acordos de commodities gera despesas públicas recorrentes com retorno econômico direto incerto para os produtores nacionais.
+posicao:
+  mundo: -0.3
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MSC 126/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604172
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3087005
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d8eea6bdc02ccc5e5d8b09cbc797ea31e451803a84c8fc813472efdbf4b46384
+  gerado_em: 2026-12-23T09:20:19Z
+  confianca: alta
+  ajustes: []

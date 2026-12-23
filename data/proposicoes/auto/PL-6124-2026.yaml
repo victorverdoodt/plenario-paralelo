@@ -1,0 +1,37 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-6124-2026
+titulo: 'PL 6124/2026: Permite a circulação de tratores e máquinas agrícolas em vias sob condições específicas'
+ementa: Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para permitir a circulação de tratores e máquinas agrícolas, sob condições específicas.
+resumo: A proposta altera a Lei nº 9.503 de 1997, o Código de Trânsito Brasileiro, para autorizar o trânsito de tratores e máquinas agrícolas nas vias públicas mediante o atendimento de critérios definidos em lei. O texto busca regulamentar o deslocamento desses equipamentos fora dos limites das propriedades rurais. Com a mudança, a circulação passa a ser permitida desde que respeitadas as exigências operacionais e de segurança estabelecidas.
+argumentos_favor:
+- Reduz custos logísticos e operacionais para produtores rurais ao dispensar o transporte de máquinas por caminhões-prancha em deslocamentos curtos entre lavouras ou até oficinas.
+- Adequa a legislação de trânsito à realidade da infraestrutura rural, oferecendo segurança jurídica para o uso de estradas vicinais e pequenos trechos rodoviários.
+- Condiciona a autorização ao cumprimento de regras específicas, buscando equilibrar a necessidade de escoamento e manutenção agrícola com medidas de proteção viária.
+argumentos_contra:
+- Eleva o risco de colisões e acidentes graves em rodovias devido à baixa velocidade de deslocamento, à menor visibilidade e às dimensões específicas das máquinas agrícolas.
+- Pode acelerar a deterioração do asfalto e da sinalização horizontal de vias que não foram dimensionadas para suportar o peso e a rodagem de equipamentos pesados do campo.
+- Cria exceções às normas gerais de circulação e habilitação do Código de Trânsito, o que pode dificultar a fiscalização e reduzir a padronização da segurança viária.
+posicao:
+  economica: 0.2
+  ambiente: 0.2
+efeitos: []
+locais: []
+temas:
+- Agricultura, Pecuária, Pesca e Extrativismo
+- Cidades e Desenvolvimento Urbano
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 6124/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2155928
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1608410
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 3c0253a680ad2c0ba174d5c11de2769bea13c71e5c85292fea04523cd4deb61a
+  gerado_em: 2026-12-23T09:20:19Z
+  confianca: media
+  ajustes: []

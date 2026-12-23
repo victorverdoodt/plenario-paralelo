@@ -1,0 +1,40 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MSC-914-2025
+titulo: 'MSC 914/2025: Aprova o Acordo de Sede entre o Brasil e a ONU para a realizacao da COP30'
+ementa: Submete à Consideração do Congresso Nacional o texto do Acordo entre o Governo da República Federativa do Brasil e o Secretariado da Convenção-Quadro das Nações Unidas sobre Mudança do Clima, do Protocolo de Quioto e do Acordo de Paris sobre a Trigésima Sessão da Conferência das Partes na Convenção-Quadro das Nações Unidas sobre Mudança do Clima, a Vigésima Sessão da Conferência das Partes servindo como Reunião das Partes no Protocolo de Quioto, a Sétima Sessão da Conferência das Partes servindo como Reunião das Partes no Acordo de Paris, das Sessões dos Órgãos Subsidiários e Outras Reuniões da UNFCCC, também chamado de Acordo de Sede da COP30, assinado em Bonn, Alemanha, em 20 de junho de 2025.
+resumo: A proposicao submete ao Congresso Nacional o texto do Acordo de Sede da COP30, firmado em junho de 2025 entre o governo brasileiro e o Secretariado da Convencao-Quadro das Nacoes Unidas sobre Mudanca do Clima. O tratado estabelece as regras juridicas, operacionais e diplomaticas necessarias para que o Brasil receba a conferencia climatica e suas reunioes paralelas. Entre os pontos tratados estao a definicao de responsabilidades logisticas do pais anfitriao, isencoes temporarias e imunidades aplicaveis ao evento.
+argumentos_favor:
+- Defensores do acordo apontam que a ratificacao garante a seguranca juridica exigida pela ONU para sediar a conferencia, fortalecendo o papel diplomatico do Brasil nas negociacoes climaticas internacionais.
+- Apoiadores destacam que sediar o evento atrai delegacoes estrangeiras, investimentos e projetos de cooperacao ambiental, alem de impulsionar o setor de servicos e o turismo.
+- Proponentes afirmam que o cumprimento das regras padrao de acesso, logistica e protecao diplomatica assegura a participacao ampla de representantes governamentais, cientistas e sociedade civil.
+argumentos_contra:
+- Criticos questionam os gastos publicos necessarios para cumprir as obrigacoes de infraestrutura, seguranca e operacao do evento, bem como o impacto de isencoes tributarias concedidas durante a conferencia.
+- Opositores argumentam que a concessao de privilegios e imunidades diplomaticas amplas a participantes e organismos internacionais reduz o alcance da jurisdicao nacional durante o periodo do encontro.
+- Setores contrarios avaliam que a realizacao de conferencias climaticas multilaterais no pais pode ampliar pressoes externas sobre a soberania nacional e sobre cadeias produtivas brasileiras.
+posicao:
+  ambiente: -0.3
+  mundo: -0.6
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Administração Pública
+- Comunicações
+- Meio Ambiente e Desenvolvimento Sustentável
+- Relações Internacionais e Comércio Exterior
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MSC 914/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2535455
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2955479
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: ad205807a7fbe4ad138e9d91b0a5a41883e591c73789ecc505f9273b47fab2bd
+  gerado_em: 2026-12-23T09:20:19Z
+  confianca: media
+  ajustes: []

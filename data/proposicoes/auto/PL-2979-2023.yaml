@@ -1,0 +1,38 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-2979-2023
+titulo: 'PL 2979/2023: Cria a Campanha Nacional Pró-Ensino de Educação Financeira e o selo Escola Amiga da Educação Financeira'
+ementa: Dispõe sobre a Campanha Nacional Pró Ensino de Educação Financeira nas escolas do ensino fundamental e do ensino médio, das redes públicas e privadas, estabelecidas no território nacional,  institui  o  Selo da “Escola Amiga da Educação Financeira”, e dá outras providências.
+resumo: A proposta institui a Campanha Nacional Pró-Ensino de Educação Financeira voltada a escolas públicas e privadas dos ensinos fundamental e médio em todo o país. O texto prevê a inclusão da educação financeira como tema transversal nos currículos escolares, por meio de atividades presenciais ou a distância, em complemento à formação docente. Também cria o selo Escola Amiga da Educação Financeira, a ser concedido pelo Ministério da Educação às instituições que aderirem à campanha.
+argumentos_favor:
+- Prepara estudantes para lidar com orçamento pessoal, poupança e crédito, contribuindo para reduzir o endividamento das famílias no futuro.
+- Estimula a adesão voluntária das escolas por meio de reconhecimento institucional e fortalece a capacitação de professores para tratar do tema.
+- Permite atividades presenciais ou a distância, oferecendo flexibilidade para adaptação às diferentes realidades das redes pública e privada.
+argumentos_contra:
+- A educação financeira já integra os temas transversais da Base Nacional Comum Curricular, o que pode tornar a nova campanha redundante.
+- A criação de campanhas e selos gera demandas administrativas ao Ministério da Educação sem garantir recursos adicionais para a efetiva formação docente.
+- A inclusão de novas frentes temáticas pode sobrecarregar a rotina escolar em redes que enfrentam dificuldades na aprendizagem das disciplinas básicas.
+posicao:
+  economica: 0.1
+  federacao: -0.2
+  orcamento: -0.1
+efeitos: []
+locais: []
+temas:
+- Educação
+- Homenagens e Datas Comemorativas
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 2979/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368275
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2285636
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 46415014b10a505b5407fa4a4bfc4edfd24397b68208c339d24a6142c0edf464
+  gerado_em: 2026-12-23T09:20:19Z
+  confianca: media
+  ajustes: []
