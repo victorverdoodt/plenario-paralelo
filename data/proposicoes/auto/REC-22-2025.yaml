@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: REC-22-2025
+titulo: 'REC 22/2025: Submete o substitutivo do PL 3.640/2023 à votação do Plenário da Câmara'
+ementa: Interpõe recurso contra a apreciação conclusiva do substitutivo do Projeto de Lei nº 3.640, de 2023, pela Comissão de Constituição, Justiça e Cidadania da Câmara dos Deputados.
+resumo: Este recurso solicita que o substitutivo do Projeto de Lei nº 3.640 de 2023, aprovado em caráter conclusivo pela Comissão de Constituição, Justiça e Cidadania (CCJ), seja levado à votação no Plenário da Câmara dos Deputados. Na apreciação conclusiva, o texto aprovado na comissão segue diretamente para a etapa seguinte sem passar pelo Plenário, salvo se houver recurso regimental. Caso o recurso seja acolhido, a decisão final da Câmara passa a depender do voto do conjunto dos deputados em sessão plenária.
+argumentos_favor:
+- Levar a proposta ao Plenário permite que todos os deputados participem da decisão, ampliando a representatividade democrática do resultado.
+- O debate em sessão plenária confere maior visibilidade pública e transparência à análise de mudanças aprovadas no âmbito da comissão.
+- A votação pelo conjunto da Casa possibilita a apresentação de destaques e ajustes adicionais antes que o texto conclua sua tramitação na Câmara.
+argumentos_contra:
+- A apreciação conclusiva nas comissões tem como objetivo dar agilidade ao processo legislativo, evitando a sobrecarga da pauta do Plenário.
+- A Comissão de Constituição, Justiça e Cidadania já realizou o exame técnico e político do substitutivo, tornando repetitiva uma nova deliberação geral.
+- Remeter o projeto ao Plenário pode atrasar a tramitação da matéria e adiar uma decisão legislativa já amadurecida no colegiado.
+posicao: {}
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: REC 22/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2571484
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3021611
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: a91994263baa42df4d9af4bf5eaccdc382dfa85f2285e6d932040bce5f02f6c7
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: alta
+  ajustes: []

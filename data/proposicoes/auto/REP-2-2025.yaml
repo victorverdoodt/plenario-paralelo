@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: REP-2-2025
+titulo: 'REP 2/2025: Instaura representação disciplinar contra deputada federal após condenação criminal definitiva'
+ementa: Representa em desfavor da Senhora Deputada CARLA ZAMBELLI, em razão de condenação criminal transitada em julgado.
+resumo: A proposição apresenta representação disciplinar contra uma deputada federal perante a Câmara dos Deputados. O pedido fundamenta-se na existência de condenação criminal transitada em julgado proferida pelo Supremo Tribunal Federal. Caso seja admitida e aprovada nas instâncias regimentais da Casa, a representação pode resultar na aplicação de sanções disciplinares, incluindo a perda do mandato parlamentar.
+argumentos_favor:
+- A permanência no cargo de parlamentar com condenação criminal definitiva compromete o decoro parlamentar e a credibilidade do Poder Legislativo.
+- O cumprimento efetivo de decisões transitadas em julgado do Supremo Tribunal Federal reforça a igualdade de todos perante a lei e combate a percepção de impunidade.
+- A Constituição e o Regimento Interno preveem a responsabilização disciplinar de parlamentares condenados definitivamente, cabendo à Câmara exercer seu dever institucional.
+argumentos_contra:
+- A decisão sobre a perda de mandato cabe politicamente à Câmara dos Deputados, devendo-se preservar a independência do Legislativo e a representação conferida pelo voto popular.
+- O processo disciplinar deve assegurar rigorosamente o contraditório, a ampla defesa e a avaliação proporcional antes da aplicação da penalidade máxima de cassação.
+- A imposição automática de efeitos sobre mandatos eletivos a partir de decisões judiciais exige cautela parlamentar para evitar interferências no equilíbrio entre os Poderes.
+posicao:
+  seguranca: 0.2
+efeitos: []
+locais: []
+temas:
+- Processo Legislativo e Atuação Parlamentar
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: REP 2/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525122
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2934633
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f7c1d30949fe54f4dfab0cc0b4b88aa713822b4558dcbd749da11eb8fc07588d
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: alta
+  ajustes: []

@@ -1,0 +1,41 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: PL-4558-2019
+titulo: 'PL 4558/2019: Institui direitos, tratamento no SUS e benefícios para pessoas com sequelas de queimaduras'
+ementa: >-
+  Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências.
+
+
+  NOVA EMENTA: Dispõe sobre a atenção e os direitos das pessoas vitimadas por queimaduras.
+resumo: A proposta dispõe sobre a atenção integral e os direitos das pessoas vitimadas por queimaduras. Prevê a garantia de tratamento multidisciplinar no Sistema Único de Saúde (SUS) e ações voltadas à inserção e reinserção no mercado de trabalho. Também trata da concessão de benefícios fiscais e da gratuidade no transporte público para esse público.
+argumentos_favor:
+- Defensores afirmam que a medida assegura atendimento multidisciplinar contínuo no SUS para a reabilitação física e psicológica de pacientes com sequelas.
+- Proponentes destacam que a gratuidade no transporte público e o estímulo à contratação facilitam a recuperação clínica e a reinserção socioeconômica.
+- Apoiadores apontam que o reconhecimento legal dessas garantias reduz o impacto financeiro sobre famílias que enfrentam tratamentos longos e complexos.
+argumentos_contra:
+- Críticos argumentam que a proposta cria obrigações de gasto e renúncias fiscais sem detalhar fontes de custeio ou impactos no orçamento público.
+- Opositores apontam que a gratuidade no transporte público pode pressionar tarifas ou gerar sobreposição com regras já existentes para pessoas com deficiência.
+- Gestores contrários avaliam que a criação de políticas segmentadas por agravo específico pode dificultar a alocação equitativa de recursos no SUS.
+posicao:
+  distribuicao: -0.2
+  orcamento: -0.3
+efeitos: []
+locais: []
+temas:
+- Direitos Humanos e Minorias
+- Saúde
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: PL 4558/2019 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2215994
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1792898
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 477ab60a3f65800ac8d027f9cb3b2884b1a556c6e2f3ad03d7a6d945ef62d15c
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: media
+  ajustes: []

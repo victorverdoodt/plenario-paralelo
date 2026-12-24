@@ -1,0 +1,29 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: OBJ-3-2025
+titulo: 'OBJ 3/2025: Elege membro para compor o Conselho Nacional do Ministério Público'
+ementa: Eleição para Membro do Conselho Nacional do Ministério Público
+resumo: Trata-se de procedimento eleitoral para escolher um integrante do Conselho Nacional do Ministério Público (CNMP). O colegiado é responsável pela fiscalização administrativa, financeira e disciplinar do Ministério Público em âmbito nacional. A escolha busca preencher vaga prevista constitucionalmente, mantendo o quórum e a representatividade do órgão.
+argumentos_favor:
+- Defensores da medida destacam que o preenchimento regular das vagas garante a continuidade do controle externo sobre a atuação administrativa e financeira do Ministério Público.
+- Argumenta-se também que a escolha por representantes eleitos assegura legitimidade democrática e pluralidade ao colegiado, evitando atrasos em processos disciplinares.
+argumentos_contra:
+- Críticos do formato apontam que a eleição conduzida no ambiente legislativo pode expor a composição do órgão fiscalizador a disputas e acordos político-partidários.
+- Sustenta-se ainda que o processo carece de mecanismos mais amplos de participação direta da sociedade e de critérios públicos mais rígidos de avaliação técnica.
+posicao: {}
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: OBJ 3/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576395
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6ece87cd7c0444bffc0133fefce2975120847e8eb72819d67f6dd3e7db37cc84
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: alta
+  ajustes: []

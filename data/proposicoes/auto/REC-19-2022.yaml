@@ -1,0 +1,31 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: REC-19-2022
+titulo: 'REC 19/2022: Submete ao Plenário o Projeto de Lei nº 3.083 de 2019 sobre penhora de faturamento na CLT'
+ementa: Recurso contra poder conclusivo das comissões do Projeto de Lei nº 3.083, de 2019, de autoria do Deputado Marcos Pereira - REPUBLICANOS/SP, que “altera os arts. 642- A e 883 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-lei nº 5.452, de 1º de maio de 1943, para dispor sobre a penhora sobre o faturamento da empresa.”
+resumo: Este recurso solicita que o Projeto de Lei nº 3.083 de 2019 seja votado pelo Plenário da Câmara dos Deputados, retirando o poder de decisão final apenas das comissões temáticas. A proposta original altera os artigos 642-A e 883 da Consolidação das Leis do Trabalho para tratar da penhora sobre o faturamento das empresas em execuções trabalhistas. A aprovação do recurso não altera a legislação diretamente, mas obriga que o mérito do projeto seja discutido e votado pelo conjunto dos parlamentares.
+argumentos_favor:
+- Defensores do recurso sustentam que mudanças nas regras de penhora sobre faturamento impactam empresas e trabalhadores em todo o país, justificando o debate no Plenário.
+- Apoiadores afirmam que a deliberação em Plenário amplia a legitimidade democrática e permite que todos os deputados apresentem emendas e participem da decisão.
+argumentos_contra:
+- Opositores ao recurso apontam que o mérito da proposta já foi analisado de forma técnica e detalhada pelas comissões competentes, dispensando nova votação.
+- Críticos destacam que levar o texto ao Plenário atrasa a conclusão do processo legislativo sobre o tema e contribui para o congestionamento da pauta de votações.
+posicao: {}
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: REC 19/2022 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332871
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2199053
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: d2468d9658f27cb3e6062ae2857b0d9a0c1f65696b495eb64fa7066bfd9e6021
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: alta
+  ajustes: []

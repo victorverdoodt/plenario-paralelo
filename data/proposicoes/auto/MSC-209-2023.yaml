@@ -1,0 +1,49 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: MSC-209-2023
+titulo: 'MSC 209/2023: Aprova o texto do Acordo de Escazú sobre acesso à informação, participação e justiça ambiental'
+ementa: Nos termos do disposto no art. 49, inciso I, combinado com o art. 84, inciso VIII, da Constituição, submeto à elevada consideração de Vossas Excelências, acompanhado de Exposição de Motivos Interministerial do Senhor Ministro das Relações Exteriores, da Senhora Ministra de Estado Meio Ambiente e Mudança do Clima, do Senhor Ministro de Estado dos Direitos Humanos e da Cidadania, e da Senhora Ministra de Estado dos Povos Indígenas, o texto do Acordo Regional sobre Acesso à Informação, Participação Pública e Acesso à Justiça em Assuntos Ambientais na América Latina e no Caribe (“Acordo de Escazú”), assinado em Nova York, em 27 de setembro de 2018.
+resumo: A proposição submete ao Congresso Nacional o Acordo Regional sobre Acesso à Informação, Participação Pública e Acesso à Justiça em Assuntos Ambientais na América Latina e no Caribe, conhecido como Acordo de Escazú. O tratado estabelece compromissos para que os países signatários garantam transparência de dados ambientais, participação da sociedade em processos decisórios e acesso a mecanismos judiciais nessa área. Também prevê medidas para a proteção de defensores dos direitos humanos em questões ambientais. Caso seja aprovado pelo Legislativo e promulgado, o acordo passa a integrar o ordenamento jurídico brasileiro.
+argumentos_favor:
+- Amplia a transparência pública e o acesso dos cidadãos a dados ambientais, fortalecendo a fiscalização social e a prevenção de danos ecológicos.
+- Estabelece diretrizes específicas para proteger defensores ambientais, líderes comunitários e povos tradicionais em regiões marcadas por conflitos fundiários e socioambientais.
+- Alinha o país a padrões internacionais de governança ambiental, o que pode fortalecer a imagem externa e facilitar o acesso a mercados e investimentos sustentáveis.
+argumentos_contra:
+- Pode ampliar a judicialização e atrasar a aprovação de obras de infraestrutura, projetos energéticos e atividades produtivas devido à criação de novas exigências procedimentais.
+- Impõe obrigações operacionais de transparência e proteção que podem gerar custos adicionais ao Estado e sobreposição com a legislação ambiental e de acesso à informação já vigente no país.
+- Vincula a política ambiental brasileira a compromissos regionais e mecanismos externos de acompanhamento, reduzindo a margem de autonomia regulatória nacional.
+posicao:
+  liberdades: -0.3
+  ambiente: -0.6
+  mundo: -0.6
+  decisao: -0.3
+efeitos:
+- indicador: meio_ambiente
+  tipo: relativo
+  valor: 0.01
+  defasagem_dias: 365
+  duracao_dias: 1095
+  persistente: true
+- indicador: liberdades
+  tipo: absoluto
+  valor: 0.3
+  defasagem_dias: 180
+  duracao_dias: 730
+  persistente: true
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: MSC 209/2023 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362125
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2272323
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f12813111048015de3d2f3a2f0a74f80a8d40bd0358abf02b76505b509771f41
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: baixa
+  ajustes: []

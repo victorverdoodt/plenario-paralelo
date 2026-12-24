@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: REC-5-2024
+titulo: 'REC 5/2024: Submete ao Plenário a análise do PL 364 de 2019 sobre Campos de Altitude na Mata Atlântica'
+ementa: Recorre contra apreciação conclusiva ao PL 364 de 2019, que “Dispõe sobre a utilização e proteção da vegetação nativa dos Campos de Altitude associados ou abrangidos pelo bioma Mata Atlântica.”
+resumo: A proposição apresenta recurso contra a apreciação conclusiva realizada pelas comissões sobre o Projeto de Lei 364 de 2019, que trata do uso e da proteção da vegetação nativa dos Campos de Altitude associados ou abrangidos pelo bioma Mata Atlântica. Caso o recurso seja aprovado, o projeto deixa de seguir diretamente após a decisão das comissões e passa a exigir votação pelo conjunto dos deputados no Plenário da Câmara. A medida tem caráter regimental e não altera, por si só, o conteúdo da legislação ambiental vigente.
+argumentos_favor:
+- Defensores do recurso afirmam que matérias com repercussão ambiental e fundiária relevante devem ser decididas por todo o Plenário, e não apenas em comissões temáticas.
+- Apoiadores destacam que a deliberação em Plenário amplia a transparência, a participação de todas as bancadas e a visibilidade pública do debate legislativo.
+- Argumenta-se ainda que levar o texto ao Plenário permite a apresentação de destaques e aperfeiçoamentos antes do encerramento da tramitação na Câmara.
+argumentos_contra:
+- Opositores ao recurso sustentam que o projeto já passou por análise técnica e debate suficiente nas comissões competentes, dispensando nova votação em Plenário.
+- Críticos apontam que a remessa ao Plenário pode prolongar a tramitação da proposta e manter incertezas regulatórias sobre o uso das áreas abrangidas.
+- Defende-se que o rito de apreciação conclusiva existe para dar eficiência ao processo legislativo e evitar a sobrecarga da pauta do Plenário.
+posicao: {}
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: REC 5/2024 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422887
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2398458
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 6d8ee1ce1d30d5e81cd23bbd6f08ffd91a0903ec4a0887122eb84c162450221c
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: alta
+  ajustes: []

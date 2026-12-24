@@ -2,7 +2,7 @@
 # tendencia: para onde o indicador anda sem empurrão (o que o modelo ainda não explica).
 # escala_exogenas: multiplica as elasticidades das exógenas desse indicador no cenário.
 # erro_*: raiz do erro quadrático médio, na unidade do indicador. erro_validacao: últimos meses, calibrando sem eles.
-gerado_em: 2026-12-23T09:20:45Z
+gerado_em: 2026-12-24T09:13:48Z
 motor: 0.1.0
 metodo: grade de escala (0 a 3) e reversão, tendência por mínimos quadrados; penalidade leve para escala 1 e tendência inicial
 inicio: 2025-02-01
@@ -50,15 +50,15 @@ indicadores:
     data_final: 2026-11-30
   meio_ambiente:
     serie: focos_queimadas
-    tendencia: 50.7047
+    tendencia: 50.7027
     reversao: 0.01
     escala_exogenas: 0.7
     pontos: 23
-    erro_antes: 1.0543
-    erro_depois: 0.503
-    erro_validacao: 0.4131
+    erro_antes: 1.0566
+    erro_depois: 0.5044
+    erro_validacao: 0.422
     pontos_validacao: 6
-    final_simulado: 54.7147
+    final_simulado: 54.7388
     final_real: 54.2483
     data_final: 2026-12-31
   seguranca:

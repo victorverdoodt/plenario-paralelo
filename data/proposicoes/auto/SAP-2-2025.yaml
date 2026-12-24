@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: SAP-2-2025
+titulo: 'SAP 2/2025: Susta o andamento da ação penal contra o deputado Gustavo Gayer no STF'
+ementa: REQUERIMENTO DE INSTAURAÇÃO, POR INICIATIVA DE PARTIDO POLÍTICO COM REPRESENTAÇÃO NA CÂMARA DOS DEPUTADOS, NOS TERMOS DO ART. 53, § 30 DA CONSTITUIÇÃO FEDERAL, DE PROPOSIÇÃO PARA QUE A CASA LEGISLATIVA DELIBERE ACERCA DA SUSTAÇÃO DA AÇÃO PENAL INAUGURADA COM O RECEBIMENTO DE DENÚNCIA, PELA PRIMEIRA TURMA DO SUPREMO TRIBUNAL FEDERAL, CONTRA O DEPUTADO GUSTAVO GAYER MACHADO DE ARAÚJO (PL/GO), NO ÂMBITO DA PET 10.972 (AP 2652).
+resumo: A proposta submete à Câmara dos Deputados a sustação da ação penal instaurada após o recebimento de denúncia pela Primeira Turma do Supremo Tribunal Federal contra o deputado federal Gustavo Gayer, no âmbito da PET 10.972 (AP 2652). O pedido é formulado por partido político com representação na Casa, com base no artigo 53, parágrafo 3º, da Constituição Federal. Caso seja aprovada, a sustação suspende o curso do processo criminal e a contagem da prescrição enquanto durar o mandato parlamentar.
+argumentos_favor:
+- Defensores da proposta afirmam que a sustação é um mecanismo constitucional legítimo para proteger o livre exercício do mandato parlamentar contra eventuais interferências de outros Poderes.
+- Apoiadores argumentam que a medida preserva as prerrogativas institucionais da Câmara dos Deputados e assegura que parlamentares atuem sem receio de constrangimentos judiciais durante o mandato.
+- Sustenta-se que a suspensão não extingue a acusação, apenas adia o julgamento para o término do mandato, buscando equilibrar a independência legislativa com a apuração judicial futura.
+argumentos_contra:
+- Críticos da proposta argumentam que a prerrogativa constitucional não deve ser utilizada para interromper o andamento regular de ações penais já recebidas pelo Supremo Tribunal Federal.
+- Opositores afirmam que suspender o processo judicial fere o princípio republicano da igualdade perante a lei, criando tratamento diferenciado para agentes políticos em relação aos demais cidadãos.
+- Sustenta-se que a interrupção da ação penal enfraquece a responsabilização pública de parlamentares e pode reduzir a confiança da população nas instituições democráticas e na Justiça.
+posicao:
+  liberdades: -0.2
+  seguranca: -0.3
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: SAP 2/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564763
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3008081
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: f98d573e9e8d1cb8b5d39022a286439c84572d02a17b9d2dd6563cb6e0d4ec40
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: alta
+  ajustes: []

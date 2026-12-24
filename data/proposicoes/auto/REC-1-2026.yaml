@@ -1,0 +1,33 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: REC-1-2026
+titulo: 'REC 1/2026: Submete ao plenário o projeto que revoga a Lei de Alienação Parental'
+ementa: Recurso contra parecer terminativo ao Projeto de Lei nº 2812, de 2022, que revoga a Lei nº 12.318, de 26 de agosto de 2010 (Lei de Alienação Parental).
+resumo: O recurso solicita que o Projeto de Lei nº 2812, de 2022, seja levado à votação em plenário, impedindo que sua tramitação se encerre por decisão terminativa em comissão. O projeto em questão propõe a revogação integral da Lei nº 12.318, de 2010, conhecida como Lei de Alienação Parental. Com a aprovação do recurso, todos os parlamentares da Casa passam a poder debater e decidir sobre a manutenção ou a revogação da norma.
+argumentos_favor:
+- Amplia a legitimidade democrática ao permitir que um tema sensível de direito de família seja decidido por todo o plenário, e não apenas por uma comissão.
+- Garante a continuidade do debate sobre críticas de entidades e especialistas que apontam o uso inadequado da lei contra mães e vítimas de violência doméstica.
+- Evita o encerramento antecipado de uma discussão de grande impacto social, permitindo a apresentação de emendas ou novos argumentos em plenário.
+argumentos_contra:
+- Prolonga a tramitação e gera insegurança jurídica sobre uma norma vigente desde 2010, mantendo indefinido o futuro das regras de guarda e convivência familiar.
+- Desconsidera a análise técnica e especializada já concluída pelas comissões competentes, sobrecarregando a pauta do plenário com matéria já examinada.
+- Reabre o risco de revogação total de uma legislação que, segundo defensores da norma, protege crianças e adolescentes contra manipulações em disputas judiciais.
+posicao: {}
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: REC 1/2026 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600339
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077620
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 953fde32522042e08ea259a1e829c5721a198a1e925a0e42c6370b32e469997b
+  gerado_em: 2026-12-24T09:13:22Z
+  confianca: alta
+  ajustes: []
