@@ -1881,6 +1881,15 @@
     "url": "https://www.camara.leg.br/deputados/204394"
   },
   {
+    "id": "camara:74383",
+    "casa": "camara",
+    "nome": "Giacobo",
+    "partido": "PSD",
+    "uf": "PR",
+    "foto": "https://www.camara.leg.br/internet/deputado/bandep/74383.jpg",
+    "url": "https://www.camara.leg.br/deputados/74383"
+  },
+  {
     "id": "camara:204491",
     "casa": "camara",
     "nome": "Gilberto Abramo",
@@ -2158,15 +2167,6 @@
     "uf": "AL",
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/204436.jpg",
     "url": "https://www.camara.leg.br/deputados/204436"
-  },
-  {
-    "id": "camara:225846",
-    "casa": "camara",
-    "nome": "Itamar Paim",
-    "partido": "PL",
-    "uf": "PR",
-    "foto": "https://www.camara.leg.br/internet/deputado/bandep/225846.jpg",
-    "url": "https://www.camara.leg.br/deputados/225846"
   },
   {
     "id": "camara:220696",
