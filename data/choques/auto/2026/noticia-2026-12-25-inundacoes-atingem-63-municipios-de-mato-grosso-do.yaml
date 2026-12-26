@@ -1,0 +1,32 @@
+# Gerado automaticamente a partir de notícias. Para corrigir, edite ou apague este arquivo.
+id: noticia-2026-12-25-inundacoes-atingem-63-municipios-de-mato-grosso-do
+data: 2026-12-25
+titulo: Inundações atingem 63 municípios de Mato Grosso do Sul
+descricao: Chuvas intensas causaram inundações em ao menos 63 dos 79 municípios de Mato Grosso do Sul, com duas mortes confirmadas em Fátima do Sul e desabrigados atendidos pelos municípios. O evento reduz temporariamente a produtividade e a capacidade de atendimento dos serviços públicos no estado.
+fontes:
+- titulo: Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas (agencia-brasil)
+  url: https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas
+locais:
+- MS
+efeitos:
+- indicador: produtividade
+  tipo: relativo
+  valor: -0.005
+  defasagem_dias: 0
+  duracao_dias: 15
+  persistente: false
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: -0.3
+  defasagem_dias: 0
+  duracao_dias: 15
+  persistente: false
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/choques-noticias.md
+  prompt_sha256: 27644fc9abc3a031a1aa5f41e5190a3cca7a656402306a6a73dfd4308bae0cf3
+  entrada_sha256: 76874e51728a018a32803961c9901534780bf3639bf8c71f525c4273ddff36eb
+  gerado_em: 2026-12-26T09:19:17Z
+  confianca: baixa
+  ajustes: []

@@ -1,0 +1,35 @@
+# Catalogada automaticamente, às cegas (sem autor nem partido). Para corrigir, edite este arquivo e mude status para revisado.
+id: SAP-1-2025
+titulo: 'SAP 1/2025: Susta o andamento de ação penal no STF referente à Petição nº 12.100'
+ementa: Requerimento de autoria do Partido Liberal (PL), protocolizado em 1º de abril de 2025. Sustação do andamento de Ação Penal decorrente do recebimento da denúncia contida na Petição n. 12.100, em trâmite no Supremo Tribunal Federal, em desfavor do Senhor Deputado DELEGADO RAMAGEM.
+resumo: A proposta solicita a sustação do andamento de ação penal em trâmite no Supremo Tribunal Federal decorrente do recebimento da denúncia contida na Petição nº 12.100. O mecanismo baseia-se na prerrogativa constitucional que permite à Casa Legislativa suspender o processo criminal contra parlamentar por crime ocorrido após a diplomação. Caso aprovada, a tramitação da ação penal fica interrompida enquanto durar o mandato do parlamentar envolvido, suspendendo também o prazo prescricional.
+argumentos_favor:
+- Defensores da sustação afirmam que a medida protege o exercício do mandato parlamentar contra eventuais interferências ou perseguições políticas por meio do sistema judicial.
+- Apoiadores destacam que a suspensão está prevista expressamente na Constituição Federal como uma garantia institucional do Poder Legislativo para assegurar a independência entre os Poderes.
+- Argumenta-se que a interrupção temporária do processo não gera impunidade definitiva, pois o prazo de prescrição também é suspenso e o julgamento pode ser retomado ao término do mandato.
+argumentos_contra:
+- Críticos da proposta sustentam que a sustação dificulta a apuração tempestiva de eventuais ilícitos graves e enfraquece o princípio constitucional da igualdade de todos perante a lei.
+- Opositores apontam que o mecanismo pode ser utilizado como instrumento de autoproteção corporativa, comprometendo a transparência e a confiança da população nas instituições.
+- Argumenta-se que a demora causada pela interrupção do processo até o fim do mandato prejudica a produção de provas e atrasa uma resposta definitiva da Justiça à sociedade.
+posicao:
+  liberdades: -0.2
+  seguranca: -0.3
+efeitos: []
+locais: []
+temas: []
+fonte: catalogação automática às cegas (sem autor nem partido)
+fontes:
+- titulo: SAP 1/2025 na Câmara dos Deputados
+  url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494565
+- titulo: Inteiro teor
+  url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2880607
+status: automatico
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/catalogar-proposicao.md
+  prompt_sha256: 59debee9af135a8c6ee02928599f151b22c0f90ac59b252fa67a2505af53283d
+  entrada_sha256: 58f2157a7d5e956e6fc78e2f8edcc4e00958f86439b18a7d2f270a388b0d4f11
+  gerado_em: 2026-12-26T09:21:16Z
+  confianca: alta
+  ajustes: []
