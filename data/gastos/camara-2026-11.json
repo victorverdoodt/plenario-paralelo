@@ -9850,12 +9850,11 @@
     "parlamentar": "camara:204459",
     "nome": "Daniela do Waguinho",
     "mes": "2026-11",
-    "total": 12146.54,
-    "documentos": 9,
+    "total": 10745.66,
+    "documentos": 8,
     "porTipo": {
       "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 9000.0,
-      "COMBUSTÍVEIS E LUBRIFICANTES.": 1745.66,
-      "PASSAGEM AÉREA - SIGEPA": 1400.88
+      "COMBUSTÍVEIS E LUBRIFICANTES.": 1745.66
     },
     "maiores": [
       {
@@ -9864,13 +9863,6 @@
         "fornecedor": "DALETH VEICULOS LTDA",
         "valor": 9000.0,
         "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3337/2026/8188126.pdf"
-      },
-      {
-        "data": "2026-11-11",
-        "tipo": "PASSAGEM AÉREA - SIGEPA",
-        "fornecedor": "LATAM Airlines Brasil",
-        "valor": 1400.88,
-        "url": null
       },
       {
         "data": "2026-11-09",
@@ -9892,6 +9884,13 @@
         "fornecedor": "072 - 403 SUL - CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
         "valor": 260.05,
         "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8183399"
+      },
+      {
+        "data": "2026-11-11",
+        "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
+        "fornecedor": "COMERCIAL DE COMBUSTÍVEL MAM LTDA",
+        "valor": 250.06,
+        "url": "http://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8183383"
       }
     ],
     "ultima": "2026-12-01"
