@@ -257,11 +257,11 @@
     "parlamentar": "senado:3777",
     "nome": "Eduardo Gomes",
     "mes": "2026-11",
-    "total": 23687.70,
-    "documentos": 7,
+    "total": 28583.65,
+    "documentos": 12,
     "porTipo": {
       "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 16376.25,
-      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 5000,
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 9895.95,
       "Passagens aéreas, aquáticas e terrestres nacionais": 2311.45
     },
     "maiores": [
@@ -287,17 +287,17 @@
         "url": null
       },
       {
-        "data": "2026-11-12",
-        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
-        "fornecedor": "LATAM",
-        "valor": 2311.45,
+        "data": "2026-11-01",
+        "tipo": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
+        "fornecedor": "LEMOS E SILVA LTDA - EPP",
+        "valor": 2500,
         "url": null
       },
       {
         "data": "2026-11-12",
-        "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-        "fornecedor": "HOTELARIA BRASIL LTDA.",
-        "valor": 1126.48,
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "LATAM",
+        "valor": 2311.45,
         "url": null
       }
     ],
@@ -847,11 +847,11 @@
     "parlamentar": "senado:5012",
     "nome": "Randolfe Rodrigues",
     "mes": "2026-11",
-    "total": 91539.06,
-    "documentos": 14,
+    "total": 102027.11,
+    "documentos": 17,
     "porTipo": {
-      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 48000,
-      "Passagens aéreas, aquáticas e terrestres nacionais": 43539.06
+      "Passagens aéreas, aquáticas e terrestres nacionais": 54027.11,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 48000
     },
     "maiores": [
       {
@@ -859,6 +859,13 @@
         "tipo": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
         "fornecedor": "AEROTOP TAXI AEREO LTDA-EPP",
         "valor": 48000,
+        "url": null
+      },
+      {
+        "data": "2026-11-29",
+        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
+        "fornecedor": "VITÓRIA RÉGIA",
+        "valor": 4484.43,
         "url": null
       },
       {
@@ -881,16 +888,9 @@
         "fornecedor": "VITÓRIA RÉGIA",
         "valor": 4339.6,
         "url": null
-      },
-      {
-        "data": "2026-11-10",
-        "tipo": "Passagens aéreas, aquáticas e terrestres nacionais",
-        "fornecedor": "VITÓRIA RÉGIA",
-        "valor": 3892.31,
-        "url": null
       }
     ],
-    "ultima": "2026-11-27"
+    "ultima": "2026-11-29"
   },
   {
     "parlamentar": "senado:5070",
@@ -1045,11 +1045,11 @@
     "parlamentar": "senado:5322",
     "nome": "Romário",
     "mes": "2026-11",
-    "total": 34883.08,
-    "documentos": 24,
+    "total": 35341.68,
+    "documentos": 25,
     "porTipo": {
       "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 19325.66,
-      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 6402.92,
+      "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 6861.52,
       "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 4382.84,
       "Passagens aéreas, aquáticas e terrestres nacionais": 2513.12,
       "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 2258.54
@@ -2620,11 +2620,11 @@
     "parlamentar": "senado:5990",
     "nome": "Carlos Viana",
     "mes": "2026-11",
-    "total": 64214.57,
-    "documentos": 15,
+    "total": 65116.78,
+    "documentos": 19,
     "porTipo": {
       "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 50511.6,
-      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 8040.54,
+      "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 8942.75,
       "Passagens aéreas, aquáticas e terrestres nacionais": 3478.62,
       "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 2183.81
     },

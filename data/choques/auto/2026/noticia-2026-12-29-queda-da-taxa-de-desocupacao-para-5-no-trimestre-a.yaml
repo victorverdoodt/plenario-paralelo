@@ -1,0 +1,27 @@
+# Gerado automaticamente a partir de notícias. Para corrigir, edite ou apague este arquivo.
+id: noticia-2026-12-29-queda-da-taxa-de-desocupacao-para-5-no-trimestre-a
+data: 2026-12-29
+titulo: Queda da taxa de desocupação para 5% no trimestre até novembro
+descricao: Dados da PNAD Contínua divulgados pelo IBGE indicam recuo da taxa de desocupação para 5,0% no trimestre encerrado em novembro de 2026, queda de 0,3 ponto percentual em relação ao trimestre encerrado em agosto (5,3%), com nível recorde de ocupação.
+fontes:
+- titulo: Desemprego fica em 5% até novembro, menor nível da série histórica, diz IBGE (folha-mercado)
+  url: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desemprego-fica-em-5-ate-novembro-menor-nivel-da-serie-historica-diz-ibge.shtml
+- titulo: Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde (g1-economia)
+  url: https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml
+locais: []
+efeitos:
+- indicador: desemprego
+  tipo: absoluto
+  valor: -0.3
+  defasagem_dias: 0
+  duracao_dias: 30
+  persistente: false
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/choques-noticias.md
+  prompt_sha256: 27644fc9abc3a031a1aa5f41e5190a3cca7a656402306a6a73dfd4308bae0cf3
+  entrada_sha256: 9ee1d5e6d08f8100b8c6423f6f82c097d8c572cfcbe879906098aaabd09ce7e7
+  gerado_em: 2026-12-30T09:13:58Z
+  confianca: alta
+  ajustes: []

@@ -2,26 +2,26 @@
 # tendencia: para onde o indicador anda sem empurrão (o que o modelo ainda não explica).
 # escala_exogenas: multiplica as elasticidades das exógenas desse indicador no cenário.
 # erro_*: raiz do erro quadrático médio, na unidade do indicador. erro_validacao: últimos meses, calibrando sem eles.
-gerado_em: 2026-12-29T09:07:57Z
+gerado_em: 2026-12-30T09:14:42Z
 motor: 0.1.0
 metodo: grade de escala (0 a 3) e reversão, tendência por mínimos quadrados; penalidade leve para escala 1 e tendência inicial
 inicio: 2025-02-01
 fim: 2026-12-31
-corte_validacao: 2026-05-04
+corte_validacao: 2026-06-03
 indicadores:
   desemprego:
     serie: desocupacao
-    tendencia: 5.3013
+    tendencia: 5.2883
     reversao: 0.005
-    escala_exogenas: 0.75
-    pontos: 21
-    erro_antes: 1.0326
-    erro_depois: 0.3395
-    erro_validacao: 0.2983
+    escala_exogenas: 0.55
+    pontos: 22
+    erro_antes: 1.0721
+    erro_depois: 0.3424
+    erro_validacao: 0.3867
     pontos_validacao: 6
-    final_simulado: 5.4574
-    final_real: 5.1
-    data_final: 2026-10-31
+    final_simulado: 5.4151
+    final_real: 5
+    data_final: 2026-11-30
   divida_publica:
     serie: divida_bruta
     tendencia: 74.3654
