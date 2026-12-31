@@ -2088,15 +2088,6 @@
     "url": "https://www.camara.leg.br/deputados/204539"
   },
   {
-    "id": "camara:178884",
-    "casa": "camara",
-    "nome": "Hildo Rocha",
-    "partido": "MDB",
-    "uf": "MA",
-    "foto": "https://www.camara.leg.br/internet/deputado/bandep/178884.jpg",
-    "url": "https://www.camara.leg.br/deputados/178884"
-  },
-  {
     "id": "camara:141450",
     "casa": "camara",
     "nome": "Hugo Leal",
@@ -4039,6 +4030,15 @@
     "uf": "SP",
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/220644.jpg",
     "url": "https://www.camara.leg.br/deputados/220644"
+  },
+  {
+    "id": "camara:73806",
+    "casa": "camara",
+    "nome": "Roseana Sarney",
+    "partido": "MDB",
+    "uf": "MA",
+    "foto": "https://www.camara.leg.br/internet/deputado/bandep/73806.jpg",
+    "url": "https://www.camara.leg.br/deputados/73806"
   },
   {
     "id": "camara:220620",

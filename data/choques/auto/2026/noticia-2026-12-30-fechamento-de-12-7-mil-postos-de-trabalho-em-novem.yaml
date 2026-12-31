@@ -1,0 +1,27 @@
+# Gerado automaticamente a partir de notícias. Para corrigir, edite ou apague este arquivo.
+id: noticia-2026-12-30-fechamento-de-12-7-mil-postos-de-trabalho-em-novem
+data: 2026-12-30
+titulo: Fechamento de 12,7 mil postos de trabalho em novembro
+descricao: O Ministério do Trabalho e Emprego divulgou o fechamento de 12.751 vagas com carteira assinada em novembro, conforme dados do Novo Caged. A redução no saldo de empregos eleva a taxa de desocupação.
+fontes:
+- titulo: Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho (g1-economia)
+  url: https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml
+- titulo: Brasil elimina 12,7 mil vagas com carteira em novembro, pior resultado desde 2020 (folha-mercado)
+  url: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml
+locais: []
+efeitos:
+- indicador: desemprego
+  tipo: absoluto
+  valor: 0.05
+  defasagem_dias: 0
+  duracao_dias: 30
+  persistente: false
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/choques-noticias.md
+  prompt_sha256: 27644fc9abc3a031a1aa5f41e5190a3cca7a656402306a6a73dfd4308bae0cf3
+  entrada_sha256: 02cbea4d1b336894ee741e0e6cdd7d9bbf3d5ff4e96864403b3f9c79c56de6e7
+  gerado_em: 2026-12-31T09:12:45Z
+  confianca: media
+  ajustes: []

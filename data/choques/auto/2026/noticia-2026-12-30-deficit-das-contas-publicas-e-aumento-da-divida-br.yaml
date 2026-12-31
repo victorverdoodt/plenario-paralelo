@@ -1,0 +1,31 @@
+# Gerado automaticamente a partir de notícias. Para corrigir, edite ou apague este arquivo.
+id: noticia-2026-12-30-deficit-das-contas-publicas-e-aumento-da-divida-br
+data: 2026-12-30
+titulo: Déficit das contas públicas e aumento da dívida bruta em novembro
+descricao: O Banco Central divulgou que o setor público consolidado registrou déficit primário de R$ 12,4 bilhões em novembro, com déficit de R$ 11,8 bilhões nas estatais federais no acumulado até novembro e dívida bruta em 83,6% do PIB. O resultado eleva o indicador de dívida pública.
+fontes:
+- titulo: Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos (g1-economia)
+  url: https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml
+- titulo: Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021 (folha-mercado)
+  url: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml
+- titulo: Estatais federais têm rombo recorde de R$ 11,8 bi no ano até novembro, aponta BC (folha-mercado)
+  url: https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estatais-federais-tem-rombo-recorde-de-r-118-bi-no-ano-ate-novembro-aponta-bc.shtml
+- titulo: Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado (g1-economia)
+  url: https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml
+locais: []
+efeitos:
+- indicador: divida_publica
+  tipo: absoluto
+  valor: 0.25
+  defasagem_dias: 0
+  duracao_dias: 30
+  persistente: false
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/choques-noticias.md
+  prompt_sha256: 27644fc9abc3a031a1aa5f41e5190a3cca7a656402306a6a73dfd4308bae0cf3
+  entrada_sha256: 02cbea4d1b336894ee741e0e6cdd7d9bbf3d5ff4e96864403b3f9c79c56de6e7
+  gerado_em: 2026-12-31T09:12:45Z
+  confianca: media
+  ajustes: []
