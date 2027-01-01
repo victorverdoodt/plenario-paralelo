@@ -171,6 +171,15 @@
     "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5793"
   },
   {
+    "id": "senado:6021",
+    "casa": "senado",
+    "nome": "Dr. Samuel Araújo",
+    "partido": "PSD",
+    "uf": "RO",
+    "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6021.jpg",
+    "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6021"
+  },
+  {
     "id": "senado:5906",
     "casa": "senado",
     "nome": "Dra. Eudócia",
@@ -457,15 +466,6 @@
     "uf": "AC",
     "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg",
     "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/285"
-  },
-  {
-    "id": "senado:5422",
-    "casa": "senado",
-    "nome": "Marcos Rogério",
-    "partido": "PL",
-    "uf": "RO",
-    "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5422.jpg",
-    "url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5422"
   },
   {
     "id": "senado:5942",

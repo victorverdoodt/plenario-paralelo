@@ -1,0 +1,30 @@
+# Gerado automaticamente a partir de notícias. Para corrigir, edite ou apague este arquivo.
+id: noticia-2026-12-31-temporal-e-vendaval-interrompem-agua-e-energia-no
+data: 2026-12-31
+titulo: Temporal e vendaval interrompem agua e energia no Rio Grande do Sul
+descricao: Temporal com rajadas superiores a 100 km/h atingiu Porto Alegre e municipios do Rio Grande do Sul em 30 de dezembro, causando duas mortes, 16 feridos e interrupcoes no fornecimento de energia eletrica e agua na capital, que decretou situacao de emergencia em 31 de dezembro.
+fontes:
+- titulo: Porto Alegre decreta situação de emergência após temporal (agencia-brasil)
+  url: https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal
+- titulo: Parte de Porto Alegre pode passar virada do ano sem água e luz (agencia-brasil)
+  url: https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz
+- titulo: Sul do país terá maiores volumes de chuva até 4 de janeiro (agencia-brasil)
+  url: https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro
+locais:
+- RS
+efeitos:
+- indicador: servicos_publicos
+  tipo: absoluto
+  valor: -0.3
+  defasagem_dias: 0
+  duracao_dias: 5
+  persistente: false
+auditoria:
+  gerador: plenario-paralelo 1.0.0
+  modelo: gemini-4-hydrogen
+  prompt: /home/runner/work/plenario-paralelo/plenario-paralelo/prompts/choques-noticias.md
+  prompt_sha256: 27644fc9abc3a031a1aa5f41e5190a3cca7a656402306a6a73dfd4308bae0cf3
+  entrada_sha256: de70b334247cd247cb8dc8e77c18a87d55d4d8433dd7cfeb3ff0842ad6e93193
+  gerado_em: 2027-01-01T09:09:32Z
+  confianca: media
+  ajustes: []

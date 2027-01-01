@@ -1,10 +1,11 @@
 {
   "cenario": "base",
   "sociedade": "indireta",
-  "geradoEm": "2026-12-31T09:13:59Z",
-  "fotos": 23,
+  "geradoEm": "2027-01-01T09:10:26Z",
+  "fotos": 24,
   "safras": [
-    "2026-12-08"
+    "2026-12-08",
+    "2027-01-01"
   ],
   "indicadores": {
     "burocracia": {
@@ -65,6 +66,28 @@
           "p10": 54.526,
           "p90": 54.9018,
           "dentro": false
+        },
+        {
+          "feitaEm": "2026-12-08",
+          "mes": "2027-01-31",
+          "horizonte": 1,
+          "projetado": 54.335,
+          "real": 53.8787,
+          "erro": 0.4563,
+          "p10": 54.0471,
+          "p90": 54.6229,
+          "dentro": false
+        },
+        {
+          "feitaEm": "2027-01-01",
+          "mes": "2027-01-31",
+          "horizonte": 0,
+          "projetado": 54.2183,
+          "real": 53.8787,
+          "erro": 0.3396,
+          "p10": 53.9991,
+          "p90": 54.4375,
+          "dentro": false
         }
       ],
       "resumo": [
@@ -72,9 +95,9 @@
           "faixa": "até 2 meses",
           "de": 0,
           "ate": 2,
-          "n": 1,
-          "erroMedio": 0.4656,
-          "vies": 0.4656,
+          "n": 3,
+          "erroMedio": 0.4205,
+          "vies": 0.4205,
           "cobertura": 0
         }
       ]
