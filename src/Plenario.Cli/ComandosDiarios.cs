@@ -166,7 +166,18 @@ static class ComandosDiarios
                 throw new InvalidOperationException("defina ANTHROPIC_API_KEY (no GitHub: Settings > Secrets > Actions), ou use --ia manual");
             ia = new ClaudeIa(a.Get("modelo", cfg.Modelo), cfg.Esforco, batch: modo == "batch");
         }
-        return (new Catalogador(ia, cfg, cenario.Indicadores), cfg);
+        return (new Catalogador(ia, cfg, cenario.Indicadores, jaCobertos: JaCobertos(raiz, cenario)), cfg);
+    }
+
+    /// <summary>"Dólar comercial (venda) → inflacao": as ligações exógenas do cenário, com o nome da série em data/fontes/series.yaml.</summary>
+    private static List<string> JaCobertos(string raiz, Cenario cenario)
+    {
+        var arq = Path.Combine(raiz, "data/fontes/series.yaml");
+        var nomes = File.Exists(arq) ? ListaSeries.Carregar(arq).Series.ToDictionary(x => x.Id, x => x.Nome) : new();
+        return cenario.Exogenas
+            .GroupBy(e => e.Serie)
+            .Select(g => $"{(nomes.TryGetValue(g.Key, out var n) && !string.IsNullOrEmpty(n) ? n : g.Key)} → {string.Join(", ", g.Select(e => e.Indicador).Distinct())}")
+            .ToList();
     }
 
     /// <summary>Anota em data/ia/custos.csv o que cada execução gastou: público, para qualquer um conferir o custo.</summary>
@@ -192,39 +203,91 @@ static class ComandosDiarios
         Console.WriteLine($"modo manual: pedidos sem resposta ficam em {cfg.PastaManual}/pedidos; responda em {cfg.PastaManual}/respostas/<id>.json e rode o comando de novo.");
     }
 
+    /// <summary>Registro de que a IA leu as notícias de um dia: data/ia/noticias/AAAA/AAAA-MM-DD.json.</summary>
+    private static string RegistroNoticias(string raiz, DateOnly dia) =>
+        Path.Combine(raiz, "data/ia/noticias", dia.ToString("yyyy"), $"{dia:yyyy-MM-dd}.json");
+
+    /// <summary>
+    /// Notícias → choques. Sem --dia: lê ontem e, se sobrar cota, os dias da janela (--janela 7) que a IA ainda não leu,
+    /// do mais novo para o mais velho, até --max-dias (2). Um dia lido ganha um registro em data/ia/noticias com a resposta
+    /// da IA; dia sem registro (faltou cota, deu erro) volta na rodada seguinte. Com --dia: só esse dia, mesmo já lido.
+    /// </summary>
     public static async Task<int> CatalogarChoques(Argumentos a)
     {
         var raiz = Path.GetFullPath(a.Get("raiz", "."));
-        var dia = DateOnly.Parse(a.Get("dia", Hoje().AddDays(-1).ToString("yyyy-MM-dd")));
-        var arq = Path.Combine(raiz, "data/noticias", dia.ToString("yyyy"), $"{dia:yyyy-MM-dd}.json");
-        if (!File.Exists(arq)) { Console.WriteLine($"sem notícias para {dia:yyyy-MM-dd} ({arq})"); return 0; }
-        var noticias = JsonSerializer.Deserialize<List<Noticia>>(File.ReadAllText(arq), ColetorNoticias.Json) ?? new();
-
-        // notícias já usadas por choques existentes não geram choque de novo
-        var dados = RepositorioDados.Carregar(new Cenario { Id = "catalogar" }, raiz);
-        var urlsUsadas = dados.Choques.SelectMany(c => c.Fontes).Select(f => f.Url).OfType<string>().ToHashSet();
-        var usadas = noticias.Where(n => urlsUsadas.Contains(n.Url)).Select(n => n.Id).ToHashSet();
+        bool seco = a.Valores.ContainsKey("seco");
+        List<DateOnly> dias;
+        if (a.Valores.ContainsKey("dia")) dias = new() { DateOnly.Parse(a.Get("dia", "")) };
+        else
+        {
+            var ontem = Hoje().AddDays(-1);
+            int janela = int.Parse(a.Get("janela", "7")), maxDias = int.Parse(a.Get("max-dias", "2"));
+            dias = Enumerable.Range(0, janela + 1).Select(k => ontem.AddDays(-k))
+                .Where(d => File.Exists(Path.Combine(raiz, "data/noticias", d.ToString("yyyy"), $"{d:yyyy-MM-dd}.json")))
+                .Where(d => !File.Exists(RegistroNoticias(raiz, d)))
+                .Take(maxDias).ToList();
+            if (dias.Count == 0) { Console.WriteLine($"notícias até {ontem:yyyy-MM-dd} já lidas pela IA; nada a fazer"); return 0; }
+            if (dias.Count > 1 || dias[0] != ontem) Console.WriteLine("dias a ler: " + string.Join(", ", dias.Select(d => d.ToString("yyyy-MM-dd"))));
+        }
 
         var (cat, cfgIa) = MontarCatalogador(a, raiz);
         var prompt = PromptVersionado.Ler(Path.Combine(raiz, "prompts/choques-noticias.md"));
-        var r = await cat.ChoquesDoDia(dia, noticias, prompt, usadas);
-        bool seco = a.Valores.ContainsKey("seco");
-        var dir = Path.Combine(raiz, "data/choques/auto", dia.ToString("yyyy"));
-        foreach (var c in r.Aceitos)
+        foreach (var dia in dias)
         {
-            var yaml = EscritorYaml.Choque(c);
-            if (seco) { Console.WriteLine(yaml); continue; }
-            Directory.CreateDirectory(dir);
-            File.WriteAllText(Path.Combine(dir, c.Id + ".yaml"), yaml);
-            Console.WriteLine($"choque  {c.Id}  ({c.Efeitos.Count} efeitos, confiança {c.Auditoria?.Confianca})");
+            var arq = Path.Combine(raiz, "data/noticias", dia.ToString("yyyy"), $"{dia:yyyy-MM-dd}.json");
+            if (!File.Exists(arq)) { Console.WriteLine($"sem notícias para {dia:yyyy-MM-dd} ({arq})"); continue; }
+            var noticias = JsonSerializer.Deserialize<List<Noticia>>(File.ReadAllText(arq), ColetorNoticias.Json) ?? new();
+
+            // notícias já usadas por choques existentes não geram choque de novo
+            var dados = RepositorioDados.Carregar(new Cenario { Id = "catalogar" }, raiz);
+            var urlsUsadas = dados.Choques.SelectMany(c => c.Fontes).Select(f => f.Url).OfType<string>().ToHashSet();
+            var usadas = noticias.Where(n => urlsUsadas.Contains(n.Url)).Select(n => n.Id).ToHashSet();
+
+            var r = await cat.ChoquesDoDia(dia, noticias, prompt, usadas);
+            var dir = Path.Combine(raiz, "data/choques/auto", dia.ToString("yyyy"));
+            foreach (var c in r.Aceitos)
+            {
+                var yaml = EscritorYaml.Choque(c);
+                if (seco) { Console.WriteLine(yaml); continue; }
+                Directory.CreateDirectory(dir);
+                File.WriteAllText(Path.Combine(dir, c.Id + ".yaml"), yaml);
+                Console.WriteLine($"choque  {c.Id}  ({c.Efeitos.Count} efeitos, confiança {c.Auditoria?.Confianca})");
+            }
+            // "chamada falhou" é falta de cota ou erro da IA, não um choque recusado pela validação: conta à parte.
+            var falhas = r.Recusados.Where(x => x.StartsWith("chamada falhou", StringComparison.Ordinal)).ToList();
+            var recusados = r.Recusados.Except(falhas).ToList();
+            foreach (var x in recusados) Console.WriteLine("recusado  " + x);
+            foreach (var x in falhas) Console.WriteLine("sem IA    " + x["chamada falhou: ".Length..]);
+            Console.WriteLine($"{dia:yyyy-MM-dd}: {noticias.Count} notícias ({r.Enviadas} enviadas à IA), {r.Aceitos.Count} choques aceitos, {recusados.Count} recusados pela validação"
+                + (falhas.Count > 0 ? ", notícias não lidas pela IA (o dia fica pendente para a próxima rodada)" : ""));
+
+            if (!r.ChamadaFalhou && !seco && r.Resposta != null)
+            {
+                var reg = RegistroNoticias(raiz, dia);
+                Directory.CreateDirectory(Path.GetDirectoryName(reg)!);
+                using var resp = JsonDocument.Parse(r.Resposta);
+                var registro = new
+                {
+                    dia = dia.ToString("yyyy-MM-dd"),
+                    lido_em = DateTimeOffset.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ", System.Globalization.CultureInfo.InvariantCulture),
+                    modelo = cat.NomeModelo,
+                    modo = cat.Modo,
+                    prompt = prompt.Caminho.Replace(raiz.Replace('\\', '/'), "").TrimStart('/'),
+                    prompt_sha256 = prompt.Sha256,
+                    entrada_sha256 = r.EntradaSha256,
+                    noticias_coletadas = noticias.Count,
+                    noticias_enviadas = r.Enviadas,
+                    choques_aceitos = r.Aceitos.Select(c => c.Id).ToList(),
+                    recusados,
+                    resposta = resp.RootElement,
+                };
+                File.WriteAllText(reg, JsonSerializer.Serialize(registro, new JsonSerializerOptions
+                {
+                    WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+                }) + "\n");
+            }
+            if (r.ChamadaFalhou) break;   // sem cota, os dias seguintes também falhariam
         }
-        // "chamada falhou" é falta de cota ou erro da IA, não um choque recusado pela validação: conta à parte.
-        var falhas = r.Recusados.Where(x => x.StartsWith("chamada falhou", StringComparison.Ordinal)).ToList();
-        var recusados = r.Recusados.Except(falhas).ToList();
-        foreach (var x in recusados) Console.WriteLine("recusado  " + x);
-        foreach (var x in falhas) Console.WriteLine("sem IA    " + x["chamada falhou: ".Length..]);
-        Console.WriteLine($"{noticias.Count} notícias, {r.Aceitos.Count} choques aceitos, {recusados.Count} recusados pela validação"
-            + (falhas.Count > 0 ? ", notícias não lidas pela IA (ficam para a próxima rodada)" : ""));
         if (!seco) RegistrarCusto(raiz, cfgIa, cat, "choques");
         AvisarPendentes(cat, cfgIa);
         return 0;
