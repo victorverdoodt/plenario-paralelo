@@ -116,3 +116,4 @@ data_utc,tarefa,modelo,modo,chamadas,tokens_entrada,tokens_saida,custo_usd
 2026-12-30T09:13:58Z,choques,gemini-4-hydrogen,direto,1,18218,3320,0.0000
 2026-12-31T09:12:45Z,choques,gemini-4-hydrogen,direto,1,21871,4666,0.0000
 2027-01-01T09:09:32Z,choques,gemini-4-hydrogen,direto,1,12011,2513,0.0000
+2027-01-02T09:08:27Z,choques,gemini-4-hydrogen,direto,1,11332,3592,0.0000

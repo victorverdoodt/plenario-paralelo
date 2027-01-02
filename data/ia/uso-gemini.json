@@ -1,6 +1,6 @@
 {
-  "dia": "2027-01-01",
+  "dia": "2027-01-02",
   "modelo": "gemini-4-hydrogen",
-  "pedidos": 1,
+  "pedidos": 2,
   "limite": 20
 }
